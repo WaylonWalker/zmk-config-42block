@@ -62,7 +62,7 @@
         select_all_delete: select-all-delete {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
-            bindings = <&kp LC(A)>, <&kp DELETE>;
+            bindings = <&kp LC(A) &kp DELETE>;
             label = "SELECT_ALL_DELETE";
         };
     };
@@ -252,20 +252,6 @@
             key-positions = <5 30>;
             require-prior-idle-ms = <500>;
             timeout-ms = <125>;
-        };
-
-        th-f11 {
-            bindings = <&kp F11>;
-            key-positions = <5 18>;
-            require-prior-idle-ms = <500>;
-            timeout-ms = <50>;
-        };
-
-        ty-f12 {
-            bindings = <&kp F12>;
-            key-positions = <5 6>;
-            require-prior-idle-ms = <500>;
-            timeout-ms = <50>;
         };
 
         hj-playpause {
