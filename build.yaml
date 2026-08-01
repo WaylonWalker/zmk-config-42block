@@ -6,6 +6,11 @@ include:
   - board: nice_nano/nrf52840/zmk
     shield: 42block
     artifact-name: 42block
+  # Flash this standalone reset image when Bluetooth profile actions cannot
+  # clear the board's persistent ZMK settings.
+  - board: nice_nano/nrf52840/zmk
+    shield: settings_reset
+    artifact-name: 42block-reset
   - board: nice_nano/nrf52840/zmk
     shield: portajohn
     artifact-name: portajohn
