@@ -61,10 +61,23 @@
       "accuracy_report": "cad/keycaps/reports/cap-surface-comparison.json",
       "physical_fit": "NOT_TESTED"
     },
-    "battery_door_and_plates": {
-      "reference_geometry": "cad/accessories/reference",
+    "underside_plates": {
+      "reference_geometry": "plate-left and plate-right STEP products in the local ignored v7 assembly reference",
+      "native_geometry": [
+        "cad/accessories/native/porta-plate-left.sculta",
+        "cad/accessories/native/porta-plate-right.sculta"
+      ],
+      "geometry_class": "native section-layer reconstructions from STEP B-rep products",
+      "strict_status": "PASS: each plate is one watertight part with zero non-manifold and boundary edges; no approximate Boolean",
+      "dimensional_accuracy": "maximum symmetric vertex-to-surface distance 0.1648 mm; volume deltas +0.0064% left and +0.0062% right against 0.04 mm STEP tessellations",
+      "accuracy_report": "cad/accessories/reports/plate-surface-comparison.json",
+      "physical_fit": "NOT_TESTED"
+    },
+    "battery_door": {
+      "reference_geometry": "local ignored battery-tool STEP; solid 2 is a door candidate with installed transform unverified",
       "native_geometry": null,
-      "strict_status": "REFERENCE_ONLY",
+      "geometry_class": "reference candidate only",
+      "strict_status": "NOT_BUILT",
       "dimensional_accuracy": "NOT_AUDITED",
       "physical_fit": "NOT_TESTED"
     },
@@ -115,10 +128,10 @@
         "next_step": "Reconstruct the shell and palm rest with feature-faithful native profiles from cad/reference/step/original-v3/porta-john-hotswap.step; preserve the failing candidate and strict mode. Then run ./cad/build.sh validate --name left-section-body and add ./cad/build.sh validate --name left-housing when the complete source exists"
       },
       {
-        "component": "native left/right underside plates and battery door",
-        "missing": "native left/right plate and battery-door source files under cad/accessories/native/",
-        "current": "Only the v7 full assembly STEP and accessory STEP references are available",
-        "next_step": "Reconstruct the left plate, right plate, and battery door as native Sculta parts from cad/reference/step/v7/porta-john-hotswap-with-plate.step and cad/accessories/reference; register each in cad/scripts/cad.py and strictly validate each part"
+        "component": "native battery door",
+        "missing": "cad/accessories/native/porta-battery-door.sculta",
+        "current": "Left and right plate candidates pass strict geometry and STEP surface comparison; their housing fit is not tested. The local ignored battery-tool STEP solid 2 is a door candidate, but its installed transform and battery clearance are unverified.",
+        "next_step": "Reconstruct the battery door as native Sculta profiles from the local ignored battery-tool STEP, establish its installed transform from the v7 assembly reference, then strictly validate it and audit bay clearance"
       },
       {
         "component": "fit-verified hardware bodies and matching mounts",
@@ -163,10 +176,26 @@
       "result": "one watertight component; zero non-manifold and boundary edges; volume 1076.982 mm^3"
     },
     {
-      "command": "python cad/keycaps/tools/compare_cap_profiles.py --kind all",
+      "command": "./cad/build.sh validate --name left-plate",
+      "status": "PASS",
+      "result": "one watertight component; zero non-manifold edges and boundary edges; genus 2; volume 68080.776 mm^3; bounds [-180.00,-108.00,-3.00]..[-35.01,77.00,5.50] mm"
+    },
+    {
+      "command": "./cad/build.sh validate --name right-plate",
+      "status": "PASS",
+      "result": "one watertight component; zero non-manifold edges and boundary edges; genus 3; volume 94484.660 mm^3; bounds [-35.00,-108.00,-3.00]..[180.00,77.00,5.50] mm"
+    },
+    {
+      "command": "python cad/scripts/compare-reference-profiles.py --kind caps",
       "status": "PASS",
       "result": "maximum symmetric vertex-to-surface distance 0.1144 mm; volume deltas -0.0039% standard and -0.1504% saddle",
       "scope": "comparison against 0.03 mm STEP tessellations; STEP B-reps are valid; reference meshes are not watertight; physical cap-to-switch fit is not tested"
+    },
+    {
+      "command": "python cad/scripts/compare-reference-profiles.py --kind plates",
+      "status": "PASS",
+      "result": "left and right plates pass strict validation; maximum symmetric surface distance 0.1648 mm; volume deltas +0.0064% left and +0.0062% right",
+      "scope": "comparison against 0.04 mm tessellations of local ignored STEP products; physical plate-to-housing fit is not tested"
     },
     {
       "command": "PYTHONPATH=cad/routing python3 cad/routing/route.py cad/routing/examples/porta-coupon.json --out cad/generated/routing-coupon",

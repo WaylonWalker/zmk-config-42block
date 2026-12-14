@@ -19,21 +19,35 @@ from OCP.TopExp import TopExp, TopExp_Explorer
 from OCP.TopoDS import TopoDS
 from OCP.gp import gp_Dir, gp_Pln, gp_Pnt
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 MODELS = {
     'standard': (
         ROOT / 'cad/keycaps/reference/mx-cap-non-print.step',
         ROOT / 'cad/keycaps/native/mx-cap-standard.sculta',
         'standard_cap',
+        None,
     ),
     'saddle': (
         ROOT / 'cad/keycaps/reference/mx-cap-saddle-non-print.step',
         ROOT / 'cad/keycaps/native/mx-cap-saddle.sculta',
         'saddle_cap',
+        None,
+    ),
+    'plate-left': (
+        ROOT / 'cad/reference/step/v7/porta-john-hotswap-with-plate.step',
+        ROOT / 'cad/accessories/native/porta-plate-left.sculta',
+        'plate_left',
+        'plate-left',
+    ),
+    'plate-right': (
+        ROOT / 'cad/reference/step/v7/porta-john-hotswap-with-plate.step',
+        ROOT / 'cad/accessories/native/porta-plate-right.sculta',
+        'plate_right',
+        'plate-right',
     ),
 }
 
-parser = argparse.ArgumentParser(description='Rebuild native cap profiles from the authoritative STEP B-rep.')
+parser = argparse.ArgumentParser(description='Rebuild native Sculta profiles from authoritative STEP B-reps.')
 parser.add_argument('--kind', choices=sorted(MODELS), required=True)
 parser.add_argument('--source', type=Path, help='override the reference STEP path')
 parser.add_argument('--output', type=Path, help='override the native Sculta output path')
@@ -41,7 +55,7 @@ parser.add_argument('--layer-mm', type=float, default=0.2, help='maximum layer h
 parser.add_argument('--curve-deflection-mm', type=float, default=0.04, help='STEP section curve sampling tolerance in mm')
 parser.add_argument('--profile-tolerance-mm', type=float, default=0.04, help='closed-profile simplification tolerance in mm')
 args = parser.parse_args()
-default_source, default_output, final_name = MODELS[args.kind]
+default_source, default_output, final_name, root_product = MODELS[args.kind]
 SOURCE = args.source if args.source and args.source.is_absolute() else ROOT / args.source if args.source else default_source
 OUTPUT = args.output if args.output and args.output.is_absolute() else ROOT / args.output if args.output else default_output
 LAYER = args.layer_mm
@@ -53,8 +67,20 @@ if min(LAYER, CURVE_DEFLECTION, PROFILE_TOLERANCE) <= 0:
 reader = STEPControl_Reader()
 if reader.ReadFile(str(SOURCE)) != IFSelect_RetDone:
     raise SystemExit(f'cannot read STEP: {SOURCE}')
-reader.TransferRoots()
-shape = reader.OneShape()
+if root_product is None:
+    reader.TransferRoots()
+    shape = reader.OneShape()
+else:
+    shape = None
+    for root_index in range(1, reader.NbRootsForTransfer() + 1):
+        product_name = reader.RootForTransfer(root_index).Formation().OfProduct().Name().ToCString()
+        if product_name == root_product:
+            if not reader.TransferRoot(root_index):
+                raise SystemExit(f'cannot transfer STEP product: {root_product}')
+            shape = reader.Shape(reader.NbShapes())
+            break
+    if shape is None:
+        raise SystemExit(f'STEP product not found: {root_product}')
 if not BRepCheck_Analyzer(shape).IsValid():
     raise SystemExit('reference STEP is not a valid B-rep')
 box = Bnd_Box()
@@ -243,6 +269,8 @@ while z0 < zmax - 1e-9:
         for i in material_loops:
             outer = loops[i]
             holes = [loops[j] for j, parent in enumerate(parents) if parent == i and depths[j] == depths[i] + 1]
+            if len(holes) > 32:
+                raise RuntimeError(f'{args.kind} section z={sample_z:.5f} has {len(holes)} holes; Sculta extrude2d limit is 32')
             var = f'_cap_layer_{index}_part_{len(layer_parts)}'
             poly = lambda loop: '[' + ','.join(f'({nfmt(x)},{nfmt(y)})' for x, y in loop) + ']'
             hole_text = ','.join(poly(hole) for hole in holes)
@@ -268,6 +296,7 @@ OUTPUT.parent.mkdir(parents=True, exist_ok=True)
 OUTPUT.write_text('\n'.join(lines) + '\n')
 report = {
     'profile': args.kind,
+    'reference_root_product': root_product,
     'reference_step': str(SOURCE.relative_to(ROOT) if SOURCE.is_relative_to(ROOT) else SOURCE),
     'reference_step_sha256': source_sha256,
     'reference_brep_valid': True,

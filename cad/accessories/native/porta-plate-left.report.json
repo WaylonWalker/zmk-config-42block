@@ -1,0 +1,288 @@
+{
+  "profile": "plate-left",
+  "reference_root_product": "plate-left",
+  "reference_step": "cad/reference/step/v7/porta-john-hotswap-with-plate.step",
+  "reference_step_sha256": "7d5d3a6a75af816f025634e6faeee280b64d751b2a015b890c9c1ab0f636fdee",
+  "reference_brep_valid": true,
+  "native_sculta": "cad/accessories/native/porta-plate-left.sculta",
+  "sampling_mm": {
+    "maximum_layer_height": 0.2,
+    "curve_deflection": 0.04,
+    "profile_simplification": 0.04
+  },
+  "reference_bounds_mm": [
+    -180.0,
+    -108.0,
+    -3.0000001,
+    -35.00999989999998,
+    77.0,
+    5.5000001
+  ],
+  "section_layers": 43,
+  "max_section_loops": 4,
+  "max_disjoint_material_profiles": 2,
+  "max_profile_points": 138,
+  "sampled_sections": [
+    {
+      "z_mm": -2.9,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 47
+    },
+    {
+      "z_mm": -2.71,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 48
+    },
+    {
+      "z_mm": -2.5,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 102
+    },
+    {
+      "z_mm": -2.31,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 114
+    },
+    {
+      "z_mm": -2.1,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 126
+    },
+    {
+      "z_mm": -1.9,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 126
+    },
+    {
+      "z_mm": -1.7,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 126
+    },
+    {
+      "z_mm": -1.5,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 114
+    },
+    {
+      "z_mm": -1.3,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 132
+    },
+    {
+      "z_mm": -1.1,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 138
+    },
+    {
+      "z_mm": -0.9,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 138
+    },
+    {
+      "z_mm": -0.7,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 114
+    },
+    {
+      "z_mm": -0.5,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 114
+    },
+    {
+      "z_mm": -0.3,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 120
+    },
+    {
+      "z_mm": -0.1,
+      "loops": 3,
+      "material_profiles": 1,
+      "max_points": 119
+    },
+    {
+      "z_mm": 0.1,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 0.3,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 0.5,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 0.7,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 0.9,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 1.1,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 1.3,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 1.5,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 1.7,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 1.9,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 2.1,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 2.3,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 2.5,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 2.7,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 2.9,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 3.1,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 3.3,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 3.5,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 3.7,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 3.9,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 26
+    },
+    {
+      "z_mm": 4.1,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 26
+    },
+    {
+      "z_mm": 4.3,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 25
+    },
+    {
+      "z_mm": 4.5,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 25
+    },
+    {
+      "z_mm": 4.7,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 24
+    },
+    {
+      "z_mm": 4.9,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 24
+    },
+    {
+      "z_mm": 5.1,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 23
+    },
+    {
+      "z_mm": 5.3,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 23
+    },
+    {
+      "z_mm": 5.45,
+      "loops": 4,
+      "material_profiles": 2,
+      "max_points": 22
+    }
+  ],
+  "strict_geometry": "NOT_RUN_BY_PROFILE_GENERATOR",
+  "dimensional_accuracy": "NOT_RUN_BY_PROFILE_GENERATOR",
+  "physical_fit": "NOT_TESTED"
+}

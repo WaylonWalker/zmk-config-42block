@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Strictly export native cap candidates and compare their surfaces to STEP."""
+"""Strictly export native profiles and compare their surfaces to supplied STEP references."""
 
 from __future__ import annotations
 
@@ -24,19 +24,35 @@ from OCP.StlAPI import StlAPI_Writer
 from trimesh.proximity import closest_point
 
 
-ROOT = Path(__file__).resolve().parents[3]
-CAPS = {
+ROOT = Path(__file__).resolve().parents[2]
+PROFILES = {
     "standard": {
         "step": ROOT / "cad/keycaps/reference/mx-cap-non-print.step",
         "source": ROOT / "cad/keycaps/native/mx-cap-standard.sculta",
         "part": "standard-cap",
         "sculta_part": "standard_cap",
+        "root_product": None,
     },
     "saddle": {
         "step": ROOT / "cad/keycaps/reference/mx-cap-saddle-non-print.step",
         "source": ROOT / "cad/keycaps/native/mx-cap-saddle.sculta",
         "part": "saddle-cap",
         "sculta_part": "saddle_cap",
+        "root_product": None,
+    },
+    "plate-left": {
+        "step": ROOT / "cad/reference/step/v7/porta-john-hotswap-with-plate.step",
+        "source": ROOT / "cad/accessories/native/porta-plate-left.sculta",
+        "part": "left-plate",
+        "sculta_part": "plate_left",
+        "root_product": "plate-left",
+    },
+    "plate-right": {
+        "step": ROOT / "cad/reference/step/v7/porta-john-hotswap-with-plate.step",
+        "source": ROOT / "cad/accessories/native/porta-plate-right.sculta",
+        "part": "right-plate",
+        "sculta_part": "plate_right",
+        "root_product": "plate-right",
     },
 }
 REFERENCE_MESH_DEFLECTION_MM = 0.03
@@ -54,12 +70,24 @@ def sculta_binary() -> str:
     return binary
 
 
-def load_step(path: Path):
+def load_step(path: Path, root_product: str | None = None):
     reader = STEPControl_Reader()
     if reader.ReadFile(str(path)) != IFSelect_RetDone:
         raise RuntimeError(f"cannot read STEP reference: {path.relative_to(ROOT)}")
-    reader.TransferRoots()
-    shape = reader.OneShape()
+    if root_product is None:
+        reader.TransferRoots()
+        shape = reader.OneShape()
+    else:
+        shape = None
+        for root_index in range(1, reader.NbRootsForTransfer() + 1):
+            product_name = reader.RootForTransfer(root_index).Formation().OfProduct().Name().ToCString()
+            if product_name == root_product:
+                if not reader.TransferRoot(root_index):
+                    raise RuntimeError(f"cannot transfer STEP product: {root_product}")
+                shape = reader.Shape(reader.NbShapes())
+                break
+        if shape is None:
+            raise RuntimeError(f"STEP product not found: {root_product}")
     if not BRepCheck_Analyzer(shape).IsValid():
         raise RuntimeError(f"STEP reference is not a valid B-rep: {path.relative_to(ROOT)}")
     return shape
@@ -82,8 +110,8 @@ def distance_summary(source: trimesh.Trimesh, target: trimesh.Trimesh) -> dict[s
 
 
 def compare_one(kind: str, binary: str, workdir: Path) -> dict:
-    config = CAPS[kind]
-    step_shape = load_step(config["step"])
+    config = PROFILES[kind]
+    step_shape = load_step(config["step"], config["root_product"])
     ref_stl = workdir / f"{kind}-reference.stl"
     native_stl = workdir / f"{kind}-native.stl"
 
@@ -148,20 +176,33 @@ def compare_one(kind: str, binary: str, workdir: Path) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--kind", choices=["standard", "saddle", "all"], default="all")
-    parser.add_argument("--report", type=Path, default=ROOT / "cad/keycaps/reports/cap-surface-comparison.json")
+    parser.add_argument("--kind", choices=["standard", "saddle", "caps", "plate-left", "plate-right", "plates", "all"], default="caps")
+    parser.add_argument("--report", type=Path, help="output report path")
     args = parser.parse_args()
     try:
         binary = sculta_binary()
-        kinds = list(CAPS) if args.kind == "all" else [args.kind]
+        if args.kind == "all":
+            kinds = list(PROFILES)
+        elif args.kind == "caps":
+            kinds = ["standard", "saddle"]
+        elif args.kind == "plates":
+            kinds = ["plate-left", "plate-right"]
+        else:
+            kinds = [args.kind]
         with tempfile.TemporaryDirectory(prefix="portajohn-cap-compare-") as temp:
             results = {kind: compare_one(kind, binary, Path(temp)) for kind in kinds}
-        report_path = args.report if args.report.is_absolute() else ROOT / args.report
+        default_report = {
+            "plates": ROOT / "cad/accessories/reports/plate-surface-comparison.json",
+            "plate-left": ROOT / "cad/accessories/reports/plate-surface-comparison.json",
+            "plate-right": ROOT / "cad/accessories/reports/plate-surface-comparison.json",
+        }.get(args.kind, ROOT / "cad/keycaps/reports/cap-surface-comparison.json" if args.kind in ("caps", "standard", "saddle") else ROOT / "cad/reports/native-surface-comparison.json")
+        report_path = args.report if args.report and args.report.is_absolute() else ROOT / args.report if args.report else default_report
         report_path.parent.mkdir(parents=True, exist_ok=True)
+        group = "plates" if set(kinds) <= {"plate-left", "plate-right"} else "caps" if set(kinds) <= {"standard", "saddle"} else "profiles"
         payload = {
             "status": "MEASURED",
             "distance_method": "symmetric vertex-to-triangle-surface distance; this is a mesh comparison, not physical-fit validation",
-            "caps": results,
+            group: results,
         }
         report_path.write_text(json.dumps(payload, indent=2) + "\n")
         print(f"Wrote {report_path.relative_to(ROOT) if report_path.is_relative_to(ROOT) else report_path}")

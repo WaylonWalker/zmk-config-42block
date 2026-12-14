@@ -65,6 +65,10 @@ jobs:
         run: |
           ./cad/build.sh validate --name standard-cap
           ./cad/build.sh validate --name saddle-cap
+      - name: Strictly validate underside plates
+        run: |
+          ./cad/build.sh validate --name left-plate
+          ./cad/build.sh validate --name right-plate
       - name: Build strict 36 plus 6 cap placement preview
         run: python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 4096 --view iso
       - name: Export standard cap STEP and preview
@@ -73,6 +77,10 @@ jobs:
         run: |
           ./cad/build.sh part --name saddle-cap --format glb --preview-size 2048 --view iso
           ./cad/build.sh preview --name saddle-cap --size 4096 --view underside
+      - name: Export underside plate GLBs
+        run: |
+          ./cad/build.sh part --name left-plate --format glb
+          ./cad/build.sh part --name right-plate --format glb
       - name: Export right seat GLB and 2048 preview
         run: ./cad/build.sh part --name right-seats --format glb --preview-size 2048
       - name: Export right seat STEP

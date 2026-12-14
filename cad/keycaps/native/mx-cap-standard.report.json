@@ -1,5 +1,6 @@
 {
   "profile": "standard",
+  "reference_root_product": null,
   "reference_step": "cad/keycaps/reference/mx-cap-non-print.step",
   "reference_step_sha256": "08eebc66d5c939a6d64073b0a761c12904369fe1cb25dfc1bc81e034303b6124",
   "reference_brep_valid": true,
