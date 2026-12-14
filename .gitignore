@@ -3,5 +3,6 @@
 /cad/keyboards/right/out/
 /cad/keyboards/right/generated/
 /cad/keyboards/right/reference-preview/
+*.step
 __pycache__/
 *.py[cod]

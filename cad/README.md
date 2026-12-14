@@ -16,6 +16,7 @@ For the independent STL audit, install the pinned Python geometry dependencies:
 
 ```sh
 python -m pip install -r cad/keyboards/right/requirements-geometry.txt
+# Optional: only needed to rebuild caps or compare them to supplied STEP files.
 python -m pip install -r cad/keycaps/requirements-reference.txt
 ```
 
@@ -30,6 +31,7 @@ sculta eval --strict --unit mm cad/generated/routing-coupon/coupon.sculta
 ./cad/build.sh validate --name right-seats
 ./cad/build.sh validate --name standard-cap
 ./cad/build.sh validate --name saddle-cap
+# Optional local reference audit; STEP files are not tracked in Git.
 python cad/keycaps/tools/compare_cap_profiles.py --kind all
 python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 2048 --view iso
 ./cad/build.sh right stages
@@ -66,7 +68,7 @@ Native standard and saddle cap candidates are generated as Sculta profile layers
 
 The `assembly` command is intentionally gated. It exits with status 4, lists the missing native inputs from `cad/STATUS.json`, and writes no output until the complete left housing/palm rest, native plates/door, and hardware/mounts are available. CI checks this gate so incomplete work cannot look like a completed assembly.
 
-`cad/STATUS.json` records reference source, native source, strict result, dimensional accuracy, and physical-fit status as separate fields. Reference STEP and FeatureScript files are kept under `cad/reference/`; large authoritative STEP files use Git LFS.
+`cad/STATUS.json` records reference source, native source, strict result, dimensional accuracy, and physical-fit status as separate fields. FeatureScript sources are tracked. STEP files are kept only in the local ignored working copy; provide the original files at the documented paths to rebuild native profiles or rerun reference comparisons. The committed Sculta models, comparison reports, and strict CAD checks do not require STEP files.
 
 ## Directory map
 
@@ -75,7 +77,7 @@ The `assembly` command is intentionally gated. It exits with status 4, lists the
 - `hardware/` holds provisional controller, socket, switch, and button models.
 - `accessories/` holds native tools/covers and STEP references for accessories.
 - `routing/` holds the router, firmware netlist evidence, and trace recovery experiments.
-- `reference/` holds original STEP, FeatureScript, and historical audit records.
+- `reference/` holds tracked FeatureScript and historical audit records. STEP references are supplied locally and ignored by Git.
 - `tests/` holds CAD layout and routing checks; the ZMK layout test remains under root `tests/`.
 - `scripts/` holds the CLI, layout audit, and geometry utilities.
 - `tools/` is the home for future CAD tools shared across component groups.

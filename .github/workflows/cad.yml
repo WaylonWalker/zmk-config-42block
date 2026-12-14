@@ -49,8 +49,6 @@ jobs:
       - uses: dtolnay/rust-toolchain@1.82.0
       - name: Install pinned geometry audit dependencies
         run: python -m pip install -r cad/keyboards/right/requirements-geometry.txt
-      - name: Install STEP reference comparison dependencies
-        run: python -m pip install -r cad/keycaps/requirements-reference.txt
       - name: Install pinned Sculta
         run: cargo install --git https://github.com/wrong-nebula/sculta --rev "$(cat cad/SCULTA_REVISION)" --locked sculta
       - name: Confirm Sculta pin
@@ -67,8 +65,6 @@ jobs:
         run: |
           ./cad/build.sh validate --name standard-cap
           ./cad/build.sh validate --name saddle-cap
-      - name: Compare native cap surfaces to STEP references
-        run: python cad/keycaps/tools/compare_cap_profiles.py --kind all
       - name: Build strict 36 plus 6 cap placement preview
         run: python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 4096 --view iso
       - name: Export standard cap STEP and preview

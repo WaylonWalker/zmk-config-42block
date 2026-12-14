@@ -6,6 +6,6 @@ The migration includes the native and experimental models from `handwired-sculta
 
 The target repository's ZMK firmware, overlay, keymap, and the PR #1 visual layout are preserved. The CAD audit now compares the geometry data with `config/portajohn.json` and keeps the v8/v9/v11 geometry copies for source comparison.
 
-Original STEP and FeatureScript assets are retained under `reference/`. The v3 original housing STEP, v7 full housing-with-plate STEP, and v7 110-capboard STEP use Git LFS. Derived center STEP files and historical FeatureScript captures are labeled as derived or captured references.
+FeatureScript sources and historical captures are tracked under `cad/reference/featurescript/`. STEP references are retained only in the local ignored working copy and are not included in the Git tree. Native Sculta models, source provenance, and measured comparison reports remain tracked. Rebuilding or rerunning reference comparisons requires the original STEP files at the paths recorded in the source scripts and `cad/STATUS.json`.
 
 Historical ZIP files, generated renders, STL/GLB preview meshes, duplicate meshes, and package-local Git metadata are not copied. The v11 assembly renders are not treated as source geometry. The five v7 FeatureScript captures are preserved with their source capture names and `.fs` extensions.

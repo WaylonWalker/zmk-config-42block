@@ -6,6 +6,13 @@
     "revision": "48d3a9879a6b3662c47b7647edee0e91d1ef3d6c",
     "strict_required": true
   },
+  "reference_asset_policy": {
+    "step_files_tracked_in_git": false,
+    "step_files_included_in_clean_checkout": false,
+    "rebuild_or_comparison_requires_original_step_at_documented_path": true,
+    "featurescript_files_tracked_in_git": true,
+    "native_models_and_existing_accuracy_reports_tracked_in_git": true
+  },
   "components": {
     "right_housing": {
       "reference_geometry": "cad/reference/step/v7/porta-john-hotswap-with-plate.step",
