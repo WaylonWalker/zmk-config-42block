@@ -17,5 +17,7 @@ underneath it.  It prints in two solid chunks that are glued together.  Its thic
 - `ironhorse-central-reset` / `ironhorse-view-peripheral-reset` — validated
   settings-reset images for clearing both halves before re-pairing.
 
+Porta John has a separate [CAD-derived layout](config/portajohn.json) for keymap visualization; it shares the 42block firmware matrix.
+
 See [HANDWIRING_GUIDE.md](HANDWIRING_GUIDE.md) for View wiring, split pairing,
 and Android Key Mapper limitations.
