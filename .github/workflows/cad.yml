@@ -38,6 +38,16 @@ jobs:
         run: python -m unittest discover -s cad/tests -v
       - name: Check the existing ZMK visual layout test
         run: python -m unittest discover -s tests -p 'test_portajohn_layout.py' -v
+      - name: Upload CAD layout audit reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: porta-john-layout-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            cad/generated/**/*.json
+            cad/STATUS.json
+          if-no-files-found: warn
+          retention-days: 30
 
   strict-geometry:
     runs-on: ubuntu-24.04
@@ -72,22 +82,40 @@ jobs:
           ./cad/build.sh validate --name battery-door
       - name: Build strict 36 plus 6 cap placement preview
         run: python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 4096 --view iso
-      - name: Export standard cap STEP and preview
-        run: ./cad/build.sh part --name standard-cap --format step --preview-size 2048 --view iso
-      - name: Export saddle cap GLB and 4096 underside preview
+      - name: Build partial assemblies and 4096/2048 review renders
+        run: python cad/scripts/build-development-review.py
+      - name: Export native component GLBs, STLs, previews, and strict reports
         run: |
-          ./cad/build.sh part --name saddle-cap --format glb --preview-size 2048 --view iso
-          ./cad/build.sh preview --name saddle-cap --size 4096 --view underside
-      - name: Export underside plate GLBs
+          set -euo pipefail
+          mkdir -p cad/generated/reports
+          for part in left-keywell center-returns right-seats standard-cap saddle-cap left-plate right-plate battery-door; do
+            ./cad/build.sh validate --name "$part" --json > "cad/generated/reports/validation-$part.json"
+            ./cad/build.sh part --name "$part" --format glb
+            ./cad/build.sh part --name "$part" --format stl
+            ./cad/build.sh preview --name "$part" --size 2048 --view iso
+          done
+          cp cad/STATUS.json cad/generated/reports/geometry-status.json
+      - name: Record the blocked full assembly gate
         run: |
-          ./cad/build.sh part --name left-plate --format glb
-          ./cad/build.sh part --name right-plate --format glb
-          ./cad/build.sh part --name battery-door --format glb
-      - name: Export right seat GLB and 2048 preview
-        run: ./cad/build.sh part --name right-seats --format glb --preview-size 2048
-      - name: Export right seat STEP
-        run: ./cad/build.sh part --name right-seats --format step
-      - name: Render 4096 iso preview
-        run: ./cad/build.sh preview --name right-seats --size 4096 --view iso
+          mkdir -p cad/generated/reports
+          assembly_exit=0
+          ./cad/build.sh assembly --caps --view assembled --format glb --json > cad/generated/reports/full-assembly-blockers.json || assembly_exit=$?
+          if [ "$assembly_exit" -ne 4 ]; then
+            echo "Expected strict assembly gate exit 4, received $assembly_exit" >&2
+            exit 1
+          fi
       - name: Independently audit exported STL
         run: ./cad/build.sh right mesh
+      - name: Upload native CAD review outputs and reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: porta-john-cad-review-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            cad/generated/**/*.png
+            cad/generated/**/*.glb
+            cad/generated/**/*.stl
+            cad/generated/**/*.json
+            cad/generated/**/*.sculta
+          if-no-files-found: warn
+          retention-days: 30

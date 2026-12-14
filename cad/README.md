@@ -94,4 +94,15 @@ The `assembly` command is intentionally gated. It exits with status 4, lists the
 
 ## CAD CI
 
-`.github/workflows/cad.yml` runs separately from the existing ZMK workflow. It installs the pinned Sculta revision and geometry dependencies, checks the layout and router data, strictly validates the right seats, exports GLB/STEP/STL, renders 2048/4096 previews, and verifies that assembly requests remain blocked without the missing native inputs.
+`.github/workflows/cad.yml` runs separately from the existing ZMK workflow. It installs the pinned Sculta revision, checks the layout and router data, strictly validates native components, exports GLB and STL review files, renders previews, and verifies that the full assembly gate reports its missing native inputs.
+
+Each CAD workflow run uploads two downloadable artifacts for 30 days:
+
+- `porta-john-cad-review-<run>-<attempt>` contains the partial assembly scenes, PNG previews, native component GLBs and STLs, strict validation JSON, the assembly blocker report, and the review manifest.
+- `porta-john-layout-<run>-<attempt>` contains layout and ZMK visual audit reports.
+
+Open the **CAD validation** workflow run on GitHub and download its artifact from the run summary. Generated binaries and reports stay under ignored `cad/generated/`; they are not committed to Git. The CAD review artifact does not contain STEP files.
+
+`python cad/scripts/build-development-review.py` creates capped partial assembled, exploded, underside, and exploded-underside scenes after the cap layout source has been built. It includes the current native left keywell, center returns, right housing candidate, underside plates, and 36 standard plus 6 saddle cap placements. It labels all solids as native geometry and includes no reference solids. The battery-door candidate appears only in exploded views under `UNPLACED/NATIVE`; its installation transform is unresolved. The scenes are review previews, not a fit-validated full assembly. Their manifest separates strict component status, reference geometry, dimensional status, and physical-fit status. Iso previews render at 4096 pixels. Sculta limits custom-camera underside renders to 2048 pixels.
+
+CI also renders 2048-pixel individual previews and exports GLB/STL files for the left keywell, center returns, right seats, both caps, both plates, and battery door. Each part has a separate strict validation JSON report. Reference comparisons require the ignored local STEP inputs and are not included in these native-only GitHub artifacts.
