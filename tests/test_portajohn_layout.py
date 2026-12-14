@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 class PortaJohnLayout(unittest.TestCase):
     def test_matrix_order(self):
         overlay = (ROOT / "config/boards/shields/42block/42block.overlay").read_text()
-        expected = [(int(r), int(c)) for r, c in re.findall(r"RC\\((\\d+),(\\d+)\\)", overlay)]
+        expected = [(int(r), int(c)) for r, c in re.findall(r"RC\((\d+),(\d+)\)", overlay)]
         layout = json.loads((ROOT / "config/portajohn.json").read_text())["layouts"]["default_layout"]["layout"]
         actual = [(k["row"], k["col"]) for k in layout]
         self.assertEqual(actual, expected)
