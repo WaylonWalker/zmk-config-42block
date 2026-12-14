@@ -1,0 +1,7 @@
+# Provisional mechanical review model; not vendor CAD or fit-certified.
+units("mm")
+body = box(6,6,3.4,z0=0)
+top_plate = box(6,6,0.3,z0=3.4)
+actuator = cyl(1.7,1.3,segs=48,z0=3.7)
+pin_0 = box(0.55,0.55,3,z0=-3) | move(-3.25,0,0)
+pin_1 = box(0.55,0.55,3,z0=-3) | move(3.25,0,0)

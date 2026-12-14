@@ -1,0 +1,5 @@
+# Millimeters; original STEP coordinate system.
+units("mm")
+# Outer meridian, with explicit axis closure by revolve.
+profile = [(6.5,-10),(6.5,0),(6.25,0),(5.75,0.5),(5.75,3.7),(4.126777,5.323223),(3.7,5.5),(2.975,5.5),(2.875,6),(2.875,12),(2.516421,12.358579),(2.25,12.468934),(2.25,13.5),(0.962132,14.787868),(0.45,15)]
+m4_insert_tool = revolve(profile,segs=96)

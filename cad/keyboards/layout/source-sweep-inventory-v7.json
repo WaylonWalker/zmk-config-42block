@@ -1,0 +1,127 @@
+{
+  "source": "Original Porta John FeatureScript from v3",
+  "count": 30,
+  "sweeps": [
+    {
+      "feature": "Sweep 16",
+      "source_line": 1117
+    },
+    {
+      "feature": "Sweep 21",
+      "source_line": 1417
+    },
+    {
+      "feature": "Sweep 25",
+      "source_line": 1895
+    },
+    {
+      "feature": "Sweep 26",
+      "source_line": 1994
+    },
+    {
+      "feature": "Sweep 27",
+      "source_line": 2095
+    },
+    {
+      "feature": "Sweep 17",
+      "source_line": 2619
+    },
+    {
+      "feature": "Sweep 22",
+      "source_line": 2953
+    },
+    {
+      "feature": "Sweep 28",
+      "source_line": 3473
+    },
+    {
+      "feature": "Sweep 29",
+      "source_line": 3557
+    },
+    {
+      "feature": "Sweep 30",
+      "source_line": 3641
+    },
+    {
+      "feature": "Sweep 18",
+      "source_line": 4315
+    },
+    {
+      "feature": "Sweep 19",
+      "source_line": 4336
+    },
+    {
+      "feature": "Sweep 20",
+      "source_line": 4357
+    },
+    {
+      "feature": "Sweep 23",
+      "source_line": 4403
+    },
+    {
+      "feature": "Sweep 1",
+      "source_line": 5973
+    },
+    {
+      "feature": "Sweep 2",
+      "source_line": 6528
+    },
+    {
+      "feature": "Sweep 3",
+      "source_line": 6643
+    },
+    {
+      "feature": "Sweep 4",
+      "source_line": 6746
+    },
+    {
+      "feature": "Sweep 5",
+      "source_line": 7211
+    },
+    {
+      "feature": "Sweep 11",
+      "source_line": 7342
+    },
+    {
+      "feature": "Sweep 12",
+      "source_line": 7428
+    },
+    {
+      "feature": "Sweep 13",
+      "source_line": 7510
+    },
+    {
+      "feature": "Sweep 14",
+      "source_line": 7592
+    },
+    {
+      "feature": "Sweep 15",
+      "source_line": 7674
+    },
+    {
+      "feature": "Sweep 6",
+      "source_line": 7863
+    },
+    {
+      "feature": "Sweep 7",
+      "source_line": 8975
+    },
+    {
+      "feature": "Sweep 8",
+      "source_line": 9570
+    },
+    {
+      "feature": "Sweep 10",
+      "source_line": 12780
+    },
+    {
+      "feature": "Sweep 9",
+      "source_line": 12901
+    },
+    {
+      "feature": "Sweep 24",
+      "source_line": 16083
+    }
+  ],
+  "note": "Feature index only. No path centerlines or electrical connectivity reconstructed yet."
+}

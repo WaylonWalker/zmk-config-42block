@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "units": "mm",
+  "checks": {
+    "firmware_positions": {
+      "count": 42,
+      "unique": 42,
+      "range": [
+        0,
+        41
+      ]
+    },
+    "hands": {
+      "left": 21,
+      "right": 21
+    },
+    "logical_matrix": {
+      "rows": 4,
+      "columns": 12,
+      "occupied_cells": 42
+    },
+    "caps": {
+      "profiles": {
+        "standard": 36,
+        "saddle": 6
+      },
+      "thumb_positions": 6,
+      "saddle_positions_match_thumbs": true,
+      "placements": 42,
+      "transform_mismatches": 0,
+      "z_values_mm": [
+        15.0
+      ],
+      "z_datum_verified": false
+    },
+    "terminals": {
+      "count": 84,
+      "unique_ids": 84,
+      "per_key": 2,
+      "unresolved_roles": 84
+    },
+    "logical_nets": {
+      "count": 16,
+      "row_nets": 4,
+      "column_nets": 12,
+      "position_references": 84
+    },
+    "source_copies_match": {
+      "versions/v8/layout/firmware-geometry.json": true,
+      "versions/v9/layout/firmware-geometry.json": true,
+      "v11-review/porta-v11-review/input/firmware-geometry.json": true
+    }
+  },
+  "warnings": [
+    "84 terminal A/B roles are unresolved; geometry does not establish row/column polarity"
+  ],
+  "errors": [],
+  "inputs": {
+    "firmware_geometry": "v10/layout/firmware-geometry.json",
+    "cap_placements": "versions/v7/layout/cap-placements.json"
+  }
+}

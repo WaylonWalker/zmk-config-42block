@@ -1,0 +1,26 @@
+{
+  "reference_step_valid": false,
+  "attempts": [
+    {
+      "linear_deflection_mm": 0.025,
+      "angular_deflection_rad": 0.25,
+      "triangles": 208800,
+      "watertight": true,
+      "consistent_winding": true,
+      "volume_mm3": 268990.1004059929,
+      "volume_delta_pct": 0.014962609211077726,
+      "components": 1
+    },
+    {
+      "linear_deflection_mm": 0.04,
+      "angular_deflection_rad": 0.35,
+      "triangles": 140466,
+      "watertight": true,
+      "consistent_winding": true,
+      "volume_mm3": 269009.49526258925,
+      "volume_delta_pct": 0.02217393726504646,
+      "components": 1
+    }
+  ],
+  "status": "diagnostic only; no global intersection or wall check; Sculta not executed"
+}

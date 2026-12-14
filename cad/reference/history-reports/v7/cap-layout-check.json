@@ -1,0 +1,9 @@
+{
+  "nodes": 53,
+  "cap_count": 42,
+  "standard": 36,
+  "saddle": 6,
+  "min_projected_convex_hull_gap_mm": 1.0495769920088733,
+  "overlapping_cap_pairs": [],
+  "scope": "XY convex hulls; does not check vertical seating, switch travel or housing clearance"
+}

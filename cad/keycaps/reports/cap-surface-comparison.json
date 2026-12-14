@@ -1,0 +1,112 @@
+{
+  "status": "MEASURED",
+  "distance_method": "symmetric vertex-to-triangle-surface distance; this is a mesh comparison, not physical-fit validation",
+  "caps": {
+    "standard": {
+      "reference_step": "cad/keycaps/reference/mx-cap-non-print.step",
+      "native_sculta": "cad/keycaps/native/mx-cap-standard.sculta",
+      "reference_brep_valid": true,
+      "reference_bounds_mm": [
+        -8.954943095985834,
+        -8.954941786567867,
+        -2.000000100000015,
+        8.95494052709151,
+        8.954942626256125,
+        5.621485971508338
+      ],
+      "reference_mesh": {
+        "deflection_mm": 0.03,
+        "vertices": 8718,
+        "faces": 17432,
+        "watertight": false,
+        "volume_mm3": 1080.4354105398218
+      },
+      "native_strict_geometry": {
+        "status": "PASS",
+        "watertight": true,
+        "components": 1,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "volume_mm3": 1080.3931914219309,
+        "bounds_mm": [
+          -8.950509999999998,
+          -8.941619999999997,
+          -2.0,
+          8.9421,
+          8.949699999999996,
+          5.62149
+        ]
+      },
+      "directed_vertex_to_surface_distance_mm": {
+        "reference_to_native": {
+          "mean_mm": 0.026943949973569453,
+          "p95_mm": 0.0682507304078579,
+          "p99_mm": 0.08260994948994399,
+          "max_mm": 0.09097343844256844
+        },
+        "native_to_reference": {
+          "mean_mm": 0.037630148110975814,
+          "p95_mm": 0.09920347106851331,
+          "p99_mm": 0.10901339055939774,
+          "max_mm": 0.1143261246397527
+        }
+      },
+      "volume_delta_percent_vs_reference_mesh": -0.003907749209265317,
+      "physical_fit": "NOT_TESTED",
+      "method": "STEP B-rep tessellated at 0.03 mm; symmetric vertex-to-triangle-surface distances; native geometry exported by pinned Sculta in strict mode"
+    },
+    "saddle": {
+      "reference_step": "cad/keycaps/reference/mx-cap-saddle-non-print.step",
+      "native_sculta": "cad/keycaps/native/mx-cap-saddle.sculta",
+      "reference_brep_valid": true,
+      "reference_bounds_mm": [
+        -9.0000001,
+        -9.0000001,
+        -2.0000001000000003,
+        9.0000001,
+        9.0000001,
+        5.621483649525603
+      ],
+      "reference_mesh": {
+        "deflection_mm": 0.03,
+        "vertices": 5845,
+        "faces": 11688,
+        "watertight": false,
+        "volume_mm3": 1078.604840409815
+      },
+      "native_strict_geometry": {
+        "status": "PASS",
+        "watertight": true,
+        "components": 1,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "volume_mm3": 1076.9824245483894,
+        "bounds_mm": [
+          -8.99934,
+          -8.99957,
+          -2.0,
+          8.991429999999998,
+          8.99337,
+          5.62148
+        ]
+      },
+      "directed_vertex_to_surface_distance_mm": {
+        "reference_to_native": {
+          "mean_mm": 0.02541282092115003,
+          "p95_mm": 0.06973451329464181,
+          "p99_mm": 0.084775930343858,
+          "max_mm": 0.09681004833856832
+        },
+        "native_to_reference": {
+          "mean_mm": 0.033327428211565105,
+          "p95_mm": 0.09770192247841443,
+          "p99_mm": 0.10892379713937757,
+          "max_mm": 0.11418721637806291
+        }
+      },
+      "volume_delta_percent_vs_reference_mesh": -0.15041820174450943,
+      "physical_fit": "NOT_TESTED",
+      "method": "STEP B-rep tessellated at 0.03 mm; symmetric vertex-to-triangle-surface distances; native geometry exported by pinned Sculta in strict mode"
+    }
+  }
+}

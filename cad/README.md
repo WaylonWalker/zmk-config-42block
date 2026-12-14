@@ -1,0 +1,85 @@
+# Porta John CAD
+
+This CAD project lives beside the ZMK firmware. It keeps the ZMK matrix and visual layout as inputs and does not change the firmware overlay or keymap.
+
+## Install the pinned CAD engine
+
+The build scripts require Sculta 0.4.6. They reject other versions and always use strict geometry evaluation.
+
+```sh
+cargo install --git https://github.com/wrong-nebula/sculta \
+  --rev "$(cat cad/SCULTA_REVISION)" --locked sculta
+```
+
+Set `SCULTA_BIN` only when the pinned executable is not named `sculta` or is outside `PATH`.
+For the independent STL audit, install the pinned Python geometry dependencies:
+
+```sh
+python -m pip install -r cad/keyboards/right/requirements-geometry.txt
+python -m pip install -r cad/keycaps/requirements-reference.txt
+```
+
+## Build and audit
+
+```sh
+./cad/build.sh --help
+./cad/build.sh --version
+./cad/build.sh audit layout
+PYTHONPATH=cad/routing python3 cad/routing/route.py cad/routing/examples/porta-coupon.json --out cad/generated/routing-coupon
+sculta eval --strict --unit mm cad/generated/routing-coupon/coupon.sculta
+./cad/build.sh validate --name right-seats
+./cad/build.sh validate --name standard-cap
+./cad/build.sh validate --name saddle-cap
+python cad/keycaps/tools/compare_cap_profiles.py --kind all
+python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 2048 --view iso
+./cad/build.sh right stages
+./cad/build.sh right mesh
+./cad/build.sh part --name right-seats --format glb --preview-size 2048
+./cad/build.sh part --name right-seats --format stl
+./cad/build.sh part --name right-seats --format step
+./cad/build.sh preview --name right-seats --size 4096 --view iso
+./cad/build.sh part --name standard-cap --format step
+./cad/build.sh part --name saddle-cap --format glb --preview-size 2048
+./cad/build.sh part --name mx-native-cutter --format stl --output cad/keyboards/right/generated/mx-native-cutter.stl
+./cad/keyboards/right/tools/compare-mx-cutter-sections.py
+./cad/build.sh assembly --caps --view assembled --format glb
+./cad/build.sh assembly --uncapped --view exploded-underside --format step
+```
+
+Generated files go under `cad/generated/` or the right-housing build directory and are ignored by Git. `part` supports GLB, STL, and STEP output. `preview` supports 2048- and 4096-pixel renders. `right stages` evaluates the 21 seat cuts in strict mode and checks the stage logs. No command disables strict mode.
+
+The layout audit checks 42 unique firmware positions, 21 positions per hand, the 36/6 cap assignment, 84 terminal IDs, 16 logical nets, the preserved geometry copies, and the ZMK visual layout. It warns that A/B terminal roles and the 15 mm cap height datum remain unverified.
+
+The routing command above is a synthetic four-key coupon with surrogate obstacles. It reports the nominal and miter-aware 0.4 mm wall bounds and emits a Sculta body for strict validation. It is not the recovered 16-net keyboard route; final trace continuity and trace walls remain unaudited.
+
+## Current geometry state
+
+The right housing is an experimental native model. Its 21 strict switch-seat cuts pass, and the post-cut bridges produce one watertight mesh component. The original MX cutter comparison still reaches 2.80 mm maximum boundary distance at the thumb-seat web. The housing exterior, 0.4 mm global wall requirement, physical switch fit, and printable status are not certified.
+
+The left keywell passes strict validation as one watertight part, but it is only a partial keywell. The sectioned body candidate fails at line 338 because Sculta allows at most 32 holes in one `extrude2d` call and that profile has 88. A diagnostic split into 30-hole exact-coordinate chunks clears that limit, then strict validation rejects a later union at `add(_left_body_s1_23)` for a shifted tool of 0.0003729020854 mm. Both failures are recorded in `cad/STATUS.json`; the required fix is a feature-faithful shell reconstruction. Neither candidate is a complete, fit-validated left housing with palm rest.
+
+The native center return candidate passes strict geometry checks as one watertight part. Its electrical continuity and 0.4 mm trace-wall minimum remain unaudited. Native standard and saddle cap candidates pass strict geometry checks. Their maximum symmetric vertex-to-surface distance is 0.115 mm against 0.03 mm STEP tessellations; volume differences are below 0.16%. The reference B-reps are valid, but the comparison meshes are not watertight, and cap-to-switch fit is not tested. Battery door, plates, controller mount, routed net continuity, and trace-wall audit remain open.
+
+Native standard and saddle cap candidates are generated as Sculta profile layers from horizontal sections of the authoritative STEP B-reps. Rebuild them with `python cad/keycaps/tools/rebuild_cap_profiles.py --kind standard` or `--kind saddle` after installing `cad/keycaps/requirements-reference.txt`. Each generated source and section report records its STEP hash and sampling tolerances. Re-run `python cad/keycaps/tools/compare_cap_profiles.py --kind all` to validate strict geometry and compare surfaces. Physical fit remains a separate, untested check.
+
+`python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 2048 --view iso` builds a strict cap-only layout with 36 standard and 6 saddle instances from the firmware placement data. Its Z=15 mm datum remains provisional. This preview is not a full keyboard assembly.
+
+The `assembly` command is intentionally gated. It exits with status 4, lists the missing native inputs from `cad/STATUS.json`, and writes no output until the complete left housing/palm rest, native plates/door, and hardware/mounts are available. CI checks this gate so incomplete work cannot look like a completed assembly.
+
+`cad/STATUS.json` records reference source, native source, strict result, dimensional accuracy, and physical-fit status as separate fields. Reference STEP and FeatureScript files are kept under `cad/reference/`; large authoritative STEP files use Git LFS.
+
+## Directory map
+
+- `keyboards/` holds the 42-key geometry, right-seat model, and center/left candidates.
+- `keycaps/` holds cap placement data and original standard/saddle STEP references.
+- `hardware/` holds provisional controller, socket, switch, and button models.
+- `accessories/` holds native tools/covers and STEP references for accessories.
+- `routing/` holds the router, firmware netlist evidence, and trace recovery experiments.
+- `reference/` holds original STEP, FeatureScript, and historical audit records.
+- `tests/` holds CAD layout and routing checks; the ZMK layout test remains under root `tests/`.
+- `scripts/` holds the CLI, layout audit, and geometry utilities.
+- `tools/` is the home for future CAD tools shared across component groups.
+
+## CAD CI
+
+`.github/workflows/cad.yml` runs separately from the existing ZMK workflow. It installs the pinned Sculta revision and geometry dependencies, checks the layout and router data, strictly validates the right seats, exports GLB/STEP/STL, renders 2048/4096 previews, and verifies that assembly requests remain blocked without the missing native inputs.

@@ -1,0 +1,5 @@
+# Provisional mechanical review model; not vendor CAD or fit-certified.
+units("mm")
+socket_body = extrude2d([(-7.25,0.7),(-5.6,0.7),(-4.2,1.6),(-1,1.6),(0.7,3.25),(5.8,3.25),(7.25,4.2),(7.25,6.7),(0,6.7),(-2.1,4.3),(-7.25,4.3)],0.3,2.15)
+contact_a = box(2.8,2.5,0.35,z0=2.15) | move(-3.81,2.54,0)
+contact_b = box(2.8,2.5,0.35,z0=2.15) | move(2.54,5.08,0)

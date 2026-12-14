@@ -1,0 +1,98 @@
+{
+  "status": "independent OCC check, not Sculta execution",
+  "reference_step_volume_mm3": 328241.29,
+  "stages": [
+    {
+      "feature": "mouth",
+      "volume_mm3": 356023.2494261497,
+      "removed_mm3": 234.91097912815167,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "feature": "main pocket",
+      "volume_mm3": 350683.37534300284,
+      "removed_mm3": 5339.87408314686,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "feature": "insert front",
+      "volume_mm3": 349953.26099238975,
+      "removed_mm3": 730.1143506130902,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "feature": "insert rear",
+      "volume_mm3": 349160.927652053,
+      "removed_mm3": 792.3333403367433,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "feature": "island left",
+      "volume_mm3": 348485.125257373,
+      "removed_mm3": 675.8023946800386,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "feature": "island right",
+      "volume_mm3": 347809.3228626934,
+      "removed_mm3": 675.8023946795729,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "feature": "reset",
+      "volume_mm3": 346883.0446537135,
+      "removed_mm3": 926.2782089798711,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "feature": "reset auxiliary",
+      "volume_mm3": 346747.1378900779,
+      "removed_mm3": 135.90676363563398,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "feature": "front connector",
+      "volume_mm3": 345647.8786158069,
+      "removed_mm3": 1099.2592742709676,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "feature": "cross-body harness",
+      "volume_mm3": 333996.5025398519,
+      "removed_mm3": 11651.37607595505,
+      "valid": true,
+      "solids": 1
+    }
+  ],
+  "omissions": [
+    "small original wire grooves, branch connections and 2 mm trace network",
+    "underside joint details and edge blends",
+    "battery/accessory fit verification",
+    "physical wall-thickness validation"
+  ],
+  "approximations": [
+    "mouth-to-pocket transition near z=1",
+    "central retained island connected to roof",
+    "reset bore and insert meridian faceted",
+    "front connector reconstructed from sampled sections",
+    "main cross-body harness cavity fitted from section widths; side exits intentional"
+  ],
+  "volume_mm3": 333996.5025398519,
+  "volume_delta_percent": 1.7533481360166192,
+  "exported_stl": {
+    "triangles": 28050,
+    "watertight": true,
+    "consistent_winding": true,
+    "volume_mm3": 334002.28848637774,
+    "connected_shells": 1
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "status": "Nearest cylinder endpoint evidence only; not continuity, wall or net verification",
+  "matches": [
+    {
+      "groove": "G1",
+      "side": "left",
+      "nearest_face": 7,
+      "endpoint_gap_mm": 0.007111705958836937,
+      "face_length_mm": 0.9258756984907225,
+      "angular_span_deg": 41.17354289575544,
+      "bridge_end_mm": [
+        -92.09431114971314,
+        61.96593268301279,
+        0.9
+      ],
+      "side_endpoint_mm": [
+        -92.10138389700262,
+        61.966676058707876,
+        0.9
+      ],
+      "side_other_end_mm": [
+        -93.02218755154104,
+        62.063456422647974,
+        0.9
+      ],
+      "verified_connection": false
+    },
+    {
+      "groove": "G1",
+      "side": "right",
+      "nearest_face": 3417,
+      "endpoint_gap_mm": 1.0658141036401503e-13,
+      "face_length_mm": 0.9834285528992787,
+      "angular_span_deg": 48.913203900737976,
+      "bridge_end_mm": [
+        91.2320481398782,
+        61.87530518876623,
+        0.9
+      ],
+      "side_endpoint_mm": [
+        91.2320481398782,
+        61.87530518876612,
+        0.9
+      ],
+      "side_other_end_mm": [
+        91.12925186451011,
+        62.85334641715479,
+        0.9
+      ],
+      "verified_connection": false
+    },
+    {
+      "groove": "G2",
+      "side": "left",
+      "nearest_face": 2293,
+      "endpoint_gap_mm": 0.0999999999999065,
+      "face_length_mm": 38.950000000000124,
+      "angular_span_deg": 308.3161344736953,
+      "bridge_end_mm": [
+        -56.17214833949542,
+        39.08570392004888,
+        0.9
+      ],
+      "side_endpoint_mm": [
+        -56.271600529032156,
+        39.096156766375636,
+        0.9
+      ],
+      "side_other_end_mm": [
+        -95.00822835362652,
+        43.16754041065077,
+        0.9
+      ],
+      "verified_connection": false
+    },
+    {
+      "groove": "G2",
+      "side": "right",
+      "nearest_face": 2836,
+      "endpoint_gap_mm": 0.1999999999999056,
+      "face_length_mm": 37.0500000000001,
+      "angular_span_deg": 308.31613447368113,
+      "bridge_end_mm": [
+        56.17214833949542,
+        39.085703920048914,
+        0.9
+      ],
+      "side_endpoint_mm": [
+        56.37105271856898,
+        39.106609612702435,
+        0.9
+      ],
+      "side_other_end_mm": [
+        93.2180889419636,
+        42.979389176769025,
+        0.9
+      ],
+      "verified_connection": false
+    },
+    {
+      "groove": "G3",
+      "side": "left",
+      "nearest_face": 2308,
+      "endpoint_gap_mm": 0.09999999999994219,
+      "face_length_mm": 38.95000000000009,
+      "angular_span_deg": 308.31613447370063,
+      "bridge_end_mm": [
+        -58.15818914158082,
+        20.18978790805168,
+        0.9
+      ],
+      "side_endpoint_mm": [
+        -58.25764133111759,
+        20.20024075437844,
+        0.9
+      ],
+      "side_other_end_mm": [
+        -96.99426915571192,
+        24.271624398653575,
+        0.9
+      ],
+      "verified_connection": false
+    },
+    {
+      "groove": "G3",
+      "side": "right",
+      "nearest_face": 2534,
+      "endpoint_gap_mm": 0.19999999999996956,
+      "face_length_mm": 37.05000000000005,
+      "angular_span_deg": 308.31613447368426,
+      "bridge_end_mm": [
+        58.158189141580806,
+        20.189787908051716,
+        0.9
+      ],
+      "side_endpoint_mm": [
+        58.35709352065443,
+        20.21069360070524,
+        0.9
+      ],
+      "side_other_end_mm": [
+        95.204129744049,
+        24.083473164771828,
+        0.9
+      ],
+      "verified_connection": false
+    },
+    {
+      "groove": "G4",
+      "side": "left",
+      "nearest_face": 360,
+      "endpoint_gap_mm": 4.45914672953523,
+      "face_length_mm": 2.670000000000027,
+      "angular_span_deg": 208.95502437185976,
+      "bridge_end_mm": [
+        -45.72723938932161,
+        -2.647516081033821,
+        0.8
+      ],
+      "side_endpoint_mm": [
+        -47.833549228300726,
+        -6.576567928203124,
+        0.8999999999999999
+      ],
+      "side_other_end_mm": [
+        -48.47948068955185,
+        -9.16725751736006,
+        0.8999999999999998
+      ],
+      "verified_connection": false
+    },
+    {
+      "groove": "G4",
+      "side": "right",
+      "nearest_face": 328,
+      "endpoint_gap_mm": 4.566669600047934,
+      "face_length_mm": 4.347845300249432,
+      "angular_span_deg": 28.955024371860883,
+      "bridge_end_mm": [
+        45.7145907188057,
+        -2.5271720198841408,
+        0.8
+      ],
+      "side_endpoint_mm": [
+        46.499524084253544,
+        -7.024765915269615,
+        0.9
+      ],
+      "side_other_end_mm": [
+        47.551363061063995,
+        -11.243461628610815,
+        0.9
+      ],
+      "verified_connection": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+# Provisional mechanical review model; not vendor CAD or fit-certified.
+units("mm")
+body = box(8.5,4.3,3.5,z0=0)
+actuator = box(2,2,3,z0=3.5)
+pin_0 = box(0.6,0.6,3,z0=-3) | move(-2.54,0,0)
+pin_1 = box(0.6,0.6,3,z0=-3) | move(0,0,0)
+pin_2 = box(0.6,0.6,3,z0=-3) | move(2.54,0,0)

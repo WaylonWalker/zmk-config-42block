@@ -1,0 +1,20 @@
+{
+  "units": "mm",
+  "source": "Original Porta John FeatureScript: named sketches battery, microcontroller, power; coordinates in top plane",
+  "battery_anchor_xy": [
+    10,
+    17
+  ],
+  "microcontroller_anchor_xy": [
+    180,
+    -63
+  ],
+  "power_anchor_xy": [
+    0,
+    -48
+  ],
+  "key_count": 42,
+  "original_trace_diameter_mm": 2,
+  "required_minimum_wall_mm": 0.4,
+  "status": "original reference contains channels; native sectional model only approximates these; autorouting not yet integrated"
+}

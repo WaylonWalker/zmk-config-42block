@@ -1,0 +1,7 @@
+# Millimeters; original STEP coordinate system.
+units("mm")
+# Main reset body and offset button boss. Fillet transitions approximated by cones.
+main_profile = [(2.5,-4),(2.5,0),(6.125,0),(6.125,0.493),(5.979,0.846),(5.271,1.554),(5.125,1.907),(5.125,8),(4.325,8),(4.125,8.2),(4.125,11),(2.125,13)]
+_main = revolve(main_profile,segs=96)
+_aux = revolve([(4.125,0),(4.125,1.2),(2.625,2.7),(2.15,2.7),(1.75,3.1),(1.75,6.1),(1.35,6.5)],segs=96) | move(0,7.5,0)
+reset_button_tool = _main | add(_aux)

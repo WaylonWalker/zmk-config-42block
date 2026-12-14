@@ -1,0 +1,120 @@
+{
+  "description": "Porta John right keys 1,2,7,8, actual XY centers, synthetic test block and access ports",
+  "host": {
+    "lo": [
+      97,
+      30,
+      0
+    ],
+    "hi": [
+      131,
+      63,
+      12
+    ]
+  },
+  "radius": 1,
+  "wall": 0.4,
+  "preferred_wall": 0.8,
+  "margin": 0.15,
+  "grid": 0.75,
+  "obstacles": [
+    {
+      "id": "m4_surrogate",
+      "kind": "cylinder",
+      "center": [
+        113.2500905,
+        46.5930995
+      ],
+      "radius": 3,
+      "zmin": -1,
+      "zmax": 13
+    },
+    {
+      "id": "pin_relief_surrogate",
+      "kind": "cylinder",
+      "center": [
+        109,
+        40
+      ],
+      "radius": 1.2,
+      "zmin": -1,
+      "zmax": 8
+    }
+  ],
+  "nets": [
+    {
+      "id": "row_demo",
+      "start": [
+        102.600055,
+        57.037081,
+        3
+      ],
+      "goal": [
+        123.900126,
+        36.149118,
+        3
+      ],
+      "ports": [
+        {
+          "id": "row_demo_0",
+          "kind": "cylinder",
+          "center": [
+            102.600055,
+            57.037081
+          ],
+          "radius": 1.2,
+          "zmin": 2.5,
+          "zmax": 13
+        },
+        {
+          "id": "row_demo_1",
+          "kind": "cylinder",
+          "center": [
+            123.900126,
+            36.149118
+          ],
+          "radius": 1.2,
+          "zmin": 2.5,
+          "zmax": 13
+        }
+      ]
+    },
+    {
+      "id": "column_demo",
+      "start": [
+        121.914085,
+        55.045034,
+        8
+      ],
+      "goal": [
+        104.586096,
+        38.141165,
+        8
+      ],
+      "ports": [
+        {
+          "id": "column_demo_0",
+          "kind": "cylinder",
+          "center": [
+            121.914085,
+            55.045034
+          ],
+          "radius": 1.2,
+          "zmin": 7.5,
+          "zmax": 13
+        },
+        {
+          "id": "column_demo_1",
+          "kind": "cylinder",
+          "center": [
+            104.586096,
+            38.141165
+          ],
+          "radius": 1.2,
+          "zmin": 7.5,
+          "zmax": 13
+        }
+      ]
+    }
+  ]
+}

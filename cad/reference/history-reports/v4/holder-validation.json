@@ -1,0 +1,16 @@
+{
+  "step_volume_mm3": 7323.369268677544,
+  "reconstruction_volume_mm3": 7324.0794561905595,
+  "volume_delta_percent": 0.009697551590814868,
+  "occ_valid": true,
+  "solid_count": 1,
+  "mesh_watertight": true,
+  "mesh_volume_mm3": 7324.296782242179,
+  "sculta_execution": "not run",
+  "approximations": [
+    "lower board entry mouth simplified to constant width",
+    "slot end chamfers omitted",
+    "screw circles faceted in Sculta",
+    "outer bevels faceted"
+  ]
+}

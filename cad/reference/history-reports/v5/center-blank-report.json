@@ -1,0 +1,17 @@
+{
+  "description": "Experimental center exterior blank; deliberately omits underside joint, pockets, bores, grooves and traces. Bottom profile copied from midplane and final ring from z=22.75 to z=23. Not a replacement for reference body.",
+  "occ_valid": true,
+  "volume_mm3": 356258.15919447585,
+  "ring_count": 7,
+  "vertices_per_ring": 192,
+  "source_profile_z_mm": [
+    12.5,
+    12.5,
+    17.5,
+    19.25,
+    20.75,
+    22.25,
+    22.75
+  ],
+  "sculta_execution": "not run"
+}

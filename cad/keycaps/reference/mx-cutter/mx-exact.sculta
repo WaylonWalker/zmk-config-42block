@@ -1,0 +1,4 @@
+# Exact reference geometry, already a single closed negative cutter.
+# Run from this directory. STL uses millimetres and the original origin.
+units("mm")
+mx_negative = load("key-tool-hot-swap.stl")

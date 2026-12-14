@@ -1,0 +1,52 @@
+[
+  {
+    "part": "left_cover_inner",
+    "step_volume_mm3": 589.1629785729754,
+    "polyhedral_loft_volume_mm3": 589.1482664307533,
+    "delta_percent": -0.002497126051215215,
+    "max_circle_chord_error_mm": 0.003,
+    "watertight": true,
+    "consistent_winding": true,
+    "sculta_execution": "not run"
+  },
+  {
+    "part": "left_cover_outer",
+    "step_volume_mm3": 538.1629785729846,
+    "polyhedral_loft_volume_mm3": 538.1482664307634,
+    "delta_percent": -0.002733770773333255,
+    "max_circle_chord_error_mm": 0.003,
+    "watertight": true,
+    "consistent_winding": true,
+    "sculta_execution": "not run"
+  },
+  {
+    "part": "right_cover_rect",
+    "step_volume_mm3": 439.6629785729699,
+    "polyhedral_loft_volume_mm3": 439.6482664307593,
+    "delta_percent": -0.0033462317565069455,
+    "max_circle_chord_error_mm": 0.003,
+    "watertight": true,
+    "consistent_winding": true,
+    "sculta_execution": "not run"
+  },
+  {
+    "part": "right_cover_inner",
+    "step_volume_mm3": 563.6629785729781,
+    "polyhedral_loft_volume_mm3": 563.648266430765,
+    "delta_percent": -0.002610095530897194,
+    "max_circle_chord_error_mm": 0.003,
+    "watertight": true,
+    "consistent_winding": true,
+    "sculta_execution": "not run"
+  },
+  {
+    "part": "right_cover_outer",
+    "step_volume_mm3": 1015.1517048645268,
+    "polyhedral_loft_volume_mm3": 1015.1368947519544,
+    "delta_percent": -0.001458906338969168,
+    "max_circle_chord_error_mm": 0.003,
+    "watertight": true,
+    "consistent_winding": true,
+    "sculta_execution": "not run"
+  }
+]

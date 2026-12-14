@@ -1,0 +1,1 @@
+ERR: line 127: | cut(): invariant violation on 'right_body': SCULTA_BOOLEAN_APPROXIMATE: Boolean used a shifted tool. Maximum measured vertex displacement=7.185156363e-3 model units. Output error can be larger, and contact or topology may change. (auto-rolled back)

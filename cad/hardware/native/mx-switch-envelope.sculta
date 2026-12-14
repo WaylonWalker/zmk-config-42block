@@ -1,0 +1,10 @@
+# Provisional mechanical review model; not vendor CAD or fit-certified.
+units("mm")
+lower = box(14,14,4.6,z0=3.35)
+upper = box(14.8,14.8,2.3,z0=7.85)
+stem = box(4,1.2,3.3,z0=10.15) | add(box(1.2,4,3.3,z0=10.15))
+center_pin = cyl(1.35,2.5,segs=48,z0=0.85)
+locator_0 = cyl(0.88,2.8,segs=32,z0=0.55) | move(-5.08,0,0)
+locator_1 = cyl(0.88,2.8,segs=32,z0=0.55) | move(5.08,0,0)
+contact_a = box(0.75,0.45,2,z0=1.7) | move(-3.81,2.54,0)
+contact_b = box(0.75,0.45,2,z0=1.7) | move(2.54,5.08,0)
