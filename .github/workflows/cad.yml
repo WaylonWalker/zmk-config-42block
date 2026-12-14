@@ -69,6 +69,7 @@ jobs:
         run: |
           ./cad/build.sh validate --name left-plate
           ./cad/build.sh validate --name right-plate
+          ./cad/build.sh validate --name battery-door
       - name: Build strict 36 plus 6 cap placement preview
         run: python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 4096 --view iso
       - name: Export standard cap STEP and preview
@@ -81,6 +82,7 @@ jobs:
         run: |
           ./cad/build.sh part --name left-plate --format glb
           ./cad/build.sh part --name right-plate --format glb
+          ./cad/build.sh part --name battery-door --format glb
       - name: Export right seat GLB and 2048 preview
         run: ./cad/build.sh part --name right-seats --format glb --preview-size 2048
       - name: Export right seat STEP

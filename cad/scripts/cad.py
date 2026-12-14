@@ -33,6 +33,7 @@ PARTS = {
     "chanzon-reset-button": CAD / "hardware/native/chanzon-reset-button.sculta",
     "left-plate": CAD / "accessories/native/porta-plate-left.sculta",
     "right-plate": CAD / "accessories/native/porta-plate-right.sculta",
+    "battery-door": CAD / "accessories/native/porta-battery-door.sculta",
     "key-tool-hot-swap": CAD / "accessories/native/key-tool-hot-swap.sculta",
     "nrf-micro-holder-v3": CAD / "accessories/native/nrf-micro-holder-v3.sculta",
     "power-switch-tool": CAD / "accessories/native/power-switch-tool.sculta",

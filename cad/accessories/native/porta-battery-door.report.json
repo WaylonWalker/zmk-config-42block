@@ -1,0 +1,259 @@
+{
+  "profile": "battery-door",
+  "reference_root_product": "Part 1",
+  "reference_root_occurrence": 2,
+  "reference_step": "cad/accessories/reference/battery-tool.step",
+  "reference_step_sha256": "080247a3e4a57ef256db47fd11457da5a26095bedcafe8fdc7b9f356118322b9",
+  "reference_brep_valid": true,
+  "native_sculta": "cad/accessories/native/porta-battery-door.sculta",
+  "sampling_mm": {
+    "maximum_layer_height": 0.2,
+    "curve_deflection": 0.04,
+    "profile_simplification": 0.04
+  },
+  "reference_bounds_mm": [
+    -18.00000000000001,
+    -28.500000000000014,
+    -2.0000001,
+    18.000000000000007,
+    39.25,
+    5.5000001
+  ],
+  "section_layers": 38,
+  "max_section_loops": 3,
+  "max_disjoint_material_profiles": 2,
+  "max_profile_points": 57,
+  "sampled_sections": [
+    {
+      "z_mm": -1.9,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 53
+    },
+    {
+      "z_mm": -1.7,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 53
+    },
+    {
+      "z_mm": -1.5,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 53
+    },
+    {
+      "z_mm": -1.3,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 53
+    },
+    {
+      "z_mm": -1.1,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 53
+    },
+    {
+      "z_mm": -0.9,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 53
+    },
+    {
+      "z_mm": -0.7,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 53
+    },
+    {
+      "z_mm": -0.5,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 53
+    },
+    {
+      "z_mm": -0.3,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 57
+    },
+    {
+      "z_mm": -0.1,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 57
+    },
+    {
+      "z_mm": 0.1,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 0.3,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 0.5,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 0.7,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 0.9,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 1.1,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 1.3,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 1.5,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 1.7,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 1.9,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 2.1,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 2.3,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 2.5,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 2.7,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 2.9,
+      "loops": 3,
+      "material_profiles": 2,
+      "max_points": 27
+    },
+    {
+      "z_mm": 3.1,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 27
+    },
+    {
+      "z_mm": 3.3,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 27
+    },
+    {
+      "z_mm": 3.5,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 27
+    },
+    {
+      "z_mm": 3.7,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 27
+    },
+    {
+      "z_mm": 3.9,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 26
+    },
+    {
+      "z_mm": 4.1,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 26
+    },
+    {
+      "z_mm": 4.3,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 25
+    },
+    {
+      "z_mm": 4.5,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 25
+    },
+    {
+      "z_mm": 4.7,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 24
+    },
+    {
+      "z_mm": 4.9,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 24
+    },
+    {
+      "z_mm": 5.1,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 23
+    },
+    {
+      "z_mm": 5.3,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 23
+    },
+    {
+      "z_mm": 5.45,
+      "loops": 2,
+      "material_profiles": 1,
+      "max_points": 22
+    }
+  ],
+  "strict_geometry": "NOT_RUN_BY_PROFILE_GENERATOR",
+  "dimensional_accuracy": "NOT_RUN_BY_PROFILE_GENERATOR",
+  "physical_fit": "NOT_TESTED"
+}

@@ -27,7 +27,7 @@ class AssemblyGate(unittest.TestCase):
         self.assertIn("No generated files were written", result.stdout)
         self.assertIn("complete left housing and left palm rest", result.stdout)
         self.assertNotIn("native standard and saddle MX caps", result.stdout)
-        self.assertIn("native battery door", result.stdout)
+        self.assertIn("verified battery-door placement", result.stdout)
         self.assertIn("fit-verified hardware bodies and matching mounts", result.stdout)
 
     def test_assembly_json_lists_blocking_inputs(self):

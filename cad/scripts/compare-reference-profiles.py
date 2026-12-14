@@ -46,6 +46,7 @@ PROFILES = {
         "part": "left-plate",
         "sculta_part": "plate_left",
         "root_product": "plate-left",
+        "root_ordinal": None,
     },
     "plate-right": {
         "step": ROOT / "cad/reference/step/v7/porta-john-hotswap-with-plate.step",
@@ -53,6 +54,15 @@ PROFILES = {
         "part": "right-plate",
         "sculta_part": "plate_right",
         "root_product": "plate-right",
+        "root_ordinal": None,
+    },
+    "battery-door": {
+        "step": ROOT / "cad/accessories/reference/battery-tool.step",
+        "source": ROOT / "cad/accessories/native/porta-battery-door.sculta",
+        "part": "battery-door",
+        "sculta_part": "battery_door",
+        "root_product": "Part 1",
+        "root_ordinal": 2,
     },
 }
 REFERENCE_MESH_DEFLECTION_MM = 0.03
@@ -70,7 +80,7 @@ def sculta_binary() -> str:
     return binary
 
 
-def load_step(path: Path, root_product: str | None = None):
+def load_step(path: Path, root_product: str | None = None, root_ordinal: int | None = None):
     reader = STEPControl_Reader()
     if reader.ReadFile(str(path)) != IFSelect_RetDone:
         raise RuntimeError(f"cannot read STEP reference: {path.relative_to(ROOT)}")
@@ -79,15 +89,20 @@ def load_step(path: Path, root_product: str | None = None):
         shape = reader.OneShape()
     else:
         shape = None
+        matching_roots = 0
         for root_index in range(1, reader.NbRootsForTransfer() + 1):
             product_name = reader.RootForTransfer(root_index).Formation().OfProduct().Name().ToCString()
             if product_name == root_product:
+                matching_roots += 1
+                if root_ordinal is not None and matching_roots != root_ordinal:
+                    continue
                 if not reader.TransferRoot(root_index):
                     raise RuntimeError(f"cannot transfer STEP product: {root_product}")
                 shape = reader.Shape(reader.NbShapes())
                 break
         if shape is None:
-            raise RuntimeError(f"STEP product not found: {root_product}")
+            suffix = f" occurrence {root_ordinal}" if root_ordinal is not None else ""
+            raise RuntimeError(f"STEP product not found: {root_product}{suffix}")
     if not BRepCheck_Analyzer(shape).IsValid():
         raise RuntimeError(f"STEP reference is not a valid B-rep: {path.relative_to(ROOT)}")
     return shape
@@ -111,7 +126,7 @@ def distance_summary(source: trimesh.Trimesh, target: trimesh.Trimesh) -> dict[s
 
 def compare_one(kind: str, binary: str, workdir: Path) -> dict:
     config = PROFILES[kind]
-    step_shape = load_step(config["step"], config["root_product"])
+    step_shape = load_step(config["step"], config["root_product"], config.get("root_ordinal"))
     ref_stl = workdir / f"{kind}-reference.stl"
     native_stl = workdir / f"{kind}-native.stl"
 
@@ -176,7 +191,7 @@ def compare_one(kind: str, binary: str, workdir: Path) -> dict:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--kind", choices=["standard", "saddle", "caps", "plate-left", "plate-right", "plates", "all"], default="caps")
+    parser.add_argument("--kind", choices=["standard", "saddle", "caps", "plate-left", "plate-right", "plates", "battery-door", "all"], default="caps")
     parser.add_argument("--report", type=Path, help="output report path")
     args = parser.parse_args()
     try:
@@ -195,10 +210,12 @@ def main() -> int:
             "plates": ROOT / "cad/accessories/reports/plate-surface-comparison.json",
             "plate-left": ROOT / "cad/accessories/reports/plate-surface-comparison.json",
             "plate-right": ROOT / "cad/accessories/reports/plate-surface-comparison.json",
+            "battery-door": ROOT / "cad/accessories/reports/battery-door-surface-comparison.json",
         }.get(args.kind, ROOT / "cad/keycaps/reports/cap-surface-comparison.json" if args.kind in ("caps", "standard", "saddle") else ROOT / "cad/reports/native-surface-comparison.json")
         report_path = args.report if args.report and args.report.is_absolute() else ROOT / args.report if args.report else default_report
         report_path.parent.mkdir(parents=True, exist_ok=True)
-        group = "plates" if set(kinds) <= {"plate-left", "plate-right"} else "caps" if set(kinds) <= {"standard", "saddle"} else "profiles"
+        selected = set(kinds)
+        group = "plates" if selected <= {"plate-left", "plate-right"} else "caps" if selected <= {"standard", "saddle"} else "accessories" if selected <= {"plate-left", "plate-right", "battery-door"} else "profiles"
         payload = {
             "status": "MEASURED",
             "distance_method": "symmetric vertex-to-triangle-surface distance; this is a mesh comparison, not physical-fit validation",

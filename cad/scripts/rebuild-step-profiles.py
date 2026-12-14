@@ -26,11 +26,13 @@ MODELS = {
         ROOT / 'cad/keycaps/native/mx-cap-standard.sculta',
         'standard_cap',
         None,
+        None,
     ),
     'saddle': (
         ROOT / 'cad/keycaps/reference/mx-cap-saddle-non-print.step',
         ROOT / 'cad/keycaps/native/mx-cap-saddle.sculta',
         'saddle_cap',
+        None,
         None,
     ),
     'plate-left': (
@@ -38,12 +40,21 @@ MODELS = {
         ROOT / 'cad/accessories/native/porta-plate-left.sculta',
         'plate_left',
         'plate-left',
+        None,
     ),
     'plate-right': (
         ROOT / 'cad/reference/step/v7/porta-john-hotswap-with-plate.step',
         ROOT / 'cad/accessories/native/porta-plate-right.sculta',
         'plate_right',
         'plate-right',
+        None,
+    ),
+    'battery-door': (
+        ROOT / 'cad/accessories/reference/battery-tool.step',
+        ROOT / 'cad/accessories/native/porta-battery-door.sculta',
+        'battery_door',
+        'Part 1',
+        2,
     ),
 }
 
@@ -55,7 +66,7 @@ parser.add_argument('--layer-mm', type=float, default=0.2, help='maximum layer h
 parser.add_argument('--curve-deflection-mm', type=float, default=0.04, help='STEP section curve sampling tolerance in mm')
 parser.add_argument('--profile-tolerance-mm', type=float, default=0.04, help='closed-profile simplification tolerance in mm')
 args = parser.parse_args()
-default_source, default_output, final_name, root_product = MODELS[args.kind]
+default_source, default_output, final_name, root_product, root_ordinal = MODELS[args.kind]
 SOURCE = args.source if args.source and args.source.is_absolute() else ROOT / args.source if args.source else default_source
 OUTPUT = args.output if args.output and args.output.is_absolute() else ROOT / args.output if args.output else default_output
 LAYER = args.layer_mm
@@ -72,15 +83,20 @@ if root_product is None:
     shape = reader.OneShape()
 else:
     shape = None
+    matching_roots = 0
     for root_index in range(1, reader.NbRootsForTransfer() + 1):
         product_name = reader.RootForTransfer(root_index).Formation().OfProduct().Name().ToCString()
         if product_name == root_product:
+            matching_roots += 1
+            if root_ordinal is not None and matching_roots != root_ordinal:
+                continue
             if not reader.TransferRoot(root_index):
                 raise SystemExit(f'cannot transfer STEP product: {root_product}')
             shape = reader.Shape(reader.NbShapes())
             break
     if shape is None:
-        raise SystemExit(f'STEP product not found: {root_product}')
+        suffix = f' occurrence {root_ordinal}' if root_ordinal is not None else ''
+        raise SystemExit(f'STEP product not found: {root_product}{suffix}')
 if not BRepCheck_Analyzer(shape).IsValid():
     raise SystemExit('reference STEP is not a valid B-rep')
 box = Bnd_Box()
@@ -297,6 +313,7 @@ OUTPUT.write_text('\n'.join(lines) + '\n')
 report = {
     'profile': args.kind,
     'reference_root_product': root_product,
+    'reference_root_occurrence': root_ordinal,
     'reference_step': str(SOURCE.relative_to(ROOT) if SOURCE.is_relative_to(ROOT) else SOURCE),
     'reference_step_sha256': source_sha256,
     'reference_brep_valid': True,

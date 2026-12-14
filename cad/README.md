@@ -33,9 +33,11 @@ sculta eval --strict --unit mm cad/generated/routing-coupon/coupon.sculta
 ./cad/build.sh validate --name saddle-cap
 ./cad/build.sh validate --name left-plate
 ./cad/build.sh validate --name right-plate
+./cad/build.sh validate --name battery-door
 # Optional local reference audit; STEP files are not tracked in Git.
 python cad/scripts/compare-reference-profiles.py --kind caps
 python cad/scripts/compare-reference-profiles.py --kind plates
+python cad/scripts/compare-reference-profiles.py --kind battery-door
 python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 2048 --view iso
 ./cad/build.sh right stages
 ./cad/build.sh right mesh
@@ -47,6 +49,7 @@ python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 2048 --
 ./cad/build.sh part --name saddle-cap --format glb --preview-size 2048
 ./cad/build.sh part --name left-plate --format glb
 ./cad/build.sh part --name right-plate --format step
+./cad/build.sh part --name battery-door --format glb
 ./cad/build.sh part --name mx-native-cutter --format stl --output cad/keyboards/right/generated/mx-native-cutter.stl
 ./cad/keyboards/right/tools/compare-mx-cutter-sections.py
 ./cad/build.sh assembly --caps --view assembled --format glb
@@ -67,13 +70,13 @@ The right housing is an experimental native model. Its 21 strict switch-seat cut
 
 The left keywell passes strict validation as one watertight part, but it is only a partial keywell. The sectioned body candidate fails at line 338 because Sculta allows at most 32 holes in one `extrude2d` call and that profile has 88. A diagnostic split into 30-hole exact-coordinate chunks clears that limit, then strict validation rejects a later union at `add(_left_body_s1_23)` for a shifted tool of 0.0003729020854 mm. Both failures are recorded in `cad/STATUS.json`; the required fix is a feature-faithful shell reconstruction. Neither candidate is a complete, fit-validated left housing with palm rest.
 
-The native center return candidate passes strict geometry checks as one watertight part. Its electrical continuity and 0.4 mm trace-wall minimum remain unaudited. Native standard and saddle cap candidates pass strict geometry checks. Their maximum symmetric vertex-to-surface distance is 0.115 mm against 0.03 mm STEP tessellations; volume differences are below 0.16%. Native left and right plate candidates pass strict validation and compare within 0.165 mm maximum symmetric surface distance; volume deltas are below 0.007% against the 0.04 mm STEP meshes. The reference B-reps are valid, but the comparison meshes are not watertight, and cap-to-switch fit and plate-to-housing fit are not tested. The battery door, controller mount, routed net continuity, and final trace-wall audit remain open.
+The native center return candidate passes strict geometry checks as one watertight part. Its electrical continuity and 0.4 mm trace-wall minimum remain unaudited. Native standard and saddle cap candidates pass strict geometry checks. Their maximum symmetric vertex-to-surface distance is 0.115 mm against 0.03 mm STEP tessellations; volume differences are below 0.16%. Native left and right plate candidates pass strict validation and compare within 0.165 mm maximum symmetric surface distance; volume deltas are below 0.007% against 0.03 mm STEP tessellations. The battery-door candidate passes strict validation with 0.099 mm maximum surface distance and -0.0148% volume delta against a 0.03 mm STEP tessellation. Cap reference tessellations are not watertight; plate and battery-door reference meshes are watertight. Cap-to-switch fit, plate-to-housing fit, and the battery door's installed transform and clearance are not tested. The controller mount, routed net continuity, and final trace-wall audit remain open.
 
-Native caps and underside plates are generated as Sculta profile layers from horizontal sections of the authoritative STEP B-reps. Rebuild caps with `python cad/scripts/rebuild-step-profiles.py --kind standard` or `--kind saddle`; rebuild plates with `--kind plate-left` or `--kind plate-right`. These local rebuilds require the ignored original STEP references at the paths in the script. Each generated source and section report records its STEP hash and sampling tolerances. Run `python cad/scripts/compare-reference-profiles.py --kind caps` or `--kind plates` to strictly validate and compare native surfaces. Physical fit remains a separate, untested check.
+Native caps, underside plates, and a battery-door candidate are generated as Sculta profile layers from horizontal sections of authoritative STEP B-reps. Run `python cad/scripts/rebuild-step-profiles.py --kind standard`, `--kind saddle`, `--kind plate-left`, `--kind plate-right`, or `--kind battery-door` to rebuild one part. These local rebuilds require the ignored original STEP references at the paths in the script. Each generated source and section report records its STEP hash and sampling tolerances. Run `python cad/scripts/compare-reference-profiles.py --kind caps`, `--kind plates`, or `--kind battery-door` to strictly validate and compare native surfaces. The door source remains in the reference's local coordinate system; its installed transform and clearance must be established before assembly. Physical fit remains a separate, untested check.
 
 `python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 2048 --view iso` builds a strict cap-only layout with 36 standard and 6 saddle instances from the firmware placement data. Its Z=15 mm datum remains provisional. This preview is not a full keyboard assembly.
 
-The `assembly` command is intentionally gated. It exits with status 4, lists the missing native inputs from `cad/STATUS.json`, and writes no output until the complete left housing/palm rest, battery door, and hardware/mounts are available. CI checks this gate so incomplete work cannot look like a completed assembly.
+The `assembly` command is intentionally gated. It exits with status 4, lists the remaining inputs from `cad/STATUS.json`, and writes no output until the complete left housing/palm rest, verified battery-door placement/mount, and fitted hardware/mounts are available. CI checks this gate so incomplete work cannot look like a completed assembly.
 
 `cad/STATUS.json` records reference source, native source, strict result, dimensional accuracy, and physical-fit status as separate fields. FeatureScript sources are tracked. STEP files are kept only in the local ignored working copy; provide the original files at the documented paths to rebuild native profiles or rerun reference comparisons. The committed Sculta models, comparison reports, and strict CAD checks do not require STEP files.
 

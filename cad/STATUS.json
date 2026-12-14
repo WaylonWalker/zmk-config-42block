@@ -69,16 +69,18 @@
       ],
       "geometry_class": "native section-layer reconstructions from STEP B-rep products",
       "strict_status": "PASS: each plate is one watertight part with zero non-manifold and boundary edges; no approximate Boolean",
-      "dimensional_accuracy": "maximum symmetric vertex-to-surface distance 0.1648 mm; volume deltas +0.0064% left and +0.0062% right against 0.04 mm STEP tessellations",
+      "dimensional_accuracy": "maximum symmetric vertex-to-surface distance 0.1648 mm; volume deltas +0.0064% left and +0.0062% right against 0.03 mm STEP tessellations",
       "accuracy_report": "cad/accessories/reports/plate-surface-comparison.json",
       "physical_fit": "NOT_TESTED"
     },
     "battery_door": {
       "reference_geometry": "local ignored battery-tool STEP; solid 2 is a door candidate with installed transform unverified",
-      "native_geometry": null,
-      "geometry_class": "reference candidate only",
-      "strict_status": "NOT_BUILT",
-      "dimensional_accuracy": "NOT_AUDITED",
+      "native_geometry": "cad/accessories/native/porta-battery-door.sculta",
+      "geometry_class": "native section-layer reconstruction in the reference solid's local coordinate system",
+      "strict_status": "PASS: one watertight part with zero non-manifold and boundary edges; no approximate Boolean",
+      "dimensional_accuracy": "maximum symmetric vertex-to-surface distance 0.0990 mm; volume delta -0.0148% against 0.03 mm STEP tessellation",
+      "accuracy_report": "cad/accessories/reports/battery-door-surface-comparison.json",
+      "installed_transform": "NOT_VERIFIED",
       "physical_fit": "NOT_TESTED"
     },
     "controller_and_switch_hardware": {
@@ -128,10 +130,10 @@
         "next_step": "Reconstruct the shell and palm rest with feature-faithful native profiles from cad/reference/step/original-v3/porta-john-hotswap.step; preserve the failing candidate and strict mode. Then run ./cad/build.sh validate --name left-section-body and add ./cad/build.sh validate --name left-housing when the complete source exists"
       },
       {
-        "component": "native battery door",
-        "missing": "cad/accessories/native/porta-battery-door.sculta",
-        "current": "Left and right plate candidates pass strict geometry and STEP surface comparison; their housing fit is not tested. The local ignored battery-tool STEP solid 2 is a door candidate, but its installed transform and battery clearance are unverified.",
-        "next_step": "Reconstruct the battery door as native Sculta profiles from the local ignored battery-tool STEP, establish its installed transform from the v7 assembly reference, then strictly validate it and audit bay clearance"
+        "component": "verified battery-door placement and mount",
+        "missing": "installed transform, battery-bay seat, and retention features for cad/accessories/native/porta-battery-door.sculta",
+        "current": "The native door candidate passes strict geometry and STEP surface comparison in local reference coordinates. Its installed transform, battery clearance, and retention fit are unverified. Left and right plates also pass strict geometry; plate-to-housing fit remains untested.",
+        "next_step": "Recover the door placement and retention features from the authoritative design inputs, place the native candidate against the right housing and battery bay, then check clearance and strict assembly geometry"
       },
       {
         "component": "fit-verified hardware bodies and matching mounts",
@@ -186,6 +188,12 @@
       "result": "one watertight component; zero non-manifold edges and boundary edges; genus 3; volume 94484.660 mm^3; bounds [-35.00,-108.00,-3.00]..[180.00,77.00,5.50] mm"
     },
     {
+      "command": "./cad/build.sh validate --name battery-door",
+      "status": "PASS",
+      "result": "one watertight component; zero non-manifold edges and boundary edges; genus 1; volume 6091.114 mm^3; bounds [-18.00,-28.50,-2.00]..[18.00,39.25,5.50] mm",
+      "scope": "native candidate in reference-local coordinates; installed transform and physical fit are unverified"
+    },
+    {
       "command": "python cad/scripts/compare-reference-profiles.py --kind caps",
       "status": "PASS",
       "result": "maximum symmetric vertex-to-surface distance 0.1144 mm; volume deltas -0.0039% standard and -0.1504% saddle",
@@ -195,7 +203,13 @@
       "command": "python cad/scripts/compare-reference-profiles.py --kind plates",
       "status": "PASS",
       "result": "left and right plates pass strict validation; maximum symmetric surface distance 0.1648 mm; volume deltas +0.0064% left and +0.0062% right",
-      "scope": "comparison against 0.04 mm tessellations of local ignored STEP products; physical plate-to-housing fit is not tested"
+      "scope": "comparison against 0.03 mm tessellations of local ignored STEP products; physical plate-to-housing fit is not tested"
+    },
+    {
+      "command": "python cad/scripts/compare-reference-profiles.py --kind battery-door",
+      "status": "PASS",
+      "result": "strict geometry passes; maximum symmetric surface distance 0.0990 mm; volume delta -0.0148%",
+      "scope": "comparison against a 0.03 mm tessellation of the local ignored STEP solid; installed transform and battery-bay fit are unverified"
     },
     {
       "command": "PYTHONPATH=cad/routing python3 cad/routing/route.py cad/routing/examples/porta-coupon.json --out cad/generated/routing-coupon",

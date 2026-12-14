@@ -1,0 +1,59 @@
+{
+  "status": "MEASURED",
+  "distance_method": "symmetric vertex-to-triangle-surface distance; this is a mesh comparison, not physical-fit validation",
+  "accessories": {
+    "battery-door": {
+      "reference_step": "cad/accessories/reference/battery-tool.step",
+      "native_sculta": "cad/accessories/native/porta-battery-door.sculta",
+      "reference_brep_valid": true,
+      "reference_bounds_mm": [
+        -18.00000000000001,
+        -28.500000000000014,
+        -2.0000001,
+        18.000000000000007,
+        39.25,
+        5.5000001
+      ],
+      "reference_mesh": {
+        "deflection_mm": 0.03,
+        "vertices": 2579,
+        "faces": 5158,
+        "watertight": true,
+        "volume_mm3": 6092.016043998504
+      },
+      "native_strict_geometry": {
+        "status": "PASS",
+        "watertight": true,
+        "components": 1,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "volume_mm3": 6091.11377853304,
+        "bounds_mm": [
+          -18.0,
+          -28.5,
+          -2.0,
+          18.0,
+          39.25,
+          5.5
+        ]
+      },
+      "directed_vertex_to_surface_distance_mm": {
+        "reference_to_native": {
+          "mean_mm": 0.018224234084232845,
+          "p95_mm": 0.049163303733810906,
+          "p99_mm": 0.05857869144671568,
+          "max_mm": 0.07328987323014213
+        },
+        "native_to_reference": {
+          "mean_mm": 0.034550538279398635,
+          "p95_mm": 0.08013437752991207,
+          "p99_mm": 0.09105629039633094,
+          "max_mm": 0.09895835100122657
+        }
+      },
+      "volume_delta_percent_vs_reference_mesh": -0.014810037801350347,
+      "physical_fit": "NOT_TESTED",
+      "method": "STEP B-rep tessellated at 0.03 mm; symmetric vertex-to-triangle-surface distances; native geometry exported by pinned Sculta in strict mode"
+    }
+  }
+}
