@@ -60,7 +60,7 @@ jobs:
       - name: Install pinned geometry audit dependencies
         run: python -m pip install -r cad/keyboards/right/requirements-geometry.txt
       - name: Install pinned Sculta
-        run: cargo install --git https://github.com/wrong-nebula/sculta --rev "$(cat cad/SCULTA_REVISION)" --locked sculta
+        run: cargo install --git https://github.com/wrong-nebula/sculta --rev "$(cat cad/SCULTA_REVISION)" --locked sculta-cli
       - name: Confirm Sculta pin
         run: ./cad/scripts/check-sculta.sh
       - name: Generate 0.4 mm wall routing coupon

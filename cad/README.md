@@ -8,7 +8,7 @@ The build scripts require Sculta 0.4.6. They reject other versions and always us
 
 ```sh
 cargo install --git https://github.com/wrong-nebula/sculta \
-  --rev "$(cat cad/SCULTA_REVISION)" --locked sculta
+  --rev "$(cat cad/SCULTA_REVISION)" --locked sculta-cli
 ```
 
 Set `SCULTA_BIN` only when the pinned executable is not named `sculta` or is outside `PATH`.
