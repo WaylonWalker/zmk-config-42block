@@ -76,7 +76,7 @@ The routing command above is a synthetic four-key coupon with surrogate obstacle
 
 The right housing is an experimental native model. Its 21 strict switch-seat cuts pass. The final mesh has one watertight component. The original MX cutter comparison reaches 2.80 mm at the thumb-seat web. The housing exterior, 0.4 mm wall, switch fit, and print status remain open.
 
-The left keywell passes strict validation as one watertight part. It is only a partial keywell. The sectioned body fails because one `extrude2d` profile has 88 holes. Sculta allows at most 32 holes. A split-profile diagnostic later fails at `add(_left_body_s1_23)` because a tool shifts by 0.0003729020854 mm. `cad/STATUS.json` records both failures. The complete left housing and palm rest need a feature-based native reconstruction.
+The left keywell passes strict evaluation as one named watertight part; independent analysis of CI run 49409896120 found 22 connected components. It is not a verified printable solid. It is only a partial keywell. The sectioned body fails because one `extrude2d` profile has 88 holes. Sculta allows at most 32 holes. A split-profile diagnostic later fails at `add(_left_body_s1_23)` because a tool shifts by 0.0003729020854 mm. `cad/STATUS.json` records both failures. The complete left housing and palm rest need a feature-based native reconstruction.
 
 The native center return candidate passes strict geometry validation. Electrical continuity and the 0.4 mm trace-wall minimum remain unaudited.
 
@@ -120,3 +120,5 @@ The stable review paths are `cad/generated/thumbnails/`, `highres/`, `glb/`, `st
 The review assembly is partial. It contains the left keywell, center returns, right housing candidate, underside plates, and 42 cap instances. It has no STEP reference solids. The exploded view shows the unplaced battery-door candidate at a display offset. Top and iso renders use 2048 and 4096 pixels. Custom-camera underside renders use 2048 pixels.
 
 The artifact includes assembled and exploded partial-scene STLs, a 42-position cap-layout STL, a cap-family STL with one copy of each cap, separate standard and saddle cap STLs, both plate STLs, and component STLs. These review scenes do not represent the complete keyboard. STEP comparisons need local reference files and do not appear in GitHub artifacts.
+
+See [CAD quality contract](QUALITY.md) for the distinction between strict evaluation, printable topology, smooth feature-based CAD and verified physical fit.
