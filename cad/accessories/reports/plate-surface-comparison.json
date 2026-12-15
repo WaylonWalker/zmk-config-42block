@@ -1,6 +1,23 @@
 {
-  "status": "MEASURED",
-  "distance_method": "symmetric vertex-to-triangle-surface distance; this is a mesh comparison, not physical-fit validation",
+  "status": "REVIEW_REQUIRED",
+  "acceptance_criteria": {
+    "dimensional_accuracy": {
+      "directed_p95_mm_max": 0.15,
+      "directed_max_mm_max": 0.25,
+      "absolute_brep_volume_delta_percent_max": 1.0,
+      "bounding_box_delta_mm_max": 0.1
+    },
+    "surface_normal_continuity": {
+      "non_sharp_edge_p95_degrees_max": 5.0,
+      "non_sharp_edge_max_degrees_max": 15.0,
+      "intentional_sharp_edge_cutoff_degrees": 45.0
+    },
+    "surface_smoothness": {
+      "maximum_profile_stack_extrusions": 1,
+      "description": "Curved outer and sculpted surfaces use loft/curved subtraction operations; repeated extrude2d profile stacks fail."
+    }
+  },
+  "distance_method": "symmetric vertex-to-triangle-surface distance; source STEP B-rep volume; adjacent native triangle-normal angles; this is not physical-fit validation",
   "plates": {
     "plate-left": {
       "reference_step": "cad/reference/step/v7/porta-john-hotswap-with-plate.step",
@@ -21,6 +38,7 @@
         "watertight": true,
         "volume_mm3": 68076.4093077613
       },
+      "reference_brep_volume_mm3": 68077.89885101386,
       "native_strict_geometry": {
         "status": "PASS",
         "watertight": true,
@@ -37,23 +55,79 @@
           5.5
         ]
       },
-      "directed_vertex_to_surface_distance_mm": {
-        "reference_to_native": {
-          "mean_mm": 0.020173584958002536,
-          "p95_mm": 0.05663516657455742,
-          "p99_mm": 0.1482435744126352,
-          "max_mm": 0.1648184665280144
+      "dimensional_accuracy": {
+        "status": "PASS",
+        "directed_vertex_to_surface_distance_mm": {
+          "reference_to_native": {
+            "mean_mm": 0.020173584958002536,
+            "p95_mm": 0.05663516657455742,
+            "p99_mm": 0.1482435744126352,
+            "max_mm": 0.1648184665280144
+          },
+          "native_to_reference": {
+            "mean_mm": 0.03526915352363599,
+            "p95_mm": 0.0820765420711771,
+            "p99_mm": 0.09038533470697242,
+            "max_mm": 0.09293425764411896
+          }
         },
-        "native_to_reference": {
-          "mean_mm": 0.03526915352363599,
-          "p95_mm": 0.0820765420711771,
-          "p99_mm": 0.09038533470697242,
-          "max_mm": 0.09293425764411896
+        "maximum_symmetric_distance_mm": 0.1648184665280144,
+        "maximum_symmetric_p95_mm": 0.0820765420711771,
+        "reference_brep_volume_delta_percent": 0.004225768484382943,
+        "bounding_box_absolute_delta_mm": [
+          0.0,
+          0.0,
+          9.999999983634211e-08,
+          1.5784667795060159e-06,
+          0.0,
+          1.0000000028043132e-07
+        ],
+        "thresholds": {
+          "directed_p95_mm_max": 0.15,
+          "directed_max_mm_max": 0.25,
+          "absolute_brep_volume_delta_percent_max": 1.0,
+          "bounding_box_delta_mm_max": 0.1
         }
       },
-      "volume_delta_percent_vs_reference_mesh": 0.006415247902934343,
+      "surface_smoothness": {
+        "status": "FAIL",
+        "native_operation_counts": {
+          "loft": 0,
+          "sweep": 0,
+          "sphere": 0,
+          "extrude2d": 71,
+          "curved_subtractions": 0
+        },
+        "legacy_stacked_extrusions_detected": true,
+        "thresholds": {
+          "maximum_profile_stack_extrusions": 1,
+          "description": "Curved outer and sculpted surfaces use loft/curved subtraction operations; repeated extrude2d profile stacks fail."
+        }
+      },
+      "surface_normal_continuity": {
+        "status": "FAIL",
+        "native_mesh_edge_dihedral": {
+          "adjacent_face_pairs": 22959,
+          "intentional_sharp_edge_pairs_ge_45deg": 5698,
+          "non_sharp_edge_p50_degrees": 8.537736462515939e-07,
+          "non_sharp_edge_p95_degrees": 19.999769754034485,
+          "non_sharp_edge_max_degrees": 29.171436656357848,
+          "non_sharp_edge_pairs_over_5deg_percent": 26.533804530444353
+        },
+        "thresholds": {
+          "non_sharp_edge_p95_degrees_max": 5.0,
+          "non_sharp_edge_max_degrees_max": 15.0,
+          "intentional_sharp_edge_cutoff_degrees": 45.0
+        }
+      },
+      "acceptance_status": "REVIEW_REQUIRED",
+      "review_artifacts": {
+        "native_isometric_4096": null,
+        "native_mx_socket_underside_2048": null,
+        "step_section_comparison_4096": null
+      },
       "physical_fit": "NOT_TESTED",
-      "method": "STEP B-rep tessellated at 0.03 mm; symmetric vertex-to-triangle-surface distances; native geometry exported by pinned Sculta in strict mode"
+      "method": "STEP B-rep tessellated at 0.03 mm; distances are symmetric vertex-to-triangle-surface; volume is measured from the STEP B-rep; native geometry exported by pinned Sculta in strict mode"
     },
     "plate-right": {
       "reference_step": "cad/reference/step/v7/porta-john-hotswap-with-plate.step",
@@ -74,6 +148,7 @@
         "watertight": true,
         "volume_mm3": 94478.8135250702
       },
+      "reference_brep_volume_mm3": 94480.66530207754,
       "native_strict_geometry": {
         "status": "PASS",
         "watertight": true,
@@ -90,23 +165,79 @@
           5.5
         ]
       },
-      "directed_vertex_to_surface_distance_mm": {
-        "reference_to_native": {
-          "mean_mm": 0.020339161995853356,
-          "p95_mm": 0.055563638881908,
-          "p99_mm": 0.13548623070167073,
-          "max_mm": 0.1648184779846245
+      "dimensional_accuracy": {
+        "status": "PASS",
+        "directed_vertex_to_surface_distance_mm": {
+          "reference_to_native": {
+            "mean_mm": 0.020339161995853356,
+            "p95_mm": 0.055563638881908,
+            "p99_mm": 0.13548623070167073,
+            "max_mm": 0.1648184779846245
+          },
+          "native_to_reference": {
+            "mean_mm": 0.034321934050979386,
+            "p95_mm": 0.08214014296533807,
+            "p99_mm": 0.09031396574711006,
+            "max_mm": 0.09290082327244971
+          }
         },
-        "native_to_reference": {
-          "mean_mm": 0.034321934050979386,
-          "p95_mm": 0.08214014296533807,
-          "p99_mm": 0.09031396574711006,
-          "max_mm": 0.09290082327244971
+        "maximum_symmetric_distance_mm": 0.1648184779846245,
+        "maximum_symmetric_p95_mm": 0.08214014296533807,
+        "reference_brep_volume_delta_percent": 0.004228277279874001,
+        "bounding_box_absolute_delta_mm": [
+          1.000000082740371e-07,
+          0.0,
+          9.999999983634211e-08,
+          0.0,
+          4.263256414560601e-14,
+          1.0000000028043132e-07
+        ],
+        "thresholds": {
+          "directed_p95_mm_max": 0.15,
+          "directed_max_mm_max": 0.25,
+          "absolute_brep_volume_delta_percent_max": 1.0,
+          "bounding_box_delta_mm_max": 0.1
         }
       },
-      "volume_delta_percent_vs_reference_mesh": 0.006188795810886056,
+      "surface_smoothness": {
+        "status": "FAIL",
+        "native_operation_counts": {
+          "loft": 0,
+          "sweep": 0,
+          "sphere": 0,
+          "extrude2d": 99,
+          "curved_subtractions": 0
+        },
+        "legacy_stacked_extrusions_detected": true,
+        "thresholds": {
+          "maximum_profile_stack_extrusions": 1,
+          "description": "Curved outer and sculpted surfaces use loft/curved subtraction operations; repeated extrude2d profile stacks fail."
+        }
+      },
+      "surface_normal_continuity": {
+        "status": "FAIL",
+        "native_mesh_edge_dihedral": {
+          "adjacent_face_pairs": 30042,
+          "intentional_sharp_edge_pairs_ge_45deg": 7208,
+          "non_sharp_edge_p50_degrees": 0.0,
+          "non_sharp_edge_p95_degrees": 19.99962571076806,
+          "non_sharp_edge_max_degrees": 29.171480922566563,
+          "non_sharp_edge_pairs_over_5deg_percent": 27.095559253744415
+        },
+        "thresholds": {
+          "non_sharp_edge_p95_degrees_max": 5.0,
+          "non_sharp_edge_max_degrees_max": 15.0,
+          "intentional_sharp_edge_cutoff_degrees": 45.0
+        }
+      },
+      "acceptance_status": "REVIEW_REQUIRED",
+      "review_artifacts": {
+        "native_isometric_4096": null,
+        "native_mx_socket_underside_2048": null,
+        "step_section_comparison_4096": null
+      },
       "physical_fit": "NOT_TESTED",
-      "method": "STEP B-rep tessellated at 0.03 mm; symmetric vertex-to-triangle-surface distances; native geometry exported by pinned Sculta in strict mode"
+      "method": "STEP B-rep tessellated at 0.03 mm; distances are symmetric vertex-to-triangle-surface; volume is measured from the STEP B-rep; native geometry exported by pinned Sculta in strict mode"
     }
   }
 }

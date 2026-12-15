@@ -62,10 +62,13 @@ parser = argparse.ArgumentParser(description='Rebuild native Sculta profiles fro
 parser.add_argument('--kind', choices=sorted(MODELS), required=True)
 parser.add_argument('--source', type=Path, help='override the reference STEP path')
 parser.add_argument('--output', type=Path, help='override the native Sculta output path')
+parser.add_argument('--allow-faceted-review', action='store_true', help='explicitly permit the deprecated stacked-extrusion output for diagnostic review only')
 parser.add_argument('--layer-mm', type=float, default=0.2, help='maximum layer height in mm (default: 0.2)')
 parser.add_argument('--curve-deflection-mm', type=float, default=0.04, help='STEP section curve sampling tolerance in mm')
 parser.add_argument('--profile-tolerance-mm', type=float, default=0.04, help='closed-profile simplification tolerance in mm')
 args = parser.parse_args()
+if not args.allow_faceted_review:
+    parser.error('this generator emits stacked extrude2d profiles that fail the native surface-smoothness requirement; use a loft/curved-feature reconstruction or pass --allow-faceted-review for diagnostic-only output')
 default_source, default_output, final_name, root_product, root_ordinal = MODELS[args.kind]
 SOURCE = args.source if args.source and args.source.is_absolute() else ROOT / args.source if args.source else default_source
 OUTPUT = args.output if args.output and args.output.is_absolute() else ROOT / args.output if args.output else default_output
@@ -248,11 +251,11 @@ def nfmt(value):
     return f'{value:.5f}'.rstrip('0').rstrip('.') or '0'
 
 lines = [
-    '# Native profile-layer reconstruction from the authoritative STEP B-rep.',
+    '# Diagnostic-only faceted profile stack from the authoritative STEP B-rep.',
     f'# Reference: {SOURCE.relative_to(ROOT) if SOURCE.is_relative_to(ROOT) else SOURCE}',
     f'# STEP SHA-256: {source_sha256}',
     f'# Sampling: layer={LAYER:g} mm, curve={CURVE_DEFLECTION:g} mm, profile={PROFILE_TOLERANCE:g} mm.',
-    '# Generated features remain subject to strict Sculta and surface-distance validation.',
+    '# NOT ACCEPTED as final native geometry: stacked extrude2d sections fail smoothness and normal-continuity review.',
 ]
 layer_reports = []
 index = 0
@@ -334,6 +337,8 @@ report = {
     ],
     'strict_geometry': 'NOT_RUN_BY_PROFILE_GENERATOR',
     'dimensional_accuracy': 'NOT_RUN_BY_PROFILE_GENERATOR',
+    'surface_smoothness': 'FAIL: repeated extrude2d profile stack; diagnostic only',
+    'surface_normal_continuity': 'NOT_RUN_BY_PROFILE_GENERATOR',
     'physical_fit': 'NOT_TESTED',
 }
 report_path = OUTPUT.with_suffix('.report.json')

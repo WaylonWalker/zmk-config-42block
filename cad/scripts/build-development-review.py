@@ -14,9 +14,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 CAD = ROOT / "cad"
-OUT = CAD / "generated/development-review"
-SIZE = 4096
-CAMERA_SIZE = 2048
+GENERATED = CAD / "generated"
+OUT = GENERATED / "scenes"
+GLB_OUT = GENERATED / "glb"
+REPORT_OUT = GENERATED / "reports"
+HIGHRES_OUT = GENERATED / "highres"
+THUMB_OUT = GENERATED / "thumbnails"
+HIGHRES_SIZES = (2048, 4096)
+THUMB_SIZE = 512
+UNDERSIDE_CAMERA_HEIGHT = 430
 
 COMPONENTS = [
     {
@@ -170,7 +176,7 @@ def scene_source(*, exploded: bool) -> str:
         moved = f"({final}) | move(0,0,{z})" if z else final
         blocks.append(f"native_{component['slug'].replace('-', '_')} = {moved} | group(\"{component['group']}\")")
 
-    caps_path = CAD / "generated/porta-john-caps.sculta"
+    caps_path = GENERATED / "scenes/caps-only.sculta"
     if not caps_path.is_file():
         raise RuntimeError("native cap layout source is missing; build it with cad/keycaps/tools/build_cap_layout.py")
     cap_meta = {"source": str(caps_path.relative_to(ROOT)), "final": "standard_cap"}
@@ -200,70 +206,129 @@ def scene_source(*, exploded: bool) -> str:
     return "\n".join(blocks) + "\n"
 
 
-def run_scene(binary: str, name: str, source: str, *, view: str) -> dict:
-    OUT.mkdir(parents=True, exist_ok=True)
-    source_path = OUT / f"{name}.sculta"
-    glb_path = OUT / f"{name}.glb"
-    render_size = SIZE if view != "underside" else CAMERA_SIZE
-    png_path = OUT / f"{name}-{render_size}.png"
-    source_path.write_text(source)
-    command = [binary, "eval", "--strict", "--scene", "--unit", "mm", "--json", "--out", str(glb_path)]
-    if view == "underside":
-        camera_path = OUT / "underside-camera.json"
-        camera_path.write_text(json.dumps({
-            "eye": [0, 0, -520],
-            "target": [0, 0, 0],
-            "up": [0, 1, 0],
-            "width": CAMERA_SIZE,
-            "height": CAMERA_SIZE,
-            "ortho_height": 430,
-        }, indent=2) + "\n")
-        command.append(str(source_path))
-    else:
-        command.extend(["--render", str(png_path), "--size", str(SIZE), "--view", "iso"])
-        command.append(str(source_path))
+def run_eval(binary: str, source_path: Path, *, output: Path | None = None, render_path: Path | None = None, view: str | None = None, size: int | None = None, camera_path: Path | None = None) -> dict:
+    command = [binary, "eval", "--strict", "--scene", "--unit", "mm", "--json"]
+    if output:
+        command.extend(["--out", str(output)])
+    if render_path:
+        command.extend(["--render", str(render_path)])
+    if view:
+        command.extend(["--view", view])
+    if size:
+        command.extend(["--size", str(size)])
+    if camera_path:
+        raise RuntimeError("Sculta custom cameras require the render subcommand")
+    command.append(str(source_path))
     result = subprocess.run(command, cwd=ROOT, text=True, capture_output=True, check=False)
     if result.returncode:
-        raise RuntimeError(result.stderr.strip() or result.stdout.strip() or f"strict review build failed: {name}")
+        raise RuntimeError(result.stderr.strip() or result.stdout.strip() or f"strict Sculta evaluation failed: {source_path.name}")
     try:
         payload = json.loads(result.stdout)
     except json.JSONDecodeError as exc:
-        raise RuntimeError(f"Sculta did not return JSON for {name}: {result.stdout[:400]}") from exc
+        raise RuntimeError(f"Sculta did not return JSON for {source_path.name}: {result.stdout[:400]}") from exc
     if not payload.get("ok") or payload.get("boolean_approximate"):
-        raise RuntimeError(payload.get("error", f"strict review build failed: {name}"))
-    if view == "underside":
-        render = subprocess.run(
-            [binary, "render", "--strict", "--scene", "--unit", "mm", "--render", str(png_path), "--camera", str(camera_path), str(source_path)],
-            cwd=ROOT,
-            text=True,
-            capture_output=True,
-            check=False,
-        )
-        if render.returncode:
-            raise RuntimeError(render.stderr.strip() or render.stdout.strip() or f"underside render failed: {name}")
-    report_path = OUT / f"{name}-strict.json"
-    report_path.write_text(json.dumps(payload, indent=2) + "\n")
+        raise RuntimeError(payload.get("error", f"strict Sculta evaluation failed: {source_path.name}"))
+    return payload
+
+
+def run_custom_render(binary: str, source_path: Path, render_path: Path, camera_path: Path) -> None:
+    result = subprocess.run([
+        binary, "render", "--scene", "--camera", str(camera_path), "--out", str(render_path), str(source_path),
+    ], cwd=ROOT, text=True, capture_output=True, check=False)
+    if result.returncode:
+        raise RuntimeError(result.stderr.strip() or result.stdout.strip() or f"custom-camera render failed: {render_path.name}")
+
+
+def camera_file(name: str, size: int) -> Path:
+    path = GENERATED / "cameras" / f"{name}-{size}.json"
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps({
+        "eye": [0, 0, -520],
+        "target": [0, 0, 0],
+        "up": [0, 1, 0],
+        "width": size,
+        "height": size,
+        "ortho_height": UNDERSIDE_CAMERA_HEIGHT,
+    }, indent=2) + "\n")
+    return path
+
+
+def render_record(binary: str, source_path: Path, filename: str, *, view: str, size: int, camera: bool = False) -> dict:
+    base = THUMB_OUT if size == THUMB_SIZE else HIGHRES_OUT
+    output = base / filename
+    output.parent.mkdir(parents=True, exist_ok=True)
+    camera_path = camera_file(filename.removesuffix(".png"), size) if camera else None
+    if camera:
+        run_custom_render(binary, source_path, output, camera_path)
+        strict = True  # The same source passed strict evaluation before this render.
+    else:
+        payload = run_eval(binary, source_path, render_path=output, view=view, size=size)
+        strict = bool(payload.get("ok")) and not payload.get("boolean_approximate")
+    return {
+        "path": str(output.relative_to(ROOT)),
+        "view": view,
+        "size_px": [size, size],
+        "strict_source": strict,
+        "camera": str(camera_path.relative_to(ROOT)) if camera_path else None,
+    }
+
+
+def run_scene(binary: str, name: str, source: str, *, kind: str) -> dict:
+    for path in (OUT, GLB_OUT, REPORT_OUT):
+        path.mkdir(parents=True, exist_ok=True)
+    source_path = OUT / f"partial-{name}.sculta"
+    source_path.write_text(source)
+    glb_path = GLB_OUT / f"partial-{name}-with-caps.glb"
+    strict_report_path = REPORT_OUT / f"partial-{name}-strict.json"
+    payload = run_eval(binary, source_path, output=glb_path)
+    strict_report_path.write_text(json.dumps(payload, indent=2) + "\n")
+
+    renders = []
+    if kind in {"assembly", "exploded"}:
+        prefix = "assembly" if kind == "assembly" else "exploded"
+        for view in ("top", "iso"):
+            for size in HIGHRES_SIZES:
+                renders.append(render_record(binary, source_path, f"{prefix}-{view}-{size}.png", view=view, size=size))
+            if kind == "assembly" or view == "iso":
+                renders.append(render_record(binary, source_path, f"thumb-{prefix}-{view}.png", view=view, size=THUMB_SIZE))
+    else:
+        prefix = "underside" if kind == "underside" else "exploded-underside"
+        for size in (2048,):
+            renders.append(render_record(binary, source_path, f"{prefix}-{size}.png", view=prefix, size=size, camera=True))
+
     return {
         "source": str(source_path.relative_to(ROOT)),
         "glb": str(glb_path.relative_to(ROOT)),
-        "preview": str(png_path.relative_to(ROOT)),
-        "strict_report": str(report_path.relative_to(ROOT)),
+        "strict_report": str(strict_report_path.relative_to(ROOT)),
         "scene_parts": payload.get("parts", {}),
-        "geometry_scope": "strict component checks only; overlaps, interfaces, and assembly fit are not validated",
+        "renders": renders,
+        "geometry_scope": "strict component geometry only; overlaps, interfaces, and assembly fit are not validated",
     }
+
+
+def render_caps_only(binary: str) -> list[dict]:
+    source_path = GENERATED / "scenes/caps-only.sculta"
+    if not source_path.is_file():
+        raise RuntimeError("native cap layout source is missing; build it with cad/keycaps/tools/build_cap_layout.py")
+    renders = []
+    for view in ("iso", "top"):
+        for size in HIGHRES_SIZES:
+            renders.append(render_record(binary, source_path, f"caps-only-{view}-{size}.png", view=view, size=size))
+        if view == "iso":
+            renders.append(render_record(binary, source_path, "thumb-caps-only.png", view=view, size=THUMB_SIZE))
+    return renders
 
 
 def main() -> int:
     try:
         OUT.mkdir(parents=True, exist_ok=True)
-        for stale in OUT.glob("partial-*-uncapped*"):
-            if stale.is_file():
-                stale.unlink()
         binary = sculta_binary()
-        assembled = run_scene(binary, "partial-assembled-capped", scene_source(exploded=False), view="iso")
-        exploded = run_scene(binary, "partial-exploded-capped", scene_source(exploded=True), view="iso")
-        underside = run_scene(binary, "partial-underside-capped", scene_source(exploded=False), view="underside")
-        exploded_underside = run_scene(binary, "partial-exploded-underside-capped", scene_source(exploded=True), view="underside")
+        assembled = run_scene(binary, "assembly", scene_source(exploded=False), kind="assembly")
+        exploded = run_scene(binary, "exploded", scene_source(exploded=True), kind="exploded")
+        underside = run_scene(binary, "underside", scene_source(exploded=False), kind="underside")
+        exploded_underside = run_scene(binary, "exploded-underside", scene_source(exploded=True), kind="exploded-underside")
+        cap_renders = render_caps_only(binary)
+        audit_path = REPORT_OUT / "cap-layout-audit.json"
         manifest = {
             "status": "PARTIAL_REVIEW_ONLY",
             "native_full_keyboard": False,
@@ -277,6 +342,8 @@ def main() -> int:
             "caps": {
                 "included_in_partial_assembly": True,
                 "counts": {"standard": 36, "saddle": 6, "total": 42},
+                "layout_audit": str(audit_path.relative_to(ROOT)),
+                "prototype_parts_visible": 0,
                 "z_datum_mm": 15,
                 "z_datum_status": "PROVISIONAL; cap fit is not tested",
             },
@@ -305,15 +372,17 @@ def main() -> int:
                 "exploded": exploded,
                 "underside": underside,
                 "exploded_underside": exploded_underside,
+                "caps_only_renders": cap_renders,
             },
-            "preview_resolution_px": {"assembled": SIZE, "exploded": SIZE, "underside": CAMERA_SIZE, "exploded_underside": CAMERA_SIZE},
-            "preview_resolution_note": "Sculta custom-camera renders cap width and height at 2048 pixels; underside views use that maximum. Standard iso views render at 4096 pixels.",
+            "preview_resolution_px": {"assembly_and_exploded": [2048, 4096], "underside": [2048], "thumbnails": THUMB_SIZE, "caps_only": [2048, 4096]},
+            "preview_resolution_note": "The assembly is partial native geometry. Sculta limits custom-camera renders to 2048 pixels. Top and iso renders use 2048 and 4096 pixels.",
             "assembly_interference_and_fit": "NOT_AUDITED",
             "blockers": json.loads((CAD / "STATUS.json").read_text())["assembly"]["blocking_inputs"],
         }
-        manifest_path = OUT / "review-manifest.json"
+        manifest_path = GENERATED / "reports/development-review-manifest.json"
+        manifest_path.parent.mkdir(parents=True, exist_ok=True)
         manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
-        print(f"Built four strict partial review scenes ({SIZE}px iso, {CAMERA_SIZE}px underside); full keyboard remains blocked.")
+        print("Built four strict partial review scenes with 512px thumbnails, 2048/4096px top and iso views, and 2048px underside views.")
         print(f"Manifest: {manifest_path.relative_to(ROOT)}")
         return 0
     except (OSError, RuntimeError, ValueError, KeyError) as exc:

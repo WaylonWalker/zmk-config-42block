@@ -1,6 +1,23 @@
 {
-  "status": "MEASURED",
-  "distance_method": "symmetric vertex-to-triangle-surface distance; this is a mesh comparison, not physical-fit validation",
+  "status": "REVIEW_REQUIRED",
+  "acceptance_criteria": {
+    "dimensional_accuracy": {
+      "directed_p95_mm_max": 0.15,
+      "directed_max_mm_max": 0.25,
+      "absolute_brep_volume_delta_percent_max": 1.0,
+      "bounding_box_delta_mm_max": 0.1
+    },
+    "surface_normal_continuity": {
+      "non_sharp_edge_p95_degrees_max": 5.0,
+      "non_sharp_edge_max_degrees_max": 15.0,
+      "intentional_sharp_edge_cutoff_degrees": 45.0
+    },
+    "surface_smoothness": {
+      "maximum_profile_stack_extrusions": 1,
+      "description": "Curved outer and sculpted surfaces use loft/curved subtraction operations; repeated extrude2d profile stacks fail."
+    }
+  },
+  "distance_method": "symmetric vertex-to-triangle-surface distance; source STEP B-rep volume; adjacent native triangle-normal angles; this is not physical-fit validation",
   "caps": {
     "standard": {
       "reference_step": "cad/keycaps/reference/mx-cap-non-print.step",
@@ -21,39 +38,96 @@
         "watertight": false,
         "volume_mm3": 1080.4354105398218
       },
+      "reference_brep_volume_mm3": 1005.0488762128676,
       "native_strict_geometry": {
         "status": "PASS",
         "watertight": true,
         "components": 1,
         "non_manifold_edges": 0,
         "boundary_edges": 0,
-        "volume_mm3": 1080.3931914219309,
+        "volume_mm3": 1040.5732959786335,
         "bounds_mm": [
-          -8.950509999999998,
-          -8.941619999999997,
-          -2.0,
-          8.9421,
-          8.949699999999996,
-          5.62149
+          -9.0,
+          -9.0,
+          -1.9999999999999996,
+          9.0,
+          9.0,
+          5.621500000000005
         ]
       },
-      "directed_vertex_to_surface_distance_mm": {
-        "reference_to_native": {
-          "mean_mm": 0.026943949973569453,
-          "p95_mm": 0.0682507304078579,
-          "p99_mm": 0.08260994948994399,
-          "max_mm": 0.09097343844256844
+      "dimensional_accuracy": {
+        "status": "FAIL",
+        "directed_vertex_to_surface_distance_mm": {
+          "reference_to_native": {
+            "mean_mm": 0.1011370635814612,
+            "p95_mm": 0.2931851175742841,
+            "p99_mm": 0.2999999523162842,
+            "max_mm": 0.7999999046325685
+          },
+          "native_to_reference": {
+            "mean_mm": 0.18650059487194212,
+            "p95_mm": 0.7769899241675774,
+            "p99_mm": 1.0953432216333923,
+            "max_mm": 1.20572454178934
+          }
         },
-        "native_to_reference": {
-          "mean_mm": 0.037630148110975814,
-          "p95_mm": 0.09920347106851331,
-          "p99_mm": 0.10901339055939774,
-          "max_mm": 0.1143261246397527
+        "maximum_symmetric_distance_mm": 1.20572454178934,
+        "maximum_symmetric_p95_mm": 0.7769899241675774,
+        "reference_brep_volume_delta_percent": 3.5345962377099207,
+        "bounding_box_absolute_delta_mm": [
+          0.04505690401416551,
+          0.04505821343213334,
+          1.0000001493537525e-07,
+          0.04505947290848944,
+          0.04505737374387486,
+          1.404375045144235e-05
+        ],
+        "thresholds": {
+          "directed_p95_mm_max": 0.15,
+          "directed_max_mm_max": 0.25,
+          "absolute_brep_volume_delta_percent_max": 1.0,
+          "bounding_box_delta_mm_max": 0.1
         }
       },
-      "volume_delta_percent_vs_reference_mesh": -0.003907749209265317,
+      "surface_smoothness": {
+        "status": "PASS",
+        "native_operation_counts": {
+          "loft": 2,
+          "sweep": 0,
+          "sphere": 2,
+          "extrude2d": 1,
+          "curved_subtractions": 4
+        },
+        "legacy_stacked_extrusions_detected": false,
+        "thresholds": {
+          "maximum_profile_stack_extrusions": 1,
+          "description": "Curved outer and sculpted surfaces use loft/curved subtraction operations; repeated extrude2d profile stacks fail."
+        }
+      },
+      "surface_normal_continuity": {
+        "status": "FAIL",
+        "native_mesh_edge_dihedral": {
+          "adjacent_face_pairs": 13326,
+          "intentional_sharp_edge_pairs_ge_45deg": 2731,
+          "non_sharp_edge_p50_degrees": 0.0007962774734317351,
+          "non_sharp_edge_p95_degrees": 6.965755092709845,
+          "non_sharp_edge_max_degrees": 44.44209937560255,
+          "non_sharp_edge_pairs_over_5deg_percent": 9.929211892402076
+        },
+        "thresholds": {
+          "non_sharp_edge_p95_degrees_max": 5.0,
+          "non_sharp_edge_max_degrees_max": 15.0,
+          "intentional_sharp_edge_cutoff_degrees": 45.0
+        }
+      },
+      "acceptance_status": "REVIEW_REQUIRED",
+      "review_artifacts": {
+        "native_isometric_4096": "cad/generated/highres/keycaps/standard-cap-iso-4096.png",
+        "native_mx_socket_underside_2048": "cad/generated/highres/keycaps/standard-mx-socket-underside-2048.png",
+        "step_section_comparison_4096": "cad/generated/step-section-comparisons/standard-step-vs-native-sections-4096.png"
+      },
       "physical_fit": "NOT_TESTED",
-      "method": "STEP B-rep tessellated at 0.03 mm; symmetric vertex-to-triangle-surface distances; native geometry exported by pinned Sculta in strict mode"
+      "method": "STEP B-rep tessellated at 0.03 mm; distances are symmetric vertex-to-triangle-surface; volume is measured from the STEP B-rep; native geometry exported by pinned Sculta in strict mode"
     },
     "saddle": {
       "reference_step": "cad/keycaps/reference/mx-cap-saddle-non-print.step",
@@ -74,39 +148,97 @@
         "watertight": false,
         "volume_mm3": 1078.604840409815
       },
+      "reference_brep_volume_mm3": 980.5132607708784,
       "native_strict_geometry": {
         "status": "PASS",
         "watertight": true,
         "components": 1,
         "non_manifold_edges": 0,
         "boundary_edges": 0,
-        "volume_mm3": 1076.9824245483894,
+        "volume_mm3": 995.5303019601575,
         "bounds_mm": [
-          -8.99934,
-          -8.99957,
+          -9.0,
+          -9.0,
           -2.0,
-          8.991429999999998,
-          8.99337,
-          5.62148
+          9.0,
+          9.0,
+          5.621500000000008
         ]
       },
-      "directed_vertex_to_surface_distance_mm": {
-        "reference_to_native": {
-          "mean_mm": 0.02541282092115003,
-          "p95_mm": 0.06973451329464181,
-          "p99_mm": 0.084775930343858,
-          "max_mm": 0.09681004833856832
+      "dimensional_accuracy": {
+        "status": "FAIL",
+        "directed_vertex_to_surface_distance_mm": {
+          "reference_to_native": {
+            "mean_mm": 0.14531815387239014,
+            "p95_mm": 0.3372317012100075,
+            "p99_mm": 0.6278357351824965,
+            "max_mm": 0.7999999046325685
+          },
+          "native_to_reference": {
+            "mean_mm": 0.1548734713833551,
+            "p95_mm": 0.7436513129137471,
+            "p99_mm": 0.8509178827117996,
+            "max_mm": 1.0516926596859144
+          }
         },
-        "native_to_reference": {
-          "mean_mm": 0.033327428211565105,
-          "p95_mm": 0.09770192247841443,
-          "p99_mm": 0.10892379713937757,
-          "max_mm": 0.11418721637806291
+        "maximum_symmetric_distance_mm": 1.0516926596859144,
+        "maximum_symmetric_p95_mm": 0.7436513129137471,
+        "reference_brep_volume_delta_percent": 1.5315490152038043,
+        "bounding_box_absolute_delta_mm": [
+          9.99999993922529e-08,
+          9.99999993922529e-08,
+          1.0000000028043132e-07,
+          9.99999993922529e-08,
+          9.99999993922529e-08,
+          1.6365733186418652e-05
+        ],
+        "thresholds": {
+          "directed_p95_mm_max": 0.15,
+          "directed_max_mm_max": 0.25,
+          "absolute_brep_volume_delta_percent_max": 1.0,
+          "bounding_box_delta_mm_max": 0.1
         }
       },
-      "volume_delta_percent_vs_reference_mesh": -0.15041820174450943,
+      "surface_smoothness": {
+        "status": "PASS",
+        "native_operation_counts": {
+          "loft": 2,
+          "sweep": 1,
+          "sphere": 2,
+          "extrude2d": 1,
+          "curved_subtractions": 6
+        },
+        "legacy_stacked_extrusions_detected": false,
+        "thresholds": {
+          "maximum_profile_stack_extrusions": 1,
+          "description": "Curved outer and sculpted surfaces use loft/curved subtraction operations; repeated extrude2d profile stacks fail."
+        }
+      },
+      "surface_normal_continuity": {
+        "status": "FAIL",
+        "native_mesh_edge_dihedral": {
+          "adjacent_face_pairs": 14724,
+          "intentional_sharp_edge_pairs_ge_45deg": 2868,
+          "non_sharp_edge_p50_degrees": 0.0011822178739304937,
+          "non_sharp_edge_p95_degrees": 6.767732248235953,
+          "non_sharp_edge_max_degrees": 44.44209937560255,
+          "non_sharp_edge_pairs_over_5deg_percent": 8.350202429149798
+        },
+        "thresholds": {
+          "non_sharp_edge_p95_degrees_max": 5.0,
+          "non_sharp_edge_max_degrees_max": 15.0,
+          "intentional_sharp_edge_cutoff_degrees": 45.0
+        }
+      },
+      "acceptance_status": "REVIEW_REQUIRED",
+      "review_artifacts": {
+        "native_isometric_4096": "cad/generated/highres/keycaps/saddle-cap-iso-4096.png",
+        "native_mx_socket_underside_2048": "cad/generated/highres/keycaps/saddle-mx-socket-underside-2048.png",
+        "step_section_comparison_4096": "cad/generated/step-section-comparisons/saddle-step-vs-native-sections-4096.png"
+      },
       "physical_fit": "NOT_TESTED",
-      "method": "STEP B-rep tessellated at 0.03 mm; symmetric vertex-to-triangle-surface distances; native geometry exported by pinned Sculta in strict mode"
+      "method": "STEP B-rep tessellated at 0.03 mm; distances are symmetric vertex-to-triangle-surface; volume is measured from the STEP B-rep; native geometry exported by pinned Sculta in strict mode"
     }
-  }
+  },
+  "comparison_artifact_scope": "Native close-ups and STEP section overlays are generated when local STEP references are available. Original STEP assets are not tracked or included in CI artifacts."
 }

@@ -18,7 +18,7 @@ Do not label a component complete until the applicable levels pass. A developmen
 ## Current corrective work
 
 - The left keywell evaluates strictly but its exported STL has 22 disconnected components in CI run 49409896120. Repair the geometry and independently verify one connected printable solid.
-- Both keycaps, both underside plates and the battery door are section-layer reconstructions. Preserve them as useful comparison baselines, not finished parametric models. Replace curved regions with feature-based geometry, including lofts or analytic cuts. Finer terraces and smoothed render normals are not acceptable final fixes.
+- Both caps now use lofts and curved cuts; their latest shape fidelity and normal continuity checks fail. Retain the smooth candidates and refine them against STEP sections. Both underside plates and the battery door still use section-layer reconstruction. Preserve these as diagnostic baselines, not finished parametric models. Replace curved regions with feature-based geometry, including lofts or analytic cuts. Finer terraces and smoothed render normals are not acceptable final fixes.
 - The right housing has provisional exterior geometry and added retention bridges. Check the actual DUROCK socket envelope and the reported 2.7999 mm local cutter discrepancy before certifying fit.
 - Full native assembly and electrical routing remain incomplete.
 

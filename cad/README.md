@@ -35,10 +35,16 @@ sculta eval --strict --unit mm cad/generated/routing-coupon/coupon.sculta
 ./cad/build.sh validate --name right-plate
 ./cad/build.sh validate --name battery-door
 # Optional local reference audit; STEP files are not tracked in Git.
-python cad/scripts/compare-reference-profiles.py --kind caps
+python cad/scripts/compare-reference-profiles.py --kind caps --sections-dir cad/generated/step-section-comparisons --renders-dir cad/generated/native-cap-closeups
 python cad/scripts/compare-reference-profiles.py --kind plates
 python cad/scripts/compare-reference-profiles.py --kind battery-door
-python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 2048 --view iso
+python cad/keycaps/tools/build_cap_layout.py --format glb --output cad/generated/glb/caps-only.glb
+python cad/keycaps/tools/audit_cap_layout.py
+python cad/scripts/build-development-review.py
+python cad/keycaps/tools/build_cap_family_stl.py
+python cad/keycaps/tools/build_cap_layout.py --format stl --output cad/generated/stl/caps-only-layout-42.stl
+python cad/scripts/export-review-assembly-stl.py
+python cad/scripts/build-artifact-index.py
 ./cad/build.sh right stages
 ./cad/build.sh right mesh
 ./cad/build.sh part --name right-seats --format glb --preview-size 2048
@@ -62,23 +68,29 @@ Generated files go under `cad/generated/` or the right-housing build directory a
 
 The layout audit checks 42 unique firmware positions, 21 positions per hand, the 36/6 cap assignment, 84 terminal IDs, 16 logical nets, the preserved geometry copies, and the ZMK visual layout. It warns that A/B terminal roles and the 15 mm cap height datum remain unverified.
 
+`audit_cap_layout.py` compares all cap placements with the firmware geometry. It writes JSON and Markdown reports. The audit lists saddle key IDs and reports missing, duplicate, orphan, or mismatched placements.
+
 The routing command above is a synthetic four-key coupon with surrogate obstacles. It reports the nominal and miter-aware 0.4 mm wall bounds and emits a Sculta body for strict validation. It is not the recovered 16-net keyboard route; final trace continuity and trace walls remain unaudited.
 
 ## Current geometry state
 
-The right housing is an experimental native model. Its 21 strict switch-seat cuts pass, and the post-cut bridges produce one watertight mesh component. The original MX cutter comparison still reaches 2.80 mm maximum boundary distance at the thumb-seat web. The housing exterior, 0.4 mm global wall requirement, physical switch fit, and printable status are not certified.
+The right housing is an experimental native model. Its 21 strict switch-seat cuts pass. The final mesh has one watertight component. The original MX cutter comparison reaches 2.80 mm at the thumb-seat web. The housing exterior, 0.4 mm wall, switch fit, and print status remain open.
 
-The left keywell passes strict validation as one watertight part, but it is only a partial keywell. The sectioned body candidate fails at line 338 because Sculta allows at most 32 holes in one `extrude2d` call and that profile has 88. A diagnostic split into 30-hole exact-coordinate chunks clears that limit, then strict validation rejects a later union at `add(_left_body_s1_23)` for a shifted tool of 0.0003729020854 mm. Both failures are recorded in `cad/STATUS.json`; the required fix is a feature-faithful shell reconstruction. Neither candidate is a complete, fit-validated left housing with palm rest.
+The left keywell passes strict evaluation as one named watertight part; independent analysis of CI run 49409896120 found 22 connected components. It is not a verified printable solid. It is only a partial keywell. The sectioned body fails because one `extrude2d` profile has 88 holes. Sculta allows at most 32 holes. A split-profile diagnostic later fails at `add(_left_body_s1_23)` because a tool shifts by 0.0003729020854 mm. `cad/STATUS.json` records both failures. The complete left housing and palm rest need a feature-based native reconstruction.
 
-The native center return candidate passes strict geometry checks as one watertight part. Its electrical continuity and 0.4 mm trace-wall minimum remain unaudited. Native standard and saddle cap candidates pass strict geometry checks. Their maximum symmetric vertex-to-surface distance is 0.115 mm against 0.03 mm STEP tessellations; volume differences are below 0.16%. Native left and right plate candidates pass strict validation and compare within 0.165 mm maximum symmetric surface distance; volume deltas are below 0.007% against 0.03 mm STEP tessellations. The battery-door candidate passes strict validation with 0.099 mm maximum surface distance and -0.0148% volume delta against a 0.03 mm STEP tessellation. Cap reference tessellations are not watertight; plate and battery-door reference meshes are watertight. Cap-to-switch fit, plate-to-housing fit, and the battery door's installed transform and clearance are not tested. The controller mount, routed net continuity, and final trace-wall audit remain open.
+The native center return candidate passes strict geometry validation. Electrical continuity and the 0.4 mm trace-wall minimum remain unaudited.
 
-Native caps, underside plates, and a battery-door candidate are generated as Sculta profile layers from horizontal sections of authoritative STEP B-reps. Run `python cad/scripts/rebuild-step-profiles.py --kind standard`, `--kind saddle`, `--kind plate-left`, `--kind plate-right`, or `--kind battery-door` to rebuild one part. These local rebuilds require the ignored original STEP references at the paths in the script. Each generated source and section report records its STEP hash and sampling tolerances. Run `python cad/scripts/compare-reference-profiles.py --kind caps`, `--kind plates`, or `--kind battery-door` to strictly validate and compare native surfaces. The door source remains in the reference's local coordinate system; its installed transform and clearance must be established before assembly. Physical fit remains a separate, untested check.
+The standard and saddle caps now use native lofts and curved subtraction tools. Their MX stem bosses and cross sockets remain in the native models. Strict geometry passes, and the smoothness check finds no stacked profile extrusions. Both caps remain `REVIEW_REQUIRED`. The standard cap has a 1.206 mm maximum symmetric surface distance and a 3.53% B-rep volume delta. The saddle cap has a 1.052 mm maximum distance and a 1.53% volume delta. Their non-sharp normal p95 values are 6.97° and 6.77°. The acceptance limit is 5°. See `cad/keycaps/reports/cap-surface-comparison.json` and the generated STEP section overlays before any completion claim.
 
-`python cad/keycaps/tools/build_cap_layout.py --format glb --preview-size 2048 --view iso` builds a strict cap-only layout with 36 standard and 6 saddle instances from the firmware placement data. Its Z=15 mm datum remains provisional. This preview is not a full keyboard assembly.
+The left and right plates and battery door pass strict geometry and dimensional checks. They fail the surface smoothness and normal-continuity checks because their sources still use stacked profile extrusions. The door also lacks a verified installed transform. See the comparison reports in `cad/accessories/reports/`. Use `rebuild-step-profiles.py --allow-faceted-review` only to create a diagnostic candidate. This flag does not make a model acceptable.
 
-The `assembly` command is intentionally gated. It exits with status 4, lists the remaining inputs from `cad/STATUS.json`, and writes no output until the complete left housing/palm rest, verified battery-door placement/mount, and fitted hardware/mounts are available. CI checks this gate so incomplete work cannot look like a completed assembly.
+`python cad/scripts/compare-reference-profiles.py --kind caps --sections-dir cad/generated/step-section-comparisons --renders-dir cad/generated/native-cap-closeups` creates high-resolution close-ups and section overlays when the local STEP references are present. The reports keep strict geometry, dimensional accuracy, surface smoothness, normal continuity, and physical fit as separate results.
 
-`cad/STATUS.json` records reference source, native source, strict result, dimensional accuracy, and physical-fit status as separate fields. FeatureScript sources are tracked. STEP files are kept only in the local ignored working copy; provide the original files at the documented paths to rebuild native profiles or rerun reference comparisons. The committed Sculta models, comparison reports, and strict CAD checks do not require STEP files.
+`python cad/keycaps/tools/build_cap_layout.py` creates a strict 42-instance cap GLB from firmware geometry. It hides the two source prototypes from the scene. The independent audit reports 36 standard and 6 saddle caps. All six thumb keys are saddle caps. The 15 mm cap height remains provisional.
+
+The `assembly` command is gated. It exits with status 4 and lists missing inputs from `cad/STATUS.json`. The full keyboard remains blocked by the incomplete left housing, the unplaced battery door, and unverified hardware mounts.
+
+`cad/STATUS.json` keeps reference source, native source, strict result, dimensional accuracy, surface quality, and physical fit in separate fields. FeatureScript files are tracked. STEP files are local and ignored. Local STEP comparisons need the original files at the documented paths.
 
 ## Directory map
 
@@ -98,13 +110,15 @@ The `assembly` command is intentionally gated. It exits with status 4, lists the
 
 Each CAD workflow run uploads two downloadable artifacts for 30 days:
 
-- `porta-john-cad-review-<run>-<attempt>` contains the partial assembly scenes, PNG previews, native component GLBs and STLs, strict validation JSON, the assembly blocker report, and the review manifest.
+- `porta-john-cad-review-<run>-<attempt>` contains thumbnails, 2048/4096 renders, partial assembly GLBs and STLs, the 42-position cap GLB and STL, component GLBs and STLs, placement and strict geometry audits, dimensional and surface-quality reports, and the artifact index.
 - `porta-john-layout-<run>-<attempt>` contains layout and ZMK visual audit reports.
 
-Open the **CAD validation** workflow run on GitHub and download its artifact from the run summary. Generated binaries and reports stay under ignored `cad/generated/`; they are not committed to Git. The CAD review artifact does not contain STEP files.
+Open the **CAD validation** workflow run on GitHub and download its artifact from the run summary. Generated binaries stay under ignored `cad/generated/`; they are not committed to Git. The artifact does not contain STEP files.
 
-`python cad/scripts/build-development-review.py` creates capped partial assembled, exploded, underside, and exploded-underside scenes after the cap layout source has been built. It includes the current native left keywell, center returns, right housing candidate, underside plates, and 36 standard plus 6 saddle cap placements. It labels all solids as native geometry and includes no reference solids. The battery-door candidate appears only in exploded views under `UNPLACED/NATIVE`; its installation transform is unresolved. The scenes are review previews, not a fit-validated full assembly. Their manifest separates strict component status, reference geometry, dimensional status, and physical-fit status. Iso previews render at 4096 pixels. Sculta limits custom-camera underside renders to 2048 pixels.
+The stable review paths are `cad/generated/thumbnails/`, `highres/`, `glb/`, `stl/`, and `reports/`. `cad/generated/artifact-index.json` lists each file, view, size, and purpose.
 
-CI also renders 2048-pixel individual previews and exports GLB/STL files for the left keywell, center returns, right seats, both caps, both plates, and battery door. Each part has a separate strict validation JSON report. Reference comparisons require the ignored local STEP inputs and are not included in these native-only GitHub artifacts.
+The review assembly is partial. It contains the left keywell, center returns, right housing candidate, underside plates, and 42 cap instances. It has no STEP reference solids. The exploded view shows the unplaced battery-door candidate at a display offset. Top and iso renders use 2048 and 4096 pixels. Custom-camera underside renders use 2048 pixels.
+
+The artifact includes assembled and exploded partial-scene STLs, a 42-position cap-layout STL, a cap-family STL with one copy of each cap, separate standard and saddle cap STLs, both plate STLs, and component STLs. These review scenes do not represent the complete keyboard. STEP comparisons need local reference files and do not appear in GitHub artifacts.
 
 See [CAD quality contract](QUALITY.md) for the distinction between strict evaluation, printable topology, smooth feature-based CAD and verified physical fit.

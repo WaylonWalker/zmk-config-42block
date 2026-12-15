@@ -28,10 +28,10 @@
       "native_geometry": "cad/keyboards/left/native/porta-left-keywell.sculta",
       "experimental_geometry": "cad/keyboards/left/experimental/porta-section-left_body.sculta",
       "geometry_class": "partial native keywell plus a sectioned body candidate",
-      "strict_status": "PARTIAL: keywell evaluates strictly, but exported STL has 22 disconnected solids (main body and 21 loose cores); sectioned body fails at line 338 (88 holes, limit 32)",
+      "strict_status": "PARTIAL: strict keywell evaluation passes, but previously exported STL had 22 connected components; sectioned body exceeds 32-hole limit",
       "dimensional_accuracy": "NOT_AUDITED; sectioned candidate reconstructed from reference sections",
       "physical_fit": "NOT_TESTED",
-      "mesh_connectivity": "FAIL: 22 connected components in CAD CI run 49409896120"
+      "mesh_connectivity": "FAIL: 22 connected components in CAD CI run 49409896120; current export requires re-audit"
     },
     "center_and_traces": {
       "reference_geometry": "cad/reference/step/derived/center-returns.step",
@@ -45,7 +45,7 @@
     "standard_caps": {
       "reference_geometry": "cad/keycaps/reference/mx-cap-non-print.step",
       "native_geometry": "cad/keycaps/native/mx-cap-standard.sculta",
-      "geometry_class": "native Sculta section-layer reconstruction from the STEP B-rep",
+      "geometry_class": "native lofts with spherical curved subtraction and an explicit MX cross socket; saddle also uses a native sweep",
       "strict_status": "PASS: one watertight native part; zero non-manifold and boundary edges; no approximate Boolean",
       "reference_bounds_mm": [
         -8.954943,
@@ -55,16 +55,16 @@
         8.954943,
         5.621486
       ],
-      "dimensional_accuracy": "symmetric vertex-to-surface maximum 0.1143 mm; native volume is 0.0039% below the 0.03 mm STEP tessellation",
+      "dimensional_accuracy": "FAIL: symmetric maximum 1.205725 mm, directed p95 0.776990 mm, and B-rep volume delta 3.5346% against local STEP",
       "accuracy_report": "cad/keycaps/reports/cap-surface-comparison.json",
       "physical_fit": "NOT_TESTED",
-      "surface_quality": "BLOCKED: horizontal sectional extrusions produce terraced geometry on curved surfaces; strict evaluation and sampled surface distances do not certify smoothness",
-      "design_intent": "SECTION_APPROXIMATION: not final feature-based parametric CAD"
+      "surface_smoothness": "PASS: loft and curved subtraction; no stacked extrude2d profile layers",
+      "surface_normal_continuity": "FAIL: non-sharp edge p95 6.9658 degrees and maximum 44.4421 degrees; limits are 5 and 15 degrees"
     },
     "saddle_caps": {
       "reference_geometry": "cad/keycaps/reference/mx-cap-saddle-non-print.step",
       "native_geometry": "cad/keycaps/native/mx-cap-saddle.sculta",
-      "geometry_class": "native Sculta section-layer reconstruction from the STEP B-rep",
+      "geometry_class": "native lofts with spherical curved subtraction and an explicit MX cross socket; saddle also uses a native sweep",
       "strict_status": "PASS: one watertight native part; zero non-manifold and boundary edges; no approximate Boolean",
       "reference_bounds_mm": [
         -9,
@@ -74,11 +74,11 @@
         9,
         5.621484
       ],
-      "dimensional_accuracy": "symmetric vertex-to-surface maximum 0.1142 mm; native volume is 0.1504% below the 0.03 mm STEP tessellation",
+      "dimensional_accuracy": "FAIL: symmetric maximum 1.051693 mm, directed p95 0.743651 mm, and B-rep volume delta 1.5315% against local STEP",
       "accuracy_report": "cad/keycaps/reports/cap-surface-comparison.json",
       "physical_fit": "NOT_TESTED",
-      "surface_quality": "BLOCKED: horizontal sectional extrusions produce terraced geometry on curved surfaces; strict evaluation and sampled surface distances do not certify smoothness",
-      "design_intent": "SECTION_APPROXIMATION: not final feature-based parametric CAD"
+      "surface_smoothness": "PASS: loft and curved subtraction; no stacked extrude2d profile layers",
+      "surface_normal_continuity": "FAIL: non-sharp edge p95 6.7677 degrees and maximum 44.4421 degrees; limits are 5 and 15 degrees"
     },
     "underside_plates": {
       "reference_geometry": "plate-left and plate-right STEP products in the local ignored v7 assembly reference",
@@ -86,25 +86,25 @@
         "cad/accessories/native/porta-plate-left.sculta",
         "cad/accessories/native/porta-plate-right.sculta"
       ],
-      "geometry_class": "native section-layer reconstructions from STEP B-rep products",
+      "geometry_class": "native candidates from STEP profile stacks; surface quality is not accepted",
       "strict_status": "PASS: each plate is one watertight part with zero non-manifold and boundary edges; no approximate Boolean",
-      "dimensional_accuracy": "maximum symmetric vertex-to-surface distance 0.1648 mm; volume deltas +0.0064% left and +0.0062% right against 0.03 mm STEP tessellations",
+      "dimensional_accuracy": "PASS: maximum symmetric distance 0.1648 mm; B-rep volume deltas about +0.0043% against local 0.03 mm STEP tessellations",
       "accuracy_report": "cad/accessories/reports/plate-surface-comparison.json",
       "physical_fit": "NOT_TESTED",
-      "surface_quality": "BLOCKED: horizontal sectional extrusions produce terraced geometry on curved surfaces; strict evaluation and sampled surface distances do not certify smoothness",
-      "design_intent": "SECTION_APPROXIMATION: not final feature-based parametric CAD"
+      "surface_smoothness": "FAIL: stacked profile extrusions remain in both plate sources",
+      "surface_normal_continuity": "FAIL: non-sharp edge p95 is about 20 degrees; limit is 5 degrees"
     },
     "battery_door": {
       "reference_geometry": "local ignored battery-tool STEP; solid 2 is a door candidate with installed transform unverified",
       "native_geometry": "cad/accessories/native/porta-battery-door.sculta",
-      "geometry_class": "native section-layer reconstruction in the reference solid's local coordinate system",
+      "geometry_class": "native candidate from STEP profile stacks in the reference solid local coordinate system; surface quality is not accepted",
       "strict_status": "PASS: one watertight part with zero non-manifold and boundary edges; no approximate Boolean",
-      "dimensional_accuracy": "maximum symmetric vertex-to-surface distance 0.0990 mm; volume delta -0.0148% against 0.03 mm STEP tessellation",
+      "dimensional_accuracy": "PASS: maximum symmetric distance 0.0990 mm; B-rep volume delta -0.0268% against local 0.03 mm STEP tessellation",
       "accuracy_report": "cad/accessories/reports/battery-door-surface-comparison.json",
       "installed_transform": "NOT_VERIFIED",
       "physical_fit": "NOT_TESTED",
-      "surface_quality": "BLOCKED: horizontal sectional extrusions produce terraced geometry on curved surfaces; strict evaluation and sampled surface distances do not certify smoothness",
-      "design_intent": "SECTION_APPROXIMATION: not final feature-based parametric CAD"
+      "surface_smoothness": "FAIL: stacked profile extrusions remain in the source",
+      "surface_normal_continuity": "FAIL: non-sharp edge p95 is about 16.36 degrees; limit is 5 degrees"
     },
     "controller_and_switch_hardware": {
       "reference_geometry": "cad/reference/featurescript",
@@ -117,7 +117,7 @@
   },
   "layout_and_electrical": {
     "firmware_layout": "CAD audit checks all 42 positions against the ZMK visual layout",
-    "caps": "36 standard and 6 saddle assignments pass data audit",
+    "caps": "36 standard and 6 saddle assignments pass firmware and independent cap-placement audits; all six firmware thumb markers are explicitly checked and use saddle caps.",
     "terminals": "84 unique relief IDs; A/B physical roles unresolved",
     "logical_nets": "16 row/column nets pass data audit",
     "electrical_continuity": "NOT_VERIFIED",
@@ -131,19 +131,21 @@
       "minimum_miter_aware_wall_mm": 0.527,
       "strict_geometry": "one watertight component; zero non-manifold edges; no approximate Boolean",
       "scope": "synthetic host and surrogate obstacles; not the 16-net keyboard route or final housing"
-    }
+    },
+    "cap_layout_audit": "cad/generated/reports/cap-layout-audit.json; PASS: 42 firmware positions, 42 unique geometry positions, 42 emitted instances, 36 standard, 6 saddle, all six thumb markers saddle, zero duplicate/orphan/unassigned placements."
   },
   "cap_layout_preview": {
-    "strict_status": "PASS: native standard and saddle prototypes evaluate strictly and Sculta instantiates 42 caps (36 standard, 6 saddle)",
-    "output_scope": "cap-only placement preview; not the full keyboard assembly",
+    "strict_status": "PASS: strict scene contains exactly 42 visible cap instances (36 standard, 6 saddle); prototype bodies are hidden",
+    "output_scope": "42-position cap-only layout; separate from the partial keyboard review assembly",
     "z_datum_mm": 15,
-    "z_datum_status": "PROVISIONAL",
-    "physical_fit": "NOT_TESTED"
+    "z_datum_status": "PROVISIONAL; physical switch seating and travel are not tested",
+    "physical_fit": "NOT_TESTED",
+    "cap_layout_audit": "cad/generated/reports/cap-layout-audit.json"
   },
   "assembly": {
     "native_full_keyboard": false,
-    "capped_and_uncapped_outputs": "NOT_BUILT",
-    "exploded_and_underside_outputs": "NOT_BUILT",
+    "capped_and_uncapped_outputs": "PARTIAL_CAPS_ONLY_REVIEW_SCENES_BUILT; complete native keyboard outputs NOT_BUILT",
+    "exploded_and_underside_outputs": "PARTIAL_NATIVE_REVIEW_SCENES_BUILT; not fit-validated",
     "physical_fit": "NOT_TESTED",
     "blocking_inputs": [
       {
@@ -170,8 +172,8 @@
     {
       "command": "./cad/build.sh validate --name left-keywell",
       "status": "PASS",
-      "result": "strict evaluation reports one named watertight part; zero non-manifold edges and boundary edges; genus 131; volume 41896.967 mm^3; bounds [-175.74,-25.91,-0.00]..[-45.33,67.74,10.10] mm",
-      "scope": "partial keywell only; independently exported STL has 22 connected components; not a printable single solid"
+      "result": "one watertight part; zero non-manifold edges and boundary edges; genus 131; volume 41896.967 mm^3; bounds [-175.74,-25.91,-0.00]..[-45.33,67.74,10.10] mm",
+      "scope": "partial keywell only; prior exported STL has 22 connected components; not a verified printable single solid"
     },
     {
       "command": "./cad/build.sh validate --name left-section-body",
@@ -193,12 +195,14 @@
     {
       "command": "./cad/build.sh validate --name standard-cap",
       "status": "PASS",
-      "result": "one watertight component; zero non-manifold and boundary edges; volume 1080.393 mm^3"
+      "result": "one watertight native part; zero non-manifold and boundary edges; volume 1040.573 mm^3",
+      "scope": "strict geometry passes; STEP dimensional accuracy and surface-normal continuity fail acceptance"
     },
     {
       "command": "./cad/build.sh validate --name saddle-cap",
       "status": "PASS",
-      "result": "one watertight component; zero non-manifold and boundary edges; volume 1076.982 mm^3"
+      "result": "one watertight native part; zero non-manifold and boundary edges; volume 995.529 mm^3",
+      "scope": "strict geometry passes; STEP dimensional accuracy and surface-normal continuity fail acceptance"
     },
     {
       "command": "./cad/build.sh validate --name left-plate",
@@ -218,21 +222,21 @@
     },
     {
       "command": "python cad/scripts/compare-reference-profiles.py --kind caps",
-      "status": "PASS",
-      "result": "maximum symmetric vertex-to-surface distance 0.1144 mm; volume deltas -0.0039% standard and -0.1504% saddle",
-      "scope": "comparison against 0.03 mm STEP tessellations; STEP B-reps are valid; reference meshes are not watertight; physical cap-to-switch fit is not tested"
+      "status": "REVIEW_REQUIRED",
+      "result": "standard maximum symmetric distance 1.2057 mm and volume delta +3.5346%; saddle maximum 1.0517 mm and volume delta +1.5315%; non-sharp normal p95 exceeds 5 degrees for both",
+      "scope": "native lofts pass strict geometry and smoothness checks; dimensions and normal continuity fail acceptance; reference STEP files are local"
     },
     {
       "command": "python cad/scripts/compare-reference-profiles.py --kind plates",
-      "status": "PASS",
-      "result": "left and right plates pass strict validation; maximum symmetric surface distance 0.1648 mm; volume deltas +0.0064% left and +0.0062% right",
-      "scope": "comparison against 0.03 mm tessellations of local ignored STEP products; physical plate-to-housing fit is not tested"
+      "status": "REVIEW_REQUIRED",
+      "result": "dimensional checks pass; stacked profile smoothness fails; non-sharp normal p95 is about 20 degrees",
+      "scope": "local STEP comparison; strict geometry passes; surface quality is not accepted"
     },
     {
       "command": "python cad/scripts/compare-reference-profiles.py --kind battery-door",
-      "status": "PASS",
-      "result": "strict geometry passes; maximum symmetric surface distance 0.0990 mm; volume delta -0.0148%",
-      "scope": "comparison against a 0.03 mm tessellation of the local ignored STEP solid; installed transform and battery-bay fit are unverified"
+      "status": "REVIEW_REQUIRED",
+      "result": "dimensional checks pass; stacked profile smoothness fails; non-sharp normal p95 is about 16.36 degrees",
+      "scope": "local STEP comparison; strict geometry passes; installed transform and surface quality are unverified"
     },
     {
       "command": "PYTHONPATH=cad/routing python3 cad/routing/route.py cad/routing/examples/porta-coupon.json --out cad/generated/routing-coupon",
@@ -250,7 +254,68 @@
       "status": "FAIL",
       "result": "after splitting all 16 oversized profiles without coordinate changes, strict union fails at add(_left_body_s1_23): SCULTA_BOOLEAN_APPROXIMATE, measured tool displacement 0.0003729020854 mm",
       "required_fix": "reconstruct the affected native shell features; do not accept the shifted Boolean"
+    },
+    {
+      "command": "python cad/scripts/export-review-assembly-stl.py",
+      "status": "PASS",
+      "result": "Strict partial assembled and exploded scene STLs exported to cad/generated/stl/partial-assembly-with-caps.stl and partial-exploded-with-caps.stl",
+      "scope": "Both scenes are partial native geometry; the full keyboard assembly remains blocked."
+    },
+    {
+      "command": "python cad/scripts/build-artifact-index.py",
+      "status": "PASS",
+      "result": "Writes cad/generated/artifact-index.json for all review artifacts in the stable generated directories, including full 42-position cap-layout STL and native close-ups.",
+      "scope": "CI uploads generated outputs; no render or mesh binaries are committed."
+    },
+    {
+      "command": "./cad/build.sh right mesh",
+      "status": "PASS",
+      "result": "Independent exported STL audit reports one watertight mesh component.",
+      "scope": "Right housing candidate only; does not validate the complete keyboard or physical fit."
     }
   ],
+  "acceptance_criteria": {
+    "strict_geometry": "Must pass Sculta strict evaluation with no approximate Booleans, self-intersections, or non-manifold geometry.",
+    "dimensional_accuracy": {
+      "cap_directed_p95_mm_max": 0.15,
+      "cap_directed_max_mm_max": 0.25,
+      "absolute_brep_volume_delta_percent_max": 1,
+      "bounding_box_delta_mm_max": 0.1
+    },
+    "surface_smoothness": {
+      "maximum_profile_stack_extrusions": 1,
+      "requirement": "Use curved native surfaces for curved parts. Do not accept stacked profile reconstructions as final geometry."
+    },
+    "surface_normal_continuity": {
+      "non_sharp_edge_p95_degrees_max": 5,
+      "non_sharp_edge_max_degrees_max": 15,
+      "intentional_sharp_edge_cutoff_degrees": 45
+    },
+    "physical_fit": "Track fit as NOT_TESTED until mating geometry and clearances are measured."
+  },
+  "artifact_delivery": {
+    "status": "GENERATED_IN_CAD_CI",
+    "index": "cad/generated/artifact-index.json",
+    "directories": [
+      "cad/generated/thumbnails",
+      "cad/generated/highres",
+      "cad/generated/glb",
+      "cad/generated/stl",
+      "cad/generated/reports"
+    ],
+    "deliverables": [
+      "512 px assembly, exploded, and caps-only thumbnails",
+      "2048/4096 px top and iso review renders; 2048 px underside renders",
+      "Partial assembled and exploded review-scene GLB/STL exports",
+      "Full 42-position cap-layout GLB/STL exports with 36 standard and 6 saddle caps",
+      "Individual native cap, plate, door, and component GLB/STL exports",
+      "Firmware-to-cap JSON/Markdown audit and strict validation reports",
+      "Stable Markata artifact index"
+    ],
+    "git_policy": "Generated renders and mesh exports are ignored by Git and uploaded as workflow artifacts.",
+    "full_assembly": "BLOCKED; available review scenes are partial native geometry.",
+    "cap_layout": "Strict 42-position caps-only GLB and STL; 36 standard and 6 saddle. Provisional Z datum and physical fit are unverified.",
+    "partial_assembly_stl": "Strict assembled and exploded partial-scene STLs are available. These are not complete or fit-validated keyboard assemblies."
+  },
   "quality_contract": "cad/QUALITY.md"
 }
