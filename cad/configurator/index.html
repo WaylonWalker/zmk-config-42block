@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Porta John · Cap configurator</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">PORTA JOHN / DESIGN WORKBENCH</p>
+    <h1>Cap configurator</h1>
+    <p>Edit the same versioned parameters used by the CAD generator and local agent. Build an experimental native preview without changing the repository.</p>
+  </header>
+  <main>
+    <section class="panel">
+      <div class="actions">
+        <button id="reset" type="button">Reset</button>
+        <label class="import">Import JSON<input id="import" type="file" accept=".json,application/json"></label>
+        <button id="export" type="button">Export JSON</button>
+      </div>
+      <form id="fields"></form>
+    </section>
+    <section class="panel preview-panel">
+      <h2>Strict preview</h2>
+      <div class="actions">
+        <label>Profile <select id="kind"><option value="standard">Standard</option><option value="saddle">Saddle</option></select></label>
+        <button class="primary" id="build" type="button">Build preview</button>
+      </div>
+      <p id="status" role="status" aria-live="polite">Loading parameters…</p>
+      <figure id="preview" hidden><img id="render" alt="Actual native Sculta cap render"><figcaption id="provenance"></figcaption></figure>
+      <div class="actions">
+        <button id="glb" type="button" disabled>Download GLB</button>
+        <button id="source" type="button" disabled>Download Sculta</button>
+      </div>
+      <details><summary>Build log</summary><pre id="log"></pre></details>
+      <p class="warning">A strict pass is not a fit or printability certification. The current cap candidates still need reference fidelity and physical-fit validation.</p>
+      <h2>Agent workflow</h2>
+      <p>Export a JSON draft for the local agent to review. One-off mechanical features remain explicit source changes and can be reviewed in Git.</p>
+      <pre>python cad/keycaps/tools/build_smooth_caps.py --parameters my-caps.json --output-dir /tmp/my-caps</pre>
+    </section>
+  </main>
+</body>
+</html>
