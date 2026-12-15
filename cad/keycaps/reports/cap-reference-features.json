@@ -1,0 +1,274 @@
+{
+  "schema_version": 1,
+  "method": "Original supplied STEP B-reps, CadQuery/OpenCascade horizontal section wires. Rounded-square radius is inferred from perimeter P=8h-(8-2*pi)r; not an exact fit or surface certificate. Saddle upper sculpt sections are excluded where the cut changes topology.",
+  "sources": {
+    "standard": {
+      "filename": "mx-cap-non-print.step",
+      "sha256": "08eebc66d5c939a6d64073b0a761c12904369fe1cb25dfc1bc81e034303b6124",
+      "brep_volume_mm3": 1005.0488762128676
+    },
+    "saddle": {
+      "filename": "mx-cap-saddle-non-print.step",
+      "sha256": "d9931ec07814d7f8428c92c2675b71d818f75529af60896ca0d897f33ca6c2c7",
+      "brep_volume_mm3": 980.5132607708784
+    }
+  },
+  "columns": [
+    "z_mm",
+    "outer_half_width_mm",
+    "outer_equivalent_corner_radius_mm",
+    "inner_half_width_mm",
+    "inner_equivalent_corner_radius_mm"
+  ],
+  "standard": [
+    [
+      -1.99,
+      8.09587,
+      3.21383,
+      7.81374,
+      2.9318
+    ],
+    [
+      -1.8,
+      8.55489,
+      3.67309,
+      7.35473,
+      2.47255
+    ],
+    [
+      -1.5,
+      8.82089,
+      3.93894,
+      7.08866,
+      2.2063
+    ],
+    [
+      -1.3,
+      8.90887,
+      4.02719,
+      7.00073,
+      2.1183
+    ],
+    [
+      -1,
+      8.95494,
+      4.07329,
+      6.95012,
+      2.09996
+    ],
+    [
+      -0.8,
+      8.94011,
+      4.07242,
+      6.92899,
+      2.14026
+    ],
+    [
+      0,
+      8.83899,
+      4.19322,
+      6.81184,
+      2.34875
+    ],
+    [
+      1,
+      8.65342,
+      4.41221,
+      6.60241,
+      2.68142
+    ],
+    [
+      2,
+      8.41254,
+      4.69255,
+      6.33768,
+      3.06067
+    ],
+    [
+      2.5,
+      8.27496,
+      4.85107,
+      6.1894,
+      3.25862
+    ],
+    [
+      3.4,
+      8.00425,
+      5.15913,
+      null,
+      null
+    ],
+    [
+      4,
+      7.81095,
+      5.37687,
+      null,
+      null
+    ],
+    [
+      4.5,
+      7.64427,
+      5.56356,
+      null,
+      null
+    ],
+    [
+      4.79,
+      7.54586,
+      5.67307,
+      null,
+      null
+    ],
+    [
+      5,
+      7.46501,
+      5.7129,
+      null,
+      null
+    ],
+    [
+      5.3,
+      7.23925,
+      5.426,
+      null,
+      null
+    ],
+    [
+      5.5,
+      6.92004,
+      4.89075,
+      null,
+      null
+    ]
+  ],
+  "saddle": [
+    [
+      -1.99,
+      9.00007,
+      4.0001,
+      7.00002,
+      1.99975
+    ],
+    [
+      -1.8,
+      8.99831,
+      4.00207,
+      6.99799,
+      2.00323
+    ],
+    [
+      -1.5,
+      8.98952,
+      4.0138,
+      6.98726,
+      2.02598
+    ],
+    [
+      -1.3,
+      8.9793,
+      4.0255,
+      6.97517,
+      2.051
+    ],
+    [
+      -1,
+      8.95809,
+      4.05078,
+      6.95007,
+      2.10108
+    ],
+    [
+      -0.8,
+      8.94008,
+      4.0723,
+      6.92888,
+      2.14157
+    ],
+    [
+      0,
+      8.83899,
+      4.19322,
+      6.81179,
+      2.34878
+    ],
+    [
+      1,
+      8.65344,
+      4.4123,
+      6.60241,
+      2.68195
+    ],
+    [
+      2,
+      8.41253,
+      4.69251,
+      6.3376,
+      3.06148
+    ],
+    [
+      2.5,
+      8.27496,
+      4.85107,
+      6.1893,
+      3.25871
+    ],
+    [
+      3.4,
+      8.00426,
+      5.15919,
+      null,
+      null
+    ],
+    [
+      4,
+      7.81097,
+      5.38846,
+      null,
+      null
+    ]
+  ],
+  "analytic_features": {
+    "outer_dish": {
+      "radius_mm": 30,
+      "center_z_mm": 34.8
+    },
+    "inner_roof": {
+      "radius_mm": 32,
+      "center_z_mm": 34.8
+    },
+    "mx_boss": {
+      "radius_mm": 2.7,
+      "straight_z_min_mm": -1.3,
+      "straight_z_max_mm": 2.00808,
+      "bottom_fillet": {
+        "major_radius_mm": 2.5,
+        "minor_radius_mm": 0.2,
+        "center_z_mm": -1.3
+      },
+      "top_fillet": {
+        "major_radius_mm": 3.7,
+        "minor_radius_mm": 1,
+        "center_z_mm": 2.00808
+      }
+    },
+    "mx_cross": {
+      "half_length_mm": 2.05,
+      "standard_half_width_mm": 0.71,
+      "saddle_half_width_mm": 0.585,
+      "corner_radius_mm": 0.3,
+      "entry_fillet_mm": 0.2,
+      "base_z_mm": -1.5,
+      "roof_center_z_mm": 2.8
+    },
+    "saddle_sculpt": {
+      "torus_major_radius_mm": 130,
+      "torus_minor_radius_mm": 30,
+      "center_z_mm": -95.2,
+      "axis": [
+        -1,
+        0,
+        0
+      ]
+    }
+  }
+}

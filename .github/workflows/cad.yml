@@ -162,3 +162,13 @@ jobs:
             cad/STATUS.json
           if-no-files-found: warn
           retention-days: 30
+      - name: Evaluate measured-cap experiments (separate from baseline)
+        run: python cad/keycaps/tools/build-measured-caps.py --evaluate
+      - name: Upload experimental cap results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: porta-john-measured-cap-experiments-${{ github.run_id }}-${{ github.run_attempt }}
+          path: cad/generated/experiments/measured-caps/
+          if-no-files-found: warn
+          retention-days: 30
