@@ -7,12 +7,12 @@ import argparse
 import math
 from pathlib import Path
 
+from cap_parameters import DEFAULT, load, sections, validate
+
 
 ROOT = Path(__file__).resolve().parents[3]
 FEATURESCRIPT_STANDARD = "cad/reference/featurescript/v7-captures/Pasted text (3)(2).fs"
 FEATURESCRIPT_SADDLE = "cad/reference/featurescript/v7-captures/Pasted text (4)(1).fs"
-OUTER_SECTIONS = [(-2.0, 8.0, 7.8), (-1.8, 8.55, 3.6), (-1.0, 9.0, 4.0), (2.0, 8.41, 5.0), (5.6215, 7.25, 6.0)]
-INNER_SECTIONS = [(-2.2, 8.05, 7.9), (-2.0, 7.95, 7.8), (-1.8, 7.35, 2.5), (-1.0, 7.0, 2.0), (2.0, 6.34, 3.0), (3.6215, 5.78, 3.4)]
 LOFT_ARC_SEGMENTS = 64
 LOFT_SEGMENTS = 256
 SPHERE_SEGMENTS = 96
@@ -76,16 +76,28 @@ def rounded_plus(arm_half_width: float, half_length: float, radius: float = 0.3,
     return output
 
 
-def common_source(kind: str) -> str:
+def common_source(kind: str, parameters: dict | None = None) -> str:
+    if kind not in ('standard', 'saddle'):
+        raise ValueError(f'unknown cap kind: {kind}')
+    parameters = load() if parameters is None else validate(parameters)
+    sculpt = parameters['sculpt']
+    stem = parameters['stem']
+    saddle = parameters['saddle']
+    dish_radius = sculpt['sphere_radius_mm']
+    dish_z = sculpt['sphere_center_z_mm']
+    saddle_radius = saddle['tool_radius_mm']
+    path_radius = saddle['sweep_path_radius_mm']
+    path_center = saddle['sweep_path_center_z_mm']
+    path_arc = saddle['sweep_arc_deg']
     featurescript = FEATURESCRIPT_SADDLE if kind == "saddle" else FEATURESCRIPT_STANDARD
     final_name = "saddle_cap" if kind == "saddle" else "standard_cap"
-    mx_cross = rounded_plus(0.585 if kind == "saddle" else 0.71, 2.05)
+    mx_cross = rounded_plus(stem[f"{kind}_arm_half_width_mm"], stem["socket_half_length_mm"], stem["socket_corner_radius_mm"])
     sweep_profile = "[" + ",".join(
-        f"({fmt(30 * math.cos(2 * math.pi * i / SWEEP_SEGMENTS))},{fmt(-30 + 30 * math.sin(2 * math.pi * i / SWEEP_SEGMENTS))})"
+        f"({fmt(saddle_radius * math.cos(2 * math.pi * i / SWEEP_SEGMENTS))},{fmt(-saddle_radius + saddle_radius * math.sin(2 * math.pi * i / SWEEP_SEGMENTS))})"
         for i in range(SWEEP_SEGMENTS + 1)
     ) + "]"
     sweep_path = "[" + ",".join(
-        f"(0,{fmt(100 * math.sin(math.radians(18 * i / SWEEP_SEGMENTS)))},{fmt(-95.2 + 100 * math.cos(math.radians(18 * i / SWEEP_SEGMENTS)))})"
+        f"(0,{fmt(path_radius * math.sin(math.radians(path_arc * i / SWEEP_SEGMENTS)))},{fmt(path_center + path_radius * math.cos(math.radians(path_arc * i / SWEEP_SEGMENTS)))})"
         for i in range(SWEEP_SEGMENTS + 1)
     ) + "]"
     return "\n".join(
@@ -96,21 +108,21 @@ def common_source(kind: str) -> str:
             "# MX fit: 5.4 mm boss, 4.1 mm cross, 4.8 mm boss reach; cross width is profile-specific.",
             "# Source uses lofts and curved subtraction tools. It does not use extrude2d profile stacks or mesh smoothing.",
             'units("mm")',
-            f"_cap_outer = {loft(OUTER_SECTIONS)}",
-            f"_outer_spherical_tool = sphere(30,segs={SPHERE_SEGMENTS},rings={SPHERE_RINGS}) | move(0,0,34.8)",
+            f"_cap_outer = {loft(sections(parameters, 'outer_sections'))}",
+            f"_outer_spherical_tool = sphere({dish_radius:g},segs={SPHERE_SEGMENTS},rings={SPHERE_RINGS}) | move(0,0,{dish_z:g})",
             "_cap_sculpt = _cap_outer | cut(_outer_spherical_tool)",
-            f"_cavity_taper = {loft(INNER_SECTIONS)}",
-            f"_inner_spherical_tool = sphere(32,segs={SPHERE_SEGMENTS},rings={SPHERE_RINGS}) | move(0,0,34.8)",
+            f"_cavity_taper = {loft(sections(parameters, 'inner_sections'))}",
+            f"_inner_spherical_tool = sphere({dish_radius + sculpt['inner_sphere_offset_mm']:g},segs={SPHERE_SEGMENTS},rings={SPHERE_RINGS}) | move(0,0,{dish_z:g})",
             "_cavity_tool = _cavity_taper | cut(_inner_spherical_tool)",
             "_shell_body = _cap_sculpt | cut(_cavity_tool)",
-            f"_stem_boss = cyl(2.7,4.8,segs={CYLINDER_SEGMENTS},z0=-1.2)",
+            f"_stem_boss = cyl({stem['boss_radius_mm']:g},{stem['boss_height_mm']:g},segs={CYLINDER_SEGMENTS},z0={stem['boss_z_mm']:g})",
             "_cap_with_stem_boss = _shell_body | add(_stem_boss)",
-            f"_stem_cross = extrude2d({polygon(mx_cross)},-1.21,3.6)",
+            f"_stem_cross = extrude2d({polygon(mx_cross)},{stem['socket_cut_bottom_mm']:g},{stem['socket_cut_top_mm']:g})",
             "_cap_with_mx_socket = _cap_with_stem_boss | cut(_stem_cross)",
         ]
         + ([
             "# FeatureScript saddle: 60 mm diameter swept profile, 25 mm extrude, 100 mm path radius, 18 degree arc.",
-            f"_saddle_extrude_tool = cyl(30,25,segs={CYLINDER_SEGMENTS},axis=y,at=(0,0,34.8))",
+            f"_saddle_extrude_tool = cyl({saddle_radius:g},{saddle['cylinder_length_mm']:g},segs={CYLINDER_SEGMENTS},axis=y,at=(0,0,{dish_z:g}))",
             f"_saddle_sweep_profile = {sweep_profile}",
             f"_saddle_sweep_path = {sweep_path}",
             "_saddle_sweep_tool = sweep(_saddle_sweep_profile,_saddle_sweep_path)",
@@ -122,19 +134,36 @@ def common_source(kind: str) -> str:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output-dir", type=Path, default=ROOT / "cad/keycaps/native")
+    parser.add_argument("--parameters", type=Path, default=DEFAULT)
+    parser.add_argument("--output-dir", type=Path)
+    parser.add_argument("--check", action="store_true", help="verify generated sources without writing")
     args = parser.parse_args()
-    output_dir = args.output_dir if args.output_dir.is_absolute() else ROOT / args.output_dir
-    output_dir.mkdir(parents=True, exist_ok=True)
+    if args.parameters.resolve() != DEFAULT.resolve() and args.output_dir is None:
+        parser.error("custom parameters require an explicit --output-dir")
+    try:
+        parameters = load(args.parameters)
+    except (ValueError, OSError) as exc:
+        parser.error(str(exc))
+    output_dir = args.output_dir or ROOT / "cad/keycaps/native"
+    output_dir = output_dir if output_dir.is_absolute() else ROOT / output_dir
     outputs = {
         "standard": output_dir / "mx-cap-standard.sculta",
         "saddle": output_dir / "mx-cap-saddle.sculta",
     }
-    outputs["standard"].write_text(common_source("standard"))
-    outputs["saddle"].write_text(common_source("saddle"))
-    for path in outputs.values():
-        print(f"Wrote {path}")
-    return 0
+    if not args.check:
+        output_dir.mkdir(parents=True, exist_ok=True)
+    mismatches = []
+    for kind, path in outputs.items():
+        source = common_source(kind, parameters)
+        if args.check:
+            if not path.is_file() or path.read_text() != source:
+                mismatches.append(str(path))
+        else:
+            path.write_text(source)
+            print(f"Wrote {path}")
+    if mismatches:
+        print("Generated sources differ: " + ", ".join(mismatches))
+    return int(bool(mismatches))
 
 
 if __name__ == "__main__":
