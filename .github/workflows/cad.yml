@@ -106,6 +106,10 @@ jobs:
           fi
       - name: Independently audit exported STL
         run: ./cad/build.sh right mesh
+      - name: Test independent printable mesh audit
+        run: python -m unittest discover -s cad/mesh-tests -v
+      - name: Audit all exported single-solid review components
+        run: python cad/scripts/audit-printable-meshes.py --directory cad/generated --report cad/generated/reports/printable-mesh-audit.json
       - name: Upload native CAD review outputs and reports
         if: always()
         uses: actions/upload-artifact@v4
