@@ -1,0 +1,8 @@
+# CAD products are reproducible and stay out of source history.
+/cad/generated/
+/cad/keyboards/right/out/
+/cad/keyboards/right/generated/
+/cad/keyboards/right/reference-preview/
+*.step
+__pycache__/
+*.py[cod]

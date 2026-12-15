@@ -1,0 +1,13 @@
+# Millimeters; original STEP coordinate system.
+units("mm")
+body_w = 7
+body_h = 5.5
+nose_w = 6
+nose_h = 4.5
+corner = 0.2
+body_length = 11.5
+nose_length = 7
+# Approximate shoulder with a short rounded transition; 0.02 mm overlap.
+_body = box(body_w,body_h,body_length,z0=-5) | bevel(vertical,corner,segs=8)
+_nose = box(nose_w,nose_h,nose_length+0.02,z0=6.48) | bevel(vertical,corner,segs=8)
+power_connector = _body | add(_nose) | rot(-90,0,0)

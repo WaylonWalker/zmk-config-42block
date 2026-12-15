@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "outer_sections": [
+    {
+      "z_mm": -2,
+      "half_width_mm": 8,
+      "corner_radius_mm": 7.8
+    },
+    {
+      "z_mm": -1.8,
+      "half_width_mm": 8.55,
+      "corner_radius_mm": 3.6
+    },
+    {
+      "z_mm": -1,
+      "half_width_mm": 9,
+      "corner_radius_mm": 4
+    },
+    {
+      "z_mm": 2,
+      "half_width_mm": 8.41,
+      "corner_radius_mm": 5
+    },
+    {
+      "z_mm": 5.6215,
+      "half_width_mm": 7.25,
+      "corner_radius_mm": 6
+    }
+  ],
+  "inner_sections": [
+    {
+      "z_mm": -2.2,
+      "half_width_mm": 8.05,
+      "corner_radius_mm": 7.9
+    },
+    {
+      "z_mm": -2,
+      "half_width_mm": 7.95,
+      "corner_radius_mm": 7.8
+    },
+    {
+      "z_mm": -1.8,
+      "half_width_mm": 7.35,
+      "corner_radius_mm": 2.5
+    },
+    {
+      "z_mm": -1,
+      "half_width_mm": 7,
+      "corner_radius_mm": 2
+    },
+    {
+      "z_mm": 2,
+      "half_width_mm": 6.34,
+      "corner_radius_mm": 3
+    },
+    {
+      "z_mm": 3.6215,
+      "half_width_mm": 5.78,
+      "corner_radius_mm": 3.4
+    }
+  ],
+  "sculpt": {
+    "sphere_radius_mm": 30,
+    "sphere_center_z_mm": 34.8,
+    "inner_sphere_offset_mm": 2
+  },
+  "stem": {
+    "boss_radius_mm": 2.7,
+    "boss_height_mm": 4.8,
+    "boss_z_mm": -1.2,
+    "socket_half_length_mm": 2.05,
+    "standard_arm_half_width_mm": 0.71,
+    "saddle_arm_half_width_mm": 0.585,
+    "socket_corner_radius_mm": 0.3,
+    "socket_cut_bottom_mm": -1.21,
+    "socket_cut_top_mm": 3.6
+  },
+  "saddle": {
+    "tool_radius_mm": 30,
+    "cylinder_length_mm": 25,
+    "sweep_path_radius_mm": 100,
+    "sweep_path_center_z_mm": -95.2,
+    "sweep_arc_deg": 18
+  }
+}

@@ -1,0 +1,5 @@
+OK [226.93ms] parts=1 unit=mm
+- right_body: V=4039 F=8098 WT=ok NM=0 B=0 g=7 vol=418668.422 bbox=[44.39,-108.00,0.00]..[180.00,77.00,23.00] size=[135.61,185.00,23.00]
+  tags: back(71) bevel(630) bottom(856) cap_end(1) front(53) left(94) loft(3995) right(26)
+diff: +right_body (vol=418668.422)
+ERR: line 111: | cut(): invariant violation on 'right_body': SCULTA_BOOLEAN_APPROXIMATE: Boolean used a shifted tool. Maximum measured vertex displacement=1.633581207e-2 model units. Output error can be larger, and contact or topology may change. (auto-rolled back)

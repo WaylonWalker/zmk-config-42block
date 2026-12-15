@@ -1,0 +1,182 @@
+{
+  "sculta_version": "0.4.6",
+  "baseline_reproduction": {
+    "command": "cd ~/Downloads/porta-v10 && ./build.sh stages",
+    "strict": true,
+    "failure_line": 145,
+    "failed_operation": "right_body = right_body | cut(_seat_39)",
+    "key_position": 39,
+    "center_mm": [
+      56.547594,
+      -14.658518
+    ],
+    "rotation_deg": 14,
+    "error": "SCULTA_BOOLEAN_APPROXIMATE: Boolean used a shifted tool. Maximum measured vertex displacement=5.992520839e-3 model units."
+  },
+  "current_ordered_build": {
+    "command": "./build.sh stages",
+    "operation_order": "three thumb seats first, then 18 regular seats",
+    "strict_stages_passed": 21,
+    "minimum_removed_mm3": 6314.213,
+    "final_sculta_reported_parts": 1,
+    "final_volume_mm3": 286486.654
+  },
+  "independent_step_cutter_occ": {
+    "command": "uv run --with cadquery==2.6.1 --with numpy==2.5.5 --with shapely==2.2.0 --with trimesh==5.2.5 python tools/generate_right.py ../versions/v3 references/mx-sculta/mx-native-fixed.sculta references/mx-sculta/key-tool-hot-swap.step --cad",
+    "stages_passed": 21,
+    "each_stage_valid": true,
+    "solids_per_stage": 1
+  },
+  "independent_native_mesh": {
+    "command": "./build.sh mesh",
+    "watertight": true,
+    "component_count": 22,
+    "connected_solid_pass": false,
+    "main_component_volume_mm3": 282302.883,
+    "loose_component_volume_mm3_range": [
+      198.585,
+      199.582
+    ],
+    "interpretation": "Pre-bridge baseline; the structural-bridge result is reported separately."
+  },
+  "step_section_comparison": {
+    "plot": "generated/mx-cutter-sections.png",
+    "report": "generated/mx-cutter-sections.json",
+    "maximum_boundary_distance_mm": 2.7999,
+    "maximum_distance_sample": {
+      "position": 39,
+      "label": "Enter",
+      "rotation_deg": 14.0,
+      "center_mm": [
+        56.547594,
+        -14.658518
+      ],
+      "z_mm": 2.0,
+      "step_section_area_mm2": 46.7559,
+      "native_section_area_mm2": 39.2302,
+      "symmetric_difference_area_mm2": 7.7667,
+      "boundary_hausdorff_mm": 2.7999
+    },
+    "maximum_symmetric_difference_area_mm2": 7.7667,
+    "maximum_area_sample": {
+      "position": 39,
+      "label": "Enter",
+      "rotation_deg": 14.0,
+      "center_mm": [
+        56.547594,
+        -14.658518
+      ],
+      "z_mm": 2.0,
+      "step_section_area_mm2": 46.7559,
+      "native_section_area_mm2": 39.2302,
+      "symmetric_difference_area_mm2": 7.7667,
+      "boundary_hausdorff_mm": 2.7999
+    },
+    "next_experiment": "Verify the bridge against the physical hot-swap socket, then audit minimum walls and proceed to native left-side construction.",
+    "coordinate_frame_note": "Corrected after restoring each trimesh to_2D section transform to world XY; earlier measurements omitted this transform and were invalid."
+  },
+  "post_cut_bridges": {
+    "count": 21,
+    "local_box_dimensions_mm": [
+      1.0,
+      0.4,
+      2.35
+    ],
+    "local_box_bounds_mm": {
+      "x": [
+        8.49,
+        9.49
+      ],
+      "y": [
+        4.3,
+        4.7
+      ],
+      "z": [
+        0.0,
+        2.35
+      ]
+    },
+    "minimum_overlap_into_retained_core_mm": 0.01,
+    "added_after_all_seat_cuts": true,
+    "source_generator": "tools/generate_right.py",
+    "connectivity_overlap_sweep": [
+      {
+        "overlap_into_retained_core_mm": 0.0,
+        "watertight": true,
+        "components": 22
+      },
+      {
+        "overlap_into_retained_core_mm": 0.01,
+        "watertight": true,
+        "components": 1
+      }
+    ]
+  },
+  "bridged_native_mesh": {
+    "command": "./build.sh mesh",
+    "mesh": "generated/right-seats-bridged.stl",
+    "audit": "generated/right-seat-mesh-audit-bridged.json",
+    "watertight": true,
+    "component_count": 1,
+    "volume_mm3": 286496.539,
+    "full_strict_eval_volume_mm3": 286496.54,
+    "physical_socket_fit_validated": false
+  },
+  "pre_bridge_stage_components": "generated/right-seat-components-baseline.json",
+  "lower_web_experiments": {
+    "baseline_web_start_z_mm": 2.05,
+    "decision": "Do not integrate either lower-web candidate; both preserve the exact key transforms but fail strict multi-seat Boolean checks.",
+    "candidates": [
+      {
+        "source": "experiments/mx-native-web-lower.sculta",
+        "web_start_z_mm": 1.95,
+        "standalone_cutter_strict_pass": true,
+        "build_command": "uv run --with-requirements requirements-geometry.txt python tools/generate_right.py ../versions/v3 experiments/mx-native-web-lower.sculta && ./build.sh stages",
+        "failure": {
+          "stage": 2,
+          "generated_source_line": 111,
+          "key_position": 40,
+          "center_mm": [
+            76.575183,
+            -11.056281
+          ],
+          "rotation_deg": 6.0,
+          "error": "SCULTA_BOOLEAN_APPROXIMATE: maximum measured vertex displacement=1.633581207e-2 model units."
+        },
+        "log": "experiments/mx-native-web-lower-stages.log"
+      },
+      {
+        "source": "experiments/mx-native-web-at-2.sculta",
+        "web_start_z_mm": 2.0,
+        "standalone_cutter_strict_pass": true,
+        "section_at_key39_z2": {
+          "baseline_symmetric_difference_area_mm2": 7.7667,
+          "candidate_symmetric_difference_area_mm2": 3.2655,
+          "candidate_boundary_hausdorff_mm": 2.7999,
+          "candidate_maximum_boundary_distance_mm": 2.7999,
+          "candidate_maximum_symmetric_difference_area_mm2": 4.2529
+        },
+        "successful_thumb_order": [
+          39,
+          41,
+          40
+        ],
+        "full_candidate_source": "experiments/porta-right-web-2mm-order-39-41-40.sculta",
+        "strict_command": "sculta eval --strict experiments/porta-right-web-2mm-order-39-41-40.sculta",
+        "failure": {
+          "exit_code": 3,
+          "generated_source_line": 127,
+          "key_position": 18,
+          "center_mm": [
+            67.630492,
+            26.212908
+          ],
+          "rotation_deg": 6.0,
+          "error": "SCULTA_BOOLEAN_APPROXIMATE: maximum measured vertex displacement=7.185156363e-3 model units."
+        },
+        "log": "experiments/porta-right-web-2mm-strict-failure.log"
+      }
+    ],
+    "next_experiment": "Resolve the strict key18 overlap for the z=2.0 mm web profile, or derive a section-matched web that passes all 21 strict cuts without changing switch centers or retention geometry."
+  }
+}

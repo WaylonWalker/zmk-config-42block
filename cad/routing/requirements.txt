@@ -1,0 +1,5 @@
+numpy>=1.24
+# Optional STL-backed host support:
+# pip install trimesh vtk
+# Optional independent reference coupon and preview:
+# pip install cadquery trimesh matplotlib

@@ -1,0 +1,91 @@
+# MX-style switch + hot-swap socket NEGATIVE cutter
+# Native Sculta-Pipe feature reconstruction, measured from the supplied STL/STEP.
+# Approximate lower pocket/routing blends; use mx-exact.sculta for exact geometry.
+units("mm")
+
+# Original world coordinates; Z points toward the keycap.
+keycap_clearance = 20
+keycap_bottom = 10.1
+keycap_top = 28.35
+housing_width = 16.5
+housing_bottom = 8.35
+clip_width = 14
+clip_bottom = 7.85
+switch_width = 14.5
+switch_bottom = 3.35
+switch_shoulder = 7.35
+socket_bottom = -6.65
+socket_step = -3.15
+socket_ceiling = 2.55
+socket_inner_top = 2.35
+peg_x = 5.08
+peg_radius = 0.9525
+pin_radius = 1.5
+center_outer = 1.994
+center_inner = 1.5
+rail_x = -9
+rail_y = -3.46
+rail_length = 28.5
+join = 0.025
+
+# Rounded-square switch capture and top clearance.
+# A thin 0.5 mm transition uses a two-section loft.
+def square_stage(w,r,z0,z1) = box(w,w,z1-z0,z0=z0) | bevel(vertical,r,segs=8)
+_cap = box(keycap_clearance,keycap_clearance,keycap_top-keycap_bottom+join,z0=keycap_bottom-join)
+_housing = square_stage(housing_width,0.5,housing_bottom-join,keycap_bottom+join)
+_clip = square_stage(clip_width,0.5,clip_bottom-join,housing_bottom+join)
+_switch = square_stage(switch_width,0.75,switch_bottom,switch_shoulder+join)
+_shoulder = loft([(switch_shoulder-join, [(0.50000000*switch_width, 0.44827586*switch_width), (0.49900614*switch_width, 0.45836674*switch_width), (0.49606273*switch_width, 0.46806983*switch_width), (0.49128291*switch_width, 0.47701225*switch_width), (0.48485035*switch_width, 0.48485035*switch_width), (0.47701225*switch_width, 0.49128291*switch_width), (0.46806983*switch_width, 0.49606273*switch_width), (0.45836674*switch_width, 0.49900614*switch_width), (0.44827586*switch_width, 0.50000000*switch_width), (-0.44827586*switch_width, 0.50000000*switch_width), (-0.45836674*switch_width, 0.49900614*switch_width), (-0.46806983*switch_width, 0.49606273*switch_width), (-0.47701225*switch_width, 0.49128291*switch_width), (-0.48485035*switch_width, 0.48485035*switch_width), (-0.49128291*switch_width, 0.47701225*switch_width), (-0.49606273*switch_width, 0.46806983*switch_width), (-0.49900614*switch_width, 0.45836674*switch_width), (-0.50000000*switch_width, 0.44827586*switch_width), (-0.50000000*switch_width, -0.44827586*switch_width), (-0.49900614*switch_width, -0.45836674*switch_width), (-0.49606273*switch_width, -0.46806983*switch_width), (-0.49128291*switch_width, -0.47701225*switch_width), (-0.48485035*switch_width, -0.48485035*switch_width), (-0.47701225*switch_width, -0.49128291*switch_width), (-0.46806983*switch_width, -0.49606273*switch_width), (-0.45836674*switch_width, -0.49900614*switch_width), (-0.44827586*switch_width, -0.50000000*switch_width), (0.44827586*switch_width, -0.50000000*switch_width), (0.45836674*switch_width, -0.49900614*switch_width), (0.46806983*switch_width, -0.49606273*switch_width), (0.47701225*switch_width, -0.49128291*switch_width), (0.48485035*switch_width, -0.48485035*switch_width), (0.49128291*switch_width, -0.47701225*switch_width), (0.49606273*switch_width, -0.46806983*switch_width), (0.49900614*switch_width, -0.45836674*switch_width), (0.50000000*switch_width, -0.44827586*switch_width)]), (clip_bottom+join, [(0.50000000*clip_width, 0.46428571*clip_width), (0.49931376*clip_width, 0.47125323*clip_width), (0.49728141*clip_width, 0.47795298*clip_width), (0.49398106*clip_width, 0.48412751*clip_width), (0.48953953*clip_width, 0.48953953*clip_width), (0.48412751*clip_width, 0.49398106*clip_width), (0.47795298*clip_width, 0.49728141*clip_width), (0.47125323*clip_width, 0.49931376*clip_width), (0.46428571*clip_width, 0.50000000*clip_width), (-0.46428571*clip_width, 0.50000000*clip_width), (-0.47125323*clip_width, 0.49931376*clip_width), (-0.47795298*clip_width, 0.49728141*clip_width), (-0.48412751*clip_width, 0.49398106*clip_width), (-0.48953953*clip_width, 0.48953953*clip_width), (-0.49398106*clip_width, 0.48412751*clip_width), (-0.49728141*clip_width, 0.47795298*clip_width), (-0.49931376*clip_width, 0.47125323*clip_width), (-0.50000000*clip_width, 0.46428571*clip_width), (-0.50000000*clip_width, -0.46428571*clip_width), (-0.49931376*clip_width, -0.47125323*clip_width), (-0.49728141*clip_width, -0.47795298*clip_width), (-0.49398106*clip_width, -0.48412751*clip_width), (-0.48953953*clip_width, -0.48953953*clip_width), (-0.48412751*clip_width, -0.49398106*clip_width), (-0.47795298*clip_width, -0.49728141*clip_width), (-0.47125323*clip_width, -0.49931376*clip_width), (-0.46428571*clip_width, -0.50000000*clip_width), (0.46428571*clip_width, -0.50000000*clip_width), (0.47125323*clip_width, -0.49931376*clip_width), (0.47795298*clip_width, -0.49728141*clip_width), (0.48412751*clip_width, -0.49398106*clip_width), (0.48953953*clip_width, -0.48953953*clip_width), (0.49398106*clip_width, -0.48412751*clip_width), (0.49728141*clip_width, -0.47795298*clip_width), (0.49931376*clip_width, -0.47125323*clip_width), (0.50000000*clip_width, -0.46428571*clip_width)])],segs=64)
+_top1 = _cap | add(_housing)
+_top2 = _top1 | add(_clip)
+_top3 = _top2 | add(_shoulder)
+_top = _top3 | add(_switch)
+
+# Measured socket profiles: the inner loop is deliberately NOT filled.
+# The annular tool leaves a retaining core when removed from a host.
+socket_inner_profile = [(0.0000, -1.5000), (0.2605, -1.4772), (0.5740, -1.3858), (0.8059, -1.2651), (1.0607, -1.0607), (1.2651, -0.8059), (1.3858, -0.5740), (1.4772, -0.2605), (1.5000, 0.0000), (1.4306, 0.4511), (1.3305, 0.6926), (1.1900, 0.9131), (0.8604, 1.2287), (0.4003, 1.4555), (0.2817, 1.5445), (-0.1091, 2.1898), (-0.1608, 2.3502), (-0.1600, 2.4977), (-0.1066, 2.6574), (-0.0185, 2.7758), (0.2732, 3.0130), (0.5014, 3.0795), (8.0000, 3.0800), (8.2113, 3.1269), (8.4096, 3.2932), (8.4698, 3.4090), (8.4995, 3.5582), (8.4995, 6.3018), (8.4619, 6.4713), (8.3536, 6.6335), (8.1913, 6.7419), (8.0000, 6.7800), (-5.1655, 6.7774), (-5.3429, 6.7382), (-5.5044, 6.6548), (-5.6187, 6.5553), (-5.7237, 6.4070), (-5.8016, 6.1467), (-5.8280, 5.3571), (-5.9285, 5.1668), (-6.0803, 5.0459), (-6.2883, 4.9905), (-8.5436, 4.9881), (-8.7490, 4.9236), (-8.9096, 4.7768), (-8.9750, 4.6461), (-8.9996, 4.5101), (-8.9996, 1.7699), (-8.9386, 1.5501), (-8.7859, 1.3798), (-8.6503, 1.3131), (-8.5000, 1.2900), (-2.1882, 1.2900), (-2.0378, 1.2669), (-1.9014, 1.1996), (-1.7915, 1.0944), (-1.4933, 0.5737), (-1.4606, 0.4077), (-1.5000, -0.0000), (-1.4644, -0.3247), (-1.3595, -0.6339), (-1.1900, -0.9131), (-0.9642, -1.1491), (-0.6926, -1.3305), (-0.3882, -1.4489)]
+socket_outer_profile = [(-0.0000, -1.9939), (0.3462, -1.9636), (0.6820, -1.8737), (0.9970, -1.7268), (1.3471, -1.4701), (1.5819, -1.2138), (1.7686, -0.9207), (1.9016, -0.5996), (1.9768, -0.2603), (1.9920, 0.0870), (1.9466, 0.4316), (1.8071, 0.8427), (1.6333, 1.1437), (1.4099, 1.4099), (1.1437, 1.6333), (0.8427, 1.8071), (0.4192, 1.9610), (0.2962, 2.0897), (0.2648, 2.2269), (0.2937, 2.3517), (0.5232, 2.5800), (8.5000, 2.5800), (8.6913, 2.6181), (8.8536, 2.7264), (8.9619, 2.8887), (9.0000, 3.0800), (8.9995, 6.8018), (8.9619, 6.9713), (8.8536, 7.1335), (8.6913, 7.2419), (8.5000, 7.2800), (-5.3897, 7.2762), (-5.6021, 7.2342), (-5.8006, 7.1475), (-5.9756, 7.0201), (-6.1192, 6.8579), (-6.2244, 6.6687), (-6.2865, 6.4613), (-6.3310, 5.8328), (-6.4263, 5.6643), (-6.5785, 5.5446), (-6.7863, 5.4904), (-9.0472, 5.4878), (-9.2404, 5.4284), (-9.3970, 5.2938), (-9.4694, 5.1623), (-9.4997, 5.0038), (-9.4997, 1.2761), (-9.4421, 1.0566), (-9.3054, 0.8940), (-9.1736, 0.8211), (-9.0241, 0.7905), (-6.2327, 0.7900), (-6.1079, 0.7628), (-5.9976, 0.6763), (-5.9363, 0.5365), (-5.9406, 0.4215), (-6.0180, 0.1654), (-6.0316, -0.0415), (-5.9884, -0.2864), (-5.9049, -0.4763), (-5.7535, -0.6735), (-5.5563, -0.8249), (-5.3265, -0.9200), (-5.0800, -0.9525), (-4.8335, -0.9200), (-4.6037, -0.8249), (-4.4065, -0.6735), (-4.2551, -0.4763), (-4.1716, -0.2864), (-4.1284, -0.0415), (-4.1420, 0.1654), (-4.2194, 0.4215), (-4.2237, 0.5365), (-4.1775, 0.6555), (-4.0750, 0.7511), (-3.9273, 0.7900), (-2.1509, 0.7762), (-2.0114, 0.6832), (-1.9456, 0.5428), (-1.9939, 0.0000), (-1.9260, -0.5161), (-1.8071, -0.8427), (-1.5819, -1.2138), (-1.2138, -1.5819), (-0.8427, -1.8071), (-0.4316, -1.9466)]
+base_lower_profile = [(-7.9983, -8.4981), (-7.2767, -8.4981), (-6.5550, -8.4981), (-5.8334, -8.4981), (-5.1118, -8.4981), (-4.3902, -8.4981), (-3.6686, -8.4981), (-2.9469, -8.4981), (-2.2253, -8.4981), (-1.5037, -8.4981), (-0.7821, -8.4981), (-0.0604, -8.4981), (0.6612, -8.4981), (1.3828, -8.4981), (2.1044, -8.4981), (2.8261, -8.4981), (3.5477, -8.4981), (4.2693, -8.4981), (4.9909, -8.4981), (5.7125, -8.4981), (6.4342, -8.4981), (7.1558, -8.4981), (7.8774, -8.4981), (8.4645, -8.1785), (8.4981, -7.4610), (8.4981, -6.7394), (8.4981, -6.0177), (8.4981, -5.2961), (8.4981, -4.5745), (8.4981, -3.8529), (8.4981, -3.1313), (8.4981, -2.4096), (8.4981, -1.6880), (8.4981, -0.9664), (8.4981, -0.2448), (8.4981, 0.4769), (8.4981, 1.1985), (8.4981, 1.9201), (8.5596, 2.5837), (8.9999, 3.0761), (9.0000, 3.7977), (9.0000, 4.5193), (9.0000, 5.2409), (9.0000, 5.9625), (9.0000, 6.6842), (8.6568, 7.2547), (8.4981, 7.8401), (8.2127, 8.4497), (7.4983, 8.4981), (6.7767, 8.4981), (6.0550, 8.4981), (5.3334, 8.4981), (4.6118, 8.4981), (3.8902, 8.4981), (3.1685, 8.4981), (2.4469, 8.4981), (1.7253, 8.4981), (1.0037, 8.4981), (0.2821, 8.4981), (-0.4396, 8.4981), (-1.1612, 8.4981), (-1.8828, 8.4981), (-2.6044, 8.4981), (-3.3261, 8.4981), (-4.0477, 8.4981), (-4.7693, 8.4981), (-5.4909, 8.4981), (-6.2125, 8.4981), (-6.9342, 8.4981), (-7.6558, 8.4981), (-8.3421, 8.3611), (-8.4981, 7.6826), (-8.4981, 6.9610), (-8.4981, 6.2394), (-8.4980, 5.5177), (-9.1872, 5.4535), (-9.5000, 4.8618), (-9.5000, 4.1402), (-9.5000, 3.4186), (-9.5000, 2.6969), (-9.5000, 1.9753), (-9.4986, 1.2537), (-9.0274, 0.7908), (-8.4981, 0.5977), (-8.4981, -0.1239), (-8.4981, -0.8455), (-8.4981, -1.5671), (-8.4981, -2.2888), (-8.4981, -3.0104), (-8.4981, -3.7320), (-8.4981, -4.4536), (-8.4981, -5.1752), (-8.4981, -5.8969), (-8.4981, -6.6185), (-8.4981, -7.3401), (-8.4940, -8.0616)]
+base_upper_profile = [(-7.5195, -8.0140), (-6.8180, -8.0140), (-6.1164, -8.0140), (-5.4148, -8.0140), (-4.7132, -8.0140), (-4.0116, -8.0140), (-3.3101, -8.0140), (-2.6085, -8.0140), (-1.9069, -8.0140), (-1.2053, -8.0140), (-0.5038, -8.0140), (0.1978, -8.0140), (0.8994, -8.0140), (1.6010, -8.0140), (2.3025, -8.0140), (3.0041, -8.0140), (3.7057, -8.0140), (4.4073, -8.0140), (5.1088, -8.0140), (5.8104, -8.0140), (6.5120, -8.0140), (7.2136, -8.0140), (7.8746, -7.8648), (8.0140, -7.1998), (8.0140, -6.4982), (8.0140, -5.7966), (8.0140, -5.0950), (8.0140, -4.3935), (8.0140, -3.6919), (8.0140, -2.9903), (8.0140, -2.2887), (8.0140, -1.5871), (8.0140, -0.8856), (8.0140, -0.1840), (8.0140, 0.5176), (8.0140, 1.2192), (8.0140, 1.9207), (8.0563, 2.5800), (8.7466, 2.6451), (9.0000, 3.2541), (9.0000, 3.9557), (9.0000, 4.6573), (9.0000, 5.3589), (9.0000, 6.0604), (9.0000, 6.7620), (8.6010, 7.2696), (8.0140, 7.3938), (7.7156, 7.9739), (7.0195, 8.0140), (6.3179, 8.0140), (5.6163, 8.0140), (4.9148, 8.0140), (4.2132, 8.0140), (3.5116, 8.0140), (2.8100, 8.0140), (2.1085, 8.0140), (1.4069, 8.0140), (0.7053, 8.0140), (0.0037, 8.0140), (-0.6978, 8.0140), (-1.3994, 8.0140), (-2.1010, 8.0140), (-2.8026, 8.0140), (-3.5041, 8.0140), (-4.2057, 8.0140), (-4.9073, 8.0140), (-5.6089, 8.0140), (-6.3104, 8.0140), (-7.0120, 8.0140), (-7.7088, 7.9769), (-8.0140, 7.4013), (-8.0140, 6.6997), (-8.0140, 5.9982), (-8.2074, 5.4900), (-8.9090, 5.4900), (-9.4698, 5.1612), (-9.5000, 4.4632), (-9.5000, 3.7616), (-9.5000, 3.0601), (-9.5000, 2.3585), (-9.5000, 1.6569), (-9.3920, 0.9798), (-8.7491, 0.7900), (-8.0475, 0.7900), (-8.0140, 0.1220), (-8.0140, -0.5796), (-8.0140, -1.2812), (-8.0140, -1.9828), (-8.0140, -2.6843), (-8.0140, -3.3859), (-8.0140, -4.0875), (-8.0140, -4.7891), (-8.0140, -5.4906), (-8.0140, -6.1922), (-8.0140, -6.8938), (-8.0082, -7.5951)]
+
+_base = loft([(socket_bottom,base_lower_profile),(socket_step+join,base_upper_profile)],segs=96)
+_socket = extrude2d(socket_outer_profile,socket_step-join,socket_ceiling)
+_socket_core = extrude2d(socket_inner_profile,socket_bottom-0.2,socket_inner_top)
+
+# The switch locating and electrical pin reliefs are positive cutter features.
+# Pin center spacing is measured, not generic keyboard pitch.
+_peg_l = cyl(peg_radius,switch_bottom-socket_step+2*join,segs=64,at=(-peg_x,0,0),z0=socket_step-join)
+_peg_r = cyl(peg_radius,switch_bottom-socket_step+2*join,segs=64,at=(peg_x,0,0),z0=socket_step-join)
+_peg_l_lead = cone(peg_radius,1.3525,0.4+join) | align_z0(2.95) | move(-peg_x,0,0)
+_peg_r_lead = cone(peg_radius,1.3525,0.4+join) | align_z0(2.95) | move(peg_x,0,0)
+_pin_a = cyl(pin_radius,switch_bottom-2.55+2*join,segs=64,at=(-3.81,2.54,0),z0=2.55-join)
+_pin_b = cyl(pin_radius,switch_bottom-2.55+2*join,segs=64,at=(2.54,5.08,0),z0=2.55-join)
+_center = cyl(center_outer,0.4+2*join,segs=64,z0=2.35-join)
+_center_flare = cone(center_outer,center_outer+0.6,0.6+join) | align_z0(2.75-join)
+_center_core = cyl(center_inner,0.60+join,segs=64,z0=2.35-join)
+_center_tip = cone(center_inner,1.1,0.4+join) | align_z0(2.95-join)
+
+# Wire channel on +Y: 3 mm round bore, 2 mm bend centerline radius.
+# A polyline sweep approximates the original quarter-torus.
+_wire_path = [(0,10.28,-6.75),(0,10.28,-0.75),(0,10.2119,-0.2324),(0,10.0121,0.25),(0,9.6942,0.6642),(0,9.28,0.9821),(0,8.7976,1.1819),(0,8.28,1.25),(0,4.78,1.25)]
+_wire = tube(_wire_path,r=1.5)
+# Side channel: elliptical 2 x 4 mm cross-section, along Y.
+_rail = cyl(2,rail_length,segs=64,axis=y) | scale(0.5,1,1) | move(rail_x,rail_y,4)
+# Original rail has a blended web to the socket wall. Approximate it as a tapered web.
+_web = extrude2d([(-9.1,-1.71),(-7.3,0.79),(-7.3,5.49),(-9.1,7.99)],2.0,3.55)
+# Keep the socket core separate until the outer bodies have been joined.
+# The bottom plate, pocket wall, switch peg clearances, and wire features must all connect.
+_body01 = _base | add(_socket)
+_body02 = _body01 | add(_peg_l)
+_body03 = _body02 | add(_peg_r)
+_body04 = _body03 | add(_top)
+_body05 = _body04 | add(_peg_l_lead)
+_body06 = _body05 | add(_peg_r_lead)
+_body07 = _body06 | add(_pin_a)
+_body08 = _body07 | add(_pin_b)
+_body09 = _body08 | add(_center)
+_body10 = _body09 | add(_center_flare)
+_body11 = _body10 | add(_wire)
+_body12 = _body11 | add(_web)
+_body = _body12 | add(_rail)
+mx_negative = _body | cut(_socket_core) | cut(_center_core) | cut(_center_tip)

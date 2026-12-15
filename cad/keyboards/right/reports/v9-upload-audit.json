@@ -1,0 +1,42 @@
+[
+  {
+    "file": "center-returns.glb",
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 331601.11412873317,
+    "triangles": 12312
+  },
+  {
+    "file": "return-stage-1.glb",
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 333326.129728953,
+    "triangles": 10518
+  },
+  {
+    "file": "return-stage-2.glb",
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 332816.83582242596,
+    "triangles": 11204
+  },
+  {
+    "file": "return-stage-3.glb",
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 332210.2797763412,
+    "triangles": 11888
+  },
+  {
+    "file": "return-stage-4.glb",
+    "watertight": true,
+    "consistent_winding": true,
+    "components": 1,
+    "volume_mm3": 331601.11412873317,
+    "triangles": 12312
+  }
+]

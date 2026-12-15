@@ -1,0 +1,131 @@
+{
+  "status": "independent OCC test with original STEP cutter, not Sculta",
+  "stages": [
+    {
+      "position": 39,
+      "removed_mm3": 6596.079938972311,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 40,
+      "removed_mm3": 6949.12467409391,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 41,
+      "removed_mm3": 6959.502850309014,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 6,
+      "removed_mm3": 6843.449725657003,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 7,
+      "removed_mm3": 6739.1885968201095,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 8,
+      "removed_mm3": 6781.79234240111,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 9,
+      "removed_mm3": 6801.380895139882,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 10,
+      "removed_mm3": 6930.06327082077,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 11,
+      "removed_mm3": 6748.867629763321,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 18,
+      "removed_mm3": 6689.76088053477,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 19,
+      "removed_mm3": 6445.955567482335,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 20,
+      "removed_mm3": 6394.013475519605,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 21,
+      "removed_mm3": 6316.309610891505,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 22,
+      "removed_mm3": 6625.6369948470965,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 23,
+      "removed_mm3": 6444.4436487852945,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 30,
+      "removed_mm3": 6456.20091160899,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 31,
+      "removed_mm3": 6322.793293999101,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 32,
+      "removed_mm3": 6394.068368854292,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 33,
+      "removed_mm3": 6316.402795709029,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 34,
+      "removed_mm3": 6625.0113712088205,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "position": 35,
+      "removed_mm3": 6442.384730679041,
+      "valid": true,
+      "solids": 1
+    }
+  ]
+}

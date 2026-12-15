@@ -1,0 +1,133 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "acceptance_criteria": {
+    "dimensional_accuracy": {
+      "directed_p95_mm_max": 0.15,
+      "directed_max_mm_max": 0.25,
+      "absolute_brep_volume_delta_percent_max": 1.0,
+      "bounding_box_delta_mm_max": 0.1
+    },
+    "surface_normal_continuity": {
+      "non_sharp_edge_p95_degrees_max": 5.0,
+      "non_sharp_edge_max_degrees_max": 15.0,
+      "intentional_sharp_edge_cutoff_degrees": 45.0
+    },
+    "surface_smoothness": {
+      "maximum_profile_stack_extrusions": 1,
+      "description": "Curved outer and sculpted surfaces use loft/curved subtraction operations; repeated extrude2d profile stacks fail."
+    }
+  },
+  "distance_method": "symmetric vertex-to-triangle-surface distance; source STEP B-rep volume; adjacent native triangle-normal angles; this is not physical-fit validation",
+  "accessories": {
+    "battery-door": {
+      "reference_step": "cad/accessories/reference/battery-tool.step",
+      "native_sculta": "cad/accessories/native/porta-battery-door.sculta",
+      "reference_brep_valid": true,
+      "reference_bounds_mm": [
+        -18.00000000000001,
+        -28.500000000000014,
+        -2.0000001,
+        18.000000000000007,
+        39.25,
+        5.5000001
+      ],
+      "reference_mesh": {
+        "deflection_mm": 0.03,
+        "vertices": 2579,
+        "faces": 5158,
+        "watertight": true,
+        "volume_mm3": 6092.016043998504
+      },
+      "reference_brep_volume_mm3": 6092.745311494324,
+      "native_strict_geometry": {
+        "status": "PASS",
+        "watertight": true,
+        "components": 1,
+        "non_manifold_edges": 0,
+        "boundary_edges": 0,
+        "volume_mm3": 6091.11377853304,
+        "bounds_mm": [
+          -18.0,
+          -28.5,
+          -2.0,
+          18.0,
+          39.25,
+          5.5
+        ]
+      },
+      "dimensional_accuracy": {
+        "status": "PASS",
+        "directed_vertex_to_surface_distance_mm": {
+          "reference_to_native": {
+            "mean_mm": 0.018224234084232845,
+            "p95_mm": 0.049163303733810906,
+            "p99_mm": 0.05857869144671568,
+            "max_mm": 0.07328987323014213
+          },
+          "native_to_reference": {
+            "mean_mm": 0.034550538279398635,
+            "p95_mm": 0.08013437752991207,
+            "p99_mm": 0.09105629039633094,
+            "max_mm": 0.09895835100122657
+          }
+        },
+        "maximum_symmetric_distance_mm": 0.09895835100122657,
+        "maximum_symmetric_p95_mm": 0.08013437752991207,
+        "reference_brep_volume_delta_percent": -0.02677828922547443,
+        "bounding_box_absolute_delta_mm": [
+          1.0658141036401503e-14,
+          1.4210854715202004e-14,
+          9.999999983634211e-08,
+          7.105427357601002e-15,
+          0.0,
+          1.0000000028043132e-07
+        ],
+        "thresholds": {
+          "directed_p95_mm_max": 0.15,
+          "directed_max_mm_max": 0.25,
+          "absolute_brep_volume_delta_percent_max": 1.0,
+          "bounding_box_delta_mm_max": 0.1
+        }
+      },
+      "surface_smoothness": {
+        "status": "FAIL",
+        "native_operation_counts": {
+          "loft": 0,
+          "sweep": 0,
+          "sphere": 0,
+          "extrude2d": 53,
+          "curved_subtractions": 0
+        },
+        "legacy_stacked_extrusions_detected": true,
+        "thresholds": {
+          "maximum_profile_stack_extrusions": 1,
+          "description": "Curved outer and sculpted surfaces use loft/curved subtraction operations; repeated extrude2d profile stacks fail."
+        }
+      },
+      "surface_normal_continuity": {
+        "status": "FAIL",
+        "native_mesh_edge_dihedral": {
+          "adjacent_face_pairs": 10311,
+          "intentional_sharp_edge_pairs_ge_45deg": 2460,
+          "non_sharp_edge_p50_degrees": 0.0,
+          "non_sharp_edge_p95_degrees": 16.364129518036403,
+          "non_sharp_edge_max_degrees": 44.999967262491595,
+          "non_sharp_edge_pairs_over_5deg_percent": 27.792637880524772
+        },
+        "thresholds": {
+          "non_sharp_edge_p95_degrees_max": 5.0,
+          "non_sharp_edge_max_degrees_max": 15.0,
+          "intentional_sharp_edge_cutoff_degrees": 45.0
+        }
+      },
+      "acceptance_status": "REVIEW_REQUIRED",
+      "review_artifacts": {
+        "native_isometric_4096": null,
+        "native_mx_socket_underside_2048": null,
+        "step_section_comparison_4096": null
+      },
+      "physical_fit": "NOT_TESTED",
+      "method": "STEP B-rep tessellated at 0.03 mm; distances are symmetric vertex-to-triangle-surface; volume is measured from the STEP B-rep; native geometry exported by pinned Sculta in strict mode"
+    }
+  }
+}

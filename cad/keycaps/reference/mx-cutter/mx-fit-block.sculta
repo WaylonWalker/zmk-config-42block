@@ -1,0 +1,9 @@
+# Demo: subtract the original negative from a 24 x 24 mm host.
+# Run from this directory. Last modified part is the finished test block.
+units("mm")
+_cutter = load("key-tool-hot-swap.stl")
+block_width = 24
+block_depth = 24
+block_bottom = -6.65
+block_top = 12
+fit_block = box(block_width,block_depth,block_top-block_bottom,z0=block_bottom) | cut(_cutter)

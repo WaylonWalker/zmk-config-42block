@@ -1,0 +1,240 @@
+{
+  "type": "object",
+  "title": "Porta John cap configuration",
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "const": 1,
+      "title": "Schema version"
+    },
+    "outer_sections": {
+      "type": "array",
+      "title": "Outer loft sections",
+      "minItems": 2,
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "title": "Loft section",
+        "properties": {
+          "z_mm": {
+            "type": "number",
+            "title": "Section height (mm)",
+            "minimum": -20,
+            "maximum": 30
+          },
+          "half_width_mm": {
+            "type": "number",
+            "title": "Half width (mm)",
+            "minimum": 0.1,
+            "maximum": 30
+          },
+          "corner_radius_mm": {
+            "type": "number",
+            "title": "Corner radius (mm)",
+            "minimum": 0.01,
+            "maximum": 30
+          }
+        },
+        "required": [
+          "z_mm",
+          "half_width_mm",
+          "corner_radius_mm"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "inner_sections": {
+      "type": "array",
+      "title": "Inner cavity loft sections",
+      "minItems": 2,
+      "maxItems": 24,
+      "items": {
+        "type": "object",
+        "title": "Loft section",
+        "properties": {
+          "z_mm": {
+            "type": "number",
+            "title": "Section height (mm)",
+            "minimum": -20,
+            "maximum": 30
+          },
+          "half_width_mm": {
+            "type": "number",
+            "title": "Half width (mm)",
+            "minimum": 0.1,
+            "maximum": 30
+          },
+          "corner_radius_mm": {
+            "type": "number",
+            "title": "Corner radius (mm)",
+            "minimum": 0.01,
+            "maximum": 30
+          }
+        },
+        "required": [
+          "z_mm",
+          "half_width_mm",
+          "corner_radius_mm"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "sculpt": {
+      "type": "object",
+      "title": "Sculpted surface",
+      "properties": {
+        "sphere_radius_mm": {
+          "type": "number",
+          "title": "Dish sphere radius (mm)",
+          "minimum": 1,
+          "maximum": 200
+        },
+        "sphere_center_z_mm": {
+          "type": "number",
+          "title": "Dish sphere center Z (mm)",
+          "minimum": -20,
+          "maximum": 250
+        },
+        "inner_sphere_offset_mm": {
+          "type": "number",
+          "title": "Inner sphere radial offset (mm)",
+          "minimum": 0.1,
+          "maximum": 10
+        }
+      },
+      "required": [
+        "sphere_radius_mm",
+        "sphere_center_z_mm",
+        "inner_sphere_offset_mm"
+      ],
+      "additionalProperties": false
+    },
+    "stem": {
+      "type": "object",
+      "title": "MX stem interface",
+      "properties": {
+        "boss_radius_mm": {
+          "type": "number",
+          "title": "Stem boss radius (mm)",
+          "minimum": 0.5,
+          "maximum": 10
+        },
+        "boss_height_mm": {
+          "type": "number",
+          "title": "Stem boss height (mm)",
+          "minimum": 0.5,
+          "maximum": 20
+        },
+        "boss_z_mm": {
+          "type": "number",
+          "title": "Stem boss base Z (mm)",
+          "minimum": -20,
+          "maximum": 20
+        },
+        "socket_half_length_mm": {
+          "type": "number",
+          "title": "Cross socket half length (mm)",
+          "minimum": 0.1,
+          "maximum": 10
+        },
+        "standard_arm_half_width_mm": {
+          "type": "number",
+          "title": "Standard cross arm half width (mm)",
+          "minimum": 0.05,
+          "maximum": 5
+        },
+        "saddle_arm_half_width_mm": {
+          "type": "number",
+          "title": "Saddle cross arm half width (mm)",
+          "minimum": 0.05,
+          "maximum": 5
+        },
+        "socket_corner_radius_mm": {
+          "type": "number",
+          "title": "Socket corner radius (mm)",
+          "minimum": 0.01,
+          "maximum": 2
+        },
+        "socket_cut_bottom_mm": {
+          "type": "number",
+          "title": "Cross cut bottom Z (mm)",
+          "minimum": -20,
+          "maximum": 20
+        },
+        "socket_cut_top_mm": {
+          "type": "number",
+          "title": "Cross cut top Z (mm)",
+          "minimum": -20,
+          "maximum": 30
+        }
+      },
+      "required": [
+        "boss_radius_mm",
+        "boss_height_mm",
+        "boss_z_mm",
+        "socket_half_length_mm",
+        "standard_arm_half_width_mm",
+        "saddle_arm_half_width_mm",
+        "socket_corner_radius_mm",
+        "socket_cut_bottom_mm",
+        "socket_cut_top_mm"
+      ],
+      "additionalProperties": false
+    },
+    "saddle": {
+      "type": "object",
+      "title": "Saddle sweep",
+      "properties": {
+        "tool_radius_mm": {
+          "type": "number",
+          "title": "Saddle tool radius (mm)",
+          "minimum": 1,
+          "maximum": 200
+        },
+        "cylinder_length_mm": {
+          "type": "number",
+          "title": "Cylinder length (mm)",
+          "minimum": 1,
+          "maximum": 100
+        },
+        "sweep_path_radius_mm": {
+          "type": "number",
+          "title": "Sweep path radius (mm)",
+          "minimum": 1,
+          "maximum": 500
+        },
+        "sweep_path_center_z_mm": {
+          "type": "number",
+          "title": "Sweep path center Z (mm)",
+          "minimum": -500,
+          "maximum": 250
+        },
+        "sweep_arc_deg": {
+          "type": "number",
+          "title": "Sweep arc (degrees)",
+          "minimum": 1,
+          "maximum": 89
+        }
+      },
+      "required": [
+        "tool_radius_mm",
+        "cylinder_length_mm",
+        "sweep_path_radius_mm",
+        "sweep_path_center_z_mm",
+        "sweep_arc_deg"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "outer_sections",
+    "inner_sections",
+    "sculpt",
+    "stem",
+    "saddle"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "description": "Experimental cap generator inputs. Range checks constrain inputs, not mechanical fit or printability. Dimensions are millimetres except sweep arc."
+}

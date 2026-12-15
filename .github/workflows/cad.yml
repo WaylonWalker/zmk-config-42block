@@ -1,0 +1,174 @@
+name: CAD validation
+
+on:
+  push:
+    paths:
+      - "cad/**"
+      - "config/portajohn.json"
+      - "config/boards/shields/42block/42block.overlay"
+      - "tests/test_portajohn_layout.py"
+      - ".github/workflows/cad.yml"
+  pull_request:
+    paths:
+      - "cad/**"
+      - "config/portajohn.json"
+      - "config/boards/shields/42block/42block.overlay"
+      - "tests/test_portajohn_layout.py"
+      - ".github/workflows/cad.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  layout-and-routing:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install routing dependencies
+        run: python -m pip install -r cad/routing/requirements.txt
+      - name: Audit consolidated layout
+        run: ./cad/build.sh audit layout
+      - name: Check CAD layout, routing, and assembly status gate
+        env:
+          PYTHONPATH: cad/routing
+        run: python -m unittest discover -s cad/tests -v
+      - name: Check the existing ZMK visual layout test
+        run: python -m unittest discover -s tests -p 'test_portajohn_layout.py' -v
+      - name: Upload CAD layout audit reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: porta-john-layout-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            cad/generated/**/*.json
+            cad/STATUS.json
+          if-no-files-found: warn
+          retention-days: 30
+
+  strict-geometry:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: dtolnay/rust-toolchain@1.82.0
+      - name: Install pinned geometry audit dependencies
+        run: python -m pip install -r cad/keyboards/right/requirements-geometry.txt
+      - name: Install pinned Sculta
+        run: cargo install --git https://github.com/wrong-nebula/sculta --rev "$(cat cad/SCULTA_REVISION)" --locked sculta-cli
+      - name: Confirm Sculta pin
+        run: ./cad/scripts/check-sculta.sh
+      - name: Generate 0.4 mm wall routing coupon
+        env:
+          PYTHONPATH: cad/routing
+        run: python cad/routing/route.py cad/routing/examples/porta-coupon.json --out cad/generated/routing-coupon
+      - name: Strictly validate routing coupon geometry
+        run: sculta eval --strict --unit mm cad/generated/routing-coupon/coupon.sculta
+      - name: Strictly validate right switch seats
+        run: ./cad/build.sh right stages
+      - name: Strictly validate native caps
+        run: |
+          ./cad/build.sh validate --name standard-cap
+          ./cad/build.sh validate --name saddle-cap
+      - name: Render high-resolution native cap close-ups
+        run: |
+          set -euo pipefail
+          mkdir -p cad/generated/highres/keycaps cad/generated/stl cad/generated/reports
+          for kind in standard saddle; do
+            source="cad/keycaps/native/mx-cap-${kind}.sculta"
+            case "$kind" in
+              standard) stl="cad/generated/stl/mx-cap-non-print.stl" ;;
+              saddle) stl="cad/generated/stl/mx-cap-saddle-non-print.stl" ;;
+            esac
+            sculta eval --strict --unit mm --json \
+              --out "$stl" \
+              --render "cad/generated/highres/keycaps/${kind}-cap-iso-4096.png" \
+              --view iso --size 4096 "$source" \
+              > "cad/generated/reports/${kind}-cap-strict-review.json"
+            sculta render --camera cad/keycaps/layout/mx-socket-camera.json \
+              --out "cad/generated/highres/keycaps/${kind}-mx-socket-underside-2048.png" "$source"
+          done
+      - name: Strictly validate underside plates
+        run: |
+          ./cad/build.sh validate --name left-plate
+          ./cad/build.sh validate --name right-plate
+          ./cad/build.sh validate --name battery-door
+      - name: Build the strict 36 plus 6 cap layout GLB
+        run: python cad/keycaps/tools/build_cap_layout.py --format glb --output cad/generated/glb/caps-only.glb
+      - name: Audit firmware-to-cap placements
+        run: python cad/keycaps/tools/audit_cap_layout.py
+      - name: Build partial assemblies, thumbnails, and high-resolution renders
+        run: python cad/scripts/build-development-review.py
+      - name: Export reviewable component GLBs, STLs, previews, and strict reports
+        run: |
+          set -euo pipefail
+          mkdir -p cad/generated/glb cad/generated/stl cad/generated/highres/components cad/generated/reports
+          for part in left-keywell center-returns right-seats left-plate right-plate battery-door; do
+            ./cad/build.sh validate --name "$part" --json > "cad/generated/reports/validation-$part.json"
+            ./cad/build.sh part --name "$part" --format glb --output "cad/generated/glb/$part.glb"
+            ./cad/build.sh part --name "$part" --format stl --output "cad/generated/stl/$part.stl"
+            ./cad/build.sh preview --name "$part" --size 2048 --view iso --output "cad/generated/highres/components/$part-iso-2048.png"
+          done
+          ./cad/build.sh part --name standard-cap --format glb --output cad/generated/glb/standard-cap.glb
+          ./cad/build.sh part --name saddle-cap --format glb --output cad/generated/glb/saddle-cap.glb
+          cp cad/STATUS.json cad/generated/reports/geometry-status.json
+      - name: Export compact strict cap-family STL
+        run: python cad/keycaps/tools/build_cap_family_stl.py
+      - name: Export strict cap layout STL
+        run: python cad/keycaps/tools/build_cap_layout.py --format stl --output cad/generated/stl/caps-only-layout-42.stl
+      - name: Export partial assembled and exploded STL review scenes
+        run: python cad/scripts/export-review-assembly-stl.py
+      - name: Record the blocked full assembly gate
+        run: |
+          mkdir -p cad/generated/reports
+          assembly_exit=0
+          ./cad/build.sh assembly --caps --view assembled --format glb --json > cad/generated/reports/full-assembly-blockers.json || assembly_exit=$?
+          if [ "$assembly_exit" -ne 4 ]; then
+            echo "Expected strict assembly gate exit 4, received $assembly_exit" >&2
+            exit 1
+          fi
+      - name: Independently audit exported STL
+        run: |
+          ./cad/build.sh right mesh
+          cp cad/keyboards/right/generated/right-seat-mesh-audit-bridged.json cad/generated/reports/right-seat-mesh-audit-bridged.json
+      - name: Collect dimensional and surface quality reports
+        run: |
+          cp cad/keycaps/reports/cap-surface-comparison.json cad/generated/reports/
+          cp cad/accessories/reports/plate-surface-comparison.json cad/generated/reports/
+          cp cad/accessories/reports/battery-door-surface-comparison.json cad/generated/reports/
+      - name: Build Markata artifact index
+        run: python cad/scripts/build-artifact-index.py
+      - name: Upload native CAD review outputs and reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: porta-john-cad-review-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            cad/generated/thumbnails/**
+            cad/generated/highres/**
+            cad/generated/glb/**
+            cad/generated/stl/**
+            cad/generated/reports/**
+            cad/generated/cameras/**
+            cad/generated/scenes/partial-*.sculta
+            cad/generated/scenes/caps-only.sculta
+            cad/generated/artifact-index.json
+            cad/generated/layout-integrity-audit.json
+            cad/STATUS.json
+          if-no-files-found: warn
+          retention-days: 30
+      - name: Evaluate measured-cap experiments (separate from baseline)
+        run: python cad/keycaps/tools/build-measured-caps.py --evaluate
+      - name: Upload experimental cap results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: porta-john-measured-cap-experiments-${{ github.run_id }}-${{ github.run_attempt }}
+          path: cad/generated/experiments/measured-caps/
+          if-no-files-found: warn
+          retention-days: 30

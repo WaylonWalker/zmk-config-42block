@@ -1,0 +1,219 @@
+{
+  "status": "strict Sculta stage-log audit",
+  "source": "native/porta-right-seats.sculta",
+  "stage_count": 21,
+  "solid_count": 1,
+  "final_volume_mm3": 286486.654,
+  "stages": [
+    {
+      "stage": 1,
+      "position": 39,
+      "removed_mm3": 6587.202,
+      "volume_mm3": 418668.819,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 2,
+      "position": 40,
+      "removed_mm3": 6944.866,
+      "volume_mm3": 411723.953,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 3,
+      "position": 41,
+      "removed_mm3": 6958.401,
+      "volume_mm3": 404765.552,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 4,
+      "position": 6,
+      "removed_mm3": 6833.304,
+      "volume_mm3": 397932.248,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 5,
+      "position": 7,
+      "removed_mm3": 6737.834,
+      "volume_mm3": 391194.414,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 6,
+      "position": 8,
+      "removed_mm3": 6779.837,
+      "volume_mm3": 384414.577,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 7,
+      "position": 9,
+      "removed_mm3": 6799.876,
+      "volume_mm3": 377614.701,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 8,
+      "position": 10,
+      "removed_mm3": 6929.127,
+      "volume_mm3": 370685.574,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 9,
+      "position": 11,
+      "removed_mm3": 6747.864,
+      "volume_mm3": 363937.71,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 10,
+      "position": 18,
+      "removed_mm3": 6686.884,
+      "volume_mm3": 357250.826,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 11,
+      "position": 19,
+      "removed_mm3": 6443.464,
+      "volume_mm3": 350807.362,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 12,
+      "position": 20,
+      "removed_mm3": 6391.763,
+      "volume_mm3": 344415.599,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 13,
+      "position": 21,
+      "removed_mm3": 6314.213,
+      "volume_mm3": 338101.386,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 14,
+      "position": 22,
+      "removed_mm3": 6624.414,
+      "volume_mm3": 331476.972,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 15,
+      "position": 23,
+      "removed_mm3": 6443.121,
+      "volume_mm3": 325033.851,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 16,
+      "position": 30,
+      "removed_mm3": 6453.601,
+      "volume_mm3": 318580.25,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 17,
+      "position": 31,
+      "removed_mm3": 6320.679,
+      "volume_mm3": 312259.571,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 18,
+      "position": 32,
+      "removed_mm3": 6391.763,
+      "volume_mm3": 305867.808,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 19,
+      "position": 33,
+      "removed_mm3": 6314.213,
+      "volume_mm3": 299553.595,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 20,
+      "position": 34,
+      "removed_mm3": 6624.366,
+      "volume_mm3": 292929.229,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    },
+    {
+      "stage": 21,
+      "position": 35,
+      "removed_mm3": 6442.575,
+      "volume_mm3": 286486.654,
+      "parts": 1,
+      "watertight": "ok",
+      "nonmanifold": 0,
+      "boundaries": 0
+    }
+  ]
+}

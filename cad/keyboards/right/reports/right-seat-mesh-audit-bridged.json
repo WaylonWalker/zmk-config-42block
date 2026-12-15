@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "mesh": "right-seats-bridged.stl",
+  "watertight": true,
+  "component_count": 1,
+  "total_volume_mm3": 286496.539,
+  "components": [
+    {
+      "component": 0,
+      "faces": 86194,
+      "volume_mm3": 286496.539,
+      "watertight": true,
+      "bounds_mm": [
+        [
+          44.388,
+          -107.999,
+          0.0
+        ],
+        [
+          180.0,
+          77.0,
+          23.0
+        ]
+      ],
+      "nearest_key_position": 41,
+      "distance_to_key_center_mm": 16.104
+    }
+  ]
+}

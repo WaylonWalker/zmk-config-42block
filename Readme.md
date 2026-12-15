@@ -19,5 +19,7 @@ underneath it.  It prints in two solid chunks that are glued together.  Its thic
 
 Porta John has a separate [CAD-derived layout](config/portajohn.json) for keymap visualization; it shares the 42block firmware matrix.
 
+The consolidated Porta John CAD sources, strict build commands, reference STEP files, and current geometry status are in [cad/README.md](cad/README.md). CAD checks run in a separate workflow from the ZMK firmware build.
+
 See [HANDWIRING_GUIDE.md](HANDWIRING_GUIDE.md) for View wiring, split pairing,
 and Android Key Mapper limitations.

@@ -1,0 +1,527 @@
+[
+  {
+    "name": "110-capboard",
+    "source": "110-capboard",
+    "step_label": "110-capboard",
+    "triangles": 265612,
+    "bounds_mm": [
+      [
+        -13.5,
+        -203.5,
+        -10.0
+      ],
+      [
+        184.5,
+        13.5,
+        3.287310838699341
+      ]
+    ],
+    "mesh_volume_mm3": 420914.1806103689,
+    "watertight": false,
+    "winding": true,
+    "under_sculta_face_budget": false,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "battery-tool-solid-1-1-review",
+    "source": "battery-tool",
+    "step_label": "Part 1",
+    "triangles": 10438,
+    "bounds_mm": [
+      [
+        -18.5,
+        -29.5,
+        -10.0
+      ],
+      [
+        20.0,
+        39.74103927612305,
+        15.0
+      ]
+    ],
+    "mesh_volume_mm3": 27259.490195489725,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": true,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "battery-tool-solid-1-1",
+    "source": "battery-tool",
+    "step_label": "Part 1",
+    "triangles": 10452,
+    "bounds_mm": [
+      [
+        -18.5,
+        -29.5,
+        -10.0
+      ],
+      [
+        20.0,
+        39.74103927612305,
+        15.0
+      ]
+    ],
+    "mesh_volume_mm3": 27257.975981275817,
+    "watertight": false,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "battery-tool-solid-2-1",
+    "source": "battery-tool",
+    "step_label": "Part 1",
+    "triangles": 11420,
+    "bounds_mm": [
+      [
+        -18.0,
+        -28.5,
+        -2.0
+      ],
+      [
+        18.0,
+        39.24165725708008,
+        5.5
+      ]
+    ],
+    "mesh_volume_mm3": 6092.358925176981,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "capsander",
+    "source": "capsander",
+    "step_label": "Part 1",
+    "triangles": 10328,
+    "bounds_mm": [
+      [
+        -9.0,
+        -8.999717712402344,
+        0.0
+      ],
+      [
+        8.999717712402344,
+        8.999717712402344,
+        19.299039840698242
+      ]
+    ],
+    "mesh_volume_mm3": 3766.9111079884647,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "mx-cap-non-print-review",
+    "source": "mx-cap-non-print",
+    "step_label": "Part 1",
+    "triangles": 21210,
+    "bounds_mm": [
+      [
+        -8.952898025512695,
+        -8.950422286987305,
+        -2.0
+      ],
+      [
+        8.950422286987305,
+        8.950422286987305,
+        5.615780353546143
+      ]
+    ],
+    "mesh_volume_mm3": 1081.2620723788496,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": true,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "mx-cap-non-print",
+    "source": "mx-cap-non-print",
+    "step_label": "Part 1",
+    "triangles": 21210,
+    "bounds_mm": [
+      [
+        -8.952898025512695,
+        -8.950422286987305,
+        -2.0
+      ],
+      [
+        8.950422286987305,
+        8.950422286987305,
+        5.615780353546143
+      ]
+    ],
+    "mesh_volume_mm3": 1081.2620797192467,
+    "watertight": false,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "mx-cap-saddle-non-print-review",
+    "source": "mx-cap-saddle-non-print",
+    "step_label": "Part 1",
+    "triangles": 15110,
+    "bounds_mm": [
+      [
+        -9.0,
+        -9.0,
+        -2.0
+      ],
+      [
+        9.0,
+        9.0,
+        5.615780353546143
+      ]
+    ],
+    "mesh_volume_mm3": 1073.5798458682525,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": true,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "mx-cap-saddle-non-print",
+    "source": "mx-cap-saddle-non-print",
+    "step_label": "Part 1",
+    "triangles": 15112,
+    "bounds_mm": [
+      [
+        -9.0,
+        -9.0,
+        -2.0
+      ],
+      [
+        9.0,
+        9.0,
+        5.615780353546143
+      ]
+    ],
+    "mesh_volume_mm3": 1073.5798458682523,
+    "watertight": false,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "reset-button-holder",
+    "source": "reset-button-holder",
+    "step_label": "Part 1",
+    "triangles": 3744,
+    "bounds_mm": [
+      [
+        -5.999995708465576,
+        -11.5,
+        0.0
+      ],
+      [
+        5.999995708465576,
+        6.0,
+        8.0
+      ]
+    ],
+    "mesh_volume_mm3": 399.84655266374256,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "v7-board-center",
+    "source": "porta-john-hotswap-with-plate",
+    "step_label": "board-center",
+    "triangles": 28752,
+    "bounds_mm": [
+      [
+        -108.53782653808594,
+        -48.0,
+        -4.7737956979359425e-14
+      ],
+      [
+        108.53782653808594,
+        77.0,
+        23.0
+      ]
+    ],
+    "mesh_volume_mm3": 328274.68259646726,
+    "watertight": false,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "v7-board-left",
+    "source": "porta-john-hotswap-with-plate",
+    "step_label": "board-left",
+    "triangles": 122760,
+    "bounds_mm": [
+      [
+        -180.0,
+        -108.0,
+        -5.0751015803068844e-14
+      ],
+      [
+        -45.33391189575195,
+        77.0,
+        23.0
+      ]
+    ],
+    "mesh_volume_mm3": 268869.0571144975,
+    "watertight": false,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "v7-board-right",
+    "source": "porta-john-hotswap-with-plate",
+    "step_label": "board-right",
+    "triangles": 129782,
+    "bounds_mm": [
+      [
+        45.33015823364258,
+        -108.0,
+        -5.997937478241511e-06
+      ],
+      [
+        180.0,
+        77.0,
+        23.0
+      ]
+    ],
+    "mesh_volume_mm3": 258705.80001425534,
+    "watertight": false,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "v7-part-4",
+    "source": "porta-john-hotswap-with-plate",
+    "step_label": "Part 4",
+    "triangles": 348,
+    "bounds_mm": [
+      [
+        -109.00070190429688,
+        -36.08015823364258,
+        0.0
+      ],
+      [
+        -61.84530258178711,
+        -23.751834869384766,
+        2.0
+      ]
+    ],
+    "mesh_volume_mm3": 589.102959501202,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "v7-part-5",
+    "source": "porta-john-hotswap-with-plate",
+    "step_label": "Part 5",
+    "triangles": 348,
+    "bounds_mm": [
+      [
+        -174.7600555419922,
+        -23.398265838623047,
+        0.0
+      ],
+      [
+        -132.21435546875,
+        -5.535032749176025,
+        2.0
+      ]
+    ],
+    "mesh_volume_mm3": 538.1029797327183,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "v7-part-6",
+    "source": "porta-john-hotswap-with-plate",
+    "step_label": "Part 6",
+    "triangles": 348,
+    "bounds_mm": [
+      [
+        45.49750518798828,
+        -44.69375228881836,
+        0.0
+      ],
+      [
+        90.64363098144531,
+        -31.889236450195312,
+        2.0
+      ]
+    ],
+    "mesh_volume_mm3": 563.6029785314655,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "v7-part-7",
+    "source": "porta-john-hotswap-with-plate",
+    "step_label": "Part 7",
+    "triangles": 356,
+    "bounds_mm": [
+      [
+        115.1568832397461,
+        -40.92780685424805,
+        0.0
+      ],
+      [
+        176.5,
+        -25.834796905517578,
+        2.0
+      ]
+    ],
+    "mesh_volume_mm3": 1015.0938792173669,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "v7-part-8",
+    "source": "porta-john-hotswap-with-plate",
+    "step_label": "Part 8",
+    "triangles": 348,
+    "bounds_mm": [
+      [
+        116.5,
+        -73.5,
+        0.0
+      ],
+      [
+        125.5,
+        -46.5,
+        2.0
+      ]
+    ],
+    "mesh_volume_mm3": 439.6029876397515,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "v7-plate-left",
+    "source": "porta-john-hotswap-with-plate",
+    "step_label": "plate-left",
+    "triangles": 27024,
+    "bounds_mm": [
+      [
+        -180.0,
+        -108.0,
+        -3.0
+      ],
+      [
+        -35.0099983215332,
+        77.0,
+        5.5
+      ]
+    ],
+    "mesh_volume_mm3": 68074.7369639192,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "v7-plate-right",
+    "source": "porta-john-hotswap-with-plate",
+    "step_label": "plate-right",
+    "triangles": 34286,
+    "bounds_mm": [
+      [
+        -35.0,
+        -108.0,
+        -3.0
+      ],
+      [
+        180.0,
+        77.0,
+        5.5
+      ]
+    ],
+    "mesh_volume_mm3": 94476.95001287067,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  },
+  {
+    "name": "v7-sled",
+    "source": "porta-john-hotswap-with-plate",
+    "step_label": "sled",
+    "triangles": 3252,
+    "bounds_mm": [
+      [
+        131.89999389648438,
+        -77.0,
+        1.0
+      ],
+      [
+        179.1999969482422,
+        -43.0,
+        8.0
+      ]
+    ],
+    "mesh_volume_mm3": 7323.910912364368,
+    "watertight": true,
+    "winding": true,
+    "under_sculta_face_budget": true,
+    "review_only": true,
+    "isolated_faces_removed": false,
+    "sculta_strict": "not run"
+  }
+]

@@ -1,0 +1,237 @@
+{
+  "status": "pre-bridge strict-stage STL audit",
+  "source": "native/porta-right-seats.sculta before post-cut bridges",
+  "stages": [
+    {
+      "stage": 1,
+      "position": 39,
+      "component_count": 2,
+      "disconnected_islands": 1,
+      "main_component_volume_mm3": 418469.236,
+      "island_volume_range_mm3": [
+        199.582,
+        199.582
+      ]
+    },
+    {
+      "stage": 2,
+      "position": 40,
+      "component_count": 3,
+      "disconnected_islands": 2,
+      "main_component_volume_mm3": 411324.788,
+      "island_volume_range_mm3": [
+        199.582,
+        199.582
+      ]
+    },
+    {
+      "stage": 3,
+      "position": 41,
+      "component_count": 4,
+      "disconnected_islands": 3,
+      "main_component_volume_mm3": 404166.805,
+      "island_volume_range_mm3": [
+        199.582,
+        199.582
+      ]
+    },
+    {
+      "stage": 4,
+      "position": 6,
+      "component_count": 5,
+      "disconnected_islands": 4,
+      "main_component_volume_mm3": 397133.919,
+      "island_volume_range_mm3": [
+        199.582,
+        199.582
+      ]
+    },
+    {
+      "stage": 5,
+      "position": 7,
+      "component_count": 6,
+      "disconnected_islands": 5,
+      "main_component_volume_mm3": 390196.505,
+      "island_volume_range_mm3": [
+        199.582,
+        199.582
+      ]
+    },
+    {
+      "stage": 6,
+      "position": 8,
+      "component_count": 7,
+      "disconnected_islands": 6,
+      "main_component_volume_mm3": 383217.085,
+      "island_volume_range_mm3": [
+        199.582,
+        199.582
+      ]
+    },
+    {
+      "stage": 7,
+      "position": 9,
+      "component_count": 8,
+      "disconnected_islands": 7,
+      "main_component_volume_mm3": 376217.628,
+      "island_volume_range_mm3": [
+        199.582,
+        199.582
+      ]
+    },
+    {
+      "stage": 8,
+      "position": 10,
+      "component_count": 9,
+      "disconnected_islands": 8,
+      "main_component_volume_mm3": 369088.919,
+      "island_volume_range_mm3": [
+        199.582,
+        199.582
+      ]
+    },
+    {
+      "stage": 9,
+      "position": 11,
+      "component_count": 10,
+      "disconnected_islands": 9,
+      "main_component_volume_mm3": 362141.474,
+      "island_volume_range_mm3": [
+        199.582,
+        199.582
+      ]
+    },
+    {
+      "stage": 10,
+      "position": 18,
+      "component_count": 11,
+      "disconnected_islands": 10,
+      "main_component_volume_mm3": 355255.462,
+      "island_volume_range_mm3": [
+        199.126,
+        199.582
+      ]
+    },
+    {
+      "stage": 11,
+      "position": 19,
+      "component_count": 12,
+      "disconnected_islands": 11,
+      "main_component_volume_mm3": 348612.872,
+      "island_volume_range_mm3": [
+        199.126,
+        199.582
+      ]
+    },
+    {
+      "stage": 12,
+      "position": 20,
+      "component_count": 13,
+      "disconnected_islands": 12,
+      "main_component_volume_mm3": 342021.981,
+      "island_volume_range_mm3": [
+        199.126,
+        199.582
+      ]
+    },
+    {
+      "stage": 13,
+      "position": 21,
+      "component_count": 14,
+      "disconnected_islands": 13,
+      "main_component_volume_mm3": 335508.643,
+      "island_volume_range_mm3": [
+        199.126,
+        199.582
+      ]
+    },
+    {
+      "stage": 14,
+      "position": 22,
+      "component_count": 15,
+      "disconnected_islands": 14,
+      "main_component_volume_mm3": 328685.104,
+      "island_volume_range_mm3": [
+        199.126,
+        199.582
+      ]
+    },
+    {
+      "stage": 15,
+      "position": 23,
+      "component_count": 16,
+      "disconnected_islands": 15,
+      "main_component_volume_mm3": 322042.855,
+      "island_volume_range_mm3": [
+        199.126,
+        199.582
+      ]
+    },
+    {
+      "stage": 16,
+      "position": 30,
+      "component_count": 17,
+      "disconnected_islands": 16,
+      "main_component_volume_mm3": 315391.125,
+      "island_volume_range_mm3": [
+        198.585,
+        199.582
+      ]
+    },
+    {
+      "stage": 17,
+      "position": 31,
+      "component_count": 18,
+      "disconnected_islands": 17,
+      "main_component_volume_mm3": 308872.307,
+      "island_volume_range_mm3": [
+        198.585,
+        199.582
+      ]
+    },
+    {
+      "stage": 18,
+      "position": 32,
+      "component_count": 19,
+      "disconnected_islands": 18,
+      "main_component_volume_mm3": 302281.418,
+      "island_volume_range_mm3": [
+        198.585,
+        199.582
+      ]
+    },
+    {
+      "stage": 19,
+      "position": 33,
+      "component_count": 20,
+      "disconnected_islands": 19,
+      "main_component_volume_mm3": 295768.077,
+      "island_volume_range_mm3": [
+        198.585,
+        199.582
+      ]
+    },
+    {
+      "stage": 20,
+      "position": 34,
+      "component_count": 21,
+      "disconnected_islands": 20,
+      "main_component_volume_mm3": 288944.587,
+      "island_volume_range_mm3": [
+        198.585,
+        199.582
+      ]
+    },
+    {
+      "stage": 21,
+      "position": 35,
+      "component_count": 22,
+      "disconnected_islands": 21,
+      "main_component_volume_mm3": 282302.883,
+      "island_volume_range_mm3": [
+        198.585,
+        199.582
+      ]
+    }
+  ]
+}

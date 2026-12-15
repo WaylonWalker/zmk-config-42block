@@ -1,0 +1,26 @@
+[
+  {
+    "stage": 73,
+    "faces": 10062,
+    "volume_mm3": 333651.4207448841,
+    "watertight": true,
+    "winding": true,
+    "components": 1
+  },
+  {
+    "stage": 75,
+    "faces": 10290,
+    "volume_mm3": 333353.6331495859,
+    "watertight": true,
+    "winding": true,
+    "components": 1
+  },
+  {
+    "stage": 77,
+    "faces": 10518,
+    "volume_mm3": 333078.0210504598,
+    "watertight": true,
+    "winding": true,
+    "components": 1
+  }
+]

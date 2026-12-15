@@ -1,0 +1,17 @@
+{
+  "method": "OpenCascade STEP re-tessellation; VTK nonadjacent triangle intersection predicate in a 3 mm cube about each Sculta error location. Counts are local candidates only, not a global certification.",
+  "center_body": {
+    "reported_location_mm": [47.352,-6.396,1.234],
+    "original_mesh": {"triangles":120302,"local_candidates":104},
+    "absolute_deflection_0.015_angle_0.15": {"triangles":120301,"watertight":false,"local_candidates":104},
+    "absolute_deflection_0.005_angle_0.1": {"triangles":252471,"watertight":false,"local_candidates":192},
+    "best_local_candidate_count_in_additional_trials":41
+  },
+  "right_body": {
+    "reported_location_mm": [63.411,2.239,1.378],
+    "original_mesh": {"triangles":115072,"local_candidates":3},
+    "absolute_deflection_0.015_angle_0.15": {"triangles":447649,"watertight":false,"local_candidates":14},
+    "absolute_deflection_0.005_angle_0.1": {"triangles":867772,"watertight":false,"local_candidates":47}
+  },
+  "decision": "Do not replace reference meshes or relax strict mode. No tested remesh cleared the local intersection predicate."
+}

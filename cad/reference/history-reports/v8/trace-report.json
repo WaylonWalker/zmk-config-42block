@@ -1,0 +1,190 @@
+{
+  "source": "porta-john-hotswap-with-plate.step",
+  "host": "v6 center-features.step (independent reconstruction)",
+  "status": "Four native cutter statements generated; OCC check passes; Sculta not executed for v8",
+  "min_wall_mm": 0.4,
+  "cylinder_face_count": 461,
+  "body_face_counts": {
+    "left": 182,
+    "center": 87,
+    "right": 192
+  },
+  "pin_reliefs_matched": 84,
+  "max_pin_match_error_mm": 6.599475142584917e-07,
+  "net_count": 16,
+  "pin_role_verified": false,
+  "bridge_grooves": [
+    {
+      "id": "G1",
+      "original_axis_endpoints_mm": [
+        [
+          -49.96653027371019,
+          71.81959221949668,
+          0.9
+        ],
+        [
+          49.9665302737102,
+          71.8195922194967,
+          0.9
+        ]
+      ],
+      "cutter_endpoints_mm": [
+        [
+          -51.96653,
+          71.819592,
+          0.9
+        ],
+        [
+          51.96653,
+          71.819592,
+          0.9
+        ]
+      ],
+      "original_length_mm": 99.93306054742038,
+      "diameter_mm": 2,
+      "opening_width_nominal_mm": 0.8717797887081346,
+      "guard_radius_mm": 1.4,
+      "guard_volume_mm3": 519.2299478347798,
+      "guard_outside_host_mm3": 0.0,
+      "verified_interior_length_mm": 95.93306,
+      "end_exclusion_mm": 2,
+      "intentional_underside_opening": true,
+      "removed_mm3": 320.4117745902622,
+      "valid": true,
+      "electrical_net": null
+    },
+    {
+      "id": "G2",
+      "original_axis_endpoints_mm": [
+        [
+          -46.3649140965188,
+          67.81959221949668,
+          0.9
+        ],
+        [
+          46.3649140965188,
+          67.8195922194967,
+          0.9
+        ]
+      ],
+      "cutter_endpoints_mm": [
+        [
+          -48.364914,
+          67.819592,
+          0.9
+        ],
+        [
+          48.364914,
+          67.819592,
+          0.9
+        ]
+      ],
+      "original_length_mm": 92.7298281930376,
+      "diameter_mm": 2,
+      "opening_width_nominal_mm": 0.8717797887081346,
+      "guard_radius_mm": 1.4,
+      "guard_volume_mm3": 480.24303575669313,
+      "guard_outside_host_mm3": 0.0,
+      "verified_interior_length_mm": 88.729828,
+      "end_exclusion_mm": 2,
+      "intentional_underside_opening": true,
+      "removed_mm3": 298.20517018373357,
+      "valid": true,
+      "electrical_net": null
+    },
+    {
+      "id": "G3",
+      "original_axis_endpoints_mm": [
+        [
+          -42.76329791932749,
+          63.819592219496684,
+          0.9
+        ],
+        [
+          42.7632979193275,
+          63.8195922194967,
+          0.9
+        ]
+      ],
+      "cutter_endpoints_mm": [
+        [
+          -44.763298,
+          63.819592,
+          0.9
+        ],
+        [
+          44.763298,
+          63.819592,
+          0.9
+        ]
+      ],
+      "original_length_mm": 85.526595838655,
+      "diameter_mm": 2,
+      "opening_width_nominal_mm": 0.8717797887081346,
+      "guard_radius_mm": 1.4,
+      "guard_volume_mm3": 441.25612367860646,
+      "guard_outside_host_mm3": 0.0,
+      "verified_interior_length_mm": 81.526596,
+      "end_exclusion_mm": 2,
+      "intentional_underside_opening": true,
+      "removed_mm3": 275.9985657791258,
+      "valid": true,
+      "electrical_net": null
+    },
+    {
+      "id": "G4",
+      "original_axis_endpoints_mm": [
+        [
+          -39.1616817421361,
+          59.81959221949669,
+          0.8
+        ],
+        [
+          39.1616817421361,
+          59.819592219496705,
+          0.8
+        ]
+      ],
+      "cutter_endpoints_mm": [
+        [
+          -41.161682,
+          59.819592,
+          0.8
+        ],
+        [
+          41.161682,
+          59.819592,
+          0.8
+        ]
+      ],
+      "original_length_mm": 78.3233634842722,
+      "diameter_mm": 2,
+      "opening_width_nominal_mm": 1.1999999999999997,
+      "guard_radius_mm": 1.4,
+      "guard_volume_mm3": 385.7421357647014,
+      "guard_outside_host_mm3": 0.0,
+      "verified_interior_length_mm": 74.323364,
+      "end_exclusion_mm": 2,
+      "intentional_underside_opening": true,
+      "removed_mm3": 245.16651428840123,
+      "valid": true,
+      "electrical_net": null
+    }
+  ],
+  "initial_volume_mm3": 333996.50245703023,
+  "final_volume_mm3": 332856.7204321887,
+  "removed_mm3": 1139.7820248415228,
+  "valid_solid": true,
+  "stl": {
+    "triangles": 16012,
+    "watertight": true,
+    "winding": true,
+    "components": 1
+  },
+  "limitations": [
+    "Guard is clipped at underside and excludes 2 mm at each end; not whole-part thickness certification.",
+    "No net assignment for the four recovered bridge runs; side branches and controller routing outstanding.",
+    "Guard verified against independently rebuilt v6 STEP, not final Sculta mesh.",
+    "Open underside access is intentional; verify cover plate clearance and retention with real wire."
+  ]
+}
