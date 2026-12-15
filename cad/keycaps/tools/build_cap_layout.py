@@ -16,8 +16,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 CAD = ROOT / "cad"
 CAPS = {
-    "standard": (CAD / "keycaps/native/mx-cap-standard.sculta", "standard_cap"),
-    "saddle": (CAD / "keycaps/native/mx-cap-saddle.sculta", "saddle_cap"),
+    "standard": (CAD / "keycaps/native/mx-cap-standard.sculta", "standard_cap", "_standard_cap_proto"),
+    "saddle": (CAD / "keycaps/native/mx-cap-saddle.sculta", "saddle_cap", "_saddle_cap_proto"),
 }
 
 
@@ -54,7 +54,7 @@ def placements() -> dict[str, list[dict]]:
 
 
 def profile_source(kind: str, final_part: str) -> str:
-    path, expected_part = CAPS[kind]
+    path, expected_part, prototype = CAPS[kind]
     if not path.is_file():
         raise RuntimeError(f"native {kind} cap source is missing: {path.relative_to(ROOT)}")
     if expected_part != final_part:
@@ -62,11 +62,14 @@ def profile_source(kind: str, final_part: str) -> str:
     source = path.read_text()
     source = re.sub(r"\b_cap_layer_", f"_{kind}_cap_layer_", source)
     source = re.sub(r"\b_cap_body_", f"_{kind}_cap_body_", source)
+    source, count = re.subn(rf"(?m)^{re.escape(expected_part)}\s*=", f"{prototype} =", source)
+    if count != 1:
+        raise RuntimeError(f"expected exactly one final {kind} cap definition in {path.relative_to(ROOT)}, found {count}")
     return source
 
 
 def inst_line(kind: str, rows: list[dict]) -> str:
-    _, proto = CAPS[kind]
+    _, _, proto = CAPS[kind]
     at = ",".join(f"({number(r['x'])},{number(r['y'])},{number(r['z'])})" for r in rows)
     rotations = ",".join(f"(0,0,{number(r['rotation'])})" for r in rows)
     return f'inst({proto}, at=[{at}], rot=[{rotations}], group="caps/{kind}", name="{kind}")'
@@ -77,13 +80,13 @@ def main() -> int:
     parser.add_argument("--format", choices=("glb", "stl", "step"), default="glb")
     parser.add_argument("--preview-size", type=int, choices=(2048, 4096))
     parser.add_argument("--view", choices=("iso", "top", "back"), default="iso")
-    parser.add_argument("--output", type=Path, help="default: cad/generated/porta-john-caps.<format>")
+    parser.add_argument("--output", type=Path, help="default: cad/generated/glb/caps-only.<format>")
     args = parser.parse_args()
     try:
         by_profile = placements()
-        source_parts = [profile_source(kind, final_name) for kind, (_, final_name) in CAPS.items()]
-        source_path = CAD / "generated/porta-john-caps.sculta"
-        output_path = args.output or CAD / f"generated/porta-john-caps.{args.format}"
+        source_parts = [profile_source(kind, final_name) for kind, (_, final_name, _) in CAPS.items()]
+        source_path = CAD / "generated/scenes/caps-only.sculta"
+        output_path = args.output or CAD / f"generated/glb/caps-only.{args.format}"
         if not output_path.is_absolute():
             output_path = ROOT / output_path
         source_path.parent.mkdir(parents=True, exist_ok=True)
@@ -95,7 +98,8 @@ def main() -> int:
         command = [binary, "eval", "--strict", "--scene", "--unit", "mm", "--json", "--out", str(output_path)]
         preview_path = None
         if args.preview_size:
-            preview_path = CAD / f"generated/porta-john-caps-{args.preview_size}-{args.view}.png"
+            preview_path = CAD / f"generated/highres/caps-only-{args.view}-{args.preview_size}.png"
+            preview_path.parent.mkdir(parents=True, exist_ok=True)
             command.extend(["--render", str(preview_path), "--size", str(args.preview_size), "--view", args.view])
         command.append(str(source_path))
         result = subprocess.run(command, cwd=ROOT, text=True, capture_output=True, check=False)
@@ -112,6 +116,9 @@ def main() -> int:
         instance_count = int(match.group(1)) if match else 0
         if instance_count != 42:
             raise RuntimeError(f"expected 42 Sculta cap instances, found {instance_count}")
+        visible_parts = payload.get("parts", {})
+        if visible_parts:
+            raise RuntimeError(f"cap prototypes leaked into the scene as visible parts: {sorted(visible_parts)}")
         report = {
             "status": "PASS",
             "strict": True,
@@ -124,7 +131,8 @@ def main() -> int:
             "output": str(output_path.relative_to(ROOT) if output_path.is_relative_to(ROOT) else output_path),
             "preview": str(preview_path.relative_to(ROOT)) if preview_path else None,
         }
-        report_path = CAD / "generated/porta-john-caps.json"
+        report_path = CAD / "generated/reports/cap-layout-build.json"
+        report_path.parent.mkdir(parents=True, exist_ok=True)
         report_path.write_text(json.dumps(report, indent=2) + "\n")
         print(f"PASS: strict cap layout with {instance_count} instances (36 standard, 6 saddle)")
         print(f"Built: {report['output']}")
