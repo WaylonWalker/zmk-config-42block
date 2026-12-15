@@ -260,5 +260,8 @@
   ],
   "strict_geometry": "NOT_RUN_BY_PROFILE_GENERATOR",
   "dimensional_accuracy": "NOT_RUN_BY_PROFILE_GENERATOR",
-  "physical_fit": "NOT_TESTED"
+  "physical_fit": "NOT_TESTED",
+  "report_scope": "HISTORICAL_DIAGNOSTIC: section-by-section extrude2d reconstruction report; it describes the superseded faceted profile stack, not the current native loft candidate.",
+  "current_native_generation_method": "cad/keycaps/tools/build_smooth_caps.py: native lofts, curved spherical subtraction, native MX boss/socket, and a saddle sweep where applicable.",
+  "current_acceptance_report": "cad/keycaps/reports/cap-surface-comparison.json"
 }

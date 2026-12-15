@@ -63,7 +63,8 @@ def main():
     parser.add_argument("--directory", type=Path, required=True)
     parser.add_argument("--report", type=Path, required=True)
     args = parser.parse_args()
-    results = {name: audit_file(args.directory / f"{name}.stl") for name in PARTS}
+    filenames = {"standard-cap": "mx-cap-non-print.stl", "saddle-cap": "mx-cap-saddle-non-print.stl"}
+    results = {name: audit_file(args.directory / filenames.get(name, f"{name}.stl")) for name in PARTS}
     failures = [name for name, result in results.items() if result["status"] != "PASS"]
     report = {"status": "FAIL" if failures else "PASS",
               "scope": "exported single-solid review components; not fit or wall certification",
