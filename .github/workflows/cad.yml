@@ -141,8 +141,12 @@ jobs:
           cp cad/keycaps/reports/cap-surface-comparison.json cad/generated/reports/
           cp cad/accessories/reports/plate-surface-comparison.json cad/generated/reports/
           cp cad/accessories/reports/battery-door-surface-comparison.json cad/generated/reports/
+      - name: Test independent printable mesh audit
+        run: python -m unittest discover -s cad/mesh-tests -v
       - name: Build Markata artifact index
         run: python cad/scripts/build-artifact-index.py
+      - name: Audit all exported single-solid review components
+        run: python cad/scripts/audit-printable-meshes.py --directory cad/generated/stl --report cad/generated/reports/printable-mesh-audit.json
       - name: Upload native CAD review outputs and reports
         if: always()
         uses: actions/upload-artifact@v4
