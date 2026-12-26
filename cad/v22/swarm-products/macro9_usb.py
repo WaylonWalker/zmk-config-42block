@@ -4,7 +4,7 @@ import json
 import sys
 
 from macro9_common import (
-    V22, bounds, box, cover_pilot, cover_station, cut, cylinder, deliver_part,
+    V22, bounds, box, cover_pilot, cover_station, cut, cylinder, deliver_housing_assembly, deliver_part,
     intersect, nine_key_stock, overlap, require, require_clear, roundtrip,
     screw_envelope, single_solid, stock,
 )
@@ -72,14 +72,16 @@ def build(output, scratch):
 
     mating = {"case/cover": overlap(body, cover)}
     require_clear(mating)
+    parts = {
+        "case": deliver_part(output, "case", body, marker_offset=0),
+        "bottom-cover": deliver_part(output, "bottom-cover", cover),
+    }
     return {
         "scope": "USB-only case and removable bottom cover with four nominal M4×8 stations",
         "assembled_external_mm": [92, 84, 20],
         "reference13_groups": board,
         "m4_stations": stations,
         "static_overlap_mm3": mating,
-        "parts": {
-            "case": deliver_part(output, "case", body, marker_offset=0),
-            "bottom-cover": deliver_part(output, "bottom-cover", cover),
-        },
+        "parts": parts,
+        "mechanical_housing_assembly": deliver_housing_assembly(output, parts),
     }

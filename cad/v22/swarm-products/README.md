@@ -10,7 +10,9 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
   python cad/v22/swarm-products/build.py macro9-wireless-modular --output /tmp/macro9-wireless-modular
 ```
 
-Each listed part has an assembly-world `.step` and a directly tessellated `-RAW.stl` with Z normalized to the build plane. `audit.json` records the output hashes, STEP round-trip volumes, single-shell raw mesh and vertex-link results, and nominal fit checks. It also measures each of the nine Ø0.05 × 0.5 mm retained V9a markers on the delivered STEP. The audit uses exact-coordinate mesh topology and sampled hatch motion. Slicing, support removal, self-intersection screening and physical fit are separate checks.
+Each part has an assembly-world `.step` and `-WORLD-RAW.stl`, plus a `-RAW.stl` with Z normalized to the build plane. Both STL files come directly from kernel tessellation. `audit.json` records each geometry filename and SHA-256, STEP round-trip volumes, single-shell raw mesh and vertex-link results in both poses, and nominal fit checks. It also measures each of the nine Ø0.05 × 0.5 mm retained V9a markers on the delivered STEP. The audit uses exact-coordinate mesh topology and sampled hatch motion. Slicing, support removal, self-intersection screening and physical fit are separate checks.
+
+Each target also exports `mechanical-housing-assembly.step` with named parts in their nominal installed poses. USB has two solids, the case and cover. Wireless has four solids, the upper and lower modules, cover and battery door. The build reopens the STEP and verifies the named parts, solid count, bounds and volumes. These mechanical subassemblies exclude the controller, fasteners, battery, wiring, switches and wireless barrier envelope.
 
 ## USB
 

@@ -6,7 +6,7 @@ import cadquery as cq
 
 from macro9_common import (
     HARDWARE, V22, bounds, box, cover_pilot, cover_station, cut, cylinder,
-    deliver_part, fuse, intersect, nine_key_stock, overlap, require,
+    deliver_housing_assembly, deliver_part, fuse, intersect, nine_key_stock, overlap, require,
     require_clear, roundtrip, rounded, screw_envelope, single_solid, stock,
 )
 from plate_m4_recess import PlateRecess, plate_m4_recess
@@ -172,7 +172,11 @@ def build(output, scratch):
         require_clear(clearance)
         samples.append({"z_shift_mm": z, "overlap_mm3": clearance})
 
-    parts["barrier-envelope"] = barrier
+    part_reports = {
+        name: deliver_part(output, name, shape, marker_offset=INTERFACE_Z if name == "upper-key-module" else None)
+        for name, shape in parts.items()
+    }
+    barrier_report = deliver_part(output, "barrier-envelope", barrier)
     return {
         "scope": "Wireless mechanical modules and M4 service panels with a nominal insulating barrier envelope",
         "assembled_external_mm": [92, 84, 31],
@@ -184,8 +188,6 @@ def build(output, scratch):
         "service_screw_overlap_mm3": final_screw_checks,
         "static_overlap_mm3": mating,
         "door_downward_samples": samples,
-        "parts": {
-            name: deliver_part(output, name, shape, marker_offset=INTERFACE_Z if name == "upper-key-module" else None)
-            for name, shape in parts.items()
-        },
+        "parts": part_reports | {"barrier-envelope": barrier_report},
+        "mechanical_housing_assembly": deliver_housing_assembly(output, part_reports),
     }
