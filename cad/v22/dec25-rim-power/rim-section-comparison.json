@@ -1,0 +1,434 @@
+{
+  "method": "actual raw native/source reference STL cross-section at key-cluster local Y, 6\u00b0 inverse yaw; list intersections around external rim",
+  "rows": [
+    {
+      "case": "Original",
+      "local_y_mm": 8.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        174.9999980106346,
+        179.3185665631284
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 8.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        175.09999805002062,
+        178.71526070872065
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 8.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        175.49999816039852,
+        178.29088024373007
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 8.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        175.89999823819377,
+        177.53579394090053
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 16.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        174.999999121989,
+        180.1594003722613
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 16.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        175.099999161375,
+        179.55609459084607
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 16.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        175.49999931693839,
+        179.13915199023617
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 16.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        175.89999939473364,
+        178.40564850424283
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 25.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        175.00000037226266,
+        181.10533848965238
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 25.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        175.10000041164867,
+        180.50203270823715
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 25.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        175.5000005691927,
+        180.08509010762725
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 25.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        175.90000069584102,
+        179.3657023369805
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 35.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        174.85736056567973
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 35.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        174.9604954538816,
+        181.55307506089392
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 35.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        175.37303171920635,
+        181.13613246028402
+      ]
+    },
+    {
+      "case": "Original",
+      "local_y_mm": 35.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        175.7855646682586,
+        180.4324288178001
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 8.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        174.99999893437084,
+        179.31856649013588
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 8.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        174.99999893437084,
+        178.71526070872065
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 8.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        174.99999893437084,
+        178.3067360251938
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 8.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        174.99999893437084,
+        177.602556081487
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 16.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        174.99999976149724,
+        180.1594003722613
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 16.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        174.99999976149724,
+        179.55609459084607
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 16.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        174.99999976149724,
+        179.1475699073192
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 16.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        174.99999976149724,
+        178.44341496083086
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 25.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        175.00000069201442,
+        181.10533848965238
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 25.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        175.00000069201442,
+        180.50203270823715
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 25.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        175.00000069201442,
+        180.09350802471027
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 25.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        175.00000069201442,
+        179.3895999099954
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 35.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        174.8723220510174
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 35.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        174.8723220510174,
+        181.55307506089392
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 35.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        174.8723220510174,
+        181.14455037736704
+      ]
+    },
+    {
+      "case": "Native before",
+      "local_y_mm": 35.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        174.8723220510174,
+        180.44091652017823
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 8.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        175.0000027409393,
+        179.31856649013588
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 8.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        175.10000211818425,
+        178.71526070872065
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 8.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        175.49999962716407,
+        178.3067360251938
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 8.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        175.8999982182566,
+        177.60450669718486
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 16.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        175.00000239680793,
+        180.1594003722613
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 16.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        175.10000177405288,
+        179.55609459084607
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 16.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        175.4999992830327,
+        179.1475699073192
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 16.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        175.89999937479647,
+        178.44507365047969
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 25.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        175.00000200966014,
+        181.10533848965238
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 25.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        175.1000013869051,
+        180.50203270823715
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 25.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        175.50000051835977,
+        180.09350802471027
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 25.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        175.9000006759038,
+        179.39071147293637
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 35.00013,
+      "z_mm": 21.5,
+      "intersections_x_mm": [
+        174.8723220510174
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 35.00013,
+      "z_mm": 22.1,
+      "intersections_x_mm": [
+        174.97453553541897,
+        181.55307506089392
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 35.00013,
+      "z_mm": 22.5,
+      "intersections_x_mm": [
+        175.3829137847605,
+        181.14455037736704
+      ]
+    },
+    {
+      "case": "Native Chamfer29 after",
+      "local_y_mm": 35.00013,
+      "z_mm": 22.9,
+      "intersections_x_mm": [
+        175.79592556167688,
+        180.44142016455496
+      ]
+    }
+  ]
+}

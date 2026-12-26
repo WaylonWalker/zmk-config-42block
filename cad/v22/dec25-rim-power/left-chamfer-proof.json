@@ -1,0 +1,22 @@
+{
+  "side": "left",
+  "valid": true,
+  "solids": 1,
+  "before_volume_mm3": 293164.20350024867,
+  "after_volume_mm3": 293015.45640293905,
+  "removed_mm3": 148.74709730962059,
+  "lower_guard_top_z_mm": 21.9,
+  "lower_guard_added_mm3": 0.0,
+  "lower_guard_removed_mm3": 0.0,
+  "chamfer": {
+    "params": {
+      "top_z": 23,
+      "chamfer_mm": 1.0
+    },
+    "profile_edge_count": 41,
+    "base_area_mm2": 7873.200627717747,
+    "top_area_mm2": 8326.68348471528,
+    "tool_volume_mm3": 8099.418457440917,
+    "source": "FeatureScript Chamfer29 width1 equal offset FACE_OFFSET, 45\u00b0 tangent propagation, native analytic profile normal offset loft recreation"
+  }
+}
