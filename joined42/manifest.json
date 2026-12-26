@@ -3,8 +3,8 @@
   "variant": "joined42",
   "title": "Monoblock 42",
   "size": "360 \u00d7 185 mm",
-  "source_sha": "e9b4b8b71788c1e62385f9a165ac1bf2690c6b02",
-  "run_id": "51896006293",
+  "source_sha": "4f4f410666f8e71b59c860d66d90efd67fbb4dca",
+  "run_id": "51897242406",
   "artifact_name": "gallery-joined42",
   "scope": "full-lower",
   "key_count": 42,
@@ -22,7 +22,7 @@
       },
       "step": {
         "name": "left-full-lower.step",
-        "sha256": "3c0f527dbe73d615368b3f0d4b6cc42296ce260e98ed207b8435216eeb1c6bba",
+        "sha256": "113759527d3c348c384e1206774026165d9502c4e05a8537b7451a22db4a4423",
         "bytes": 23367578
       },
       "audit": {
@@ -40,7 +40,7 @@
       },
       "step": {
         "name": "right-full-lower.step",
-        "sha256": "0929585d63d896c7ec3af2118484b2c65f3264f7e8e5107625e741fa8c3193f9",
+        "sha256": "3686bdfe67683109c5395489b98c533852dae2a8ab2ade0cf0a3f6cfa7c44195",
         "bytes": 23755886
       },
       "audit": {
@@ -58,7 +58,7 @@
       },
       "step": {
         "name": "center-full-lower.step",
-        "sha256": "c0d3b13adb3e2f21b73453b46f079132aeeb40a7fe27634353ba97499060086f",
+        "sha256": "d102c42b306057cf234783444751174c6b4485a14c02b2fa1783ce7a0a4fb84d",
         "bytes": 2972715
       },
       "audit": {
@@ -99,23 +99,23 @@
   "images": {
     "top": {
       "name": "top.png",
-      "sha256": "0f610f918f1e69b0db4980876b1af7a86faa661540b96f273498cc16656a958a",
-      "bytes": 157507
+      "sha256": "bc77f752ab5a0232366a3f374ea8b151167ec0ef1e36a4ef3460e26bae99fc05",
+      "bytes": 157192
     },
     "bottom": {
       "name": "bottom.png",
-      "sha256": "5563af96cb3a2cc4dd25da018dc8b22e2ceb01d75908c2826a147f39632c1037",
-      "bytes": 121135
+      "sha256": "11c92942f7f9b8df5e89c3ae0cad1ac45aa0daf4bf44a1e6bb2addb684a67360",
+      "bytes": 120868
     },
     "iso": {
       "name": "iso.png",
-      "sha256": "0f98144cee9bfd54bc8bb2e8e590d46a085f1553927c41edbe06f01a53b0d233",
-      "bytes": 150704
+      "sha256": "d915ff57ff7bfaa8216793cd626186b1618ac4c8203666f45867e5c2f5d9af7d",
+      "bytes": 150397
     }
   },
   "archive": {
-    "name": "portajohn-joined42-full-lower-e9b4b8b71788-engineering-proof.zip",
-    "sha256": "70358f02efe21bbeddab3453e99822a9078d07c7b8be81dd70df60fd48f53df1",
-    "bytes": 46536477
+    "name": "portajohn-joined42-full-lower-4f4f410666f8-engineering-proof.zip",
+    "sha256": "afc489873d0188147d5593dc6a322d2720edf407e9f0a0c32d6fd37d83577a1c",
+    "bytes": 46536475
   }
 }

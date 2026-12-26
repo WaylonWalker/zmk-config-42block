@@ -3,109 +3,134 @@
   "variant": "joined36-narrow",
   "title": "Monoblock 36 narrow",
   "size": "322 \u00d7 185 mm",
-  "source_sha": "e9b4b8b71788c1e62385f9a165ac1bf2690c6b02",
-  "run_id": "51896006293",
-  "artifact_name": "gallery-joined36-narrow",
-  "scope": "representative",
+  "source_sha": "4f4f410666f8e71b59c860d66d90efd67fbb4dca",
+  "run_id": "51897242406",
+  "artifact_name": "gallery-full-joined36-narrow",
+  "scope": "full-lower",
   "key_count": 36,
-  "lower_cuts": 6,
-  "caption": "6/36 native lower cuts; representative seats and rim; center stock only",
+  "lower_cuts": 36,
+  "caption": "36/36 native lower cuts; native center crossovers and rim, hardware/wiring not integrated",
   "source_only": true,
   "raw_topology_pass": true,
   "engineering_preview_only": true,
   "meshes": {
     "left": {
       "mesh": {
-        "name": "left-representative.stl",
-        "sha256": "7ffa52964aaccb6bfede7fa3ed66bec31b3f44f7eef93d2957f6ea6d4950335e",
-        "bytes": 4681784
+        "name": "left-full-lower.stl",
+        "sha256": "b7646b74a6ebc4e82f56d922c5b02af5dfabc408b76d870fd217816c45869ec5",
+        "bytes": 23676984
       },
       "step": {
-        "name": "left-representative.step",
-        "sha256": "65f839337d53249562f26edd1143f4602e293f7ab5fc08977f89db450cb6807d",
-        "bytes": 3798584
+        "name": "left-full-lower.step",
+        "sha256": "dc977ee601c42c62b31bc9297b0cd602f012aaed33e2b18922d6e483d5ab9214",
+        "bytes": 17268621
       },
       "audit": {
         "name": "left-raw.json",
-        "sha256": "4da86c882dc7e5ca90a09663babae9321de723bef50ddc4610727f706d1ab37b",
-        "bytes": 426
+        "sha256": "5f1462c3dac78d0a2bc4fabc505385ac7d8858c2f819c133147989438910af28",
+        "bytes": 431
       },
-      "triangles": 93634
+      "triangles": 473538
     },
     "right": {
       "mesh": {
-        "name": "right-representative.stl",
-        "sha256": "4d13c853e321d03857864a60c3167e72c711b753233fb5c931711b0dbcc8ac67",
-        "bytes": 4437084
+        "name": "right-full-lower.stl",
+        "sha256": "c4075ffb4197e6dfa421bad274aff62bf964edfdcbae807814d23eaa0ea0d983",
+        "bytes": 23187284
       },
       "step": {
-        "name": "right-representative.step",
-        "sha256": "9bdc45afdd732318a0e14ae54e8222295b2f7f6c042b505b2a7b761f29b8653c",
-        "bytes": 3904465
+        "name": "right-full-lower.step",
+        "sha256": "d6c42036301c0271453246305790c14007aced448e21c201fd4f9a9ccd4d1aa1",
+        "bytes": 17431743
       },
       "audit": {
         "name": "right-raw.json",
-        "sha256": "74ea47000c82a2fc7a0826c5848138830c4ccc0a5a58d778d21112db4e36bce4",
-        "bytes": 428
+        "sha256": "71cd4863be40c6b10daee1c322b87cb1b29263abead98eaa2eae51abce22a665",
+        "bytes": 431
       },
-      "triangles": 88740
+      "triangles": 463744
     },
     "center": {
       "mesh": {
-        "name": "center-unpopulated-stock.stl",
-        "sha256": "8a9affd94abf22c015468596e5869c4f8e0c082a196bd40f995541f56811f44b",
-        "bytes": 96484
+        "name": "center-full-lower.stl",
+        "sha256": "8fdc43ce617f93d23200565560b4259f1f030c3a1d5f48eeff3c77b1bc264a71",
+        "bytes": 2505184
       },
       "step": {
-        "name": "center-unpopulated-stock.step",
-        "sha256": "adbd776472333426637e28743e3332eb6d98cb0bb63b12956c26a57db2a500e9",
-        "bytes": 196767
+        "name": "center-full-lower.step",
+        "sha256": "795aafbd8ddddbe73c2214adfdb8c85db6d116d297ec3f6afdce2dcc3803a5f5",
+        "bytes": 1371698
       },
       "audit": {
         "name": "center-raw.json",
-        "sha256": "c95e8fc6094e701f93a633698d33ed3f32ec9dcf6ad6886b58571b8c4927cdb0",
-        "bytes": 395
+        "sha256": "b6beb3b49e6a0af5ef0757d2b2eb1f15ef17f004b3ca73222849c2d13dc5ec48",
+        "bytes": 429
       },
-      "triangles": 1928
+      "triangles": 50102
     }
   },
   "render_inputs": [
     {
-      "name": "left-representative.stl",
-      "sha256": "7ffa52964aaccb6bfede7fa3ed66bec31b3f44f7eef93d2957f6ea6d4950335e",
-      "bytes": 4681784
+      "name": "left-full-lower.stl",
+      "sha256": "b7646b74a6ebc4e82f56d922c5b02af5dfabc408b76d870fd217816c45869ec5",
+      "bytes": 23676984
     },
     {
-      "name": "right-representative.stl",
-      "sha256": "4d13c853e321d03857864a60c3167e72c711b753233fb5c931711b0dbcc8ac67",
-      "bytes": 4437084
+      "name": "right-full-lower.stl",
+      "sha256": "c4075ffb4197e6dfa421bad274aff62bf964edfdcbae807814d23eaa0ea0d983",
+      "bytes": 23187284
     },
     {
-      "name": "center-unpopulated-stock.stl",
-      "sha256": "8a9affd94abf22c015468596e5869c4f8e0c082a196bd40f995541f56811f44b",
-      "bytes": 96484
+      "name": "center-full-lower.stl",
+      "sha256": "8fdc43ce617f93d23200565560b4259f1f030c3a1d5f48eeff3c77b1bc264a71",
+      "bytes": 2505184
     }
   ],
   "images": {
     "top": {
       "name": "top.png",
-      "sha256": "c3d7ea34dc97aea5cf9bf99717a24aac38c5c5c9c30aceae619403a497f3b142",
-      "bytes": 120798
+      "sha256": "4f2ce1ebdc8c3b6676dd4b6013406dc1e7a830af3027cd80f9287087f7ac1758",
+      "bytes": 164590
     },
     "bottom": {
       "name": "bottom.png",
-      "sha256": "5b70708fd09322d7a564b58a63b3d9535d2fbb14e2f48c3d157f302f1cb3f14a",
-      "bytes": 41067
+      "sha256": "d80d91e05f068e31ea3e80e82d743df40fc0a2d08c08065f1640e4f4587b3868",
+      "bytes": 72880
     },
     "iso": {
       "name": "iso.png",
-      "sha256": "a694f68cdb1888bf880746dfdae6452dcc1a5af5c6359794393ea878a3f1574e",
-      "bytes": 124984
+      "sha256": "4a0fb1cb774e84a49e862ca45dc30975a35a47b776bc6a9553a0277b01e8834d",
+      "bytes": 152528
     }
   },
   "archive": {
-    "name": "portajohn-joined36-narrow-representative-e9b4b8b71788-engineering-proof.zip",
-    "sha256": "a674a4025dbee551f5084381c0fe5b60f9bfb03019892c0d24018c47a90709c9",
-    "bytes": 5402763
+    "name": "portajohn-joined36-narrow-full-lower-4f4f410666f8-engineering-proof.zip",
+    "sha256": "3a82812360985c732d5725ad772c92c55d72e8b2a8d625efc6405d8e40f3f672",
+    "bytes": 26887195
+  },
+  "full_native_proof": {
+    "prepared_manifest": {
+      "name": "preparation-proof.json",
+      "sha256": "02316e5cb4894a289a85dc821fd86caa27309181f2769bf844ac870c32736c91",
+      "bytes": 19949
+    },
+    "component_proofs": {
+      "left": {
+        "name": "left-native-proof.json",
+        "sha256": "ae3f8ccf2cc602402aede8c999c6e71e2707ce8addf132d3f82093076139a697",
+        "bytes": 6724
+      },
+      "right": {
+        "name": "right-native-proof.json",
+        "sha256": "04c1df804efd6210fa73d43d7d3ab30c9d1c882a3d9ab4529d465e9589a6e315",
+        "bytes": 6737
+      },
+      "center": {
+        "name": "center-native-proof.json",
+        "sha256": "916f3b864fadf059e56c8137d6aa29d6b2fbb0193cd940051eab93553c050f9b",
+        "bytes": 8819
+      }
+    },
+    "source_digest": "a5d64e86353f83e4833617de9ca25546ed43529484464362ad66f0f3966cca28"
   }
 }
