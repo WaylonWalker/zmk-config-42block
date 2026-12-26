@@ -49,17 +49,51 @@ def representative(variant,v,out):
    copy_file(p/'rim-inside-wall-guard.json',out/'rim-inside-wall-guard.json')
   return {h:out/(h+'-representative.stl' if h in ('left','right') else 'center-unpopulated-stock.stl') for h in v.parts}
 
-def canonical(v,inp,out,sha):
- if inp is None:raise RuntimeError('canonical source output path required')
- for h in v.parts:
-  m=read(inp/f'{h}-build-metadata.json')
-  if m['source_commit']!=sha or m['scope']!='full' or m['lower_keys_per_side']!=21 or m['source_only'] is not True:raise RuntimeError(f'canonical scope/source mismatch: {h}')
-  for ext in ('step','stl'):copy_file(inp/f'{h}.{ext}',out/f'{h}-full-lower.{ext}')
-  for f in inp.glob(h+'-*.json'):copy_file(f,out/f.name)
- # Existing canonical CI separately validates real center native hardware/source equivalence.
- for f in sorted(inp.glob('power-*')):
-  if f.suffix in ('.stl','.step','.json'):copy_file(f,out/f.name)
- return {h:out/f'{h}-full-lower.stl' for h in v.parts}
+def verify_canonical_payload(inp, part, sha):
+    build_metadata = inp / f"{part}-build-metadata.json"
+    proof = read(build_metadata)
+    if (proof["part"] != part or proof["source_commit"] != sha or proof["scope"] != "full"
+            or proof["lower_keys_per_side"] != 21 or proof["source_only"] is not True):
+        raise RuntimeError(f"canonical scope/source mismatch: {part}")
+
+    required = {
+        f"{part}.step", f"{part}.stl", f"{part}-cut-proof.json", f"{part}-raw-mesh.json",
+    }
+    if part == "center":
+        required.update({"center-equivalence.json", "power-holder-proof.json"})
+        for component in ("holder", "grip"):
+            required.update(f"power-{component}{suffix}" for suffix in (
+                ".step", ".stl", "-installed.stl", "-raw-mesh.json",
+            ))
+    else:
+        required.update(f"{part}-{suffix}.json" for suffix in (
+            "markers", "rim-proof", "regular-routing-proof", "thumb-routing-proof",
+        ))
+
+    records = proof["artifacts"]
+    names = {row["name"] for row in records}
+    if len(records) != len(required) or names != required:
+        raise RuntimeError(f"canonical artifact list mismatch: {part}")
+    for row in records:
+        path = inp / row["name"]
+        if not path.is_file() or path.stat().st_size <= 0 or metadata(path) != row:
+            raise RuntimeError(f"canonical artifact integrity mismatch: {path.name}")
+    return build_metadata, sorted(required)
+
+
+def canonical(v, inp, out, sha):
+    if inp is None:
+        raise RuntimeError("canonical source output path required")
+    proofs = {part: verify_canonical_payload(inp, part, sha) for part in v.parts}
+    for part, (build_metadata, names) in proofs.items():
+        copy_file(build_metadata, out / build_metadata.name)
+        for name in names:
+            renamed = f"{part}-full-lower{Path(name).suffix}" if name in (
+                f"{part}.step", f"{part}.stl",
+            ) else name
+            copy_file(inp / name, out / renamed)
+    return {part: out / f"{part}-full-lower.stl" for part in v.parts}
+
 
 def banner(ppm,dest,v,sha,view):
  im=Image.open(ppm).convert('RGB');img=Image.new('RGB',(im.width,im.height+140),'#101b27');d=ImageDraw.Draw(img)
