@@ -1,0 +1,223 @@
+name: TickleMyKeys native engineering review
+
+on:
+  push:
+    branches: [feat/ticklemykeys-swarm-integration, feat/portajohn-v22-native]
+    paths:
+      - '.github/workflows/ticklemykeys-swarm-review.yml'
+      - 'cad/v22/swarm-review/**'
+      - 'cad/v22/swarm-validation/**'
+      - 'cad/v22/overnight-mesh-qa/**'
+      - 'cad/v22/overnight-component-contract/**'
+      - 'cad/v22/native-gallery-ci/**'
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Native source-only product review
+        type: choice
+        options: [all, smoke, joined42, joined36-compact, joined36-narrow, macro15, calibration]
+        default: all
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tmk-review-${{ github.ref }}-${{ inputs.target || 'all' }}
+  cancel-in-progress: true
+
+env:
+  OMP_NUM_THREADS: '1'
+  OPENBLAS_NUM_THREADS: '1'
+  MPLBACKEND: Agg
+
+jobs:
+  smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    outputs:
+      products: ${{ steps.targets.outputs.products }}
+      short-sha: ${{ steps.targets.outputs.short-sha }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12.13'
+      - id: targets
+        env:
+          TARGET: ${{ inputs.target || 'all' }}
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          products = ["joined42", "joined36-compact", "joined36-narrow", "macro15", "calibration"]
+          target = os.environ["TARGET"]
+          if target not in {"all", "smoke", *products}:
+              raise SystemExit("Unknown build target")
+          selected = products if target == "all" else [] if target == "smoke" else [target]
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              print(f"products={json.dumps(selected)}", file=out)
+              print(f"short-sha={os.environ['GITHUB_SHA'][:12]}", file=out)
+          PY
+      - name: Verify source pins, native mesh regression and existing layout
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p smoke
+          {
+            git rev-parse HEAD
+            sha256sum --check --strict --quiet cad/v22/overnight-component-contract/SHA256SUMS
+            python -B -m unittest discover -s cad/v22/overnight-mesh-qa -v
+            python -B -m unittest discover -s tests -p test_portajohn_layout.py -v
+            python -m compileall -q cad/v22/swarm-review
+          } 2>&1 | tee smoke/source-and-tests.log
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: tmk-smoke-${{ steps.targets.outputs.short-sha }}
+          path: smoke
+          if-no-files-found: warn
+          retention-days: 14
+
+  product:
+    needs: smoke
+    if: needs.smoke.outputs.products != '[]'
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        target: ${{ fromJSON(needs.smoke.outputs.products) }}
+    name: Native review · ${{ matrix.target }}
+    timeout-minutes: 80
+    runs-on: ubuntu-24.04
+    env:
+      TARGET: ${{ matrix.target }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12.13'
+          cache: pip
+          cache-dependency-path: cad/v22/swarm-review/requirements-linux-py312.txt
+      - name: Generate clean source-native engineering evidence
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p diagnostics
+          python -m pip install -r cad/v22/swarm-review/requirements-linux-py312.txt 2>&1 | tee diagnostics/dependencies.log
+          python -m pip check | tee diagnostics/pip-check.log
+          python -u -B cad/v22/swarm-review/build_product.py "$TARGET" --output "review/$TARGET" --scratch "work/$TARGET" 2>&1 | tee diagnostics/build.log
+          (cd "review/$TARGET" && sha256sum --check --strict --quiet SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: success()
+        with:
+          name: ${{ matrix.target }}-native-review-${{ needs.smoke.outputs.short-sha }}
+          path: review/${{ matrix.target }}
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: failure()
+        with:
+          name: ${{ matrix.target }}-native-diagnostic-${{ needs.smoke.outputs.short-sha }}
+          path: |
+            diagnostics/
+            review/*/logs/
+            review/*/validation/
+            work/*/**/proof.json
+          if-no-files-found: warn
+          retention-days: 7
+
+  index:
+    needs: [smoke, product]
+    if: ${{ always() && !cancelled() && needs.smoke.result == 'success' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      actions: read
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          pattern: '*-native-review-${{ needs.smoke.outputs.short-sha }}'
+          path: incoming
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: tmk-smoke-${{ needs.smoke.outputs.short-sha }}
+          path: smoke
+      - name: Verify products and package independent review
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PRODUCT_RESULT: ${{ needs.product.result }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?per_page=100" > run-artifacts.json
+          python3 cad/v22/swarm-review/review_index.py --incoming incoming --review consolidated --gallery gallery-input --artifact-api run-artifacts.json --docs docs/ticklemykeys-swarm --results "$PRODUCT_RESULT"
+          mkdir -p consolidated/logs
+          cp smoke/source-and-tests.log consolidated/logs/
+          (cd consolidated && find . -type f ! -path './SHA256SUMS' -print0 | sort -z | xargs -0 sha256sum > SHA256SUMS && sha256sum -c --strict --quiet SHA256SUMS)
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: ticklemykeys-swarm-review-${{ needs.smoke.outputs.short-sha }}
+          path: consolidated
+          retention-days: 14
+          if-no-files-found: error
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: tmk-gallery-input-${{ needs.smoke.outputs.short-sha }}
+          path: gallery-input
+          retention-days: 5
+          if-no-files-found: error
+
+  gallery:
+    needs: [smoke, index]
+    if: github.ref == 'refs/heads/feat/ticklemykeys-swarm-integration' && needs.smoke.outputs.products != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    concurrency:
+      group: tmk-swarm-gallery-publish
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: tmk-gallery-input-${{ needs.smoke.outputs.short-sha }}
+          path: gallery-input
+      - name: Publish verified previews on the review gallery branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          gallery="$RUNNER_TEMP/tmk-gallery"
+          branch=refs/heads/cad-gallery-swarm
+          latest() { git ls-remote origin "$GITHUB_REF" | cut -f1; }
+          if [[ "$(latest)" != "$GITHUB_SHA" ]]; then echo "Source advanced; keep existing gallery"; exit 0; fi
+          if git ls-remote --exit-code --heads origin cad-gallery-swarm >/dev/null; then
+            git fetch --depth=1 origin "$branch:refs/remotes/origin/cad-gallery-swarm"
+            git worktree add --detach "$gallery" refs/remotes/origin/cad-gallery-swarm
+          else
+            git worktree add --detach "$gallery" "$GITHUB_SHA"
+            git -C "$gallery" checkout --orphan generated-tmk-gallery
+            git -C "$gallery" rm -rf . >/dev/null
+          fi
+          if git -C "$gallery" ls-files | grep -Ev '^(README\.md|index\.json|[a-z0-9-]+/(manifest\.json|([a-zA-Z0-9-]+/)*[a-zA-Z0-9-]+\.png))$'; then
+            echo "Unexpected gallery paths"; exit 1
+          fi
+          python3 cad/v22/swarm-review/publish_gallery.py --incoming gallery-input --gallery "$gallery"
+          git -C "$gallery" add --all
+          if git -C "$gallery" diff --cached --quiet; then exit 0; fi
+          git -C "$gallery" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "TickleMyKeys CAD review $GITHUB_SHA"
+          if [[ "$(latest)" != "$GITHUB_SHA" ]]; then echo "Source advanced; keep existing gallery"; exit 0; fi
+          git -C "$gallery" push origin "HEAD:$branch"

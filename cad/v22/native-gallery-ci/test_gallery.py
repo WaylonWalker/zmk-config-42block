@@ -2,6 +2,7 @@
 import json,tempfile,unittest,zipfile,hashlib,copy,shutil,struct
 from pathlib import Path
 from PIL import Image
+from build_variant import verify_canonical_payload
 from publish_gallery import collect,validate_artifact,public_asset_url,present,audit_actual_raw,actions_artifact_link
 from datetime import datetime,timezone
 from variants import VARIANTS
@@ -76,6 +77,29 @@ class GateTest(unittest.TestCase):
   self.assertEqual(variant_for_manifest('joined36-compact','full-lower').lower_cuts,36)
   self.assertEqual(variant_for_manifest('joined36-compact','representative').lower_cuts,6)
   self.assertEqual(artifact_name_for('joined36-compact','full-lower'),'gallery-full-joined36-compact')
+ def test_canonical_intake_checks_part_and_artifact_bytes(self):
+  names = ("left.step", "left.stl", "left-cut-proof.json", "left-raw-mesh.json",
+           "left-markers.json", "left-rim-proof.json", "left-regular-routing-proof.json",
+           "left-thumb-routing-proof.json")
+  for name in names:
+   (self.r / name).write_text("test fixture only: " + name)
+  proof = dict(part="left", source_commit=A, scope="full", lower_keys_per_side=21,
+               source_only=True, artifacts=[meta(self.r / name) for name in names])
+  manifest = self.r / "left-build-metadata.json"
+  manifest.write_text(json.dumps(proof))
+  self.assertEqual(verify_canonical_payload(self.r, "left", A), (manifest, sorted(names)))
+  for part in ("right", "center"):
+   manifest.write_text(json.dumps(dict(proof, part=part)))
+   with self.assertRaisesRegex(RuntimeError, "scope/source mismatch"):
+    verify_canonical_payload(self.r, "left", A)
+  manifest.write_text(json.dumps(dict(proof, artifacts=proof["artifacts"][:-1])))
+  with self.assertRaisesRegex(RuntimeError, "artifact list mismatch"):
+   verify_canonical_payload(self.r, "left", A)
+  manifest.write_text(json.dumps(proof))
+  (self.r / "left.step").write_text("changed payload")
+  with self.assertRaisesRegex(RuntimeError, "artifact integrity mismatch: left.step"):
+   verify_canonical_payload(self.r, "left", A)
+
  def test_raw_mismatch_rejected_even_with_hashes(self):
   p,m=fixture(self.inp,'split36');j=p/m['meshes']['left']['audit']['name'];r=json.loads(j.read_text());r['degenerate']=1;j.write_text(json.dumps(r));m['meshes']['left']['audit']=meta(j);(p/'manifest.json').write_text(json.dumps(m));
   with self.assertRaises(ValueError):validate_artifact(p,A,'1')
