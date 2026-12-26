@@ -1,0 +1,14 @@
+{
+  "center": {
+    "old_max_growth": 1.2539936203984454,
+    "new_max_growth": 0.8732124598286491,
+    "old_horizontal_area": 24.533523559570312,
+    "new_horizontal_area": 0.28999969363212585
+  },
+  "side": {
+    "old_max_growth": 4.354595273960601,
+    "new_max_growth": 0.97082439194738,
+    "old_horizontal_area": 55.42797088623047,
+    "new_horizontal_area": 0.007851913571357727
+  }
+}
