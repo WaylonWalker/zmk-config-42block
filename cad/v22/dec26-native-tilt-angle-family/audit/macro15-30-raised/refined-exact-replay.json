@@ -1,0 +1,263 @@
+{
+  "scope": "actual native angle wedge replay, unchanged source cover and exact no added above-plane; existing body source baseline exact overlap0",
+  "angle_deg": 30.0,
+  "source_cover_missing_mm3": 0.0,
+  "above_plane_extra_mm3": 0.0,
+  "closed_door_overlap_mm3": 0.0,
+  "screws": [
+    {
+      "xy": [
+        10.000000000000018,
+        -83.49999999999999
+      ],
+      "driver_overlap": 0.0,
+      "screw_overlap": 0.0,
+      "exit": "desk underside",
+      "axis_distance_mm": 16.45448267190434
+    },
+    {
+      "xy": [
+        49.00000000000002,
+        -83.49999999999999
+      ],
+      "driver_overlap": 0.0,
+      "screw_overlap": 0.0,
+      "exit": "desk underside",
+      "axis_distance_mm": 16.45448267190434
+    },
+    {
+      "xy": [
+        -37.999999999999986,
+        49.49999999999999
+      ],
+      "driver_overlap": 0.0,
+      "screw_overlap": 0.0,
+      "exit": "discreet rear opening",
+      "axis_distance_mm": 12.990381056766594
+    },
+    {
+      "xy": [
+        38.00000000000002,
+        49.49999999999999
+      ],
+      "driver_overlap": 0.0,
+      "screw_overlap": 0.0,
+      "exit": "discreet rear opening",
+      "axis_distance_mm": 12.990381056766594
+    }
+  ],
+  "motions": [
+    {
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -2.5,
+        0,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -5,
+        0,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -7.5,
+        0,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -7.5,
+        0.0625,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -7.5,
+        0.125,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -7.5,
+        0.1875,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -7.5,
+        0.25,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -8.125,
+        0.25,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -8.75,
+        0.25,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -9.375,
+        0.25,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        0.25,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        0.5,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        0.75,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        1,
+        0
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        1,
+        -1
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        1,
+        -2
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        1,
+        -3
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        1,
+        -4
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        1,
+        -8
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        1,
+        -15
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        1,
+        -25
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        1,
+        -45
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        1,
+        -70
+      ],
+      "door_overlap": 0.0
+    },
+    {
+      "pose": [
+        -10,
+        1,
+        -100
+      ],
+      "door_overlap": 0.0
+    }
+  ],
+  "controls": [
+    {
+      "xy": [
+        -4.99999999999997,
+        -80.49999999999999
+      ],
+      "coaxial_guard_overlap_mm3": 0.0
+    }
+  ],
+  "front_height_mm": 10.5,
+  "rear_height_mm": 84.49999999999999,
+  "passed_static_and_motion": true
+}

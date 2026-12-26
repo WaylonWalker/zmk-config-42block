@@ -1,0 +1,164 @@
+{
+  "row-1": {
+    "pin": "D16",
+    "target_tail_xyz": [
+      -28.38,
+      -59.2,
+      11.98
+    ],
+    "intentional_target_metal_overlap_mm3": 0.013918814498125596,
+    "adjacent_metal_overlap_mm3": 0.0,
+    "outside_intended_tail_guard_mm3": 0,
+    "other_obstacle_overlap_mm3": {
+      "withdrawal": 0.0,
+      "main": 0.0,
+      "keeper": 0.0,
+      "female-housing": 0.0,
+      "moving-board": 0.0,
+      "male-housing": 0.0,
+      "male-metal": 0.0,
+      "sled-M4-reinforced-case-crop": 0,
+      "new-service-crop": 0,
+      "pack": 0.0,
+      "clearance": 0.0,
+      "bottom-cover": 0.0,
+      "battery-door": 0.0,
+      "sled-screws": 0.0
+    }
+  },
+  "row-2": {
+    "pin": "D10",
+    "target_tail_xyz": [
+      -28.38,
+      -56.66,
+      11.98
+    ],
+    "intentional_target_metal_overlap_mm3": 0.013918814498111245,
+    "adjacent_metal_overlap_mm3": 0.0,
+    "outside_intended_tail_guard_mm3": 0,
+    "other_obstacle_overlap_mm3": {
+      "withdrawal": 0.0,
+      "main": 0.0,
+      "keeper": 0.0,
+      "female-housing": 0.0,
+      "moving-board": 0.0,
+      "male-housing": 0.0,
+      "male-metal": 0.0,
+      "sled-M4-reinforced-case-crop": 0,
+      "new-service-crop": 0,
+      "pack": 0.0,
+      "clearance": 0.0,
+      "bottom-cover": 0.0,
+      "battery-door": 0.0,
+      "sled-screws": 0.0
+    }
+  },
+  "row-3": {
+    "pin": "D8",
+    "target_tail_xyz": [
+      -43.62,
+      -59.2,
+      11.98
+    ],
+    "intentional_target_metal_overlap_mm3": 0.013918805275041225,
+    "adjacent_metal_overlap_mm3": 0.0,
+    "outside_intended_tail_guard_mm3": 0,
+    "other_obstacle_overlap_mm3": {
+      "withdrawal": 0.0,
+      "main": 0.0,
+      "keeper": 0.0,
+      "female-housing": 0.0,
+      "moving-board": 0.0,
+      "male-housing": 0.0,
+      "male-metal": 0.0,
+      "sled-M4-reinforced-case-crop": 0,
+      "new-service-crop": 0,
+      "pack": 0.0,
+      "clearance": 0.0,
+      "bottom-cover": 0.0,
+      "battery-door": 0.0,
+      "sled-screws": 0.0
+    }
+  },
+  "column-1": {
+    "pin": "D2",
+    "target_tail_xyz": [
+      -43.62,
+      -74.44,
+      11.98
+    ],
+    "intentional_target_metal_overlap_mm3": 0.013918805275037324,
+    "adjacent_metal_overlap_mm3": 0.0,
+    "outside_intended_tail_guard_mm3": 0,
+    "other_obstacle_overlap_mm3": {
+      "withdrawal": 0.0,
+      "main": 0.0,
+      "keeper": 0.0,
+      "female-housing": 0.0,
+      "moving-board": 0.0,
+      "male-housing": 0.0,
+      "male-metal": 0.0,
+      "sled-M4-reinforced-case-crop": 0,
+      "new-service-crop": 0,
+      "pack": 0.0,
+      "clearance": 0.0,
+      "bottom-cover": 0.0,
+      "battery-door": 0.0,
+      "sled-screws": 0.0
+    }
+  },
+  "column-2": {
+    "pin": "D3",
+    "target_tail_xyz": [
+      -43.62,
+      -71.9,
+      11.98
+    ],
+    "intentional_target_metal_overlap_mm3": 0.01391880527503734,
+    "adjacent_metal_overlap_mm3": 0.0,
+    "outside_intended_tail_guard_mm3": 0,
+    "other_obstacle_overlap_mm3": {
+      "withdrawal": 0.0,
+      "main": 0.0,
+      "keeper": 0.0,
+      "female-housing": 0.0,
+      "moving-board": 0.0,
+      "male-housing": 0.0,
+      "male-metal": 0.0,
+      "sled-M4-reinforced-case-crop": 0,
+      "new-service-crop": 0,
+      "pack": 0.0,
+      "clearance": 0.0,
+      "bottom-cover": 0.0,
+      "battery-door": 0.0,
+      "sled-screws": 0.0
+    }
+  },
+  "column-3": {
+    "pin": "D4",
+    "target_tail_xyz": [
+      -43.62,
+      -69.36,
+      11.98
+    ],
+    "intentional_target_metal_overlap_mm3": 0.013918805275148728,
+    "adjacent_metal_overlap_mm3": 0.0,
+    "outside_intended_tail_guard_mm3": 0,
+    "other_obstacle_overlap_mm3": {
+      "withdrawal": 0.0,
+      "main": 0.0,
+      "keeper": 0.0,
+      "female-housing": 0.0,
+      "moving-board": 0.0,
+      "male-housing": 0.0,
+      "male-metal": 0.0,
+      "sled-M4-reinforced-case-crop": 0,
+      "new-service-crop": 0,
+      "pack": 0.0,
+      "clearance": 0.0,
+      "bottom-cover": 0.0,
+      "battery-door": 0.0,
+      "sled-screws": 0.0
+    }
+  }
+}

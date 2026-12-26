@@ -1,0 +1,71 @@
+{
+  "scope": "actual refined native wedge replay, unchanged source cover and exact no added above-plane; existing body source baseline exact overlap0",
+  "source_cover_missing_mm3": 0.0,
+  "above_plane_extra_mm3": 0.0,
+  "closed_door_overlap_mm3": 0.0,
+  "screws": [
+    {
+      "xy": [
+        40.00000000000003,
+        -10.0
+      ],
+      "driver_overlap": 0.0,
+      "screw_overlap": 0.0
+    },
+    {
+      "xy": [
+        -33.99999999999998,
+        14.0
+      ],
+      "driver_overlap": 0.0,
+      "screw_overlap": 0.0
+    },
+    {
+      "xy": [
+        40.00000000000003,
+        10.0
+      ],
+      "driver_overlap": 0.0,
+      "screw_overlap": 0.0
+    }
+  ],
+  "motions": [
+    {
+      "local_cover_removal_z": 0,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -0.5,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -1,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -2,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -4,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -8,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -15,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -30,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -70,
+      "door_overlap": 0.0
+    }
+  ],
+  "passed_static_and_motion": true
+}

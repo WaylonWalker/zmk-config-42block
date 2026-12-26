@@ -1,0 +1,225 @@
+{
+  "scope": "actual source-local Macro15 direct-board candidate, not full body or different stations. Wrong screws are NOT approved; envelope only.",
+  "fill": {
+    "top_z": 5.8,
+    "taper_start": 3.8,
+    "top_r": 3.25
+  },
+  "rows": [
+    {
+      "x": -38,
+      "y": 49.5,
+      "kind": "cover",
+      "tip_extra": 3.2,
+      "straight_end": 13.649999999999999,
+      "roof_top": 16.349999999999998,
+      "min_plate_radial_wall": 1.0,
+      "top_to_insert": 0.6500000000000004,
+      "min_socket_radial_clearance": 0.25,
+      "added_positive_boss_mm3": 109.25178653632938,
+      "extra_socket_cut_mm3": 70.95182288377418,
+      "foot_missing": 0.0,
+      "case_plate_overlap": 0.0,
+      "native_1p6_pilot_roof_wall_missing": 0.0,
+      "native_1p6_insert_wall_missing": 0.0,
+      "max_driver_overlap": 0.0,
+      "flat_bearing_max_head_mm2": 22.360599871190825,
+      "screw_lengths": [
+        {
+          "length": 8,
+          "straight_tip_extra_mm": 3.1999999999999993,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        },
+        {
+          "length": 10,
+          "straight_tip_extra_mm": 1.1999999999999993,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        },
+        {
+          "length": 12,
+          "straight_tip_extra_mm": -0.8000000000000007,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        }
+      ],
+      "new-case_raw": {
+        "triangles": 4468,
+        "degenerate": 0,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "winding": 0,
+        "components": 1,
+        "volume": 3696.6341342636165,
+        "pass": true
+      },
+      "new-plate_raw": {
+        "triangles": 20870,
+        "degenerate": 0,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "winding": 0,
+        "components": 1,
+        "volume": 692.9683438307935,
+        "pass": true
+      }
+    },
+    {
+      "x": 38,
+      "y": 49.5,
+      "kind": "cover",
+      "tip_extra": 3.2,
+      "straight_end": 13.649999999999999,
+      "roof_top": 16.349999999999998,
+      "min_plate_radial_wall": 1.0,
+      "top_to_insert": 0.6500000000000004,
+      "min_socket_radial_clearance": 0.25,
+      "added_positive_boss_mm3": 109.2517865363298,
+      "extra_socket_cut_mm3": 70.95182288377418,
+      "foot_missing": 0.0,
+      "case_plate_overlap": 0.0,
+      "native_1p6_pilot_roof_wall_missing": 0.0,
+      "native_1p6_insert_wall_missing": 0.0,
+      "max_driver_overlap": 0.0,
+      "flat_bearing_max_head_mm2": 22.360599871190825,
+      "screw_lengths": [
+        {
+          "length": 8,
+          "straight_tip_extra_mm": 3.1999999999999993,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        },
+        {
+          "length": 10,
+          "straight_tip_extra_mm": 1.1999999999999993,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        },
+        {
+          "length": 12,
+          "straight_tip_extra_mm": -0.8000000000000007,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "x": 10,
+      "y": -83.5,
+      "kind": "cover",
+      "tip_extra": 3.2,
+      "straight_end": 13.649999999999999,
+      "roof_top": 16.349999999999998,
+      "min_plate_radial_wall": 1.0,
+      "top_to_insert": 0.6500000000000004,
+      "min_socket_radial_clearance": 0.25,
+      "added_positive_boss_mm3": 109.25178653632967,
+      "extra_socket_cut_mm3": 70.95182288377418,
+      "foot_missing": 0.0,
+      "case_plate_overlap": 0.0,
+      "native_1p6_pilot_roof_wall_missing": 0.0,
+      "native_1p6_insert_wall_missing": 0.0,
+      "max_driver_overlap": 0.0,
+      "flat_bearing_max_head_mm2": 22.360599871190832,
+      "screw_lengths": [
+        {
+          "length": 8,
+          "straight_tip_extra_mm": 3.1999999999999993,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        },
+        {
+          "length": 10,
+          "straight_tip_extra_mm": 1.1999999999999993,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        },
+        {
+          "length": 12,
+          "straight_tip_extra_mm": -0.8000000000000007,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "x": 49,
+      "y": -83.5,
+      "kind": "cover",
+      "tip_extra": 3.2,
+      "straight_end": 13.649999999999999,
+      "roof_top": 16.349999999999998,
+      "min_plate_radial_wall": 1.0,
+      "top_to_insert": 0.6500000000000004,
+      "min_socket_radial_clearance": 0.25,
+      "added_positive_boss_mm3": 109.25178653632935,
+      "extra_socket_cut_mm3": 70.95182288377418,
+      "foot_missing": 0.0,
+      "case_plate_overlap": 0.0,
+      "native_1p6_pilot_roof_wall_missing": 0.0,
+      "native_1p6_insert_wall_missing": 0.0,
+      "max_driver_overlap": 0.0,
+      "flat_bearing_max_head_mm2": 22.36059987119085,
+      "screw_lengths": [
+        {
+          "length": 8,
+          "straight_tip_extra_mm": 3.1999999999999993,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        },
+        {
+          "length": 10,
+          "straight_tip_extra_mm": 1.1999999999999993,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        },
+        {
+          "length": 12,
+          "straight_tip_extra_mm": -0.8000000000000007,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "x": 44.5,
+      "y": -53.5,
+      "kind": "door",
+      "tip_extra": 3.2,
+      "straight_end": 13.649999999999999,
+      "roof_top": 16.349999999999998,
+      "min_plate_radial_wall": 1.0,
+      "top_to_insert": 0.6500000000000004,
+      "min_socket_radial_clearance": 0.25,
+      "added_positive_boss_mm3": 109.25178645875616,
+      "extra_socket_cut_mm3": 70.95182288377418,
+      "foot_missing": 0.0,
+      "case_plate_overlap": 0.0,
+      "native_1p6_pilot_roof_wall_missing": 0.0,
+      "native_1p6_insert_wall_missing": 0.0,
+      "max_driver_overlap": 0.0,
+      "flat_bearing_max_head_mm2": 22.360599871190175,
+      "screw_lengths": [
+        {
+          "length": 8,
+          "straight_tip_extra_mm": 3.1999999999999993,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        },
+        {
+          "length": 10,
+          "straight_tip_extra_mm": 1.1999999999999993,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        },
+        {
+          "length": 12,
+          "straight_tip_extra_mm": -0.8000000000000007,
+          "case_overlap_mm3": 0.0,
+          "plate_overlap_mm3": 0.0
+        }
+      ]
+    }
+  ]
+}

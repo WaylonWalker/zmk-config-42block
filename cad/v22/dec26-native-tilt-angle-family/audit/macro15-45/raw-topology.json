@@ -1,0 +1,11 @@
+{
+  "triangles": 19052,
+  "vertices": 9516,
+  "degenerate": 0,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "winding_conflict_edges": 0,
+  "connected_components": 1,
+  "mesh_signed_volume_mm3": 610966.587796372,
+  "topology_pass": true
+}

@@ -1,0 +1,831 @@
+{
+  "source_only": true,
+  "source_digest": "a5d64e86353f83e4833617de9ca25546ed43529484464362ad66f0f3966cca28",
+  "source_commit": "e8297ce1485d27114a0ea70bbb0aa1aef9f64658",
+  "variant": "wide36",
+  "layout": {
+    "preset": {
+      "name": "wide36",
+      "rows": 3,
+      "columns": 5,
+      "stock_mode": "original",
+      "removed_column": 5,
+      "outward_offset_mm": 9.5
+    },
+    "layout_parameters": {
+      "pitch": 19,
+      "shoulder_gap": 140,
+      "middle_stagger": 8,
+      "ring_stagger": 4,
+      "pinky_stagger": -10,
+      "thumb_offset": 5,
+      "cluster_yaw": 6,
+      "inner_thumb_yaw": -8,
+      "outer_thumb_yaw": 8,
+      "cap_clearance": 20
+    },
+    "stock_parameters": {
+      "half_width": 180,
+      "back_y": 77,
+      "front_y": -48,
+      "wrist_depth": 60,
+      "palm_tip_width": 70,
+      "palm_root_width": 85,
+      "height": 23,
+      "wrist_start_radius": 40,
+      "wrist_tangent_radius": 80,
+      "wrist_revolve_radius": 60,
+      "wrist_rim_radius": 140,
+      "wrist_center_x": 135,
+      "wrist_center_y": -40,
+      "wrist_lift": 1,
+      "blend_radius": 20,
+      "outside_corner_radius": 15,
+      "chamfer": 4,
+      "chamfer_fillet": 2
+    },
+    "key_count": 36,
+    "keys_per_hand": 18,
+    "stock_width_mm": 360,
+    "stock_depth_mm": 185,
+    "nominal_outline_mm": [
+      [
+        -180,
+        77
+      ],
+      [
+        180,
+        77
+      ],
+      [
+        180,
+        -108
+      ],
+      [
+        110,
+        -108
+      ],
+      [
+        95,
+        -48
+      ],
+      [
+        -95,
+        -48
+      ],
+      [
+        -110,
+        -108
+      ],
+      [
+        -180,
+        -108
+      ]
+    ],
+    "keys": [
+      {
+        "x": 112.10005538946146,
+        "y": 57.037081219847146,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r2c2",
+        "hand": "right"
+      },
+      {
+        "x": 131.41408525452925,
+        "y": 55.04503444045947,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r2c3",
+        "hand": "right"
+      },
+      {
+        "x": 94.0403670836055,
+        "y": 47.094865254815545,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r2c1",
+        "hand": "right"
+      },
+      {
+        "x": 75.1444510716083,
+        "y": 45.10882445273013,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r2c0",
+        "hand": "right"
+      },
+      {
+        "x": 151.7733997522736,
+        "y": 43.107768707389056,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r2c4",
+        "hand": "right"
+      },
+      {
+        "x": 114.08609619154687,
+        "y": 38.14116520784995,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r1c2",
+        "hand": "right"
+      },
+      {
+        "x": 133.40012605661468,
+        "y": 36.14911842846227,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r1c3",
+        "hand": "right"
+      },
+      {
+        "x": 96.02640788569092,
+        "y": 28.19894924281835,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r1c1",
+        "hand": "right"
+      },
+      {
+        "x": 77.13049187369371,
+        "y": 26.21290844073294,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r1c0",
+        "hand": "right"
+      },
+      {
+        "x": 153.75944055435903,
+        "y": 24.211852695391865,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r1c4",
+        "hand": "right"
+      },
+      {
+        "x": 116.07213699363228,
+        "y": 19.24524919585276,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r0c2",
+        "hand": "right"
+      },
+      {
+        "x": 135.3861668587001,
+        "y": 17.253202416465083,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r0c3",
+        "hand": "right"
+      },
+      {
+        "x": 98.01244868777633,
+        "y": 9.303033230821159,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r0c1",
+        "hand": "right"
+      },
+      {
+        "x": 79.11653267577913,
+        "y": 7.316992428735743,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r0c0",
+        "hand": "right"
+      },
+      {
+        "x": 155.74548135644443,
+        "y": 5.315936683394673,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r0c4",
+        "hand": "right"
+      },
+      {
+        "x": 106.41406788291287,
+        "y": -10.415830748031086,
+        "rotation": -2,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb1",
+        "hand": "right"
+      },
+      {
+        "x": 86.07518295470591,
+        "y": -11.056281266923182,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb2",
+        "hand": "right"
+      },
+      {
+        "x": 66.04759431031135,
+        "y": -14.658518083251508,
+        "rotation": 14,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb3",
+        "hand": "right"
+      },
+      {
+        "x": -112.10005538946146,
+        "y": 57.037081219847146,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r2c2",
+        "hand": "left"
+      },
+      {
+        "x": -131.41408525452925,
+        "y": 55.04503444045947,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r2c3",
+        "hand": "left"
+      },
+      {
+        "x": -94.0403670836055,
+        "y": 47.094865254815545,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r2c1",
+        "hand": "left"
+      },
+      {
+        "x": -75.1444510716083,
+        "y": 45.10882445273013,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r2c0",
+        "hand": "left"
+      },
+      {
+        "x": -151.7733997522736,
+        "y": 43.107768707389056,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r2c4",
+        "hand": "left"
+      },
+      {
+        "x": -114.08609619154687,
+        "y": 38.14116520784995,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r1c2",
+        "hand": "left"
+      },
+      {
+        "x": -133.40012605661468,
+        "y": 36.14911842846227,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r1c3",
+        "hand": "left"
+      },
+      {
+        "x": -96.02640788569092,
+        "y": 28.19894924281835,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r1c1",
+        "hand": "left"
+      },
+      {
+        "x": -77.13049187369371,
+        "y": 26.21290844073294,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r1c0",
+        "hand": "left"
+      },
+      {
+        "x": -153.75944055435903,
+        "y": 24.211852695391865,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r1c4",
+        "hand": "left"
+      },
+      {
+        "x": -116.07213699363228,
+        "y": 19.24524919585276,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r0c2",
+        "hand": "left"
+      },
+      {
+        "x": -135.3861668587001,
+        "y": 17.253202416465083,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r0c3",
+        "hand": "left"
+      },
+      {
+        "x": -98.01244868777633,
+        "y": 9.303033230821159,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r0c1",
+        "hand": "left"
+      },
+      {
+        "x": -79.11653267577913,
+        "y": 7.316992428735743,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r0c0",
+        "hand": "left"
+      },
+      {
+        "x": -155.74548135644443,
+        "y": 5.315936683394673,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r0c4",
+        "hand": "left"
+      },
+      {
+        "x": -106.41406788291287,
+        "y": -10.415830748031086,
+        "rotation": 2,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb1",
+        "hand": "left"
+      },
+      {
+        "x": -86.07518295470591,
+        "y": -11.056281266923182,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb2",
+        "hand": "left"
+      },
+      {
+        "x": -66.04759431031135,
+        "y": -14.658518083251508,
+        "rotation": -14,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb3",
+        "hand": "left"
+      }
+    ],
+    "assembly_mode": "joined",
+    "split_contract": {
+      "halves": 2,
+      "right_inside_x_mm": 45.49479711738731,
+      "left_inside_x_mm": -45.49479711738731,
+      "negative_conservative_inner_extent_mm": 53.49479711738731,
+      "nominal_inner_margin_mm": 8.0,
+      "right_outline_mm": [
+        [
+          45.49479711738731,
+          77
+        ],
+        [
+          180,
+          77
+        ],
+        [
+          180,
+          -108
+        ],
+        [
+          110,
+          -108
+        ],
+        [
+          95,
+          -48
+        ],
+        [
+          45.49479711738731,
+          -48
+        ]
+      ],
+      "half_width_mm": 134.5052028826127,
+      "method": "new closed standalone outlines, regenerate wrist/perimeter features; never merely omit center stock"
+    },
+    "usb_port_intent": [
+      {
+        "side": "right",
+        "edge": "rear",
+        "edge_label": "top/rear key-row edge",
+        "candidate_panel_y_mm": 77,
+        "holder_yaw_deg": 90,
+        "final_x_mm": null,
+        "mechanical_cut_verified": false
+      }
+    ],
+    "electronic_intent": "undetermined",
+    "pointing_module_intent": {
+      "device": "none",
+      "location": "joined_center",
+      "minimum_active_surface_mm": null,
+      "proposed_center_xy_mm": null,
+      "scope": "intent only; actual module board, holder, cable/depth and battery/controller/wire clearance not established; no physical cuts",
+      "compatibility": "interface names are proposals; pin voltage, driver, firmware and bus wiring unverified"
+    },
+    "electronic_warning": "Physical port count does not define controller topology; single master plus link vs independent dual controllers and power/firmware unverified.",
+    "variant_seam_rule": "original path rigid X shift alongside wide36 key cluster",
+    "shoulder_posture_note": "+9.5 mm rigid world-X shift per right hand, mirrored left; no key pitch scaling",
+    "scope": "layout, source stock, joined native seam proposal, standalone closed split outline, rounded cap wells, representative switch cuts; USB intent only, not complete wiring/hardware or physical fit",
+    "unresolved": "full repeated variant cut, selected M4 fastener and seam engagement check, routing and controller assignment, support-free physical print validation"
+  },
+  "stages": [
+    {
+      "stage": "native 3-piece joined stock",
+      "valid": true,
+      "parts": {
+        "left": 405468.3849237092,
+        "center": 411645.0942200777,
+        "right": 405468.64592469257
+      }
+    },
+    {
+      "stage": "left native rounded well",
+      "valid": true,
+      "volume_mm3": 318216.71020719333
+    },
+    {
+      "stage": "right native rounded well",
+      "valid": true,
+      "volume_mm3": 318217.0362493002
+    },
+    {
+      "stage": "new source-generated exact V9a lower cutter",
+      "valid": true,
+      "volume_mm3": 2698.6147693520597,
+      "marker_diameter_mm": 0.05
+    }
+  ],
+  "native_stock_features": [
+    {
+      "feature": "dimensioned extrude",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1248900.0,
+      "faces": 10
+    },
+    {
+      "feature": "revolved wrist subtract and mirror",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1234173.9958066372,
+      "faces": 14
+    },
+    {
+      "feature": "R20 wrist transition fillets",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1234143.3968861045,
+      "faces": 16
+    },
+    {
+      "feature": "R15 outside corner fillets",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1231467.0602835352,
+      "faces": 22
+    },
+    {
+      "feature": "4mm continuous top perimeter chamfer",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1223607.5940078804,
+      "faces": 46
+    },
+    {
+      "feature": "R2 both chamfer boundaries",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1223421.2307166744,
+      "faces": 110
+    }
+  ],
+  "native_well": {
+    "raw_area_mm2": 6782.473096940231,
+    "rounded_area_mm2": 6771.200627717747,
+    "raw_vertices": 23,
+    "analytic_edges": 41,
+    "acute": {
+      "removed_vertices": [
+        [
+          102.55238973718558,
+          -0.2748825326645985
+        ],
+        [
+          109.0029522741356,
+          0.4030989098149593
+        ]
+      ],
+      "intersection": [
+        109.0982363519744,
+        -0.50346853342798
+      ],
+      "method": "exact line intersection at acute thumb edge overflow"
+    },
+    "fillets": [
+      {
+        "type": "S-fillet overflow",
+        "vertices": [
+          11,
+          12
+        ],
+        "radius_mm": 4,
+        "step_mm": 4.0,
+        "arc_angle_deg": 60.00000000000001
+      },
+      {
+        "type": "S-fillet overflow",
+        "vertices": [
+          19,
+          20
+        ],
+        "radius_mm": 4,
+        "step_mm": 4.000000000000011,
+        "arc_angle_deg": 60.000000000000085
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 0,
+        "radius_mm": 4,
+        "angle_deg": -89.99999999999993
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 1,
+        "radius_mm": 4,
+        "angle_deg": 90.00000000000001
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 2,
+        "radius_mm": 4,
+        "angle_deg": -81.99999999999986
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 3,
+        "radius_mm": 4,
+        "angle_deg": 89.99999999999984
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 4,
+        "radius_mm": 4,
+        "angle_deg": 90.00000000000003
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 5,
+        "radius_mm": 80,
+        "angle_deg": -8.000000000000016
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 6,
+        "radius_mm": 80,
+        "angle_deg": -7.999999999999998
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 7,
+        "radius_mm": 4,
+        "angle_deg": 90.00000000000003
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 8,
+        "radius_mm": 4,
+        "angle_deg": 89.99999999999996
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 9,
+        "radius_mm": 4,
+        "angle_deg": -81.99999999999994
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 10,
+        "radius_mm": 4,
+        "angle_deg": -90.00000000000004
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 13,
+        "radius_mm": 4,
+        "angle_deg": -90.0
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 14,
+        "radius_mm": 4,
+        "angle_deg": 90.0
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 15,
+        "radius_mm": 4,
+        "angle_deg": 89.99999999999999
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 16,
+        "radius_mm": 4,
+        "angle_deg": 90.0
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 17,
+        "radius_mm": 4,
+        "angle_deg": -89.99999999999997
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 18,
+        "radius_mm": 4,
+        "angle_deg": 90.0
+      },
+      {
+        "type": "native tangent fillet",
+        "vertex": 21,
+        "radius_mm": 4,
+        "angle_deg": 89.99999999999989
+      }
+    ]
+  },
+  "native_rim": {
+    "params": {
+      "top_z": 23,
+      "chamfer_mm": 1.0
+    },
+    "profile_edges": 41,
+    "base_area_mm2": 6771.200627717747,
+    "top_area_mm2": 7186.68348471528
+  },
+  "status": "prepared",
+  "generated_inputs": [
+    {
+      "path": "center-stock.step",
+      "sha256": "da6efd7f3426fdfea859d6b5b178f32d5e5ff5da767ca8e1f0bffc2c9d9ee953",
+      "bytes": 196651
+    },
+    {
+      "path": "left-stock.step",
+      "sha256": "b0fe3cf5f81516acc4106328d6f30814e1e8489cb20edffdaf1352d491cd5132",
+      "bytes": 931975
+    },
+    {
+      "path": "left-well.step",
+      "sha256": "996ff49c388d827a7a2c9725ec63c78a1bfa24e2b7c624f90cfeca32c2b64d4b",
+      "bytes": 1081795
+    },
+    {
+      "path": "lower-native-clipped.step",
+      "sha256": "c015dede869936a24b823a2beac6e02e0ca7d03f77f340a5a07192fc8809d12e",
+      "bytes": 932700
+    },
+    {
+      "path": "lower-native-full.step",
+      "sha256": "897c9b497be7077098de4ff038a05fbedb7a157011b2f356528ce15a3c6ff081",
+      "bytes": 958334
+    },
+    {
+      "path": "right-stock.step",
+      "sha256": "3d8e27644a8f0f68ab47a618366ec5e623a9aa2879eea0553ddefc94e2156682",
+      "bytes": 893589
+    },
+    {
+      "path": "right-well.step",
+      "sha256": "2473566d7caab36209a821b810332e72481315601f1fc2392717840b384a39f0",
+      "bytes": 1042534
+    },
+    {
+      "path": "rim-tool.step",
+      "sha256": "c02e13b70f3beb161bbe8ca2a429e7cfba84543e915cd58d0d38abb92a17cb19",
+      "bytes": 185670
+    },
+    {
+      "path": "stock.step",
+      "sha256": "bed1764a49503bd88f6ebed9dd286d8a4654f2fd415d4e1ff799a42e37a42ff7",
+      "bytes": 1661466
+    },
+    {
+      "path": "well-tool.step",
+      "sha256": "fde137b6d20b80a978829c94062c7aa6cd3c0cbff776b91af5f31d2664917e63",
+      "bytes": 173948
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "part": "center",
+  "source_case_sha256": "0679f8e82b3787894a2e788d15b8fddfe26aecb033c478f2c70bdd3257929df2",
+  "actual_source_plate_sha256": [
+    "7908e8e5bf5bdb0303c3ec65d38c83924263a47354d566e6926891a30f650fd4",
+    "5c5be3f0b7e48be0a3646342111e7f9fba33e2274d34213559116bd3543dee0f"
+  ],
+  "rows": [
+    {
+      "station": [
+        0.0,
+        -4.0
+      ],
+      "insert_guard_missing_mm3": 0.0,
+      "roof_guard_missing_mm3": 0.0,
+      "native_derived_socket_positive_removal_mm3": 754.62739781955,
+      "positive_plate_before_mm3": 301.38376738839486,
+      "actual_removed_mm3": 754.6295016534859,
+      "after_plate_overlap_mm3": 0.0,
+      "actual_screw_overlap_mm3": 0.0,
+      "wall_guard_missing_mm3": 0.0,
+      "after_roof_guard_missing_mm3": 0.0,
+      "roof_cap_guard_missing_mm3": 0.0,
+      "intended_apex_roof_void_mm3": 0.006640698551158123,
+      "native_valid": true,
+      "solids": 1
+    }
+  ],
+  "marker_before_mm3": 0.0,
+  "marker_after_mm3": 0.0,
+  "actual_abovefloor_plate_overlaps_mm3": [
+    0.0,
+    0.0
+  ],
+  "native_valid": true,
+  "solids": 1,
+  "volume_mm3": 410605.0917364967,
+  "step_sha256": "bbc5051d5547ef14e26a59df9abe7132dde7842f3cd1f2fdfaf333bb698c5e11",
+  "mesh_sha256": "d67f1cc52b0e92246875c91380adb1c74735d1463120bae17c78c766fb5ba003",
+  "scope": "full wide36 source lower/rim/crossover plus actual five broad mount receiving sockets; no wiring, direct seam M4, battery/door/controller or physical print claim"
+}

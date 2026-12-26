@@ -1,0 +1,81 @@
+{
+  "scope": "actual native angle wedge replay, unchanged source cover and exact no added above-plane; existing body source baseline exact overlap0",
+  "angle_deg": 45.0,
+  "source_cover_missing_mm3": 0.0,
+  "above_plane_extra_mm3": 0.0,
+  "closed_door_overlap_mm3": 0.0,
+  "screws": [
+    {
+      "xy": [
+        40.00000000000003,
+        -10.0
+      ],
+      "driver_overlap": 0.0,
+      "screw_overlap": 0.0,
+      "exit": "desk underside",
+      "axis_distance_mm": 38.36396103067892
+    },
+    {
+      "xy": [
+        -33.99999999999998,
+        14.0
+      ],
+      "driver_overlap": 0.0,
+      "screw_overlap": 0.0,
+      "exit": "discreet rear opening",
+      "axis_distance_mm": 28.000000000000004
+    },
+    {
+      "xy": [
+        40.00000000000003,
+        10.0
+      ],
+      "driver_overlap": 0.0,
+      "screw_overlap": 0.0,
+      "exit": "discreet rear opening",
+      "axis_distance_mm": 32.00000000000001
+    }
+  ],
+  "motions": [
+    {
+      "local_cover_removal_z": 0,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -0.5,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -1,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -2,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -4,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -8,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -15,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -30,
+      "door_overlap": 0.0
+    },
+    {
+      "local_cover_removal_z": -70,
+      "door_overlap": 0.0
+    }
+  ],
+  "controls": [],
+  "front_height_mm": 4.5,
+  "rear_height_mm": 63.89696961966999,
+  "passed_static_and_motion": true
+}

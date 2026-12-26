@@ -1,0 +1,46 @@
+[
+  {
+    "preset": "original42",
+    "keys": 42,
+    "width_mm": 360,
+    "depth_mm": 185,
+    "per_hand_outward_mm": 0.0,
+    "source_retained_key_count": 42,
+    "max_retained_pose_delta_after_rigid_translation_mm": 0.0,
+    "max_retained_yaw_error_deg": 0,
+    "max_thumb_relative_distance_delta_mm": 0.0
+  },
+  {
+    "preset": "wide36",
+    "keys": 36,
+    "width_mm": 360,
+    "depth_mm": 185,
+    "per_hand_outward_mm": 9.5,
+    "source_retained_key_count": 36,
+    "max_retained_pose_delta_after_rigid_translation_mm": 1.4210854715202004e-14,
+    "max_retained_yaw_error_deg": 0,
+    "max_thumb_relative_distance_delta_mm": 1.4210854715202004e-14
+  },
+  {
+    "preset": "narrow36",
+    "keys": 36,
+    "width_mm": 322.0,
+    "depth_mm": 185,
+    "per_hand_outward_mm": 0.0,
+    "source_retained_key_count": 36,
+    "max_retained_pose_delta_after_rigid_translation_mm": 0.0,
+    "max_retained_yaw_error_deg": 0,
+    "max_thumb_relative_distance_delta_mm": 0.0
+  },
+  {
+    "preset": "extended54",
+    "keys": 54,
+    "width_mm": 360,
+    "depth_mm": 204,
+    "per_hand_outward_mm": 0.0,
+    "source_retained_key_count": 42,
+    "max_retained_pose_delta_after_rigid_translation_mm": 0.0,
+    "max_retained_yaw_error_deg": 0,
+    "max_thumb_relative_distance_delta_mm": 0.0
+  }
+]

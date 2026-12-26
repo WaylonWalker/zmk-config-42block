@@ -1,0 +1,296 @@
+[
+  {
+    "model": "macro15",
+    "tag": "15",
+    "raw": {
+      "triangles": 19624,
+      "vertices": 9802,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 380401.04709035886,
+      "topology_pass": true
+    },
+    "press_hull_margin_mm": 29.991405486891992,
+    "pack_motion_pass": true,
+    "support": {
+      "risk_layers": 46,
+      "max_growth_mm": 1.346291201783626,
+      "max_unbounded_xy_patch_mm2": 0.0,
+      "horizontal_downfacing_above_bed_area_mm2": 0.0
+    },
+    "exact_mating_service_pass": true,
+    "screw_exits": [
+      "desk underside",
+      "desk underside",
+      "discreet rear opening",
+      "discreet rear opening"
+    ],
+    "usb_guard": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": 0.8071830144436944
+    },
+    "disposition": "physical-review candidate"
+  },
+  {
+    "model": "macro9-wireless",
+    "tag": "15",
+    "raw": {
+      "triangles": 12586,
+      "vertices": 6289,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 120784.10051984871,
+      "topology_pass": true
+    },
+    "press_hull_margin_mm": 22.687593317074523,
+    "pack_motion_pass": true,
+    "support": {
+      "risk_layers": 38,
+      "max_growth_mm": 1.6770509831248424,
+      "max_unbounded_xy_patch_mm2": 0.0625,
+      "horizontal_downfacing_above_bed_area_mm2": 0.0
+    },
+    "exact_mating_service_pass": true,
+    "screw_exits": [
+      "desk underside",
+      "desk underside",
+      "desk underside"
+    ],
+    "usb_guard": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": 0.48273008949646723
+    },
+    "disposition": "physical-review candidate"
+  },
+  {
+    "model": "macro15",
+    "tag": "30",
+    "usb_guard": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": -3.633974596215566
+    },
+    "disposition": "prior low30 Bluetooth/short-plug conditional; straight guard fails"
+  },
+  {
+    "model": "macro9-wireless",
+    "tag": "30",
+    "usb_guard": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": -4.460769515458672
+    },
+    "disposition": "prior low30 Bluetooth/short-plug conditional; straight guard fails"
+  },
+  {
+    "model": "macro15",
+    "tag": "30-raised",
+    "raw": {
+      "triangles": 21954,
+      "vertices": 10967,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 644407.2052714621,
+      "topology_pass": true
+    },
+    "press_hull_margin_mm": 8.495657433774973,
+    "pack_motion_pass": true,
+    "support": {
+      "risk_layers": 86,
+      "max_growth_mm": 1.2747548783981961,
+      "max_unbounded_xy_patch_mm2": 0.0625,
+      "horizontal_downfacing_above_bed_area_mm2": 0.0
+    },
+    "exact_mating_service_pass": true,
+    "screw_exits": [
+      "desk underside",
+      "desk underside",
+      "discreet rear opening",
+      "discreet rear opening"
+    ],
+    "usb_guard": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": 2.366025403784434
+    },
+    "disposition": "physical-review candidate"
+  },
+  {
+    "model": "macro9-wireless",
+    "tag": "30-raised",
+    "raw": {
+      "triangles": 15080,
+      "vertices": 7536,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 213082.67392595476,
+      "topology_pass": true
+    },
+    "press_hull_margin_mm": 10.471995769215216,
+    "pack_motion_pass": true,
+    "support": {
+      "risk_layers": 48,
+      "max_growth_mm": 0.9013878188659973,
+      "max_unbounded_xy_patch_mm2": 0.125,
+      "horizontal_downfacing_above_bed_area_mm2": 0.0
+    },
+    "exact_mating_service_pass": true,
+    "screw_exits": [
+      "desk underside",
+      "desk underside",
+      "desk underside"
+    ],
+    "usb_guard": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": 1.5392304845413278
+    },
+    "disposition": "physical-review candidate"
+  },
+  {
+    "model": "macro15",
+    "tag": "45",
+    "raw": {
+      "triangles": 19052,
+      "vertices": 9516,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 610966.587796372,
+      "topology_pass": true
+    },
+    "press_hull_margin_mm": -20.904209149259056,
+    "pack_motion_pass": true,
+    "support": {
+      "risk_layers": 67,
+      "max_growth_mm": 1.346291201783626,
+      "max_unbounded_xy_patch_mm2": 0.0,
+      "horizontal_downfacing_above_bed_area_mm2": 1.113925814628601
+    },
+    "exact_mating_service_pass": true,
+    "screw_exits": [
+      "desk underside",
+      "desk underside",
+      "discreet rear opening",
+      "discreet rear opening"
+    ],
+    "usb_guard": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": -7.52081528017132
+    },
+    "disposition": "rejected 45 steep"
+  },
+  {
+    "model": "macro9-wireless",
+    "tag": "45",
+    "raw": {
+      "triangles": 16480,
+      "vertices": 8236,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 190219.9474468213,
+      "topology_pass": true
+    },
+    "press_hull_margin_mm": -5.152047775884,
+    "pack_motion_pass": true,
+    "support": {
+      "risk_layers": 49,
+      "max_growth_mm": 1.0307764064044151,
+      "max_unbounded_xy_patch_mm2": 0.0625,
+      "horizontal_downfacing_above_bed_area_mm2": 0.8354451060295105
+    },
+    "exact_mating_service_pass": true,
+    "screw_exits": [
+      "desk underside",
+      "discreet rear opening",
+      "discreet rear opening"
+    ],
+    "usb_guard": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": -8.793607486307096
+    },
+    "disposition": "rejected 45 steep"
+  },
+  {
+    "model": "macro15",
+    "tag": "45-raised",
+    "raw": {
+      "triangles": 20890,
+      "vertices": 10435,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 699660.7163543012,
+      "topology_pass": true
+    },
+    "press_hull_margin_mm": -25.19516924396713,
+    "pack_motion_pass": true,
+    "support": {
+      "risk_layers": 60,
+      "max_growth_mm": 1.25,
+      "max_unbounded_xy_patch_mm2": 0.0,
+      "horizontal_downfacing_above_bed_area_mm2": 1.1139256954193115
+    },
+    "exact_mating_service_pass": true,
+    "screw_exits": [
+      "desk underside",
+      "desk underside",
+      "discreet rear opening",
+      "discreet rear opening"
+    ],
+    "usb_guard": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": 2.9791847198286803
+    },
+    "disposition": "rejected 45 steep"
+  },
+  {
+    "model": "macro9-wireless",
+    "tag": "45-raised",
+    "raw": {
+      "triangles": 18568,
+      "vertices": 9280,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 246774.3587521362,
+      "topology_pass": true
+    },
+    "press_hull_margin_mm": -10.112658607873847,
+    "pack_motion_pass": true,
+    "support": {
+      "risk_layers": 57,
+      "max_growth_mm": 1.0307764064044151,
+      "max_unbounded_xy_patch_mm2": 0.125,
+      "horizontal_downfacing_above_bed_area_mm2": 0.8354450464248657
+    },
+    "exact_mating_service_pass": true,
+    "screw_exits": [
+      "discreet rear opening",
+      "discreet rear opening",
+      "discreet rear opening"
+    ],
+    "usb_guard": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": 1.7063925136929043
+    },
+    "disposition": "rejected 45 steep"
+  }
+]

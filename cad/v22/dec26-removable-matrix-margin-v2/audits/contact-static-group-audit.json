@@ -1,0 +1,58 @@
+{
+  "static_groups": [
+    {
+      "obstacles": [
+        "withdrawal"
+      ],
+      "net_count": 8,
+      "measured_overlap_mm3": 0
+    },
+    {
+      "obstacles": [
+        "new-service-crop"
+      ],
+      "net_count": 8,
+      "measured_overlap_mm3": 0
+    },
+    {
+      "obstacles": [
+        "sled-M4-reinforced-case-crop"
+      ],
+      "net_count": 8,
+      "measured_overlap_mm3": 0
+    },
+    {
+      "obstacles": [
+        "main",
+        "keeper",
+        "female-housing",
+        "moving-board",
+        "male-housing",
+        "male-metal"
+      ],
+      "net_count": 8,
+      "measured_overlap_mm3": 0
+    },
+    {
+      "obstacles": [
+        "pack",
+        "clearance",
+        "reset-holder",
+        "power-holder"
+      ],
+      "net_count": 8,
+      "measured_overlap_mm3": 0
+    },
+    {
+      "obstacles": [
+        "bottom-cover",
+        "battery-door",
+        "sled-screws",
+        "cover-screws"
+      ],
+      "net_count": 8,
+      "measured_overlap_mm3": 0
+    }
+  ],
+  "all_eight_withdrawal_tail_guard_min_clearance_mm": {}
+}

@@ -1,0 +1,328 @@
+{
+  "source_only": true,
+  "source_digest": "a5d64e86353f83e4833617de9ca25546ed43529484464362ad66f0f3966cca28",
+  "source_commit": "e8297ce1485d27114a0ea70bbb0aa1aef9f64658",
+  "variant": "wide36",
+  "part": "center",
+  "rows": [
+    {
+      "stage": "actual native center crossover",
+      "hand": "right",
+      "key": 1,
+      "removed_mm3": 18.765914673625957,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 2,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 118.18782748387052
+    },
+    {
+      "stage": "actual native center crossover",
+      "hand": "right",
+      "key": 3,
+      "removed_mm3": 9.671551129838917,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "actual native center crossover",
+      "hand": "right",
+      "key": 4,
+      "removed_mm3": 18.775552538223565,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 5,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 98.06769192777028
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 6,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.91620694794005
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 7,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.91620694794005
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 8,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.91620694794005
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 9,
+      "status": "exact no overlap",
+      "volume_mm3": 0.0
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 10,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.91620694794005
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 11,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.91620694794005
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 12,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.93811936646698
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 13,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.93811936646698
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 14,
+      "status": "exact no overlap",
+      "volume_mm3": 0.0
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 15,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.93811936646698
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 16,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.93811936646698
+    },
+    {
+      "stage": "key center check",
+      "hand": "right",
+      "key": 17,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.93811936646698
+    },
+    {
+      "stage": "actual native center crossover",
+      "hand": "right",
+      "key": 18,
+      "removed_mm3": 76.00562352477573,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "actual native center crossover",
+      "hand": "left",
+      "key": 1,
+      "removed_mm3": 5.015784057031851,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 2,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 118.18782748387052
+    },
+    {
+      "stage": "actual native center crossover",
+      "hand": "left",
+      "key": 3,
+      "removed_mm3": 5.0184019829612225,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "actual native center crossover",
+      "hand": "left",
+      "key": 4,
+      "removed_mm3": 9.668718051398173,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 5,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 98.06769192777028
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 6,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.91620694794005
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 7,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.91620694794005
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 8,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.91620694794005
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 9,
+      "status": "exact no overlap",
+      "volume_mm3": 0.0
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 10,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.91620694794005
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 11,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.91620694794005
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 12,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.93811936646698
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 13,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.93811936646698
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 14,
+      "status": "exact no overlap",
+      "volume_mm3": 0.0
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 15,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.93811936646698
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 16,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.93811936646698
+    },
+    {
+      "stage": "key center check",
+      "hand": "left",
+      "key": 17,
+      "status": "strict disjoint conservative native seam AABB",
+      "bound_mm": 69.93811936646698
+    },
+    {
+      "stage": "actual native center crossover",
+      "hand": "left",
+      "key": 18,
+      "removed_mm3": 5.020104753901251,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "center well",
+      "hand": "right",
+      "status": "exact no overlap",
+      "volume_mm3": 0.0
+    },
+    {
+      "stage": "center rim",
+      "hand": "right",
+      "removed_mm3": 68.7271037135506,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "center well",
+      "hand": "left",
+      "status": "exact no overlap",
+      "volume_mm3": 0.0
+    },
+    {
+      "stage": "center rim",
+      "hand": "left",
+      "removed_mm3": 68.70417293906212,
+      "valid": true,
+      "solids": 1
+    }
+  ],
+  "status": "native engineering proof exact raw topology pass",
+  "scope": "all key pockets and native crossover; variant-specific hardware and wiring not integrated",
+  "delivered_STEP_material_equivalence": {
+    "native_source_valid": true,
+    "parsed_delivered_STEP_valid": true,
+    "native_source_volume_mm3": 411359.72129254724,
+    "parsed_STEP_volume_mm3": 411359.7212381502,
+    "whole_exact_missing_mm3": 0.0,
+    "whole_exact_added_mm3": 0.0,
+    "absolute_volume_difference_mm3": 5.439703818410635e-05,
+    "relative_volume_difference": 1.3223715246885032e-10,
+    "delivered_STEP_sha256": "0679f8e82b3787894a2e788d15b8fddfe26aecb033c478f2c70bdd3257929df2"
+  },
+  "final_volume_mm3": 411359.72129254724,
+  "source_prepare_manifest_sha256": "5c79b24db80dd66fc00552518b1d7908d2cac10c498a97981ab7125190589c66",
+  "mesh_sha256": "dda7d4f017978aa4174ee95a5a6ca97438c33413860e0749b63b4f99e2ca2488",
+  "step_sha256": "0679f8e82b3787894a2e788d15b8fddfe26aecb033c478f2c70bdd3257929df2"
+}

@@ -1,0 +1,89 @@
+{
+  "rows": [
+    {
+      "station": [
+        -165.0,
+        -93.0
+      ],
+      "true_apex_z_mm": 15.661904761904763,
+      "positive_roof_disk_radius_mm": 2.8,
+      "insert_OD_mm": 6.3,
+      "protected_lateral_wall_radial_mm": 1.0000000000000004,
+      "radial_wall_missing_mm3": 0.0,
+      "guaranteed_sampled_roof_thickness_mm": 2.0,
+      "positive_roof_tests": [
+        {
+          "roof_positive_thickness_mm": 0.15,
+          "missing_mm3": 0.0
+        },
+        {
+          "roof_positive_thickness_mm": 0.8,
+          "missing_mm3": 0.0
+        },
+        {
+          "roof_positive_thickness_mm": 1.0,
+          "missing_mm3": 0.0
+        },
+        {
+          "roof_positive_thickness_mm": 1.5,
+          "missing_mm3": 0.0
+        },
+        {
+          "roof_positive_thickness_mm": 2.0,
+          "missing_mm3": 0.0
+        },
+        {
+          "roof_positive_thickness_mm": 3.0,
+          "missing_mm3": 1.0470413874368636
+        },
+        {
+          "roof_positive_thickness_mm": 4.0,
+          "missing_mm3": 11.41235084288687
+        }
+      ]
+    },
+    {
+      "station": [
+        -162.891461131602,
+        67.0
+      ],
+      "true_apex_z_mm": 15.661904761904763,
+      "positive_roof_disk_radius_mm": 2.8,
+      "insert_OD_mm": 6.3,
+      "protected_lateral_wall_radial_mm": 1.0000000000000004,
+      "radial_wall_missing_mm3": 0.0,
+      "guaranteed_sampled_roof_thickness_mm": 4.0,
+      "positive_roof_tests": [
+        {
+          "roof_positive_thickness_mm": 0.15,
+          "missing_mm3": 0.0
+        },
+        {
+          "roof_positive_thickness_mm": 0.8,
+          "missing_mm3": 0.0
+        },
+        {
+          "roof_positive_thickness_mm": 1.0,
+          "missing_mm3": 0.0
+        },
+        {
+          "roof_positive_thickness_mm": 1.5,
+          "missing_mm3": 0.0
+        },
+        {
+          "roof_positive_thickness_mm": 2.0,
+          "missing_mm3": 0.0
+        },
+        {
+          "roof_positive_thickness_mm": 3.0,
+          "missing_mm3": 0.0
+        },
+        {
+          "roof_positive_thickness_mm": 4.0,
+          "missing_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "scope": "actual positive cylindrical roof material above true conical socket apex; actual positive 1mm radial wall outside nominal OD6.3 insert footprint. No strength/heatset/slicer guarantee"
+}

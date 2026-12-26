@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "hand": "left",
+      "x": -165.0,
+      "y": -93.0,
+      "insert_full_guard_outside_stock_mm3": 0.0,
+      "roof_guard_outside_stock_mm3": 0.0,
+      "actual_common_shcs_to_plate_mm3": 0.0,
+      "actual_bearing_annulus_mm2": 19.986498302854226,
+      "expected_annulus_mm2": 19.986498302872803,
+      "key_conflicts": []
+    },
+    {
+      "hand": "left",
+      "x": -162.891461131602,
+      "y": 67.0,
+      "insert_full_guard_outside_stock_mm3": 0.0,
+      "roof_guard_outside_stock_mm3": 0.0,
+      "actual_common_shcs_to_plate_mm3": 0.0,
+      "actual_bearing_annulus_mm2": 19.986498302854226,
+      "expected_annulus_mm2": 19.986498302872803,
+      "key_conflicts": []
+    },
+    {
+      "hand": "right",
+      "x": 165.0,
+      "y": -93.0,
+      "insert_full_guard_outside_stock_mm3": 0.0,
+      "roof_guard_outside_stock_mm3": 0.0,
+      "actual_common_shcs_to_plate_mm3": 0.0,
+      "actual_bearing_annulus_mm2": 19.986498302854226,
+      "expected_annulus_mm2": 19.986498302872803,
+      "key_conflicts": []
+    },
+    {
+      "hand": "right",
+      "x": 162.891461131602,
+      "y": 67.0,
+      "insert_full_guard_outside_stock_mm3": 0.0,
+      "roof_guard_outside_stock_mm3": 0.0,
+      "actual_common_shcs_to_plate_mm3": 0.0,
+      "actual_bearing_annulus_mm2": 19.986498302854223,
+      "expected_annulus_mm2": 19.9864983028728,
+      "key_conflicts": []
+    },
+    {
+      "hand": "center",
+      "x": 0.0,
+      "y": -4.0,
+      "insert_full_guard_outside_stock_mm3": 0.0,
+      "roof_guard_outside_stock_mm3": 0.0,
+      "actual_common_shcs_to_plate_mm3": 0.0,
+      "actual_bearing_annulus_mm2": 19.986498302854297,
+      "expected_annulus_mm2": 19.986498302872878,
+      "key_conflicts": []
+    }
+  ],
+  "keys": 36,
+  "scope": "fresh source prep stock and exact complete native MX key negatives; current full post-cut side/center still separately gated; no seam joint or physical assembly claim"
+}

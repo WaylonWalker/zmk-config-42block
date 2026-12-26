@@ -1,0 +1,11 @@
+# Local test evidence (source checkpoint)
+
+Baseline source revision: `0989d33044b78c8971b11deb6ee480182a7f092d`, with this isolated patch applied (local run ID 0, tracked source dirty, actual review-code hash manifest). No hosted run, remote artifact or gallery publication was performed.
+
+- Standalone validator suite: **12/12 passing**. Review-contract, product-policy, index and static workflow graph suite: **16/16 passing**.
+- Actual cold source-native calibration build: **7/7 independent geometry checks**, including two STEP roundtrips of five and two solids respectively, grouped raw STL with those same counts, and three direct co-print gap examples with two connected components each. Exact original-byte SHA256 binding and supplemental raw screen. Standalone package closure **23/23**, no missing, extra or mismatched files.
+- Actual resulting calibration package passed the index. A deliberately missing joined42 target, failed joined42 diagnostic, and tampered calibration copy all produced incomplete indexes and no verified row for the affected target. The API metadata here was a declared synthetic local fixture, not a live GitHub run.
+- Actual synthetic QA-only closed analytic cuboid: 1,009,200 raw facets, one component, vector topology clean, positive volume; independent audit explicitly returned its documented 1M-facet limit. This is **unverified**, not a passing mesh. Synthetic index fixtures also test the partial state, unexpected files, provenance mismatch and expired/duplicate artifact metadata.
+- Local Python 3.12.16 (CI pins 3.12.13), CadQuery 2.7.0 and OCP 7.8.1.1.post1; `pip check` succeeded. This is not the exact CI environment: dependency pin differences are individually listed in [local-runtime-and-tests.json](evidence/local-runtime-and-tests.json).
+
+The accompanying JSON observations contain no generated CAD binaries. Actual joined42, narrow36 and Macro15 full cold review targets were not rerun here. Their native source and larger geometry are not granted verified status by the calibration result or unit suite. The GitHub runner matrix, artifact transport/retention, gallery publishing, full pinned dependency install, exhaustive triangle intersection, input-reference fidelity, STEP/STL material equivalence, supports/slicer behavior, electrical assembly and physical fit remain unverified by this checkpoint.

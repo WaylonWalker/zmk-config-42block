@@ -1,0 +1,5 @@
+{
+  "native_key_field_material_overlap_mm3": 0,
+  "includes_source_row_diode_access_guards": false,
+  "scope": "Actual cold native key field y\u2265\u221244, guard+splice; no physical socket fitting"
+}

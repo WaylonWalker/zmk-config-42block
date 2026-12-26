@@ -1,0 +1,124 @@
+{
+  "actual_independent_summary": {
+    "completed_checks": 7,
+    "expected_checks": 7,
+    "facet_limit": 1000000,
+    "failed": [],
+    "failed_checks": 0,
+    "passed": true,
+    "schema": 1,
+    "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+    "state": "verified",
+    "unverified": [],
+    "unverified_checks": 0,
+    "verified": [
+      "print/calibration/SECOND-front-lap-fit-plate.step",
+      "print/calibration/SECOND-front-lap-fit-plate.stl",
+      "print/calibration/START-HERE-native-fit-plate.step",
+      "print/calibration/START-HERE-native-fit-plate.stl",
+      "print/calibration/gap-0p15-coprint.stl",
+      "print/calibration/gap-0p2-coprint.stl",
+      "print/calibration/gap-0p25-coprint.stl"
+    ],
+    "verified_checks": 7
+  },
+  "cadquery": "2.7.0",
+  "cadquery_ocp": "7.8.1.1.post1",
+  "local_run_id": "0",
+  "outcomes": [
+    {
+      "complete": true,
+      "expected_count": 1,
+      "failed_count": 0,
+      "invalid_count": 0,
+      "missing_count": 0,
+      "partial_count": 0,
+      "products": {
+        "calibration": {
+          "closure": true,
+          "state": "verified",
+          "validation": "native engineering proof"
+        }
+      },
+      "scenario": "actual-success",
+      "verified_count": 1
+    },
+    {
+      "complete": false,
+      "expected_count": 2,
+      "failed_count": 0,
+      "invalid_count": 0,
+      "missing_count": 1,
+      "partial_count": 0,
+      "products": {
+        "calibration": {
+          "closure": true,
+          "state": "verified",
+          "validation": "native engineering proof"
+        },
+        "joined42": {
+          "closure": false,
+          "state": "missing",
+          "validation": "missing; no pass claim"
+        }
+      },
+      "scenario": "missing-joined42",
+      "verified_count": 1
+    },
+    {
+      "complete": false,
+      "expected_count": 2,
+      "failed_count": 1,
+      "invalid_count": 0,
+      "missing_count": 0,
+      "partial_count": 0,
+      "products": {
+        "calibration": {
+          "closure": true,
+          "state": "verified",
+          "validation": "native engineering proof"
+        },
+        "joined42": {
+          "closure": false,
+          "state": "failed",
+          "validation": "failed; diagnostic only"
+        }
+      },
+      "scenario": "failed-joined42-diagnostic",
+      "verified_count": 1
+    },
+    {
+      "complete": false,
+      "expected_count": 1,
+      "failed_count": 0,
+      "invalid_count": 1,
+      "missing_count": 0,
+      "partial_count": 0,
+      "products": {
+        "calibration": {
+          "closure": false,
+          "state": "invalid",
+          "validation": "invalid or incomplete artifact; no pass claim"
+        }
+      },
+      "scenario": "tampered-actual-calibration-copy",
+      "verified_count": 0
+    }
+  ],
+  "product_inventory_sha256": "37b8b8d0a764ea94a33c04e7e7c07f4541e909d837d3d9df652210eba03a7d21",
+  "python": "3.12.16",
+  "review_code_sha256": {
+    "cad/v22/overnight-mesh-qa/audit_stl.py": "58790ea2df5f2fd07c9cbdb99d47c9219c19d2e8e8670826d7625e1bb73b2186",
+    "cad/v22/swarm-review/build_product.py": "ebd2203467f156c1bb9f381c6bce80e2477f36ee16197aefecaceff8c770988c",
+    "cad/v22/swarm-review/review_contract.py": "2bcd9ac33fdf04c9b14011d48ecfc11579dfc92b8b8727228598c663564a99ee",
+    "cad/v22/swarm-review/review_index.py": "731c778b63a63046e12ce938e7f53658842fdf25ee44bf6630eda3108e2b12e2",
+    "cad/v22/swarm-review/validation_policy.py": "6e4c4661fc9381dd7aebe8e03845bbc99c2f6cdf029c7a5a9690931fe9a848df",
+    "cad/v22/swarm-validation/closure_check.py": "23553dceec04c1fa43fd10f31e19f496a6a1531af57611e16db0baaa656ae8ce",
+    "cad/v22/swarm-validation/raw_check.py": "e47214947b1ec6bb3ff227d1cf1e92252bf072188e8a72f9ef3755ed0a4550f7",
+    "cad/v22/swarm-validation/step_check.py": "df26a80f545e1caed89fbd96acd43ddd3884d592c705ff247824c78146a061ad",
+    "cad/v22/swarm-validation/validate.py": "c21cb409291faea2a8510b7fc23fb1949b2ed64d171ccbd06cb666019b06bbb5"
+  },
+  "scope": "Actual local source-native calibration artifact and separate tampered copy. API identities are explicit synthetic local QA fixtures, no GitHub run or remote links were observed.",
+  "source_revision": "0989d33044b78c8971b11deb6ee480182a7f092d",
+  "source_tracked_dirty": true
+}

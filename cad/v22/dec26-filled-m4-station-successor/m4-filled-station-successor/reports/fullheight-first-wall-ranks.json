@@ -1,0 +1,115 @@
+[
+  {
+    "wall": 1.6,
+    "extension": 3.2,
+    "pilot_end": 13.649999999999999,
+    "roof_top": 16.349999999999998,
+    "roof_guard_missing": 0.0,
+    "positive_cut_outside": 0.0,
+    "plate_case_overlap": 0.0,
+    "insert_wall_missing": 0.0,
+    "bearing_area": 22.360599871190814,
+    "screw_lengths": [
+      {
+        "length": 8,
+        "margin": 3.1999999999999993,
+        "case_overlap": 0.0,
+        "plate_overlap": 0.0
+      },
+      {
+        "length": 10,
+        "margin": 1.1999999999999993,
+        "case_overlap": 0.0,
+        "plate_overlap": 0.0
+      },
+      {
+        "length": 12,
+        "margin": -0.8000000000000007,
+        "case_overlap": 0.0,
+        "plate_overlap": 0.0
+      }
+    ],
+    "new-case_raw": {
+      "triangles": 4468,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "winding": 0,
+      "components": 1,
+      "volume": 3696.6341342510405,
+      "pass": true
+    },
+    "new-plate_raw": {
+      "triangles": 20870,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "winding": 0,
+      "components": 1,
+      "volume": 692.9683438307936,
+      "pass": true
+    }
+  },
+  {
+    "wall": 1.2,
+    "extension": 3.6,
+    "pilot_end": 14.049999999999999,
+    "roof_top": 16.75,
+    "roof_guard_missing": 0.0,
+    "positive_cut_outside": 0.0,
+    "plate_case_overlap": 0.0,
+    "insert_wall_missing": 0.0,
+    "bearing_area": 22.360599871190814,
+    "screw_lengths": [
+      {
+        "length": 8,
+        "margin": 3.5999999999999996,
+        "case_overlap": 0.0,
+        "plate_overlap": 0.0
+      },
+      {
+        "length": 10,
+        "margin": 1.5999999999999996,
+        "case_overlap": 0.0,
+        "plate_overlap": 0.0
+      },
+      {
+        "length": 12,
+        "margin": -0.40000000000000036,
+        "case_overlap": 0.0,
+        "plate_overlap": 0.0
+      }
+    ]
+  },
+  {
+    "wall": 0.8,
+    "extension": 4.0,
+    "pilot_end": 14.45,
+    "roof_top": 17.15,
+    "roof_guard_missing": 0.0,
+    "positive_cut_outside": 0.0,
+    "plate_case_overlap": 0.0,
+    "insert_wall_missing": 0.0,
+    "bearing_area": 22.360599871190814,
+    "screw_lengths": [
+      {
+        "length": 8,
+        "margin": 4.0,
+        "case_overlap": 0.0,
+        "plate_overlap": 0.0
+      },
+      {
+        "length": 10,
+        "margin": 2.0,
+        "case_overlap": 0.0,
+        "plate_overlap": 0.0
+      },
+      {
+        "length": 12,
+        "margin": 0.0,
+        "case_overlap": 0.0,
+        "plate_overlap": 0.0
+      }
+    ]
+  }
+]

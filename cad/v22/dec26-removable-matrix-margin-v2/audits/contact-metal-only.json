@@ -1,0 +1,50 @@
+{
+  "row-1": {
+    "pin": "D16",
+    "actual_intended_tail_overlap_mm3": 0.013918814498125596,
+    "all_other_tail_overlap_mm3": 0.0,
+    "metal_contact_outside_intended_guard_mm3": 0
+  },
+  "row-2": {
+    "pin": "D10",
+    "actual_intended_tail_overlap_mm3": 0.013918814498111245,
+    "all_other_tail_overlap_mm3": 0.0,
+    "metal_contact_outside_intended_guard_mm3": 0
+  },
+  "row-3": {
+    "pin": "D8",
+    "actual_intended_tail_overlap_mm3": 0.013918805275041225,
+    "all_other_tail_overlap_mm3": 0.0,
+    "metal_contact_outside_intended_guard_mm3": 0
+  },
+  "column-1": {
+    "pin": "D2",
+    "actual_intended_tail_overlap_mm3": 0.013918805275037324,
+    "all_other_tail_overlap_mm3": 0.0,
+    "metal_contact_outside_intended_guard_mm3": 0
+  },
+  "column-2": {
+    "pin": "D3",
+    "actual_intended_tail_overlap_mm3": 0.01391880527503734,
+    "all_other_tail_overlap_mm3": 0.0,
+    "metal_contact_outside_intended_guard_mm3": 0
+  },
+  "column-3": {
+    "pin": "D4",
+    "actual_intended_tail_overlap_mm3": 0.013918805275148728,
+    "all_other_tail_overlap_mm3": 0.0,
+    "metal_contact_outside_intended_guard_mm3": 0
+  },
+  "column-4": {
+    "pin": "D5",
+    "actual_intended_tail_overlap_mm3": 0.013918805275037341,
+    "all_other_tail_overlap_mm3": 0.0,
+    "metal_contact_outside_intended_guard_mm3": 0
+  },
+  "column-5": {
+    "pin": "D6",
+    "actual_intended_tail_overlap_mm3": 0.01391880527503734,
+    "all_other_tail_overlap_mm3": 0.0,
+    "metal_contact_outside_intended_guard_mm3": 0
+  }
+}

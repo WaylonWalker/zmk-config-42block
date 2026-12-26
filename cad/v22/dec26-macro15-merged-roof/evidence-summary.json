@@ -1,0 +1,1908 @@
+{
+  "scope": "isolated source-native local representative only; no full body correction or manufacturing release",
+  "cold_source_commit": "7943b6cb7523f977fca008e6e2e74c3a9dc71219",
+  "cold_source_sha256": "5dc9874fcc0fc0ba30a45dfcaddb11b93be9eb03eb34d116dafa57a25509bdf7",
+  "cold_run": 51899193672,
+  "cold_artifact": 17892973509,
+  "input_hashes": {
+    "case.step": "d42b2ea3cb738019084ce65d19fc2cf2a60d1ca8bf65331bf3aff73d614426b9",
+    "case-PRINT.stl": "7e110311a4a2712b6226e3cb8af9ae34880a78e1d9aa6cbbc3dc5638cfe8836d",
+    "proof.json": "63aed3db689b040bf4f5db880a2b464247e116f28aa4613e1036aed8296eed0b"
+  },
+  "local_crop_mm": [
+    -16.7,
+    -83.7,
+    -0.05,
+    9.3,
+    -67.7,
+    18.2
+  ],
+  "prior_exact_material_boolean_difference_mm3": {
+    "authentic_minus_source": 0,
+    "source_minus_authentic": 0
+  },
+  "original_source_volume_mm3": 5008.023382235987,
+  "original_authentic_volume_mm3": 5008.023383877263,
+  "native_floor_mm": 0.8,
+  "native_removed_mm3": 33.75984604306153,
+  "authentic_removed_mm3": 33.75984605069373,
+  "native_removed_bounds_mm": [
+    -13.997710341465478,
+    -75.50000010000007,
+    0.7999998999999982,
+    7.997710341465477,
+    -73.48813300924016,
+    3.1000001
+  ],
+  "after_native_and_authentic_valid_single_solids": true,
+  "first_sampled_layer_area_mm2": {
+    "before": 99.965,
+    "after": 99.965
+  },
+  "raw_profiles": {
+    "before": {
+      "source_stl_sha256": "e9cddd5de4a65614940e16c27a9e58982a2c73af5e4fd4808f5207d9c0c4468f",
+      "raw_mesh_validation": {
+        "input": "native-source-local.stl",
+        "sha256": "e9cddd5de4a65614940e16c27a9e58982a2c73af5e4fd4808f5207d9c0c4468f",
+        "passed": true,
+        "faces": 20142,
+        "audited_faces": 20142,
+        "vertices": 10073,
+        "edges": 30213,
+        "edge_face_components": 1,
+        "expected_components": 1,
+        "component_count_matches": true,
+        "repeated_vertex_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonmanifold_vertices": 0,
+        "disconnected_vertex_links": 0,
+        "vertex_link_examples": [],
+        "zero_area_faces": 0,
+        "nonfinite_normal_faces": 0,
+        "signed_volume_mm3": 5008.372071321211
+      },
+      "summary": {
+        "occupied_layers": 90,
+        "first_occupied_layer_index": 0,
+        "last_occupied_layer_index": 89,
+        "first_layer_sampled_area_mm2": 99.96500000000002,
+        "nominal_risk_layers": 48,
+        "robust_risk_layers": 23,
+        "max_finite_previous_layer_growth_mm": 5.4,
+        "any_noninitial_occupied_layer_without_previous_occupied_layer": false,
+        "max_nominal_risk_area_mm2": 47.38750000000001,
+        "max_robust_risk_area_mm2": 46.30000000000001,
+        "max_robust_unresolved_area_mm2": 46.30000000000001,
+        "max_candidate_anchored_gap_span_mm": 5.800000190734863,
+        "robust_section_island_layer_count": 2,
+        "robust_thin_core_island_layer_count_diagnostic": 2
+      },
+      "status": "blocked_sampled_island"
+    },
+    "after": {
+      "source_stl_sha256": "9b3af5e17ada82507e390e14c66e0b6953fcbb953afae891c5cc90ac819243cf",
+      "raw_mesh_validation": {
+        "input": "native-source-candidate.stl",
+        "sha256": "9b3af5e17ada82507e390e14c66e0b6953fcbb953afae891c5cc90ac819243cf",
+        "passed": true,
+        "faces": 20106,
+        "audited_faces": 20106,
+        "vertices": 10055,
+        "edges": 30159,
+        "edge_face_components": 1,
+        "expected_components": 1,
+        "component_count_matches": true,
+        "repeated_vertex_faces": 0,
+        "duplicate_faces": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "nonmanifold_vertices": 0,
+        "disconnected_vertex_links": 0,
+        "vertex_link_examples": [],
+        "zero_area_faces": 0,
+        "nonfinite_normal_faces": 0,
+        "signed_volume_mm3": 4974.611893499478
+      },
+      "summary": {
+        "occupied_layers": 90,
+        "first_occupied_layer_index": 0,
+        "last_occupied_layer_index": 89,
+        "first_layer_sampled_area_mm2": 99.96500000000002,
+        "nominal_risk_layers": 48,
+        "robust_risk_layers": 24,
+        "max_finite_previous_layer_growth_mm": 5.4,
+        "any_noninitial_occupied_layer_without_previous_occupied_layer": false,
+        "max_nominal_risk_area_mm2": 47.38750000000001,
+        "max_robust_risk_area_mm2": 46.30000000000001,
+        "max_robust_unresolved_area_mm2": 46.30000000000001,
+        "max_candidate_anchored_gap_span_mm": 5.800000190734863,
+        "robust_section_island_layer_count": 1,
+        "robust_thin_core_island_layer_count_diagnostic": 2
+      },
+      "status": "blocked_sampled_island"
+    }
+  },
+  "fine_focus": {
+    "before_0.05": {
+      "source_stl_sha256": "e9cddd5de4a65614940e16c27a9e58982a2c73af5e4fd4808f5207d9c0c4468f",
+      "grid_xy_mm": 0.05,
+      "layer_z_mm": 0.2,
+      "rows": [
+        {
+          "z_center_mm": 1.3000000000000003,
+          "section_islands": [
+            {
+              "area_mm2": 4.0425,
+              "minimum_prior_distance_mm": 1.6620770138594663,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -8.7,
+                -74.6,
+                2.1000000000000014,
+                -74.19999999999999
+              ],
+              "minimum_focus_margin_mm": 5.199999999999989,
+              "interior_bounded_prior_distance": true
+            }
+          ]
+        },
+        {
+          "z_center_mm": 2.1,
+          "section_islands": [
+            {
+              "area_mm2": 0.32000000000000006,
+              "minimum_prior_distance_mm": 4.05,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -16.2,
+                -69.1,
+                -13.0,
+                -69.0
+              ],
+              "minimum_focus_margin_mm": 0.0,
+              "interior_bounded_prior_distance": false
+            }
+          ]
+        }
+      ]
+    },
+    "before_0.025": {
+      "source_stl_sha256": "e9cddd5de4a65614940e16c27a9e58982a2c73af5e4fd4808f5207d9c0c4468f",
+      "grid_xy_mm": 0.025,
+      "layer_z_mm": 0.2,
+      "rows": [
+        {
+          "z_center_mm": 1.3000000000000003,
+          "section_islands": [
+            {
+              "area_mm2": 4.0356250000000005,
+              "minimum_prior_distance_mm": 1.6095418602819873,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -8.75,
+                -74.6,
+                2.1000000000000014,
+                -74.2
+              ],
+              "minimum_focus_margin_mm": 5.200000000000003,
+              "interior_bounded_prior_distance": true
+            }
+          ]
+        },
+        {
+          "z_center_mm": 2.1,
+          "section_islands": [
+            {
+              "area_mm2": 0.32000000000000006,
+              "minimum_prior_distance_mm": 4.025,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -16.2,
+                -69.1,
+                -13.0,
+                -69.0
+              ],
+              "minimum_focus_margin_mm": 0.0,
+              "interior_bounded_prior_distance": false
+            }
+          ]
+        }
+      ]
+    },
+    "after_0.05": {
+      "source_stl_sha256": "9b3af5e17ada82507e390e14c66e0b6953fcbb953afae891c5cc90ac819243cf",
+      "grid_xy_mm": 0.05,
+      "layer_z_mm": 0.2,
+      "rows": [
+        {
+          "z_center_mm": 2.1,
+          "section_islands": [
+            {
+              "area_mm2": 0.32000000000000006,
+              "minimum_prior_distance_mm": 4.05,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -16.2,
+                -69.1,
+                -13.0,
+                -69.0
+              ],
+              "minimum_focus_margin_mm": 0.0,
+              "interior_bounded_prior_distance": false
+            }
+          ]
+        }
+      ]
+    },
+    "after_0.025": {
+      "source_stl_sha256": "9b3af5e17ada82507e390e14c66e0b6953fcbb953afae891c5cc90ac819243cf",
+      "grid_xy_mm": 0.025,
+      "layer_z_mm": 0.2,
+      "rows": [
+        {
+          "z_center_mm": 2.1,
+          "section_islands": [
+            {
+              "area_mm2": 0.32000000000000006,
+              "minimum_prior_distance_mm": 4.025,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -16.2,
+                -69.1,
+                -13.0,
+                -69.0
+              ],
+              "minimum_focus_margin_mm": 0.0,
+              "interior_bounded_prior_distance": false
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "diagram_sha256": "ef21d90e4cac4411cb274490c3b483caa4fef0e5bd6c17dbdc16e22c5c1c281d",
+  "guard_audit_status": "Both expanded exact local source/native guard replays completed. No full body/printer release. Ramp remains preferred localized geometric candidate subject to identified reset retention and battery rim ligament checks.",
+  "paired_guard_proof": {
+    "scope": "Exact regenerated source-native local representative from actual cold producer, corrected raceway roof only; actual authenticated cold STEP used for separate read-only local material proof. No full-body edit, manufacturing release or installed wire certification.",
+    "source_commit": "7943b6cb7523f977fca008e6e2e74c3a9dc71219",
+    "source_digest": "5dc9874fcc0fc0ba30a45dfcaddb11b93be9eb03eb34d116dafa57a25509bdf7",
+    "case_step_sha256": "d42b2ea3cb738019084ce65d19fc2cf2a60d1ca8bf65331bf3aff73d614426b9",
+    "case_print_stl_sha256": "7e110311a4a2712b6226e3cb8af9ae34880a78e1d9aa6cbbc3dc5638cfe8836d",
+    "cold_proof_sha256": "63aed3db689b040bf4f5db880a2b464247e116f28aa4613e1036aed8296eed0b",
+    "crop_xyz_bounds_mm": [
+      -16.7,
+      -83.7,
+      -0.05,
+      9.3,
+      -67.7,
+      18.2
+    ],
+    "prior_source_material_equivalence": {
+      "a_minus_b_mm3": 0,
+      "b_minus_a_mm3": 0,
+      "absolute_total_volume_difference_mm3": 1.5825207810848951e-09
+    },
+    "corrected_source_material_equivalence": {
+      "a_minus_b_mm3": 0,
+      "b_minus_a_mm3": 0,
+      "absolute_total_volume_difference_mm3": 2.4019755073823035e-09
+    },
+    "prior_source_volume_mm3": 5008.02338387568,
+    "corrected_source_volume_mm3": 4974.263537947283,
+    "removed_material_mm3": 33.75984604306153,
+    "added_material_mm3": 0,
+    "removed_bounds_xyz_mm": [
+      -13.997710341465478,
+      -75.50000010000007,
+      0.7999998999999982,
+      7.997710341465477,
+      -73.48813300924016,
+      3.1000001
+    ],
+    "new_cutter_bounds_xyz_mm": [
+      -14.0000001,
+      -76.1000001,
+      0.7999999000000001,
+      8.0000001,
+      -73.3999999,
+      3.1000001
+    ],
+    "below_floor_removed_mm3": 0.0,
+    "stations": [
+      {
+        "x": -14.0,
+        "y": -75.5,
+        "peak": 2.199,
+        "width": 0.8
+      },
+      {
+        "x": -11.25,
+        "y": -74.9,
+        "peak": 2.8,
+        "width": 2.4
+      },
+      {
+        "x": -8.5,
+        "y": -74.6,
+        "peak": 3.1,
+        "width": 2.4
+      },
+      {
+        "x": 2.5,
+        "y": -74.6,
+        "peak": 3.1,
+        "width": 2.4
+      },
+      {
+        "x": 5.25,
+        "y": -74.9,
+        "peak": 2.8,
+        "width": 2.4
+      },
+      {
+        "x": 8.0,
+        "y": -75.5,
+        "peak": 2.199,
+        "width": 0.8
+      }
+    ],
+    "floor_mm": 0.8,
+    "old_cavity_connectivity": {
+      "service": {
+        "old_void_material_overlap_mm3": 0,
+        "new_void_material_overlap_mm3": 0,
+        "new_cutter_common_with_old_void_mm3": 31.069786419014406
+      },
+      "reset-bypass": {
+        "old_void_material_overlap_mm3": 0,
+        "new_void_material_overlap_mm3": 0,
+        "new_cutter_common_with_old_void_mm3": 24.258043003245888
+      },
+      "battery-positive-exit": {
+        "old_void_material_overlap_mm3": 0,
+        "new_void_material_overlap_mm3": 0,
+        "new_cutter_common_with_old_void_mm3": 2.119600042797691
+      },
+      "reset-raceway": {
+        "old_void_material_overlap_mm3": 0,
+        "new_void_material_overlap_mm3": 0,
+        "new_cutter_common_with_old_void_mm3": 0.0
+      }
+    },
+    "strip_exact_test": {
+      "box_xyz_bounds_mm": [
+        -0.05,
+        -74.59,
+        1.29,
+        0.05,
+        -74.21,
+        1.31
+      ],
+      "prior_material_mm3": 0.00076000000000002,
+      "corrected_material_mm3": 0
+    },
+    "protected_guards": {
+      "mounts": {
+        "(-38, 49.5)": 0.0,
+        "(38, 49.5)": 0.0,
+        "(10, -83.5)": 0.0,
+        "(49, -83.5)": 0.0,
+        "(44.5, -53.5)": 0.0
+      },
+      "key_marker_overlap_mm3": 0.0,
+      "key_region_overlap_mm3": 0.0,
+      "key_region_distance_mm": 33.39999999999999,
+      "five_column_guard_overlap_mm3": 0.0
+    },
+    "hardware_receiving_cavity_checks": {
+      "battery_M4": {
+        "removed_material_overlap_mm3": 0.0,
+        "new_cutter_void_overlap_mm3": 0.0,
+        "removed_distance_to_void_mm": 36.91375721319547
+      },
+      "nRF": {
+        "removed_material_overlap_mm3": 0.0,
+        "new_cutter_void_overlap_mm3": 0.0,
+        "removed_distance_to_void_mm": 4.902289758534568
+      },
+      "power": {
+        "removed_material_overlap_mm3": 0.0,
+        "new_cutter_void_overlap_mm3": 0.0,
+        "removed_distance_to_void_mm": 15.839911019426701
+      },
+      "reset": {
+        "removed_material_overlap_mm3": 0,
+        "new_cutter_void_overlap_mm3": 3.7878606016401806,
+        "removed_distance_to_void_mm": 0.0
+      },
+      "battery_cavity": {
+        "removed_material_overlap_mm3": 0,
+        "new_cutter_void_overlap_mm3": 1.1259572678572491,
+        "removed_distance_to_void_mm": 0.0
+      },
+      "battery_rim": {
+        "removed_material_overlap_mm3": 0.0,
+        "new_cutter_void_overlap_mm3": 0.0,
+        "removed_distance_to_void_mm": 1.7950908177691065
+      },
+      "battery_latch": {
+        "removed_material_overlap_mm3": 0.0,
+        "new_cutter_void_overlap_mm3": 0.0,
+        "removed_distance_to_void_mm": 5.253808142671374
+      }
+    },
+    "hardware_positive_checks": {
+      "source-pack": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 5.039999999999992
+      },
+      "source-pack-clearance": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 4.640000000000001
+      },
+      "source-reset-holder": {
+        "new_tool_overlap_mm3": 2.0147363122824604,
+        "removed_material_overlap_mm3": 0,
+        "removed_material_distance_mm": 0.12499999999990707
+      },
+      "source-power-holder": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 16.47356782287863
+      },
+      "cold-cover": {
+        "new_tool_overlap_mm3": 0,
+        "removed_material_overlap_mm3": 0,
+        "removed_material_distance_mm": 0.799999999999998
+      },
+      "cold-door": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 2.4247310295892435
+      },
+      "pending-withdrawal": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 13.001289758534526
+      },
+      "pending-main": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 12.845886277402
+      },
+      "pending-keeper": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 23.788606822940242
+      },
+      "pending-female-housing": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 14.126589508365893
+      },
+      "pending-female-metal": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 14.720300905127496
+      },
+      "pending-moving-board": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 13.008456437311088
+      },
+      "pending-male-housing": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 13.24668954282358
+      },
+      "pending-male-metal": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 13.942459333859968
+      },
+      "pending-sled-screws": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 24.838987076127452
+      }
+    },
+    "historical_route_audit_sha256": "049bb4af08a1db75799d8cb3163fed3babe9f233ab48f1eb33c0047d045db793",
+    "pending_route_audit_sha256": "90b8e8657df7066d02efeb330be5ccd3853a193f31b4c6e63342bbcf60a7a53c",
+    "pending_positive_step_sha256": {
+      "withdrawal": "6fe46523636095230b05966fe22031d0dd68b076e2dbca91473c465f6d3f49bf",
+      "main": "ff9c4c22da6dbb5e64fbe808956dd2de806a85b8578bba2ce31ff35fe03e64f9",
+      "keeper": "6d5f70a2148f68af26879096d29ce622cdadb1cd24b895ab079fcc7002939834",
+      "female-housing": "2081712b0b745d73740af88b7f2a520696185b3a26ca3bb27c83baf42143205e",
+      "female-metal": "93fc2e817e17346bfe47edb0f4409a4cd4352caaedb94eb42ff3bc74be23b858",
+      "moving-board": "6af25f9f081a8417d0760a3248658b4981c0af6b70f798f4edd5ff7e8a1ed062",
+      "male-housing": "8aa36d3fbee99625cba1050d969ba4d67efce46a6af253180e3dd2469bcbda4c",
+      "male-metal": "bc1191e07b118072011dec3a724f2f1802fe16defa2df7e587f1d71094c94581",
+      "sled-screws": "7ca0dd6f3d7b53ce11917f8ce28077a907c65ed35bef1ea5e2643a2e41ba460c"
+    },
+    "actual_wire_guard_checks": {
+      "historical/battery-positive-feed": {
+        "length_mm": 51.79194415639983,
+        "minimum_bend_radius_mm": 2.0,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "historical/switch-positive-return": {
+        "length_mm": 93.95486477671713,
+        "minimum_bend_radius_mm": 1.1159999999999988,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "historical/battery-negative-direct": {
+        "length_mm": 65.12463189144216,
+        "minimum_bend_radius_mm": 1.0709999999999982,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "historical/reset-RST": {
+        "length_mm": 41.24949736654026,
+        "minimum_bend_radius_mm": 0.8443228055666852,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0.0
+      },
+      "historical/reset-GND": {
+        "length_mm": 41.43091851065723,
+        "minimum_bend_radius_mm": 0.8700374991918469,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0.0
+      },
+      "pending/battery-positive-feed": {
+        "length_mm": 51.79194415639983,
+        "minimum_bend_radius_mm": 2.0,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "pending/switch-positive-return": {
+        "length_mm": 83.82513082857926,
+        "minimum_bend_radius_mm": 1.6157941651596566,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "pending/battery-negative-direct": {
+        "length_mm": 69.84681603097616,
+        "minimum_bend_radius_mm": 1.7459999999999982,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "pending/reset-RST": {
+        "length_mm": 41.24949736654026,
+        "minimum_bend_radius_mm": 0.8443228055666852,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0.0
+      },
+      "pending/reset-GND": {
+        "length_mm": 41.43091851065723,
+        "minimum_bend_radius_mm": 0.8700374991918469,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0.0
+      }
+    },
+    "raw": {
+      "source-before": {
+        "step_sha256": "b91279eddea88f8e160b422a6dece62bb7b593287b28f5ac8e501063c2c6108f",
+        "raw_mesh": {
+          "input": "source-before.stl",
+          "sha256": "0e9b652af642f451a965ff8258fc784adcaf5dedc118b25ac32e18e3eac4276d",
+          "passed": true,
+          "faces": 20162,
+          "audited_faces": 20162,
+          "vertices": 10083,
+          "edges": 30243,
+          "edge_face_components": 1,
+          "expected_components": 1,
+          "component_count_matches": true,
+          "repeated_vertex_faces": 0,
+          "duplicate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_winding_edges": 0,
+          "nonmanifold_vertices": 0,
+          "disconnected_vertex_links": 0,
+          "vertex_link_examples": [],
+          "zero_area_faces": 0,
+          "nonfinite_normal_faces": 0,
+          "signed_volume_mm3": 5008.370103278486
+        }
+      },
+      "source-after": {
+        "step_sha256": "e1e205426ec1dcf5c58d829479b2c83e91142f052d3abd7b23e07954a77ce915",
+        "raw_mesh": {
+          "input": "source-after.stl",
+          "sha256": "9b3af5e17ada82507e390e14c66e0b6953fcbb953afae891c5cc90ac819243cf",
+          "passed": true,
+          "faces": 20106,
+          "audited_faces": 20106,
+          "vertices": 10055,
+          "edges": 30159,
+          "edge_face_components": 1,
+          "expected_components": 1,
+          "component_count_matches": true,
+          "repeated_vertex_faces": 0,
+          "duplicate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_winding_edges": 0,
+          "nonmanifold_vertices": 0,
+          "disconnected_vertex_links": 0,
+          "vertex_link_examples": [],
+          "zero_area_faces": 0,
+          "nonfinite_normal_faces": 0,
+          "signed_volume_mm3": 4974.611893499478
+        }
+      },
+      "actual-before": {
+        "step_sha256": "9e0b18789df55c98195c434e9c0e228a7c42bf07191bfaabfb66c0ed76271d31",
+        "raw_mesh": {
+          "input": "actual-before.stl",
+          "sha256": "a81767f970111ce1aa8dcada7cc8a84c13d0c552464ea34eca21c19c0a3f0b8f",
+          "passed": true,
+          "faces": 20162,
+          "audited_faces": 20162,
+          "vertices": 10083,
+          "edges": 30243,
+          "edge_face_components": 1,
+          "expected_components": 1,
+          "component_count_matches": true,
+          "repeated_vertex_faces": 0,
+          "duplicate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_winding_edges": 0,
+          "nonmanifold_vertices": 0,
+          "disconnected_vertex_links": 0,
+          "vertex_link_examples": [],
+          "zero_area_faces": 0,
+          "nonfinite_normal_faces": 0,
+          "signed_volume_mm3": 5008.37041130676
+        }
+      },
+      "actual-after": {
+        "step_sha256": "74dc14e4550b9f02ea38cebb3d2263b93aab87c3579613f3420f5c6d4fbb2b42",
+        "raw_mesh": {
+          "input": "actual-after.stl",
+          "sha256": "7aa8fdff0d448245703f5e4712673203ed4a84fcf52415adb8747c592c00061c",
+          "passed": true,
+          "faces": 20132,
+          "audited_faces": 20132,
+          "vertices": 10068,
+          "edges": 30198,
+          "edge_face_components": 1,
+          "expected_components": 1,
+          "component_count_matches": true,
+          "repeated_vertex_faces": 0,
+          "duplicate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_winding_edges": 0,
+          "nonmanifold_vertices": 0,
+          "disconnected_vertex_links": 0,
+          "vertex_link_examples": [],
+          "zero_area_faces": 0,
+          "nonfinite_normal_faces": 0,
+          "signed_volume_mm3": 4974.6118397379805
+        }
+      }
+    }
+  },
+  "one_sided_ramp_trial": {
+    "source_stl_sha256": "4c13cd3c14f89fad567d0c3c33d66a31c6b4b18a54e8143945834633db191996",
+    "raw_mesh_validation": {
+      "input": "trial-ramp.stl",
+      "sha256": "4c13cd3c14f89fad567d0c3c33d66a31c6b4b18a54e8143945834633db191996",
+      "passed": true,
+      "faces": 20200,
+      "audited_faces": 20200,
+      "vertices": 10102,
+      "edges": 30300,
+      "edge_face_components": 1,
+      "expected_components": 1,
+      "component_count_matches": true,
+      "repeated_vertex_faces": 0,
+      "duplicate_faces": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "nonmanifold_vertices": 0,
+      "disconnected_vertex_links": 0,
+      "vertex_link_examples": [],
+      "zero_area_faces": 0,
+      "nonfinite_normal_faces": 0,
+      "signed_volume_mm3": 4942.439447371892
+    },
+    "summary": {
+      "occupied_layers": 90,
+      "first_occupied_layer_index": 0,
+      "last_occupied_layer_index": 89,
+      "first_layer_sampled_area_mm2": 99.96500000000002,
+      "nominal_risk_layers": 48,
+      "robust_risk_layers": 28,
+      "max_finite_previous_layer_growth_mm": 5.4,
+      "any_noninitial_occupied_layer_without_previous_occupied_layer": false,
+      "max_nominal_risk_area_mm2": 47.38750000000001,
+      "max_robust_risk_area_mm2": 46.30000000000001,
+      "max_robust_unresolved_area_mm2": 46.30000000000001,
+      "max_candidate_anchored_gap_span_mm": 5.800000190734863,
+      "robust_section_island_layer_count": 1,
+      "robust_thin_core_island_layer_count_diagnostic": 2
+    },
+    "status": "blocked_sampled_island",
+    "removed_volume_mm3": 65.93178156621616,
+    "fine_focus_rows": {
+      ".05": [
+        {
+          "z_center_mm": 2.1,
+          "section_islands": [
+            {
+              "area_mm2": 0.32000000000000006,
+              "minimum_prior_distance_mm": 4.05,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -16.2,
+                -69.1,
+                -13.0,
+                -69.0
+              ],
+              "minimum_focus_margin_mm": 0.0,
+              "interior_bounded_prior_distance": false
+            }
+          ]
+        },
+        {
+          "z_center_mm": 3.9000000000000004,
+          "section_islands": [
+            {
+              "area_mm2": 0.0025000000000000005,
+              "minimum_prior_distance_mm": 3.1500000000000004,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -16.2,
+                -82.0,
+                -16.150000000000002,
+                -81.94999999999999
+              ],
+              "minimum_focus_margin_mm": 0.0,
+              "interior_bounded_prior_distance": false
+            }
+          ]
+        }
+      ],
+      ".025": [
+        {
+          "z_center_mm": 2.1,
+          "section_islands": [
+            {
+              "area_mm2": 0.32000000000000006,
+              "minimum_prior_distance_mm": 4.025,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -16.2,
+                -69.1,
+                -13.0,
+                -69.0
+              ],
+              "minimum_focus_margin_mm": 0.0,
+              "interior_bounded_prior_distance": false
+            }
+          ]
+        },
+        {
+          "z_center_mm": 3.9000000000000004,
+          "section_islands": [
+            {
+              "area_mm2": 0.0031250000000000006,
+              "minimum_prior_distance_mm": 3.125,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -16.2,
+                -82.0,
+                -16.125,
+                -81.95
+              ],
+              "minimum_focus_margin_mm": 0.0,
+              "interior_bounded_prior_distance": false
+            }
+          ]
+        }
+      ]
+    },
+    "robust_growth_rows": [
+      {
+        "z_center_mm": 2.1,
+        "robust_risk_area_mm2": 0.15750000000000003,
+        "max_growth_mm": 0.75,
+        "largest_risk_regions": [
+          {
+            "area_mm2": 0.06000000000000001,
+            "max_growth_mm": 0.75,
+            "span_xy_mm": [
+              0.65,
+              0.2
+            ],
+            "bbox_xy_mm": [
+              -13.700000762939455,
+              -83.69999694824219,
+              -13.050000762939455,
+              -83.49999694824218
+            ],
+            "robust_area_mm2": 0.04250000000000001,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.06000000000000001,
+            "max_growth_mm": 0.75,
+            "span_xy_mm": [
+              0.65,
+              0.2
+            ],
+            "bbox_xy_mm": [
+              -11.950000762939453,
+              -83.69999694824219,
+              -11.300000762939455,
+              -83.49999694824218
+            ],
+            "robust_area_mm2": 0.04250000000000001,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.04500000000000001,
+            "max_growth_mm": 0.447213595499958,
+            "span_xy_mm": [
+              0.4,
+              0.2
+            ],
+            "bbox_xy_mm": [
+              -11.800000762939455,
+              -73.09999694824218,
+              -11.400000762939454,
+              -72.89999694824218
+            ],
+            "robust_area_mm2": 0.022500000000000006,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.04250000000000001,
+            "max_growth_mm": 0.5385164807134505,
+            "span_xy_mm": [
+              0.5,
+              0.15000000000000002
+            ],
+            "bbox_xy_mm": [
+              -3.400000762939454,
+              -75.74999694824218,
+              -2.900000762939454,
+              -75.59999694824218
+            ],
+            "robust_area_mm2": 0.025000000000000005,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.04250000000000001,
+            "max_growth_mm": 0.5385164807134505,
+            "span_xy_mm": [
+              0.5,
+              0.15000000000000002
+            ],
+            "bbox_xy_mm": [
+              -7.1000007629394535,
+              -75.74999694824218,
+              -6.6000007629394535,
+              -75.59999694824218
+            ],
+            "robust_area_mm2": 0.025000000000000005,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              -11.550000762939455,
+              -77.44999694824219,
+              -11.500000762939454,
+              -77.39999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              6.049999237060547,
+              -73.59999694824218,
+              6.099999237060548,
+              -73.54999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.25,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              5.999999237060546,
+              -73.54999694824218,
+              6.049999237060547,
+              -73.49999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          }
+        ]
+      },
+      {
+        "z_center_mm": 3.1,
+        "robust_risk_area_mm2": 0.0025000000000000005,
+        "max_growth_mm": 0.30000000000000004,
+        "largest_risk_regions": [
+          {
+            "area_mm2": 0.010000000000000002,
+            "max_growth_mm": 0.30000000000000004,
+            "span_xy_mm": [
+              0.15000000000000002,
+              0.1
+            ],
+            "bbox_xy_mm": [
+              4.799999237060547,
+              -73.59999694824218,
+              4.9499992370605455,
+              -73.49999694824218
+            ],
+            "robust_area_mm2": 0.0025000000000000005,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.005000000000000001,
+            "max_growth_mm": 0.25495097567963926,
+            "span_xy_mm": [
+              0.1,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              -10.450000762939453,
+              -73.29999694824218,
+              -10.350000762939455,
+              -73.24999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              -13.000000762939454,
+              -70.09999694824218,
+              -12.950000762939455,
+              -70.04999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          }
+        ]
+      },
+      {
+        "z_center_mm": 3.3000000000000003,
+        "robust_risk_area_mm2": 0.0075000000000000015,
+        "max_growth_mm": 0.35000000000000003,
+        "largest_risk_regions": [
+          {
+            "area_mm2": 0.0175,
+            "max_growth_mm": 0.35000000000000003,
+            "span_xy_mm": [
+              0.2,
+              0.15000000000000002
+            ],
+            "bbox_xy_mm": [
+              4.4499992370605455,
+              -73.64999694824218,
+              4.649999237060548,
+              -73.49999694824218
+            ],
+            "robust_area_mm2": 0.0075000000000000015,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              -12.950000762939455,
+              -70.29999694824218,
+              -12.900000762939454,
+              -70.24999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              -10.200000762939453,
+              -73.34999694824218,
+              -10.150000762939454,
+              -73.29999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          }
+        ]
+      },
+      {
+        "z_center_mm": 3.9000000000000004,
+        "robust_risk_area_mm2": 0.005000000000000001,
+        "max_growth_mm": 0.35000000000000003,
+        "largest_risk_regions": [
+          {
+            "area_mm2": 0.015000000000000003,
+            "max_growth_mm": 0.35000000000000003,
+            "span_xy_mm": [
+              0.2,
+              0.15000000000000002
+            ],
+            "bbox_xy_mm": [
+              3.3999992370605483,
+              -73.64999694824218,
+              3.5999992370605476,
+              -73.49999694824218
+            ],
+            "robust_area_mm2": 0.005000000000000001,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.005000000000000001,
+            "max_growth_mm": 0.25495097567963926,
+            "span_xy_mm": [
+              0.1,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              -9.500000762939454,
+              -73.54999694824218,
+              -9.400000762939454,
+              -73.49999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              -12.800000762939455,
+              -70.89999694824218,
+              -12.750000762939454,
+              -70.84999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          }
+        ]
+      },
+      {
+        "z_center_mm": 4.1,
+        "robust_risk_area_mm2": 0.010000000000000002,
+        "max_growth_mm": 0.30000000000000004,
+        "largest_risk_regions": [
+          {
+            "area_mm2": 0.012500000000000002,
+            "max_growth_mm": 0.30000000000000004,
+            "span_xy_mm": [
+              0.2,
+              0.1
+            ],
+            "bbox_xy_mm": [
+              3.049999237060547,
+              -73.59999694824218,
+              3.249999237060546,
+              -73.49999694824218
+            ],
+            "robust_area_mm2": 0.005000000000000001,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.012500000000000002,
+            "max_growth_mm": 0.30000000000000004,
+            "span_xy_mm": [
+              0.2,
+              0.1
+            ],
+            "bbox_xy_mm": [
+              -9.250000762939454,
+              -73.59999694824218,
+              -9.050000762939455,
+              -73.49999694824218
+            ],
+            "robust_area_mm2": 0.005000000000000001,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              9.099999237060548,
+              -78.39999694824218,
+              9.149999237060548,
+              -78.34999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              8.449999237060545,
+              -78.54999694824218,
+              8.499999237060546,
+              -78.49999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              8.299999237060547,
+              -78.59999694824218,
+              8.349999237060548,
+              -78.54999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              8.149999237060548,
+              -78.64999694824218,
+              8.199999237060545,
+              -78.59999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              7.999999237060546,
+              -78.69999694824219,
+              8.049999237060547,
+              -78.64999694824218
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          },
+          {
+            "area_mm2": 0.0025000000000000005,
+            "max_growth_mm": 0.20615528128088306,
+            "span_xy_mm": [
+              0.05,
+              0.05
+            ],
+            "bbox_xy_mm": [
+              7.899999237060548,
+              -78.74999694824218,
+              7.9499992370605455,
+              -78.69999694824219
+            ],
+            "robust_area_mm2": 0.0,
+            "xy_bridge_candidate_area_mm2": 0.0,
+            "max_candidate_anchored_gap_span_mm": 0.0
+          }
+        ]
+      }
+    ],
+    "diagram_sha256": "e29ad670940df867dca920e1999e10848a9809c419aa45af8464b166516c9537"
+  },
+  "ramp_reset_reference_annular_material_probe": [
+    {
+      "z_mm": [
+        0,
+        0.7
+      ],
+      "reference_inner_radius_mm": 6.125,
+      "radial_probe_thickness_mm": 0.5,
+      "material_before_mm3": 2.433232411707422,
+      "removed_mm3": 0,
+      "removed_fraction": 0.0
+    },
+    {
+      "z_mm": [
+        0,
+        0.7
+      ],
+      "reference_inner_radius_mm": 6.125,
+      "radial_probe_thickness_mm": 1.0,
+      "material_before_mm3": 4.846056932259871,
+      "removed_mm3": 0,
+      "removed_fraction": 0.0
+    },
+    {
+      "z_mm": [
+        0.7,
+        1.2
+      ],
+      "reference_inner_radius_mm": 5.8,
+      "radial_probe_thickness_mm": 0.5,
+      "material_before_mm3": 1.62903670096616,
+      "removed_mm3": 0.031321057860039137,
+      "removed_fraction": 0.01922673555572016
+    },
+    {
+      "z_mm": [
+        0.7,
+        1.2
+      ],
+      "reference_inner_radius_mm": 5.8,
+      "radial_probe_thickness_mm": 1.0,
+      "material_before_mm3": 3.5443428525414427,
+      "removed_mm3": 0.059774786379799605,
+      "removed_fraction": 0.01686484317874005
+    },
+    {
+      "z_mm": [
+        1.2,
+        2.2
+      ],
+      "reference_inner_radius_mm": 5.125,
+      "radial_probe_thickness_mm": 0.5,
+      "material_before_mm3": 5.362232646062351,
+      "removed_mm3": 0.5363909936572958,
+      "removed_fraction": 0.10003127970420751
+    },
+    {
+      "z_mm": [
+        1.2,
+        2.2
+      ],
+      "reference_inner_radius_mm": 5.125,
+      "radial_probe_thickness_mm": 1.0,
+      "material_before_mm3": 12.906830518672637,
+      "removed_mm3": 2.4361515612714486,
+      "removed_fraction": 0.18874901609244862
+    },
+    {
+      "z_mm": [
+        2.2,
+        3.1
+      ],
+      "reference_inner_radius_mm": 5.125,
+      "radial_probe_thickness_mm": 0.5,
+      "material_before_mm3": 8.644232838515933,
+      "removed_mm3": 0.5363909936651714,
+      "removed_fraction": 0.06205189097581742
+    },
+    {
+      "z_mm": [
+        2.2,
+        3.1
+      ],
+      "reference_inner_radius_mm": 5.125,
+      "radial_probe_thickness_mm": 1.0,
+      "material_before_mm3": 17.953770618761403,
+      "removed_mm3": 2.4017925378305014,
+      "removed_fraction": 0.13377649680567194
+    },
+    {
+      "z_mm": [
+        3.1,
+        4.3
+      ],
+      "reference_inner_radius_mm": 5.125,
+      "radial_probe_thickness_mm": 0.5,
+      "material_before_mm3": 11.525643784687768,
+      "removed_mm3": 0,
+      "removed_fraction": 0.0
+    },
+    {
+      "z_mm": [
+        3.1,
+        4.3
+      ],
+      "reference_inner_radius_mm": 5.125,
+      "radial_probe_thickness_mm": 1.0,
+      "material_before_mm3": 23.95510975276382,
+      "removed_mm3": 0.04464840706229001,
+      "removed_fraction": 0.0018638364642490815
+    },
+    {
+      "z_mm": [
+        4.3,
+        8
+      ],
+      "reference_inner_radius_mm": 5.125,
+      "radial_probe_thickness_mm": 0.5,
+      "material_before_mm3": 35.53740166945938,
+      "removed_mm3": 0,
+      "removed_fraction": 0.0
+    },
+    {
+      "z_mm": [
+        4.3,
+        8
+      ],
+      "reference_inner_radius_mm": 5.125,
+      "radial_probe_thickness_mm": 1.0,
+      "material_before_mm3": 73.86158840436082,
+      "removed_mm3": 0,
+      "removed_fraction": 0.0
+    },
+    {
+      "z_mm": [
+        8,
+        11
+      ],
+      "reference_inner_radius_mm": 4.125,
+      "radial_probe_thickness_mm": 0.5,
+      "material_before_mm3": 26.315941808441565,
+      "removed_mm3": 0,
+      "removed_fraction": 0.0
+    },
+    {
+      "z_mm": [
+        8,
+        11
+      ],
+      "reference_inner_radius_mm": 4.125,
+      "radial_probe_thickness_mm": 1.0,
+      "material_before_mm3": 55.045181523034294,
+      "removed_mm3": 0,
+      "removed_fraction": 0.0
+    }
+  ],
+  "one_sided_ramp_guard_proof": {
+    "scope": "Exact regenerated source-native local representative from actual cold producer, corrected raceway roof only; actual authenticated cold STEP used for separate read-only local material proof. No full-body edit, manufacturing release or installed wire certification.",
+    "source_commit": "7943b6cb7523f977fca008e6e2e74c3a9dc71219",
+    "source_digest": "5dc9874fcc0fc0ba30a45dfcaddb11b93be9eb03eb34d116dafa57a25509bdf7",
+    "case_step_sha256": "d42b2ea3cb738019084ce65d19fc2cf2a60d1ca8bf65331bf3aff73d614426b9",
+    "case_print_stl_sha256": "7e110311a4a2712b6226e3cb8af9ae34880a78e1d9aa6cbbc3dc5638cfe8836d",
+    "cold_proof_sha256": "63aed3db689b040bf4f5db880a2b464247e116f28aa4613e1036aed8296eed0b",
+    "crop_xyz_bounds_mm": [
+      -16.7,
+      -83.7,
+      -0.05,
+      9.3,
+      -67.7,
+      18.2
+    ],
+    "prior_source_material_equivalence": {
+      "a_minus_b_mm3": 0,
+      "b_minus_a_mm3": 0,
+      "absolute_total_volume_difference_mm3": 1.5825207810848951e-09
+    },
+    "corrected_source_material_equivalence": {
+      "a_minus_b_mm3": 0,
+      "b_minus_a_mm3": 0,
+      "absolute_total_volume_difference_mm3": 6.50716174277477e-08
+    },
+    "prior_source_volume_mm3": 5008.02338387568,
+    "corrected_source_volume_mm3": 4942.091602309464,
+    "removed_material_mm3": 65.93177896221526,
+    "added_material_mm3": 0,
+    "removed_bounds_xyz_mm": [
+      -13.99894281434065,
+      -75.50000010000007,
+      0.7999998999999983,
+      7.998942814340651,
+      -70.9999999,
+      4.200000100000042
+    ],
+    "new_cutter_bounds_xyz_mm": [
+      -14.0000001,
+      -76.1000001,
+      0.7999999000000001,
+      8.0000001,
+      -70.9999999,
+      4.3000001
+    ],
+    "below_floor_removed_mm3": 0.0,
+    "variant": "ramp",
+    "stations": [
+      {
+        "x": -14,
+        "y": -75.5,
+        "peak": 2.199,
+        "width": 0.8
+      },
+      {
+        "x": -11.25,
+        "y": -74.2,
+        "peak": 3.5,
+        "width": 3.8
+      },
+      {
+        "x": -8.5,
+        "y": -73.4,
+        "peak": 4.3,
+        "width": 4.8
+      },
+      {
+        "x": 2.5,
+        "y": -73.4,
+        "peak": 4.3,
+        "width": 4.8
+      },
+      {
+        "x": 5.25,
+        "y": -74.2,
+        "peak": 3.5,
+        "width": 3.8
+      },
+      {
+        "x": 8,
+        "y": -75.5,
+        "peak": 2.199,
+        "width": 0.8
+      }
+    ],
+    "floor_mm": 0.8,
+    "old_cavity_connectivity": {
+      "service": {
+        "old_void_material_overlap_mm3": 0,
+        "new_void_material_overlap_mm3": 0,
+        "new_cutter_common_with_old_void_mm3": 31.397168592324398
+      },
+      "reset-bypass": {
+        "old_void_material_overlap_mm3": 0,
+        "new_void_material_overlap_mm3": 0,
+        "new_cutter_common_with_old_void_mm3": 31.420371271818073
+      },
+      "battery-positive-exit": {
+        "old_void_material_overlap_mm3": 0,
+        "new_void_material_overlap_mm3": 0,
+        "new_cutter_common_with_old_void_mm3": 13.370814429012704
+      },
+      "reset-raceway": {
+        "old_void_material_overlap_mm3": 0,
+        "new_void_material_overlap_mm3": 0,
+        "new_cutter_common_with_old_void_mm3": 0.0
+      }
+    },
+    "strip_exact_test": {
+      "box_xyz_bounds_mm": [
+        -0.05,
+        -74.59,
+        1.29,
+        0.05,
+        -74.21,
+        1.31
+      ],
+      "prior_material_mm3": 0.00076000000000002,
+      "corrected_material_mm3": 0
+    },
+    "protected_guards": {
+      "mounts": {
+        "(-38, 49.5)": 0.0,
+        "(38, 49.5)": 0.0,
+        "(10, -83.5)": 0.0,
+        "(49, -83.5)": 0.0,
+        "(44.5, -53.5)": 0.0
+      },
+      "key_marker_overlap_mm3": 0.0,
+      "key_region_overlap_mm3": 0.0,
+      "key_region_distance_mm": 31.0,
+      "five_column_guard_overlap_mm3": 0.0
+    },
+    "hardware_receiving_cavity_checks": {
+      "battery_M4": {
+        "removed_material_overlap_mm3": 0.0,
+        "new_cutter_void_overlap_mm3": 0.0,
+        "removed_distance_to_void_mm": 36.91274194083125
+      },
+      "nRF": {
+        "removed_material_overlap_mm3": 0.0,
+        "new_cutter_void_overlap_mm3": 0.0,
+        "removed_distance_to_void_mm": 4.901057285659391
+      },
+      "power": {
+        "removed_material_overlap_mm3": 0.0,
+        "new_cutter_void_overlap_mm3": 0.0,
+        "removed_distance_to_void_mm": 15.838685150610964
+      },
+      "reset": {
+        "removed_material_overlap_mm3": 0,
+        "new_cutter_void_overlap_mm3": 3.78786060253836,
+        "removed_distance_to_void_mm": 0.0
+      },
+      "battery_cavity": {
+        "removed_material_overlap_mm3": 0,
+        "new_cutter_void_overlap_mm3": 76.44765954024702,
+        "removed_distance_to_void_mm": 0.0
+      },
+      "battery_rim": {
+        "removed_material_overlap_mm3": 0.0,
+        "new_cutter_void_overlap_mm3": 0.0,
+        "removed_distance_to_void_mm": 0.7999999999999983
+      },
+      "battery_latch": {
+        "removed_material_overlap_mm3": 0.0,
+        "new_cutter_void_overlap_mm3": 0.0,
+        "removed_distance_to_void_mm": 4.409223101994561
+      }
+    },
+    "hardware_positive_checks": {
+      "source-pack": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 2.539999999999992
+      },
+      "source-pack-clearance": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 2.1400000000000006
+      },
+      "source-reset-holder": {
+        "new_tool_overlap_mm3": 2.014736312282568,
+        "removed_material_overlap_mm3": 0,
+        "removed_material_distance_mm": 0.12499999999990707
+      },
+      "source-power-holder": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 16.472370265972344
+      },
+      "cold-cover": {
+        "new_tool_overlap_mm3": 0,
+        "removed_material_overlap_mm3": 0,
+        "removed_material_distance_mm": 0.7999999999999983
+      },
+      "cold-door": {
+        "new_tool_overlap_mm3": 0,
+        "removed_material_overlap_mm3": 0,
+        "removed_material_distance_mm": 0.7999999999999983
+      },
+      "pending-withdrawal": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 13.000057285659349
+      },
+      "pending-main": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 12.844736749033606
+      },
+      "pending-keeper": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 22.978186250569134
+      },
+      "pending-female-housing": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 14.125448237535604
+      },
+      "pending-female-metal": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 14.719155255257059
+      },
+      "pending-moving-board": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 13.00722455564664
+      },
+      "pending-male-housing": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 13.245472402327412
+      },
+      "pending-male-metal": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 13.94124618711254
+      },
+      "pending-sled-screws": {
+        "new_tool_overlap_mm3": 0.0,
+        "removed_material_overlap_mm3": 0.0,
+        "removed_material_distance_mm": 24.017214130454324
+      }
+    },
+    "historical_route_audit_sha256": "049bb4af08a1db75799d8cb3163fed3babe9f233ab48f1eb33c0047d045db793",
+    "pending_route_audit_sha256": "90b8e8657df7066d02efeb330be5ccd3853a193f31b4c6e63342bbcf60a7a53c",
+    "pending_positive_step_sha256": {
+      "withdrawal": "6fe46523636095230b05966fe22031d0dd68b076e2dbca91473c465f6d3f49bf",
+      "main": "ff9c4c22da6dbb5e64fbe808956dd2de806a85b8578bba2ce31ff35fe03e64f9",
+      "keeper": "6d5f70a2148f68af26879096d29ce622cdadb1cd24b895ab079fcc7002939834",
+      "female-housing": "2081712b0b745d73740af88b7f2a520696185b3a26ca3bb27c83baf42143205e",
+      "female-metal": "93fc2e817e17346bfe47edb0f4409a4cd4352caaedb94eb42ff3bc74be23b858",
+      "moving-board": "6af25f9f081a8417d0760a3248658b4981c0af6b70f798f4edd5ff7e8a1ed062",
+      "male-housing": "8aa36d3fbee99625cba1050d969ba4d67efce46a6af253180e3dd2469bcbda4c",
+      "male-metal": "bc1191e07b118072011dec3a724f2f1802fe16defa2df7e587f1d71094c94581",
+      "sled-screws": "7ca0dd6f3d7b53ce11917f8ce28077a907c65ed35bef1ea5e2643a2e41ba460c"
+    },
+    "actual_wire_guard_checks": {
+      "historical/battery-positive-feed": {
+        "length_mm": 51.79194415639983,
+        "minimum_bend_radius_mm": 2.0,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "historical/switch-positive-return": {
+        "length_mm": 93.95486477671713,
+        "minimum_bend_radius_mm": 1.1159999999999988,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "historical/battery-negative-direct": {
+        "length_mm": 65.12463189144216,
+        "minimum_bend_radius_mm": 1.0709999999999982,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "historical/reset-RST": {
+        "length_mm": 41.24949736654026,
+        "minimum_bend_radius_mm": 0.8443228055666852,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0.0
+      },
+      "historical/reset-GND": {
+        "length_mm": 41.43091851065723,
+        "minimum_bend_radius_mm": 0.8700374991918469,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0.0
+      },
+      "pending/battery-positive-feed": {
+        "length_mm": 51.79194415639983,
+        "minimum_bend_radius_mm": 2.0,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "pending/switch-positive-return": {
+        "length_mm": 83.82513082857926,
+        "minimum_bend_radius_mm": 1.6157941651596566,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "pending/battery-negative-direct": {
+        "length_mm": 69.84681603097616,
+        "minimum_bend_radius_mm": 1.7459999999999982,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0
+      },
+      "pending/reset-RST": {
+        "length_mm": 41.24949736654026,
+        "minimum_bend_radius_mm": 0.8443228055666852,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0.0
+      },
+      "pending/reset-GND": {
+        "length_mm": 41.43091851065723,
+        "minimum_bend_radius_mm": 0.8700374991918469,
+        "guard_OD_mm": 0.8,
+        "prior_local_body_guard_overlap_mm3": 0,
+        "corrected_local_body_guard_overlap_mm3": 0,
+        "newly_removed_material_guard_overlap_mm3": 0.0
+      }
+    },
+    "raw": {
+      "source-before": {
+        "step_sha256": "6cc970304288a316f7ce635ae67ff8d05cb3ba2b82bdcf21f7a3695bbd47081a",
+        "raw_mesh": {
+          "input": "source-before.stl",
+          "sha256": "0e9b652af642f451a965ff8258fc784adcaf5dedc118b25ac32e18e3eac4276d",
+          "passed": true,
+          "faces": 20162,
+          "audited_faces": 20162,
+          "vertices": 10083,
+          "edges": 30243,
+          "edge_face_components": 1,
+          "expected_components": 1,
+          "component_count_matches": true,
+          "repeated_vertex_faces": 0,
+          "duplicate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_winding_edges": 0,
+          "nonmanifold_vertices": 0,
+          "disconnected_vertex_links": 0,
+          "vertex_link_examples": [],
+          "zero_area_faces": 0,
+          "nonfinite_normal_faces": 0,
+          "signed_volume_mm3": 5008.370103278486
+        }
+      },
+      "source-after": {
+        "step_sha256": "cb1b6fef41cd0360a15f3eb95649a23c325be261710b9cc9740c3df6567c4438",
+        "raw_mesh": {
+          "input": "source-after.stl",
+          "sha256": "4c13cd3c14f89fad567d0c3c33d66a31c6b4b18a54e8143945834633db191996",
+          "passed": true,
+          "faces": 20200,
+          "audited_faces": 20200,
+          "vertices": 10102,
+          "edges": 30300,
+          "edge_face_components": 1,
+          "expected_components": 1,
+          "component_count_matches": true,
+          "repeated_vertex_faces": 0,
+          "duplicate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_winding_edges": 0,
+          "nonmanifold_vertices": 0,
+          "disconnected_vertex_links": 0,
+          "vertex_link_examples": [],
+          "zero_area_faces": 0,
+          "nonfinite_normal_faces": 0,
+          "signed_volume_mm3": 4942.439447371892
+        }
+      },
+      "actual-before": {
+        "step_sha256": "3993bd91c47ee718024410c9becc4539c13e4830cd1f446e44b0ed09658a1baf",
+        "raw_mesh": {
+          "input": "actual-before.stl",
+          "sha256": "a81767f970111ce1aa8dcada7cc8a84c13d0c552464ea34eca21c19c0a3f0b8f",
+          "passed": true,
+          "faces": 20162,
+          "audited_faces": 20162,
+          "vertices": 10083,
+          "edges": 30243,
+          "edge_face_components": 1,
+          "expected_components": 1,
+          "component_count_matches": true,
+          "repeated_vertex_faces": 0,
+          "duplicate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_winding_edges": 0,
+          "nonmanifold_vertices": 0,
+          "disconnected_vertex_links": 0,
+          "vertex_link_examples": [],
+          "zero_area_faces": 0,
+          "nonfinite_normal_faces": 0,
+          "signed_volume_mm3": 5008.37041130676
+        }
+      },
+      "actual-after": {
+        "step_sha256": "2ea180b103c9666ff12338996221a3bc8ddd3862e951cf524cff05ea0e54002b",
+        "raw_mesh": {
+          "input": "actual-after.stl",
+          "sha256": "bd764cfe92c189e2bc8cc6e791dee08386531a72bb2a5714ecd75876e83cf999",
+          "passed": true,
+          "faces": 20226,
+          "audited_faces": 20226,
+          "vertices": 10115,
+          "edges": 30339,
+          "edge_face_components": 1,
+          "expected_components": 1,
+          "component_count_matches": true,
+          "repeated_vertex_faces": 0,
+          "duplicate_faces": 0,
+          "boundary_edges": 0,
+          "nonmanifold_edges": 0,
+          "inconsistent_winding_edges": 0,
+          "nonmanifold_vertices": 0,
+          "disconnected_vertex_links": 0,
+          "vertex_link_examples": [],
+          "zero_area_faces": 0,
+          "nonfinite_normal_faces": 0,
+          "signed_volume_mm3": 4942.439401340493
+        }
+      }
+    }
+  }
+}

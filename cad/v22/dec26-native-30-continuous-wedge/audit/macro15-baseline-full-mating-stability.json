@@ -1,0 +1,677 @@
+{
+  "scope": "actual native one-piece 30\u00b0 wedge replacement cover on committed source geometry, no new case mods; actual fit geometry not physical print certification",
+  "model": "macro15",
+  "angle_deg": 30.0,
+  "front_height_mm": 4.5,
+  "rear_height_at_source_perimeter_mm": 78.49999999999999,
+  "desk_footprint_dimensions_mm": [
+    116.0000002,
+    129.17175986009693
+  ],
+  "wedge_bbox_world": [
+    -59.0000001,
+    57.0000001,
+    -78.80831174438393,
+    50.363448115713005,
+    -1.0000000305311331e-07,
+    82.1381397208144
+  ],
+  "source_cover_missing_mm3": 0.0,
+  "new_material_above_source_outer_cover_plane_mm3": 0.0,
+  "extension_volume_mm3": 541463.1642604925,
+  "complete_wedge_volume_mm3": 571453.4736142554,
+  "edge_chamfer": "all desk perimeter/opening edges .75\u00d745\u00b0",
+  "edge_chamfer_initial_failure": null,
+  "source_outer_corner_retained": true,
+  "service_method": "through native bottom service viewport; lift device off desk to withdraw independent actual battery door",
+  "door_relief_source_bounds_mm": [
+    -17.3,
+    52.05,
+    -72.3,
+    -34.7
+  ],
+  "body_interference_mm3": [
+    0.0
+  ],
+  "door_installed_interference_mm3": 0.0,
+  "M4": [
+    {
+      "source_xy_mm": [
+        10.000000000000018,
+        -83.49999999999999
+      ],
+      "original_head_seat_local_z": 2.45,
+      "screw_length_mm": 8.0,
+      "head_overlap_wedge_mm3": 0.0,
+      "case_screw_overlap_mm3": [
+        0.0
+      ],
+      "continuous_coaxial_driver_3p6radius_mm3": 0.0,
+      "exit": "desk underside",
+      "axis_distance_from_source_cover_underside_to_exterior_mm": 9.526279441628832
+    },
+    {
+      "source_xy_mm": [
+        49.00000000000002,
+        -83.49999999999999
+      ],
+      "original_head_seat_local_z": 2.45,
+      "screw_length_mm": 8.0,
+      "head_overlap_wedge_mm3": 0.0,
+      "case_screw_overlap_mm3": [
+        0.0
+      ],
+      "continuous_coaxial_driver_3p6radius_mm3": 0.0,
+      "exit": "desk underside",
+      "axis_distance_from_source_cover_underside_to_exterior_mm": 9.526279441628832
+    },
+    {
+      "source_xy_mm": [
+        -37.999999999999986,
+        49.49999999999999
+      ],
+      "original_head_seat_local_z": 2.45,
+      "screw_length_mm": 8.0,
+      "head_overlap_wedge_mm3": 0.0,
+      "case_screw_overlap_mm3": [
+        0.0
+      ],
+      "continuous_coaxial_driver_3p6radius_mm3": 0.0,
+      "exit": "discreet rear service opening",
+      "axis_distance_from_source_cover_underside_to_exterior_mm": 12.990381056766594
+    },
+    {
+      "source_xy_mm": [
+        38.00000000000002,
+        49.49999999999999
+      ],
+      "original_head_seat_local_z": 2.45,
+      "screw_length_mm": 8.0,
+      "head_overlap_wedge_mm3": 0.0,
+      "case_screw_overlap_mm3": [
+        0.0
+      ],
+      "continuous_coaxial_driver_3p6radius_mm3": 0.0,
+      "exit": "discreet rear service opening",
+      "axis_distance_from_source_cover_underside_to_exterior_mm": 12.990381056766594
+    }
+  ],
+  "door_motion": [
+    {
+      "source_pose_index": 0,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 1,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 2,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 3,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 4,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 5,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 6,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 7,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 8,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 9,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 10,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 11,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 12,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 13,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 14,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 15,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 16,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 17,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 18,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 19,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 20,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 21,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 22,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 23,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    },
+    {
+      "source_pose_index": 24,
+      "wedge_overlap_mm3": 0.0,
+      "case_overlap_mm3": 0.0
+    }
+  ],
+  "door_motion_sample_pass": true,
+  "port_control_guard_overlap_mm3": {
+    "USB-source-envelope": 0.0,
+    "power-source-exterior-travel-envelope": 0.0
+  },
+  "reset_source_extension_coaxial_driver": [
+    {
+      "source_xy": [
+        -4.99999999999997,
+        -80.49999999999999
+      ],
+      "guard_radius_mm": 3.0,
+      "wedge_overlap_mm3": 0.0
+    }
+  ],
+  "stability": {
+    "desk_contact_area_mm2": 10919.22608825591,
+    "desk_support_outer_bounds_mm": [
+      -58.2500001,
+      -77.05831184438392,
+      56.2500001,
+      49.613448115713005
+    ],
+    "uniform_solid_source_COM_world_mm": [
+      -1.8197654891138781,
+      2.69588324886489,
+      33.928159248467054
+    ],
+    "uniform_COM_rectangular_margin_mm": 46.91756486684812,
+    "key_press_scenarios": [
+      {
+        "key_source_xy": [
+          -38,
+          -8
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              -38.0,
+              -21.92820323027551
+            ],
+            "conservative_rectangular_margin_mm": 20.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              -38.0,
+              20.629909152447265
+            ],
+            "conservative_rectangular_margin_mm": 20.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          -38,
+          11
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              -38.0,
+              -5.473720558371173
+            ],
+            "conservative_rectangular_margin_mm": 20.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              -38.0,
+              42.56921938165304
+            ],
+            "conservative_rectangular_margin_mm": 7.044228734059963,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          -38,
+          30
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              -38.0,
+              10.98076211353316
+            ],
+            "conservative_rectangular_margin_mm": 20.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              -38.0,
+              64.50852961085883
+            ],
+            "conservative_rectangular_margin_mm": -14.895081495145824,
+            "minimum_device_mass_g_if_3N_press_outside": 97.08668398604766
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          -19,
+          -8
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              -19.0,
+              -21.92820323027551
+            ],
+            "conservative_rectangular_margin_mm": 39.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              -19.0,
+              20.629909152447265
+            ],
+            "conservative_rectangular_margin_mm": 28.98353896326574,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          -19,
+          11
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              -19.0,
+              -5.473720558371173
+            ],
+            "conservative_rectangular_margin_mm": 39.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              -19.0,
+              42.56921938165304
+            ],
+            "conservative_rectangular_margin_mm": 7.044228734059963,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          -19,
+          30
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              -19.0,
+              10.98076211353316
+            ],
+            "conservative_rectangular_margin_mm": 38.632686002179845,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              -19.0,
+              64.50852961085883
+            ],
+            "conservative_rectangular_margin_mm": -14.895081495145824,
+            "minimum_device_mass_g_if_3N_press_outside": 97.08668398604766
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          0,
+          -8
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              0.0,
+              -21.92820323027551
+            ],
+            "conservative_rectangular_margin_mm": 55.13010861410841,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              0.0,
+              20.629909152447265
+            ],
+            "conservative_rectangular_margin_mm": 28.98353896326574,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          0,
+          11
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              0.0,
+              -5.473720558371173
+            ],
+            "conservative_rectangular_margin_mm": 55.08716867408418,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              0.0,
+              42.56921938165304
+            ],
+            "conservative_rectangular_margin_mm": 7.044228734059963,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          0,
+          30
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              0.0,
+              10.98076211353316
+            ],
+            "conservative_rectangular_margin_mm": 38.632686002179845,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              0.0,
+              64.50852961085883
+            ],
+            "conservative_rectangular_margin_mm": -14.895081495145824,
+            "minimum_device_mass_g_if_3N_press_outside": 97.08668398604766
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          19,
+          -8
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              19.0,
+              -21.92820323027551
+            ],
+            "conservative_rectangular_margin_mm": 37.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              19.0,
+              20.629909152447265
+            ],
+            "conservative_rectangular_margin_mm": 28.98353896326574,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          19,
+          11
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              19.0,
+              -5.473720558371173
+            ],
+            "conservative_rectangular_margin_mm": 37.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              19.0,
+              42.56921938165304
+            ],
+            "conservative_rectangular_margin_mm": 7.044228734059963,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          19,
+          30
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              19.0,
+              10.98076211353316
+            ],
+            "conservative_rectangular_margin_mm": 37.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              19.0,
+              64.50852961085883
+            ],
+            "conservative_rectangular_margin_mm": -14.895081495145824,
+            "minimum_device_mass_g_if_3N_press_outside": 97.08668398604766
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          38,
+          -8
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              38.0,
+              -21.92820323027551
+            ],
+            "conservative_rectangular_margin_mm": 18.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              38.0,
+              20.629909152447265
+            ],
+            "conservative_rectangular_margin_mm": 18.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          38,
+          11
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              38.0,
+              -5.473720558371173
+            ],
+            "conservative_rectangular_margin_mm": 18.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              38.0,
+              42.56921938165304
+            ],
+            "conservative_rectangular_margin_mm": 7.044228734059963,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          }
+        ]
+      },
+      {
+        "key_source_xy": [
+          38,
+          30
+        ],
+        "assumed_cap_press_height_local_mm": 30.000000000000004,
+        "cases": [
+          {
+            "mode": "vertical",
+            "desk_force_line_xy_mm": [
+              38.0,
+              10.98076211353316
+            ],
+            "conservative_rectangular_margin_mm": 18.2500001,
+            "minimum_device_mass_g_if_3N_press_outside": 0.0
+          },
+          {
+            "mode": "switch-normal",
+            "desk_force_line_xy_mm": [
+              38.0,
+              64.50852961085883
+            ],
+            "conservative_rectangular_margin_mm": -14.895081495145824,
+            "minimum_device_mass_g_if_3N_press_outside": 97.08668398604766
+          }
+        ]
+      }
+    ],
+    "required_friction_mu_for_3N_switch_normal_press_200g": 0.328941870810277,
+    "required_friction_mu_for_3N_switch_normal_press_400g": 0.22998811289400023,
+    "caution": "source solids uniform mass, actual infill/controller/battery/device mass, friction and impact unmeasured; rectangular bound excludes corner rounding and all source key X far inside; physical press/tip and nonslip sheet recommended"
+  },
+  "raw": {
+    "triangles": 19464,
+    "vertices": 9722,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 571446.3855129433,
+    "topology_pass": true
+  }
+}

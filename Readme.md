@@ -6,7 +6,7 @@ A family of handwired, 3D-printed ergonomic keyboards with MX hot-swap seats and
 
 [![Native Porta John CAD gallery](https://raw.githubusercontent.com/WaylonWalker/zmk-config-42block/cad-gallery/gallery.png)](https://github.com/WaylonWalker/zmk-config-42block/tree/cad-gallery)
 
-[Gallery and STEP/STL downloads](https://github.com/WaylonWalker/zmk-config-42block/tree/cad-gallery) · [Native CAD CI runs](https://github.com/WaylonWalker/zmk-config-42block/actions/workflows/native-cad-proof.yml) · [Native CAD source](cad/v22/native-proof-ci/README.md)
+[Canonical CAD gallery and run evidence](https://github.com/WaylonWalker/zmk-config-42block/tree/cad-gallery) · [Native CAD CI runs](https://github.com/WaylonWalker/zmk-config-42block/actions/workflows/native-cad-proof.yml) · [Native CAD source](cad/v22/native-proof-ci/README.md)
 
 ## Choose a layout
 
@@ -34,6 +34,56 @@ A wire-by-wire assembly guide is in development: rows, columns, controller pins,
 The [Macro15 calibration firmware](config/boards/shields/porta_macro15/README.md) is an isolated 15-key matrix test for the documented controller pin map. Its CI build and physical test are pending. The [two-key wiring fit coupon](cad/v22/dec26-macro15-two-key-diode-coupon/README.md) tests the native switch seat, 1N4148 diode and copper trace geometry; the exact solder pose needs physical confirmation.
 
 The new removable controller sled is being designed around two round-pin male header strips on the controller and two matching female socket strips on the sled. The wiring stays with the keyboard when the controller is removed.
+
+> **Electrical release blocker:** The geometry is a reference route, not an approved
+> battery hookup. [The nice!nano manufacturer](https://nicekeyboards.com/docs/nice-nano/getting-started/)
+> says not to install sockets or headers on its B+ and B− pins; RAW/GND are
+> the respective equivalents on that genuine board. An nRF52840 clone may
+> differ. Identify the actual board and verify its manufacturer-approved
+> polarized battery connection, pinout, and polarity before connecting power.
+> Keep the battery disconnected during controller/socket fitting and continuity checks.
+
+[Macro15 wire-by-wire guide (native CAD routing evidence)](cad/v22/dec26-macro15-wire-guide/GUIDE.md).
+
+
+## Engineering review and local design bench
+
+The [independent engineering-review workflow](https://github.com/WaylonWalker/zmk-config-42block/actions/workflows/ticklemykeys-swarm-review.yml)
+can rebuild joined42, compact289, narrow322, Macro15 and calibration coupons.
+Its consolidated artifact index records **every requested target**, including
+missing, failed, invalid and partial evidence. Independent STEP roundtrip
+and raw topology checks use explicitly intended part counts. Raw meshes above
+the documented 1,000,000-facet independent limit remain unverified, even
+when the supplemental raw screen passes. These are engineering checks,
+not print, assembly-fit or reference-fidelity certification.
+
+The canonical gallery remains separate from the T3 integration review gallery.
+Only verified rendered products can update the latter, and only from the T3
+branch. CI artifact links are current-run evidence and may expire; do not
+assume a permanent STL download or released print kit.
+
+[Review workflow and reproduction](cad/v22/swarm-review/README.md) ·
+[Gallery policy](docs/cad-gallery.md)
+
+For local visual inspection, the existing [V4 family bench](cad/v22/dec26-configurator-compact-candidate/README.md)
+is available. The [V5 native bench](cad/v22/dec26-configurator-v5/README.md)
+offers native-mesh fast orbit and Blender Cycles Studio rendering. From this checkout:
+
+```sh
+cd cad/v22/dec26-configurator-v5
+python -m venv .venv
+source .venv/bin/activate
+pip install -r ../dec26-configurator-compact-candidate/requirements.txt
+python server.py
+```
+
+Open `http://127.0.0.1:8765`. Choose joined 36/42/54, true split or a macro
+layout; native proof scope is shown in the app. Blender is required only for
+Studio. The first load regenerates native source assets; later loads use
+checked cache files. Native scenes are inspection evidence, not completed
+hardware or a physical print release. The V5 browser screenshot was not
+verified in the review environment; native HTTP, actual triangle depth and
+render tests are recorded in its checkpoint.
 
 ## Build and firmware
 

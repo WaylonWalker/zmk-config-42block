@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "check": "step",
+  "input": "wide36-native-proof/proof/left/left.step",
+  "sha256": "5054b1859e437baa1141e292c198354627116de8fb2de476b06359638a520fd8",
+  "ocp_version": "7.8.1.1.post1",
+  "original": {
+    "passed": true,
+    "issues": [],
+    "brep_valid": true,
+    "transfer_roots": 1,
+    "solid_count": 1,
+    "other_leaf_types": [],
+    "bounds_mm": [
+      -180.00000010000014,
+      -108.00000010000214,
+      -1.0003774869306028e-07,
+      -54.824288442418,
+      77.00000010000001,
+      23.000000100001373
+    ],
+    "volume_mm3": 285513.9171600807,
+    "solids": [
+      {
+        "shells": 1,
+        "nonclosed_shells": 0,
+        "bounds_mm": [
+          -180.00000010000014,
+          -108.00000010000214,
+          -1.0003774869306028e-07,
+          -54.824288442418,
+          77.00000010000001,
+          23.000000100001373
+        ],
+        "volume_mm3": 285513.9171600807
+      }
+    ]
+  },
+  "roundtrip": {
+    "passed": true,
+    "issues": [],
+    "brep_valid": true,
+    "transfer_roots": 1,
+    "solid_count": 1,
+    "other_leaf_types": [],
+    "bounds_mm": [
+      -180.00000010000014,
+      -108.00000010000214,
+      -1.0003774869306028e-07,
+      -54.824288442418,
+      77.00000010000001,
+      23.000000100001373
+    ],
+    "volume_mm3": 285513.89919125324,
+    "solids": [
+      {
+        "shells": 1,
+        "nonclosed_shells": 0,
+        "bounds_mm": [
+          -180.00000010000014,
+          -108.00000010000214,
+          -1.0003774869306028e-07,
+          -54.824288442418,
+          77.00000010000001,
+          23.000000100001373
+        ],
+        "volume_mm3": 285513.89919125324
+      }
+    ]
+  },
+  "comparison": {
+    "max_bounds_delta_mm": 0.0,
+    "abs_volume_delta_mm3": 0.01796882745111361,
+    "volume_delta_limit_mm3": 0.2855139171600807,
+    "passed": true,
+    "solid_matches": [
+      {
+        "original": 1,
+        "roundtrip": 1,
+        "max_bounds_delta_mm": 0.0,
+        "abs_volume_delta_mm3": 0.01796882745111361,
+        "volume_delta_limit_mm3": 0.2855139171600807,
+        "passed": true
+      }
+    ]
+  },
+  "tolerances": {
+    "bounds_mm": 0.0001,
+    "volume_abs_mm3": 0.001,
+    "volume_rel": 1e-06
+  },
+  "passed": true
+}

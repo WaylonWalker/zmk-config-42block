@@ -1,0 +1,296 @@
+{
+  "scope": "actual native candidate separate compact battery door and broad service plate; purchased physical fit and release/driver/current tests pending",
+  "port_access": "compact body provisional side bay front; final USB panel/plug access separate",
+  "plate_bottom_z": -2.0,
+  "door_bottom_z": -2.0,
+  "body_screw_heads_world_z": [
+    3.0,
+    7.0
+  ],
+  "candidates": [
+    {
+      "role": "door",
+      "xy": [
+        9,
+        -31.5
+      ],
+      "lower_structural_guard_missing_mm3": 0.0,
+      "upper_tool_material_missing_mm3": 0.0,
+      "existing_hidden_join_overlap": 0.0,
+      "hardware_guard": {
+        "pack": 0.0,
+        "terminal": 0.0,
+        "shield": 0.0
+      }
+    },
+    {
+      "role": "door",
+      "xy": [
+        9,
+        33.5
+      ],
+      "lower_structural_guard_missing_mm3": 0.0,
+      "upper_tool_material_missing_mm3": 0.0,
+      "existing_hidden_join_overlap": 0.0,
+      "hardware_guard": {
+        "pack": 0.0,
+        "terminal": 0.0,
+        "shield": 0.0
+      }
+    },
+    {
+      "role": "cover",
+      "xy": [
+        -34,
+        14
+      ],
+      "lower_structural_guard_missing_mm3": 0.0,
+      "upper_tool_material_missing_mm3": 0.0,
+      "existing_hidden_join_overlap": 0.0,
+      "hardware_guard": {
+        "pack": 0.0,
+        "terminal": 0.0,
+        "shield": 0.0
+      },
+      "cover_panel_radial_guard_missing_mm3": 0.0
+    },
+    {
+      "role": "cover",
+      "xy": [
+        40,
+        -10
+      ],
+      "lower_structural_guard_missing_mm3": 0.0,
+      "upper_tool_material_missing_mm3": 0.0,
+      "existing_hidden_join_overlap": 0.0,
+      "hardware_guard": {
+        "pack": 0.0,
+        "terminal": 0.0,
+        "shield": 0.0
+      },
+      "cover_panel_radial_guard_missing_mm3": 0.0
+    },
+    {
+      "role": "cover",
+      "xy": [
+        40,
+        10
+      ],
+      "lower_structural_guard_missing_mm3": 0.0,
+      "upper_tool_material_missing_mm3": 0.0,
+      "existing_hidden_join_overlap": 0.0,
+      "hardware_guard": {
+        "pack": 0.0,
+        "terminal": 0.0,
+        "shield": 0.0
+      },
+      "cover_panel_radial_guard_missing_mm3": 0.0
+    }
+  ],
+  "selected": [
+    [
+      "door",
+      [
+        9,
+        -31.5
+      ]
+    ],
+    [
+      "door",
+      [
+        9,
+        33.5
+      ]
+    ],
+    [
+      "cover",
+      [
+        -34,
+        14
+      ]
+    ],
+    [
+      "cover",
+      [
+        40,
+        -10
+      ]
+    ],
+    [
+      "cover",
+      [
+        40,
+        10
+      ]
+    ]
+  ],
+  "mating_pairs": {
+    "top/base": 0.0,
+    "cover/base": 0.0,
+    "cover/top": 0.0,
+    "door/base": 0.0,
+    "door/top": 0.0,
+    "cover/door": 0.0,
+    "cover/hidden-joins": 0.0,
+    "door/hidden-joins": 0.0,
+    "pack/door": 0.0,
+    "terminal/door": 0.0,
+    "pack/cover": 0.0,
+    "terminal/cover": 0.0,
+    "pack/base": 0.0,
+    "shield/base": 0.0,
+    "shield/top": 0.0
+  },
+  "screws": [
+    {
+      "base": 0.0,
+      "top": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "base": 0.0,
+      "top": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "base": 0.0,
+      "top": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "base": 0.0,
+      "top": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "base": 0.0,
+      "top": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "hidden_join": 0.0
+    }
+  ],
+  "door_downward_sample": [
+    {
+      "z_shift": 0,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "z_shift": -0.25,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "z_shift": -0.5,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "z_shift": -1,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "z_shift": -2,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "z_shift": -4,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "z_shift": -8,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "z_shift": -15,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    }
+  ],
+  "raw": {
+    "upper-key-module-M4-service": {
+      "triangles": 326436,
+      "vertices": 163118,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 90863.50347517016,
+      "topology_pass": true
+    },
+    "lower-electronics-base-M4-service": {
+      "triangles": 14290,
+      "vertices": 7127,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 52527.52988095556,
+      "topology_pass": true
+    },
+    "bottom-cover": {
+      "triangles": 7282,
+      "vertices": 3635,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 11134.116386230926,
+      "topology_pass": true
+    },
+    "battery-door": {
+      "triangles": 4856,
+      "vertices": 2426,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 4631.030105610774,
+      "topology_pass": true
+    },
+    "five-service-SHCS": {
+      "triangles": 5020,
+      "vertices": 2520,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 5,
+      "mesh_signed_volume_mm3": 1271.81774307046,
+      "topology_pass": false
+    }
+  }
+}

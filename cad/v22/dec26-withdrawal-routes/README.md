@@ -1,5 +1,13 @@
 # Macro15 stationary battery wires: withdrawal route revision
 
+> **Electrical release blocker:** The geometry is a reference route, not an approved
+> battery hookup. [The nice!nano manufacturer](https://nicekeyboards.com/docs/nice-nano/getting-started/)
+> says not to install sockets or headers on its B+ and B− pins; RAW/GND are
+> the respective equivalents on that genuine board. An nRF52840 clone may
+> differ. Identify the actual board and verify its manufacturer-approved
+> polarized battery connection, pinout, and polarity before connecting power.
+> Keep the battery disconnected during controller/socket fitting and continuity checks.
+
 This is a bounded source-native **routing** successor, not a finished keyboard
 or modified case. Both previously proven static routes hit the removable PCB
 during its downward service stroke. The replacement paths retain the same

@@ -1,0 +1,825 @@
+{
+  "source": "center-plate-sockets.stl",
+  "layer_mm": 0.2,
+  "sections_failures": [],
+  "comparisons": 114,
+  "normal_screen": {
+    "downward_beyond45_mm2": 59.08372950942021,
+    "near_horizontal_roof_mm2": 0.007847602882340765
+  },
+  "max_unsupported_area_layer": {
+    "z_mm": 6.100003,
+    "new_unsupported_area_mm2": 3.4252212698326288,
+    "patch_count": 6,
+    "max_conservative_rotated_minor_span_mm": 0.2777457315465209,
+    "largest_patch_area_mm2": 1.9412956196639057
+  },
+  "max_patch_span_layer": {
+    "z_mm": 2.100003,
+    "new_unsupported_area_mm2": 0.45479910547483554,
+    "patch_count": 8,
+    "max_conservative_rotated_minor_span_mm": 0.31570487995341295,
+    "largest_patch_area_mm2": 0.05689796556349325
+  },
+  "rows": [
+    {
+      "z_mm": 0.300003,
+      "new_unsupported_area_mm2": 0.13262265523502353,
+      "patch_count": 53,
+      "max_conservative_rotated_minor_span_mm": 0.006985854293118172,
+      "largest_patch_area_mm2": 0.002527494508651626
+    },
+    {
+      "z_mm": 0.500003,
+      "new_unsupported_area_mm2": 0.0012498383253938168,
+      "patch_count": 50,
+      "max_conservative_rotated_minor_span_mm": 0.0006902583147777486,
+      "largest_patch_area_mm2": 3.791059168249325e-05
+    },
+    {
+      "z_mm": 0.7000030000000002,
+      "new_unsupported_area_mm2": 0.007960837084153953,
+      "patch_count": 52,
+      "max_conservative_rotated_minor_span_mm": 0.0014669506643328752,
+      "largest_patch_area_mm2": 0.00023516126810890726
+    },
+    {
+      "z_mm": 0.9000030000000001,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 1.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 1.3000030000000002,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 1.5000030000000002,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 1.7000030000000002,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 1.900003,
+      "new_unsupported_area_mm2": 0.062205383336458794,
+      "patch_count": 8,
+      "max_conservative_rotated_minor_span_mm": 0.11247307798382061,
+      "largest_patch_area_mm2": 0.007783759871652233
+    },
+    {
+      "z_mm": 2.100003,
+      "new_unsupported_area_mm2": 0.45479910547483554,
+      "patch_count": 8,
+      "max_conservative_rotated_minor_span_mm": 0.31570487995341295,
+      "largest_patch_area_mm2": 0.05689796556349325
+    },
+    {
+      "z_mm": 2.3000030000000002,
+      "new_unsupported_area_mm2": 0.18197641477344992,
+      "patch_count": 8,
+      "max_conservative_rotated_minor_span_mm": 0.06050909411442451,
+      "largest_patch_area_mm2": 0.02280527609303365
+    },
+    {
+      "z_mm": 2.5000030000000004,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 2.700003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 2.9000030000000003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 3.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 3.3000030000000002,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 3.5000030000000004,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 3.700003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 3.9000030000000003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 4.100003,
+      "new_unsupported_area_mm2": 0.04271437441383125,
+      "patch_count": 53,
+      "max_conservative_rotated_minor_span_mm": 0.005012267457982981,
+      "largest_patch_area_mm2": 0.0009637386300928742
+    },
+    {
+      "z_mm": 4.300003,
+      "new_unsupported_area_mm2": 0.06996001949056012,
+      "patch_count": 53,
+      "max_conservative_rotated_minor_span_mm": 0.003936863169409539,
+      "largest_patch_area_mm2": 0.0013717334700706144
+    },
+    {
+      "z_mm": 4.500003,
+      "new_unsupported_area_mm2": 0.02215205605627723,
+      "patch_count": 53,
+      "max_conservative_rotated_minor_span_mm": 0.000836662085976488,
+      "largest_patch_area_mm2": 0.0004717597519434706
+    },
+    {
+      "z_mm": 4.700003000000001,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 4.900003000000001,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 5.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 5.300003,
+      "new_unsupported_area_mm2": 0.001478405085205084,
+      "patch_count": 50,
+      "max_conservative_rotated_minor_span_mm": 0.000639606627047849,
+      "largest_patch_area_mm2": 4.489442415105748e-05
+    },
+    {
+      "z_mm": 5.500003,
+      "new_unsupported_area_mm2": 0.00326500890715522,
+      "patch_count": 50,
+      "max_conservative_rotated_minor_span_mm": 0.000636597032948632,
+      "largest_patch_area_mm2": 9.909456839753486e-05
+    },
+    {
+      "z_mm": 5.700003000000001,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 5.900003000000001,
+      "new_unsupported_area_mm2": 0.46130186383506033,
+      "patch_count": 12,
+      "max_conservative_rotated_minor_span_mm": 0.06787459405798706,
+      "largest_patch_area_mm2": 0.12561141977199702
+    },
+    {
+      "z_mm": 6.100003,
+      "new_unsupported_area_mm2": 3.4252212698326288,
+      "patch_count": 6,
+      "max_conservative_rotated_minor_span_mm": 0.2777457315465209,
+      "largest_patch_area_mm2": 1.9412956196639057
+    },
+    {
+      "z_mm": 6.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 6.500003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 6.700003000000001,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 6.900003000000001,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 7.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 7.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 7.500003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 7.700003000000001,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 7.900003000000001,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 8.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 8.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 8.500003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 8.700002999999999,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 8.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 9.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 9.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 9.500003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 9.700003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 9.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 10.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 10.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 10.500003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 10.700003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 10.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 11.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 11.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 11.500003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 11.700003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 11.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 12.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 12.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 12.500003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 12.700003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 12.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 13.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 13.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 13.500003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 13.700003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 13.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 14.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 14.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 14.500003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 14.700003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 14.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 15.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 15.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 15.500003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 15.700003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 15.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 16.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 16.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 16.500003000000003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 16.700003000000002,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 16.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 17.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 17.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 17.500003000000003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 17.700003000000002,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 17.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 18.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 18.300003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 18.500003000000003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 18.700003000000002,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 18.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 19.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 19.300003000000004,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 19.500003000000003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 19.700003000000002,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 19.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 20.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 20.300003000000004,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 20.500003000000003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 20.700003000000002,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 20.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 21.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 21.300003000000004,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 21.500003000000003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 21.700003000000002,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 21.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 22.100003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 22.300003000000004,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 22.500003000000003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 22.700003000000002,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    },
+    {
+      "z_mm": 22.900003,
+      "new_unsupported_area_mm2": 0.0,
+      "patch_count": 0,
+      "max_conservative_rotated_minor_span_mm": 0.0,
+      "largest_patch_area_mm2": 0.0
+    }
+  ],
+  "scope": "raw STL exact vertex plane sections and mathematical 45deg layer growth; patch bbox minor width is conservative envelope, not bridge toolpath or physical validation; failed slices retained"
+}

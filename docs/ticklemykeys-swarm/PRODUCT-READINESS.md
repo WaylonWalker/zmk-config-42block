@@ -12,4 +12,4 @@
 | Mac78 | Editable 78-key layout and local stabilizer/modifier coupons | Full 78-cut geometry and physical stabilizer lip and segmentation |
 | MX / M4 / support kit | Real grouped print coupons | Fit, retention, fusing, sag and extraction |
 
-The per-run artifact index identifies which of these targets actually ran and uploaded. A missing target has no remote pass claim.
+The per-run artifact index records every requested engineering-review target: independently verified, partial (including a documented raw facet-limit block), failed diagnostic, missing or invalid. A missing target has no remote pass claim. Only independently verified rendered targets may update the separate integration gallery, and an incomplete requested set fails the review completeness gate after diagnostic evidence is retained. Physical tests and exact reference comparison remain separate gates.

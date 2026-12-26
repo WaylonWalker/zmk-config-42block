@@ -1,0 +1,39 @@
+{
+  "rows": [
+    {
+      "station": [
+        -165.0,
+        -93.0
+      ],
+      "native_local_removed_mm3": 754.6274043630192,
+      "native_local_source_tool_common_mm3": 754.6273978195488,
+      "residual_tool_positive_mm3": 0.0,
+      "mass_conservation_error_mm3": 6.543470362885273e-06,
+      "exact_actual_material_loss_mm3": 754.6273978197123,
+      "exact_added_material_mm3": 0.0,
+      "exact_actual_loss_outside_intended_tool_mm3": 0.0,
+      "exact_intended_loss_not_removed_mm3": 0.0
+    },
+    {
+      "station": [
+        -162.891461131602,
+        67.0
+      ],
+      "native_local_removed_mm3": 754.6275110556571,
+      "native_local_source_tool_common_mm3": 754.6273978195488,
+      "residual_tool_positive_mm3": 0.0,
+      "mass_conservation_error_mm3": 0.00011323610829094832,
+      "exact_actual_material_loss_mm3": 754.6273978197124,
+      "exact_added_material_mm3": 0.0,
+      "exact_actual_loss_outside_intended_tool_mm3": 0.0,
+      "exact_intended_loss_not_removed_mm3": 0.0
+    }
+  ],
+  "adaptive_global_before_mm3": 285513.1875617133,
+  "adaptive_global_after_mm3": 284003.93276830966,
+  "adaptive_global_delta_mm3": 1509.254793403612,
+  "local_source_tool_sum_mm3": 1509.2547956390977,
+  "adaptive_global_minus_local_mm3": -2.2354856810125057e-06,
+  "scope": "exact native local source tool positive removal and residual; adaptive global integration numerical, no geometry/mesh edits",
+  "global_adaptive_tolerance_mm3": 0.001
+}

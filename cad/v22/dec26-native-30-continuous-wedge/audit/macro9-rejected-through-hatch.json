@@ -1,0 +1,122 @@
+{
+  "scope": "alternate compact through-hatch actual source door trajectory, not a release; required minimum rear wall1.5mm",
+  "first_local_normal_drop_mm": 3.6,
+  "actual_door_outer_wire_offset_mm": 0.35,
+  "exact_rear_boundary_y_mm": 37.373067058946,
+  "exact_aperture_rear_y_mm": 36.98970227929611,
+  "minimum_rear_wall_mm": 0.383364779649888,
+  "preferred_min_wall_mm": 1.5,
+  "decision": "REJECT thin rear wall; retain wedge-removal service",
+  "source_cover_material_missing_mm3": 0.0,
+  "actual_closed_door_overlap": 0.0,
+  "moves": [
+    {
+      "phase": "local normal",
+      "z": 0,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "local normal",
+      "z": -0.3,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "local normal",
+      "z": -0.6,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "local normal",
+      "z": -1,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "local normal",
+      "z": -2,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "local normal",
+      "z": -3,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "local normal",
+      "z": -3.6,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "vertical desk",
+      "z": 0,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "vertical desk",
+      "z": -1,
+      "wedge_overlap_mm3": 5.607113830118848,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "vertical desk",
+      "z": -3,
+      "wedge_overlap_mm3": 19.997858064530135,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "vertical desk",
+      "z": -6,
+      "wedge_overlap_mm3": 26.08067380880108,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "vertical desk",
+      "z": -10,
+      "wedge_overlap_mm3": 9.083061915922286,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "vertical desk",
+      "z": -20,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "vertical desk",
+      "z": -30,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "vertical desk",
+      "z": -50,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "phase": "vertical desk",
+      "z": -80,
+      "wedge_overlap_mm3": 0.0,
+      "body_overlap_mm3": 0.0
+    }
+  ],
+  "raw": {
+    "triangles": 25444,
+    "vertices": 12716,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 121825.59321860906,
+    "topology_pass": true
+  },
+  "motion_sample_pass": false
+}

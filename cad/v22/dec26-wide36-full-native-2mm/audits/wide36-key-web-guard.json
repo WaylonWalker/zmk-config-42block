@@ -1,0 +1,1507 @@
+{
+  "rows": [
+    {
+      "z_interval": [
+        0,
+        2.6
+      ],
+      "neighbor_pairs": 160,
+      "min_separation_mm": 0.0,
+      "closest": [
+        {
+          "a": [
+            "left",
+            1
+          ],
+          "b": [
+            "left",
+            6
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.6144779184483005
+        },
+        {
+          "a": [
+            "left",
+            2
+          ],
+          "b": [
+            "left",
+            7
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918449512
+        },
+        {
+          "a": [
+            "left",
+            3
+          ],
+          "b": [
+            "left",
+            8
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918449159
+        },
+        {
+          "a": [
+            "left",
+            4
+          ],
+          "b": [
+            "left",
+            9
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918449247
+        },
+        {
+          "a": [
+            "left",
+            5
+          ],
+          "b": [
+            "left",
+            10
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918448776
+        },
+        {
+          "a": [
+            "left",
+            6
+          ],
+          "b": [
+            "left",
+            11
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918448326
+        },
+        {
+          "a": [
+            "left",
+            7
+          ],
+          "b": [
+            "left",
+            12
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918448023
+        },
+        {
+          "a": [
+            "left",
+            8
+          ],
+          "b": [
+            "left",
+            13
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.6144779184474105
+        },
+        {
+          "a": [
+            "left",
+            9
+          ],
+          "b": [
+            "left",
+            14
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.6144779184488
+        },
+        {
+          "a": [
+            "left",
+            10
+          ],
+          "b": [
+            "left",
+            15
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918447832
+        }
+      ],
+      "intersecting": [
+        {
+          "a": [
+            "left",
+            1
+          ],
+          "b": [
+            "left",
+            6
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.6144779184483005
+        },
+        {
+          "a": [
+            "left",
+            2
+          ],
+          "b": [
+            "left",
+            7
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918449512
+        },
+        {
+          "a": [
+            "left",
+            3
+          ],
+          "b": [
+            "left",
+            8
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918449159
+        },
+        {
+          "a": [
+            "left",
+            4
+          ],
+          "b": [
+            "left",
+            9
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918449247
+        },
+        {
+          "a": [
+            "left",
+            5
+          ],
+          "b": [
+            "left",
+            10
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918448776
+        },
+        {
+          "a": [
+            "left",
+            6
+          ],
+          "b": [
+            "left",
+            11
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918448326
+        },
+        {
+          "a": [
+            "left",
+            7
+          ],
+          "b": [
+            "left",
+            12
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918448023
+        },
+        {
+          "a": [
+            "left",
+            8
+          ],
+          "b": [
+            "left",
+            13
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.6144779184474105
+        },
+        {
+          "a": [
+            "left",
+            9
+          ],
+          "b": [
+            "left",
+            14
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.6144779184488
+        },
+        {
+          "a": [
+            "left",
+            10
+          ],
+          "b": [
+            "left",
+            15
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918447832
+        },
+        {
+          "a": [
+            "left",
+            13
+          ],
+          "b": [
+            "left",
+            16
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 1.2143484791383476
+        },
+        {
+          "a": [
+            "left",
+            14
+          ],
+          "b": [
+            "left",
+            17
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 1.8324844608771327
+        },
+        {
+          "a": [
+            "right",
+            1
+          ],
+          "b": [
+            "right",
+            6
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.6144779184474505
+        },
+        {
+          "a": [
+            "right",
+            2
+          ],
+          "b": [
+            "right",
+            7
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.6144779184475135
+        },
+        {
+          "a": [
+            "right",
+            3
+          ],
+          "b": [
+            "right",
+            8
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918448952
+        },
+        {
+          "a": [
+            "right",
+            4
+          ],
+          "b": [
+            "right",
+            9
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918449186
+        },
+        {
+          "a": [
+            "right",
+            5
+          ],
+          "b": [
+            "right",
+            10
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.61447791844645
+        },
+        {
+          "a": [
+            "right",
+            6
+          ],
+          "b": [
+            "right",
+            11
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918447819
+        },
+        {
+          "a": [
+            "right",
+            7
+          ],
+          "b": [
+            "right",
+            12
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918448095
+        },
+        {
+          "a": [
+            "right",
+            8
+          ],
+          "b": [
+            "right",
+            13
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918448538
+        },
+        {
+          "a": [
+            "right",
+            9
+          ],
+          "b": [
+            "right",
+            14
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918448119
+        },
+        {
+          "a": [
+            "right",
+            10
+          ],
+          "b": [
+            "right",
+            15
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 5.614477918448239
+        },
+        {
+          "a": [
+            "right",
+            13
+          ],
+          "b": [
+            "right",
+            17
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 1.5939966823374054
+        },
+        {
+          "a": [
+            "right",
+            14
+          ],
+          "b": [
+            "right",
+            18
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 1.5304256049437572
+        }
+      ]
+    },
+    {
+      "z_interval": [
+        2.6,
+        3.35
+      ],
+      "neighbor_pairs": 160,
+      "min_separation_mm": 0.0,
+      "closest": [
+        {
+          "a": [
+            "left",
+            1
+          ],
+          "b": [
+            "left",
+            6
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828217
+        },
+        {
+          "a": [
+            "left",
+            2
+          ],
+          "b": [
+            "left",
+            7
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363827725
+        },
+        {
+          "a": [
+            "left",
+            3
+          ],
+          "b": [
+            "left",
+            8
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828245
+        },
+        {
+          "a": [
+            "left",
+            4
+          ],
+          "b": [
+            "left",
+            9
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828252
+        },
+        {
+          "a": [
+            "left",
+            5
+          ],
+          "b": [
+            "left",
+            10
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.10164536382786
+        },
+        {
+          "a": [
+            "left",
+            6
+          ],
+          "b": [
+            "left",
+            11
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.10164536382759
+        },
+        {
+          "a": [
+            "left",
+            7
+          ],
+          "b": [
+            "left",
+            12
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363827794
+        },
+        {
+          "a": [
+            "left",
+            8
+          ],
+          "b": [
+            "left",
+            13
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828275
+        },
+        {
+          "a": [
+            "left",
+            9
+          ],
+          "b": [
+            "left",
+            14
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828137
+        },
+        {
+          "a": [
+            "left",
+            10
+          ],
+          "b": [
+            "left",
+            15
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.10164536382772
+        }
+      ],
+      "intersecting": [
+        {
+          "a": [
+            "left",
+            1
+          ],
+          "b": [
+            "left",
+            6
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828217
+        },
+        {
+          "a": [
+            "left",
+            2
+          ],
+          "b": [
+            "left",
+            7
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363827725
+        },
+        {
+          "a": [
+            "left",
+            3
+          ],
+          "b": [
+            "left",
+            8
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828245
+        },
+        {
+          "a": [
+            "left",
+            4
+          ],
+          "b": [
+            "left",
+            9
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828252
+        },
+        {
+          "a": [
+            "left",
+            5
+          ],
+          "b": [
+            "left",
+            10
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.10164536382786
+        },
+        {
+          "a": [
+            "left",
+            6
+          ],
+          "b": [
+            "left",
+            11
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.10164536382759
+        },
+        {
+          "a": [
+            "left",
+            7
+          ],
+          "b": [
+            "left",
+            12
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363827794
+        },
+        {
+          "a": [
+            "left",
+            8
+          ],
+          "b": [
+            "left",
+            13
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828275
+        },
+        {
+          "a": [
+            "left",
+            9
+          ],
+          "b": [
+            "left",
+            14
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828137
+        },
+        {
+          "a": [
+            "left",
+            10
+          ],
+          "b": [
+            "left",
+            15
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.10164536382772
+        },
+        {
+          "a": [
+            "left",
+            13
+          ],
+          "b": [
+            "left",
+            16
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 0.18972646636252974
+        },
+        {
+          "a": [
+            "left",
+            14
+          ],
+          "b": [
+            "left",
+            17
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 3.360466155890094
+        },
+        {
+          "a": [
+            "right",
+            1
+          ],
+          "b": [
+            "right",
+            6
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.10164536382813
+        },
+        {
+          "a": [
+            "right",
+            2
+          ],
+          "b": [
+            "right",
+            7
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363827995
+        },
+        {
+          "a": [
+            "right",
+            3
+          ],
+          "b": [
+            "right",
+            8
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828254
+        },
+        {
+          "a": [
+            "right",
+            4
+          ],
+          "b": [
+            "right",
+            9
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828261
+        },
+        {
+          "a": [
+            "right",
+            5
+          ],
+          "b": [
+            "right",
+            10
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363827993
+        },
+        {
+          "a": [
+            "right",
+            6
+          ],
+          "b": [
+            "right",
+            11
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828368
+        },
+        {
+          "a": [
+            "right",
+            7
+          ],
+          "b": [
+            "right",
+            12
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828029
+        },
+        {
+          "a": [
+            "right",
+            8
+          ],
+          "b": [
+            "right",
+            13
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363827643
+        },
+        {
+          "a": [
+            "right",
+            9
+          ],
+          "b": [
+            "right",
+            14
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828109
+        },
+        {
+          "a": [
+            "right",
+            10
+          ],
+          "b": [
+            "right",
+            15
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 12.101645363828167
+        },
+        {
+          "a": [
+            "right",
+            13
+          ],
+          "b": [
+            "right",
+            17
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 0.14606991988399007
+        },
+        {
+          "a": [
+            "right",
+            14
+          ],
+          "b": [
+            "right",
+            18
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 0.06493839351318884
+        }
+      ]
+    },
+    {
+      "z_interval": [
+        3.35,
+        7.35
+      ],
+      "neighbor_pairs": 160,
+      "min_separation_mm": 0.0,
+      "closest": [
+        {
+          "a": [
+            "left",
+            1
+          ],
+          "b": [
+            "left",
+            6
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140483
+        },
+        {
+          "a": [
+            "left",
+            2
+          ],
+          "b": [
+            "left",
+            7
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140474
+        },
+        {
+          "a": [
+            "left",
+            3
+          ],
+          "b": [
+            "left",
+            8
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140483
+        },
+        {
+          "a": [
+            "left",
+            4
+          ],
+          "b": [
+            "left",
+            9
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140485
+        },
+        {
+          "a": [
+            "left",
+            5
+          ],
+          "b": [
+            "left",
+            10
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140476
+        },
+        {
+          "a": [
+            "left",
+            6
+          ],
+          "b": [
+            "left",
+            11
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140487
+        },
+        {
+          "a": [
+            "left",
+            7
+          ],
+          "b": [
+            "left",
+            12
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140471
+        },
+        {
+          "a": [
+            "left",
+            8
+          ],
+          "b": [
+            "left",
+            13
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140484
+        },
+        {
+          "a": [
+            "left",
+            9
+          ],
+          "b": [
+            "left",
+            14
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.974137091404835
+        },
+        {
+          "a": [
+            "left",
+            10
+          ],
+          "b": [
+            "left",
+            15
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.9741370914048
+        }
+      ],
+      "intersecting": [
+        {
+          "a": [
+            "left",
+            1
+          ],
+          "b": [
+            "left",
+            6
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140483
+        },
+        {
+          "a": [
+            "left",
+            2
+          ],
+          "b": [
+            "left",
+            7
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140474
+        },
+        {
+          "a": [
+            "left",
+            3
+          ],
+          "b": [
+            "left",
+            8
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140483
+        },
+        {
+          "a": [
+            "left",
+            4
+          ],
+          "b": [
+            "left",
+            9
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140485
+        },
+        {
+          "a": [
+            "left",
+            5
+          ],
+          "b": [
+            "left",
+            10
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140476
+        },
+        {
+          "a": [
+            "left",
+            6
+          ],
+          "b": [
+            "left",
+            11
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140487
+        },
+        {
+          "a": [
+            "left",
+            7
+          ],
+          "b": [
+            "left",
+            12
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140471
+        },
+        {
+          "a": [
+            "left",
+            8
+          ],
+          "b": [
+            "left",
+            13
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140484
+        },
+        {
+          "a": [
+            "left",
+            9
+          ],
+          "b": [
+            "left",
+            14
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.974137091404835
+        },
+        {
+          "a": [
+            "left",
+            10
+          ],
+          "b": [
+            "left",
+            15
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.9741370914048
+        },
+        {
+          "a": [
+            "left",
+            13
+          ],
+          "b": [
+            "left",
+            16
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 18.38887918259886
+        },
+        {
+          "a": [
+            "left",
+            14
+          ],
+          "b": [
+            "left",
+            17
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 26.33324711247981
+        },
+        {
+          "a": [
+            "right",
+            1
+          ],
+          "b": [
+            "right",
+            6
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140482
+        },
+        {
+          "a": [
+            "right",
+            2
+          ],
+          "b": [
+            "right",
+            7
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140481
+        },
+        {
+          "a": [
+            "right",
+            3
+          ],
+          "b": [
+            "right",
+            8
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.974137091404785
+        },
+        {
+          "a": [
+            "right",
+            4
+          ],
+          "b": [
+            "right",
+            9
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140478
+        },
+        {
+          "a": [
+            "right",
+            5
+          ],
+          "b": [
+            "right",
+            10
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.974137091404764
+        },
+        {
+          "a": [
+            "right",
+            6
+          ],
+          "b": [
+            "right",
+            11
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140485
+        },
+        {
+          "a": [
+            "right",
+            7
+          ],
+          "b": [
+            "right",
+            12
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140482
+        },
+        {
+          "a": [
+            "right",
+            8
+          ],
+          "b": [
+            "right",
+            13
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140481
+        },
+        {
+          "a": [
+            "right",
+            9
+          ],
+          "b": [
+            "right",
+            14
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.9741370914048
+        },
+        {
+          "a": [
+            "right",
+            10
+          ],
+          "b": [
+            "right",
+            15
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 41.97413709140476
+        },
+        {
+          "a": [
+            "right",
+            13
+          ],
+          "b": [
+            "right",
+            17
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 26.33324719152972
+        },
+        {
+          "a": [
+            "right",
+            14
+          ],
+          "b": [
+            "right",
+            18
+          ],
+          "minimum_void_separation_mm": 0.0,
+          "positive_overlap_mm3": 15.110674126738587
+        }
+      ]
+    },
+    {
+      "z_interval": [
+        7.35,
+        8.35
+      ],
+      "neighbor_pairs": 54,
+      "min_separation_mm": 4.499999999999986,
+      "closest": [
+        {
+          "a": [
+            "left",
+            1
+          ],
+          "b": [
+            "left",
+            2
+          ],
+          "minimum_void_separation_mm": 4.499999999999986
+        },
+        {
+          "a": [
+            "left",
+            1
+          ],
+          "b": [
+            "left",
+            3
+          ],
+          "minimum_void_separation_mm": 4.499999999999986
+        },
+        {
+          "a": [
+            "left",
+            3
+          ],
+          "b": [
+            "left",
+            6
+          ],
+          "minimum_void_separation_mm": 4.499999999999986
+        },
+        {
+          "a": [
+            "left",
+            6
+          ],
+          "b": [
+            "left",
+            8
+          ],
+          "minimum_void_separation_mm": 4.499999999999986
+        },
+        {
+          "a": [
+            "left",
+            8
+          ],
+          "b": [
+            "left",
+            11
+          ],
+          "minimum_void_separation_mm": 4.499999999999986
+        },
+        {
+          "a": [
+            "left",
+            11
+          ],
+          "b": [
+            "left",
+            13
+          ],
+          "minimum_void_separation_mm": 4.499999999999986
+        },
+        {
+          "a": [
+            "right",
+            1
+          ],
+          "b": [
+            "right",
+            2
+          ],
+          "minimum_void_separation_mm": 4.499999999999986
+        },
+        {
+          "a": [
+            "right",
+            1
+          ],
+          "b": [
+            "right",
+            3
+          ],
+          "minimum_void_separation_mm": 4.499999999999986
+        },
+        {
+          "a": [
+            "right",
+            3
+          ],
+          "b": [
+            "right",
+            6
+          ],
+          "minimum_void_separation_mm": 4.499999999999986
+        },
+        {
+          "a": [
+            "right",
+            6
+          ],
+          "b": [
+            "right",
+            8
+          ],
+          "minimum_void_separation_mm": 4.499999999999986
+        }
+      ],
+      "intersecting": []
+    },
+    {
+      "z_interval": [
+        8.35,
+        10.1
+      ],
+      "neighbor_pairs": 68,
+      "min_separation_mm": 2.499999999999959,
+      "closest": [
+        {
+          "a": [
+            "right",
+            12
+          ],
+          "b": [
+            "right",
+            15
+          ],
+          "minimum_void_separation_mm": 2.499999999999959
+        },
+        {
+          "a": [
+            "left",
+            3
+          ],
+          "b": [
+            "left",
+            6
+          ],
+          "minimum_void_separation_mm": 2.4999999999999796
+        },
+        {
+          "a": [
+            "left",
+            1
+          ],
+          "b": [
+            "left",
+            2
+          ],
+          "minimum_void_separation_mm": 2.4999999999999876
+        },
+        {
+          "a": [
+            "left",
+            1
+          ],
+          "b": [
+            "left",
+            3
+          ],
+          "minimum_void_separation_mm": 2.4999999999999876
+        },
+        {
+          "a": [
+            "left",
+            2
+          ],
+          "b": [
+            "left",
+            6
+          ],
+          "minimum_void_separation_mm": 2.4999999999999876
+        },
+        {
+          "a": [
+            "left",
+            6
+          ],
+          "b": [
+            "left",
+            8
+          ],
+          "minimum_void_separation_mm": 2.4999999999999876
+        },
+        {
+          "a": [
+            "left",
+            8
+          ],
+          "b": [
+            "left",
+            11
+          ],
+          "minimum_void_separation_mm": 2.4999999999999876
+        },
+        {
+          "a": [
+            "left",
+            11
+          ],
+          "b": [
+            "left",
+            13
+          ],
+          "minimum_void_separation_mm": 2.4999999999999876
+        },
+        {
+          "a": [
+            "left",
+            12
+          ],
+          "b": [
+            "left",
+            15
+          ],
+          "minimum_void_separation_mm": 2.4999999999999876
+        },
+        {
+          "a": [
+            "right",
+            1
+          ],
+          "b": [
+            "right",
+            2
+          ],
+          "minimum_void_separation_mm": 2.4999999999999876
+        }
+      ],
+      "intersecting": []
+    }
+  ],
+  "scope": "exact native cavity-to-cavity Euclidean separation in each Z band; no case exterior, seam, actual wire routes, marker wall or print claim"
+}

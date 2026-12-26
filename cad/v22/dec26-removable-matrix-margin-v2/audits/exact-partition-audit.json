@@ -1,0 +1,129 @@
+{
+  "matrix_partitions": [
+    {
+      "left": [
+        "row-2",
+        "column-1",
+        "column-3",
+        "column-5"
+      ],
+      "right": [
+        "row-1",
+        "row-3",
+        "column-2",
+        "column-4"
+      ],
+      "covered_pair_count": 16,
+      "measured_overlap_mm3": 0
+    },
+    {
+      "left": [
+        "row-3",
+        "column-1",
+        "column-4",
+        "column-5"
+      ],
+      "right": [
+        "row-1",
+        "row-2",
+        "column-2",
+        "column-3"
+      ],
+      "covered_pair_count": 16,
+      "measured_overlap_mm3": 0
+    },
+    {
+      "left": [
+        "column-2",
+        "column-3",
+        "column-4",
+        "column-5"
+      ],
+      "right": [
+        "row-1",
+        "row-2",
+        "row-3",
+        "column-1"
+      ],
+      "covered_pair_count": 16,
+      "measured_overlap_mm3": 0
+    }
+  ],
+  "matrix_power": [
+    {
+      "power_guard": "battery-positive-feed",
+      "matrix_nets": [
+        "row-1",
+        "row-2",
+        "row-3",
+        "column-1",
+        "column-2",
+        "column-3",
+        "column-4",
+        "column-5"
+      ],
+      "covered_pair_count": 8,
+      "measured_overlap_mm3": 0
+    },
+    {
+      "power_guard": "switch-positive-return",
+      "matrix_nets": [
+        "row-1",
+        "row-2",
+        "row-3",
+        "column-1",
+        "column-2",
+        "column-3",
+        "column-4",
+        "column-5"
+      ],
+      "covered_pair_count": 8,
+      "measured_overlap_mm3": 0
+    },
+    {
+      "power_guard": "battery-negative-direct",
+      "matrix_nets": [
+        "row-1",
+        "row-2",
+        "row-3",
+        "column-1",
+        "column-2",
+        "column-3",
+        "column-4",
+        "column-5"
+      ],
+      "covered_pair_count": 8,
+      "measured_overlap_mm3": 0
+    },
+    {
+      "power_guard": "reset-RST",
+      "matrix_nets": [
+        "row-1",
+        "row-2",
+        "row-3",
+        "column-1",
+        "column-2",
+        "column-3",
+        "column-4",
+        "column-5"
+      ],
+      "covered_pair_count": 8,
+      "measured_overlap_mm3": 0
+    },
+    {
+      "power_guard": "reset-GND",
+      "matrix_nets": [
+        "row-1",
+        "row-2",
+        "row-3",
+        "column-1",
+        "column-2",
+        "column-3",
+        "column-4",
+        "column-5"
+      ],
+      "covered_pair_count": 8,
+      "measured_overlap_mm3": 0
+    }
+  ]
+}

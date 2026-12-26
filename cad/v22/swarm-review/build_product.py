@@ -21,8 +21,9 @@ from build_full_native_gallery import validate as validate_family
 from build_variant import verify_canonical_payload
 sys.path.insert(0, str(CAD / "native-proof-ci"))
 from raw_audit import audit as raw_audit
-sys.path.insert(0, str(CAD / "overnight-mesh-qa"))
-from audit_stl import audit as link_audit
+from review_contract import (TARGETS, GAP_TAGS, Model, expected_geometry,
+                             validate_geometry_inventory, VERIFIED_STATUS, PARTIAL_STATUS, review_code_identity)
+from validation_policy import audit_model, supplemental_pass, summary as independent_summary, closure
 
 BASELINE = "7943b6cb7523f977fca008e6e2e74c3a9dc71219"
 PARTS = ("left", "right", "center")
@@ -84,13 +85,14 @@ def copy_file(src, dst):
 
 
 class Build:
-    def __init__(self, target, scratch, output, revision, run_id):
+    def __init__(self, target, scratch, output, revision, run_id, tracked_dirty=False):
         self.target = target
         self.spec = PRODUCTS[target]
         self.scratch = scratch
         self.output = output
         self.revision = revision
         self.run_id = run_id
+        self.tracked_dirty = tracked_dirty
         self.commands = []
         self.models = {}
         self.renders = []
@@ -202,7 +204,8 @@ class Build:
         for name, count in (("START-HERE-native-fit-plate", 5), ("SECOND-front-lap-fit-plate", 2)):
             self.add_model(calibration, name, components=count, folder="print/calibration")
             copy_file(calibration / f"{name}-audit.json", self.producer_report / f"{name}-audit.json")
-        for path in sorted(calibration.glob("gap-*-coprint.stl")):
+        for tag in GAP_TAGS:
+            path = calibration / f"gap-{tag}-coprint.stl"
             copy_file(path, self.output / "print/calibration" / path.name)
             self.models[self.output / "print/calibration" / path.name] = 2
         copy_file(calibration / "source-sha256.json", self.producer_report / "source-sha256.json")
@@ -223,46 +226,78 @@ class Build:
                 frame.save(out / (target + ".png"))
 
     def validate_models(self):
-        import cadquery as cq
-
-        step_rows, stl_rows = {}, {}
-        for stl, expected in sorted(self.models.items()):
-            rel = stl.relative_to(self.output).as_posix()
-            raw = raw_audit(stl)
-            links = link_audit(stl, expected)
-            if (not links["passed"] or raw["components"] != expected or raw["signed_volume_mm3"] <= 0
-                    or any(raw[key] for key in ("duplicate", "degenerate", "boundary",
-                                                  "nonmanifold", "winding_conflicts"))):
-                raise ValueError(f"Raw mesh or vertex link gate failed: {rel}")
-            links["input"] = rel
-            stl_rows[rel] = {"raw": raw, "vertex_links": links}
-            step = stl.with_suffix(".step")
-            if not step.exists():
-                continue
-            value = cq.importers.importStep(str(step)).val()
-            solids = value.Solids()
-            if not value.isValid() or len(solids) != expected or any(s.Volume() <= 0 for s in solids):
-                raise ValueError(f"Invalid delivered STEP: {step}")
-            b = value.BoundingBox()
-            step_rows[step.relative_to(self.output).as_posix()] = {
-                "valid": True, "solids": len(solids), "volume_mm3": sum(s.Volume() for s in solids),
-                "bounds_mm": [b.xmin, b.ymin, b.zmin, b.xmax, b.ymax, b.zmax],
-            }
+        """Check every intended delivered model with the independent CLI."""
         val = self.output / "validation"
+        intended = expected_geometry(self.target)
+        tracked = {p.relative_to(self.output).as_posix(): n for p, n in self.models.items()}
+        actual = {}
+        for p in sorted(self.output.rglob("*")):
+            if p.is_file() and p.suffix.lower() in (".step", ".stl"):
+                rel = p.relative_to(self.output).as_posix()
+                kind = p.suffix.lower().lstrip(".")
+                paired_stl = p.with_suffix(".stl").relative_to(self.output).as_posix()
+                actual[rel] = Model(kind, tracked.get(paired_stl, -1))
+        try:
+            validate_geometry_inventory(self.target, actual)
+            if set(tracked) != {k for k, v in intended.items() if v.kind == "stl"}:
+                raise ValueError("Tracked STL set differs from intended product contract")
+        except ValueError as error:
+            write_json(val / "inventory-audit.json", {"passed": False, "error": str(error),
+                "expected": {k: asdict(v) for k, v in intended.items()},
+                "actual": {k: asdict(v) for k, v in actual.items()}})
+            raise
+        write_json(val / "inventory-audit.json", {"passed": True,
+            "expected": {k: asdict(v) for k, v in intended.items()},
+            "actual": {k: asdict(v) for k, v in actual.items()}})
+        checks, step_rows, stl_rows = {}, {}, {}
+        for rel, model in sorted(intended.items()):
+            path = self.output / rel
+            raw = None
+            if model.kind == "stl":
+                try:
+                    before = sha256(path)
+                    raw = raw_audit(path)
+                    if sha256(path) != before:
+                        raise ValueError("STL changed during supplemental vector audit")
+                    raw["input_sha256"] = before
+                except Exception as error:
+                    raw = {"error": f"{type(error).__name__}: {error}"}
+            row = audit_model(self.output, rel, model, raw)
+            if model.kind == "stl":
+                # Keep the historical vector raw/orientation screen as supplemental
+                # evidence, including for deliberate multi-body print plates.
+                if not supplemental_pass(raw, model.count, row.get("input_sha256")):
+                    row["state"] = "failed"
+                    row["supplemental_error"] = "Supplemental vector raw topology/count/volume screen failed"
+                stl_rows[rel] = {"raw": raw, "independent": row}
+            else:
+                step_rows[rel] = row
+            checks[rel] = row
+            # Persistent progress diagnostics even if a later independent check fails.
+            write_json(val / "independent-checks.json", checks)
+            write_json(val / "independent-summary.json", independent_summary(checks, len(intended)))
+            print(f"Independent {model.kind}: {row['state']} — {rel} (expected {model.count})", flush=True)
         write_json(val / "raw-mesh-audit.json", stl_rows)
         write_json(val / "brep-audit.json", step_rows)
         write_json(val / "dimensional-audit.json", {
-            "scope": "Delivered STEP world bounds in mm", "bounds_mm": {
-                file: row["bounds_mm"] for file, row in step_rows.items()
-            },
+            "scope": "Independent imported STEP BRep world bounds in mm; no reference comparison",
+            "bounds_order": ["xmin", "ymin", "zmin", "xmax", "ymax", "zmax"],
+            "bounds_mm": {f: row.get("report", {}).get("original", {}).get("bounds_mm")
+                          for f, row in step_rows.items()},
         })
+        result = independent_summary(checks, len(intended))
+        if result["state"] == "failed":
+            raise ValueError(f"Independent model validation failed: {result['failed']}")
+        return result
 
     def finish(self):
-        self.validate_models()
+        independent = self.validate_models()
+        status = VERIFIED_STATUS if independent["state"] == "verified" else PARTIAL_STATUS
         (self.output / "README.md").write_text(
             f"# {self.target} engineering review\n\n{self.spec.scope}.\n\n"
             f"Source revision `{self.revision}` and Actions run `{self.run_id}`.\n"
             f"Remaining gates include {self.spec.blockers}\n"
+            f"Independent validation: **{independent['state']}**. See validation/independent-summary.json.\n"
             "Physical validation remains pending. See validation and SHA256SUMS.\n"
         )
         (self.output / "validation/manufacturing-notes.md").write_text(
@@ -278,7 +313,11 @@ class Build:
         write_json(self.output / "manifest.json", {
             "schema": 1, "product": self.target, "source_revision": self.revision,
             "baseline": BASELINE, "run_id": self.run_id, "scope": self.spec.scope,
-            "status": "native engineering proof", "physical_validation": "pending",
+            "source_tracked_dirty": self.tracked_dirty, "review_code_sha256": review_code_identity(),
+            "status": status, "validation_state": independent["state"],
+            "independent_validation": independent,
+            "geometry_inventory": {k: asdict(v) for k, v in expected_geometry(self.target).items()},
+            "physical_validation": "pending",
             "reference_comparison": "unavailable to CI; native source-only",
             "blockers": self.spec.blockers, "commands": self.commands,
             "python": platform.python_version(),
@@ -290,6 +329,9 @@ class Build:
         (self.output / "SHA256SUMS").write_text(
             "".join(f"{digest}  {name}\n" for name, digest in sorted(files.items()))
         )
+        # Independent closure against the exact inventory. Keep the report outside
+        # the closed package so it cannot invalidate its own digest inventory.
+        write_json(self.scratch / "package-closure.json", closure(self.output, self.output / "SHA256SUMS"))
 
 
 def main():
@@ -303,8 +345,11 @@ def main():
     run_id = os.environ.get("GITHUB_RUN_ID", "0")
     if revision != expected or not run_id.isdigit():
         raise ValueError("Build must run from the requested source revision and numeric run ID")
+    dirty = subprocess.run(["git", "diff", "--quiet", "HEAD"], cwd=ROOT, check=False).returncode
+    if dirty not in (0, 1) or (dirty and run_id != "0"):
+        raise ValueError("Tracked source must be clean for an actual CI-run artifact")
     args.scratch.mkdir(parents=True, exist_ok=False)
-    build = Build(args.target, args.scratch.resolve(), args.output.resolve(), revision, run_id)
+    build = Build(args.target, args.scratch.resolve(), args.output.resolve(), revision, run_id, bool(dirty))
     if build.spec.family_script:
         build.family()
     else:

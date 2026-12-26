@@ -18,3 +18,16 @@ Gallery images and metadata live on the `cad-gallery` branch, not the CAD source
 The canonical proof workflow can build all three native components for Compact 289 and Narrow 322 from a same-run, source-commit/digest-bound native preparation artifact. Relevant source changes automatically enable the full-family jobs; manual dispatch can override this with `full_family`. Each component must pass every native key/marker or center crossover check and raw mesh topology. The gallery independently verifies the actual raw files, preparation and component hashes, and source evidence before showing a fully populated layout. The published native STEP is directly tessellated for the joined center only after strict directed native material equivalence; no mesh repair.
 
 A full successful layout supersedes its representative proof; later incomplete builds cannot downgrade it. The compact source proof includes the center hardware and shared route only, not final assembly/fastening. Narrow full lower population proves native key cuts and center crossovers, not variant hardware/wiring. Downloads remain engineering proofs, never production print certificates.
+
+
+## Separate TickleMyKeys engineering review
+
+The [engineering-review workflow](https://github.com/WaylonWalker/zmk-config-42block/actions/workflows/ticklemykeys-swarm-review.yml)
+is separate from the canonical native gallery workflow. Its review package
+records all requested targets (verified, partial, failed, missing, invalid).
+The T3 branch alone may publish its independently verified rendered subset to
+the separate `cad-gallery-swarm` branch; partial or missing targets never
+replace an existing verified image. The canonical `cad-gallery` publication
+policy is unchanged. The review completeness gate fails if any requested
+target is unverified, absent or invalid, even while good evidence is retained.
+See [engineering-review reproduction](ticklemykeys-swarm/REPRODUCE.md).

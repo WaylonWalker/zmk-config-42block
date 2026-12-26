@@ -1,0 +1,23 @@
+{
+  "completed_checks": 7,
+  "expected_checks": 7,
+  "facet_limit": 1000000,
+  "failed": [],
+  "failed_checks": 0,
+  "passed": true,
+  "schema": 1,
+  "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+  "state": "verified",
+  "unverified": [],
+  "unverified_checks": 0,
+  "verified": [
+    "print/calibration/SECOND-front-lap-fit-plate.step",
+    "print/calibration/SECOND-front-lap-fit-plate.stl",
+    "print/calibration/START-HERE-native-fit-plate.step",
+    "print/calibration/START-HERE-native-fit-plate.stl",
+    "print/calibration/gap-0p15-coprint.stl",
+    "print/calibration/gap-0p2-coprint.stl",
+    "print/calibration/gap-0p25-coprint.stl"
+  ],
+  "verified_checks": 7
+}

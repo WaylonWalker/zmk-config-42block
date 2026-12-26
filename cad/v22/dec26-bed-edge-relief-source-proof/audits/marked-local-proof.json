@@ -1,0 +1,27 @@
+{
+  "source_native_actual_case_sha256": "5b56056fef5973dde44b41c7f9fc3f82f5cae7510e9edc3de4a59fae26c4c28e",
+  "scope": "actual source-native left marked palm lobe local CAD proof; full variant not yet modified",
+  "local_bounds_mm": [
+    -113.0000001,
+    -100.00000010000045,
+    -1e-07,
+    -102.99999989996884,
+    -79.99999989999996,
+    22.9990001
+  ],
+  "native_removed_mm3": 0.9342886775848049,
+  "removed_outside_source_tool_mm3": 0.0,
+  "added_material_mm3": 0.0,
+  "removed_bounds_mm": [
+    -108.78531637723266,
+    -100.0,
+    -1.4016565685892601e-14,
+    -102.99999999999176,
+    -80.0,
+    0.30000000000000604
+  ],
+  "contact_witness_before_after_delta_mm3": [
+    8.881784197001252e-16,
+    0.0
+  ]
+}

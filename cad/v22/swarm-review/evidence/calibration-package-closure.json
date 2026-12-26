@@ -1,0 +1,13 @@
+{
+  "actual_files": 23,
+  "check": "closure",
+  "expected_files": 23,
+  "hashed_files": 23,
+  "input": ".",
+  "manifest_sha256": "37b8b8d0a764ea94a33c04e7e7c07f4541e909d837d3d9df652210eba03a7d21",
+  "mismatched": {},
+  "missing": [],
+  "passed": true,
+  "schema": 1,
+  "unexpected": []
+}

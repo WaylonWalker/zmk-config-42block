@@ -1,0 +1,37 @@
+{
+  "scope": "Synthetic analytic high-facet QA fixture, not product geometry; actual supplemental raw pass, independent raw unverified.",
+  "raw": {
+    "triangles": 1009200,
+    "vertices": 504602,
+    "duplicate": 0,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 24389000.0,
+    "downward_over_45_mm2": 0.0,
+    "near_horizontal_roof_mm2": 0.0,
+    "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+    "topology_pass": true,
+    "input_sha256": "03072c1680d91ec4603c97304ce1a877f01da7b22acb24d81c49c987fcb0b862"
+  },
+  "independent": {
+    "file": "analytic-closed-cuboid.stl",
+    "kind": "stl",
+    "expected_count": 1,
+    "input_sha256": "03072c1680d91ec4603c97304ce1a877f01da7b22acb24d81c49c987fcb0b862",
+    "facets": 1009200,
+    "facet_limit": 1000000,
+    "validator_exit": 2,
+    "report": {
+      "schema": 1,
+      "check": "stl",
+      "input": "analytic-closed-cuboid.stl",
+      "passed": false,
+      "error": "binary STL exceeds the 1,000,000-facet limit"
+    },
+    "state": "unverified-facet-limit",
+    "limitation": "Independent raw topology/vertex-link check exceeded its published facet limit; supplemental vector raw screen passed only."
+  }
+}

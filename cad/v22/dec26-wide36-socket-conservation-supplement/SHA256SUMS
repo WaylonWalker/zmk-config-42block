@@ -1,0 +1,4 @@
+efea66c558541b46de57f99163325510c9c12d992fd82eba39a20cdc58a0c4b4  ./README.md
+fc1fe699905892671d6d5a10893cacb3683e0f8d5087fa1f5a23e31e50837856  ./audits/center-socket-conservation-exact.json
+94fab49f130c596ef32e920b3c00ca058fd818f505159a583da0bdf5d344d5da  ./audits/right-socket-conservation-exact.json
+d8fcddd41a41b726eb2d69a4d3ab6a363463361ad01a9f2a5e334733ded6c089  ./test_conservation.py

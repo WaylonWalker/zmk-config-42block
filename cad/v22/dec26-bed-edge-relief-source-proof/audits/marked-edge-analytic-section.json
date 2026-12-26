@@ -1,0 +1,612 @@
+{
+  "world_anchor": [
+    -105.54700214713348,
+    -90.18800858853392
+  ],
+  "world_outward_normal": [
+    0.9701425001453319,
+    -0.24253562503633297
+  ],
+  "max_chamfer_inset_error_mm": 5.551115123125783e-17,
+  "rows": [
+    {
+      "z_mm": 0.01,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.29,
+      "measured_inset_mm": 0.29,
+      "nominal_chamfer_inset_mm": 0.29,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.02,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.28,
+      "measured_inset_mm": 0.28,
+      "nominal_chamfer_inset_mm": 0.27999999999999997,
+      "error_mm": 5.551115123125783e-17
+    },
+    {
+      "z_mm": 0.030000000000000002,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.27,
+      "measured_inset_mm": 0.27,
+      "nominal_chamfer_inset_mm": 0.26999999999999996,
+      "error_mm": 5.551115123125783e-17
+    },
+    {
+      "z_mm": 0.04,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.26,
+      "measured_inset_mm": 0.26,
+      "nominal_chamfer_inset_mm": 0.26,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.049999999999999996,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.25,
+      "measured_inset_mm": 0.25,
+      "nominal_chamfer_inset_mm": 0.25,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.06,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.24,
+      "measured_inset_mm": 0.24,
+      "nominal_chamfer_inset_mm": 0.24,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.07,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.23,
+      "measured_inset_mm": 0.23,
+      "nominal_chamfer_inset_mm": 0.22999999999999998,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.08,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.22,
+      "measured_inset_mm": 0.22,
+      "nominal_chamfer_inset_mm": 0.21999999999999997,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.09000000000000001,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.21,
+      "measured_inset_mm": 0.21,
+      "nominal_chamfer_inset_mm": 0.20999999999999996,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.1,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.2,
+      "measured_inset_mm": 0.2,
+      "nominal_chamfer_inset_mm": 0.19999999999999998,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.11,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.19,
+      "measured_inset_mm": 0.19,
+      "nominal_chamfer_inset_mm": 0.19,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.12000000000000001,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.18,
+      "measured_inset_mm": 0.18,
+      "nominal_chamfer_inset_mm": 0.18,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.13,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.17,
+      "measured_inset_mm": 0.17,
+      "nominal_chamfer_inset_mm": 0.16999999999999998,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.14,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.16,
+      "measured_inset_mm": 0.16,
+      "nominal_chamfer_inset_mm": 0.15999999999999998,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.15,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.15,
+      "measured_inset_mm": 0.15,
+      "nominal_chamfer_inset_mm": 0.15,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.16,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.14,
+      "measured_inset_mm": 0.14,
+      "nominal_chamfer_inset_mm": 0.13999999999999999,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.17,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.13,
+      "measured_inset_mm": 0.13,
+      "nominal_chamfer_inset_mm": 0.12999999999999998,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.18000000000000002,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.12,
+      "measured_inset_mm": 0.12,
+      "nominal_chamfer_inset_mm": 0.11999999999999997,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.19,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.11,
+      "measured_inset_mm": 0.11,
+      "nominal_chamfer_inset_mm": 0.10999999999999999,
+      "error_mm": 1.3877787807814457e-17
+    },
+    {
+      "z_mm": 0.2,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.1,
+      "measured_inset_mm": 0.1,
+      "nominal_chamfer_inset_mm": 0.09999999999999998,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.21000000000000002,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.09,
+      "measured_inset_mm": 0.09,
+      "nominal_chamfer_inset_mm": 0.08999999999999997,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.22,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.08,
+      "measured_inset_mm": 0.08,
+      "nominal_chamfer_inset_mm": 0.07999999999999999,
+      "error_mm": 1.3877787807814457e-17
+    },
+    {
+      "z_mm": 0.23,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.07,
+      "measured_inset_mm": 0.07,
+      "nominal_chamfer_inset_mm": 0.06999999999999998,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.24000000000000002,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.06,
+      "measured_inset_mm": 0.06,
+      "nominal_chamfer_inset_mm": 0.05999999999999997,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.25,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.05,
+      "measured_inset_mm": 0.05,
+      "nominal_chamfer_inset_mm": 0.04999999999999999,
+      "error_mm": 1.3877787807814457e-17
+    },
+    {
+      "z_mm": 0.26,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.04,
+      "measured_inset_mm": 0.04,
+      "nominal_chamfer_inset_mm": 0.03999999999999998,
+      "error_mm": 2.0816681711721685e-17
+    },
+    {
+      "z_mm": 0.27,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.03,
+      "measured_inset_mm": 0.03,
+      "nominal_chamfer_inset_mm": 0.02999999999999997,
+      "error_mm": 2.7755575615628914e-17
+    },
+    {
+      "z_mm": 0.28,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.02,
+      "measured_inset_mm": 0.02,
+      "nominal_chamfer_inset_mm": 0.019999999999999962,
+      "error_mm": 3.8163916471489756e-17
+    },
+    {
+      "z_mm": 0.29000000000000004,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.01,
+      "measured_inset_mm": 0.01,
+      "nominal_chamfer_inset_mm": 0.009999999999999953,
+      "error_mm": 4.683753385137379e-17
+    },
+    {
+      "z_mm": 0.3,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": -0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.31,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.32,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.33,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.34,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.35000000000000003,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.36,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.37,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.38,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.39,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.4,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.41000000000000003,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.42000000000000004,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.43,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.44,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.45,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.46,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.47000000000000003,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.48000000000000004,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.49,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    },
+    {
+      "z_mm": 0.5,
+      "before_edge_mm": 0.0,
+      "after_edge_mm": 0.0,
+      "measured_inset_mm": 0.0,
+      "nominal_chamfer_inset_mm": 0.0,
+      "error_mm": 0.0
+    }
+  ],
+  "plate_rows": [
+    {
+      "z_mm": -0.49,
+      "plate_edge_mm": -0.01
+    },
+    {
+      "z_mm": -0.48,
+      "plate_edge_mm": -0.02
+    },
+    {
+      "z_mm": -0.47,
+      "plate_edge_mm": -0.03
+    },
+    {
+      "z_mm": -0.45999999999999996,
+      "plate_edge_mm": -0.04
+    },
+    {
+      "z_mm": -0.44999999999999996,
+      "plate_edge_mm": -0.05
+    },
+    {
+      "z_mm": -0.43999999999999995,
+      "plate_edge_mm": -0.06
+    },
+    {
+      "z_mm": -0.42999999999999994,
+      "plate_edge_mm": -0.07
+    },
+    {
+      "z_mm": -0.41999999999999993,
+      "plate_edge_mm": -0.08
+    },
+    {
+      "z_mm": -0.4099999999999999,
+      "plate_edge_mm": -0.09
+    },
+    {
+      "z_mm": -0.3999999999999999,
+      "plate_edge_mm": -0.1
+    },
+    {
+      "z_mm": -0.3899999999999999,
+      "plate_edge_mm": -0.11
+    },
+    {
+      "z_mm": -0.3799999999999999,
+      "plate_edge_mm": -0.12
+    },
+    {
+      "z_mm": -0.3699999999999999,
+      "plate_edge_mm": -0.13
+    },
+    {
+      "z_mm": -0.3599999999999999,
+      "plate_edge_mm": -0.14
+    },
+    {
+      "z_mm": -0.34999999999999987,
+      "plate_edge_mm": -0.15
+    },
+    {
+      "z_mm": -0.33999999999999986,
+      "plate_edge_mm": -0.16
+    },
+    {
+      "z_mm": -0.32999999999999985,
+      "plate_edge_mm": -0.17
+    },
+    {
+      "z_mm": -0.31999999999999984,
+      "plate_edge_mm": -0.18
+    },
+    {
+      "z_mm": -0.30999999999999983,
+      "plate_edge_mm": -0.19
+    },
+    {
+      "z_mm": -0.2999999999999998,
+      "plate_edge_mm": -0.2
+    },
+    {
+      "z_mm": -0.2899999999999998,
+      "plate_edge_mm": -0.21
+    },
+    {
+      "z_mm": -0.2799999999999998,
+      "plate_edge_mm": -0.22
+    },
+    {
+      "z_mm": -0.2699999999999998,
+      "plate_edge_mm": -0.23
+    },
+    {
+      "z_mm": -0.2599999999999998,
+      "plate_edge_mm": -0.24
+    },
+    {
+      "z_mm": -0.24999999999999978,
+      "plate_edge_mm": -0.25
+    },
+    {
+      "z_mm": -0.23999999999999977,
+      "plate_edge_mm": -0.26
+    },
+    {
+      "z_mm": -0.22999999999999976,
+      "plate_edge_mm": -0.27
+    },
+    {
+      "z_mm": -0.21999999999999975,
+      "plate_edge_mm": -0.28
+    },
+    {
+      "z_mm": -0.20999999999999974,
+      "plate_edge_mm": -0.29
+    },
+    {
+      "z_mm": -0.19999999999999973,
+      "plate_edge_mm": -0.3
+    },
+    {
+      "z_mm": -0.18999999999999972,
+      "plate_edge_mm": -0.31
+    },
+    {
+      "z_mm": -0.17999999999999972,
+      "plate_edge_mm": -0.32
+    },
+    {
+      "z_mm": -0.1699999999999997,
+      "plate_edge_mm": -0.33
+    },
+    {
+      "z_mm": -0.1599999999999997,
+      "plate_edge_mm": -0.34
+    },
+    {
+      "z_mm": -0.1499999999999997,
+      "plate_edge_mm": -0.35
+    },
+    {
+      "z_mm": -0.13999999999999968,
+      "plate_edge_mm": -0.36
+    },
+    {
+      "z_mm": -0.12999999999999967,
+      "plate_edge_mm": -0.37
+    },
+    {
+      "z_mm": -0.11999999999999966,
+      "plate_edge_mm": -0.38
+    },
+    {
+      "z_mm": -0.10999999999999965,
+      "plate_edge_mm": -0.39
+    },
+    {
+      "z_mm": -0.09999999999999964,
+      "plate_edge_mm": -0.4
+    },
+    {
+      "z_mm": -0.08999999999999964,
+      "plate_edge_mm": -0.41
+    },
+    {
+      "z_mm": -0.07999999999999963,
+      "plate_edge_mm": -0.42
+    },
+    {
+      "z_mm": -0.06999999999999962,
+      "plate_edge_mm": -0.43
+    },
+    {
+      "z_mm": -0.05999999999999961,
+      "plate_edge_mm": -0.44
+    },
+    {
+      "z_mm": -0.0499999999999996,
+      "plate_edge_mm": -0.45
+    },
+    {
+      "z_mm": -0.03999999999999959,
+      "plate_edge_mm": -0.46
+    },
+    {
+      "z_mm": -0.029999999999999583,
+      "plate_edge_mm": -0.47
+    },
+    {
+      "z_mm": -0.019999999999999574,
+      "plate_edge_mm": -0.48
+    },
+    {
+      "z_mm": -0.009999999999999565,
+      "plate_edge_mm": -0.49
+    }
+  ],
+  "source": "exact native BRep face rays along authored straight palm lobe normal, before/after actual local source-native CAD, plate separate actual native 2mm source CAD"
+}

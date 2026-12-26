@@ -1,0 +1,15 @@
+{
+  "angle_deg": 45.0,
+  "front_height_mm": 15,
+  "scope": "actual independent BRep conservative desk guard; actual purchased plug unmeasured",
+  "guards": {
+    "USB-proposed-mouth": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": 1.7063925136929043
+    },
+    "future-right-power-guard": {
+      "wedge_overlap_mm3": 0.0,
+      "minimum_desk_clearance_mm": 40.95081886954629
+    }
+  }
+}
