@@ -1,0 +1,51 @@
+{
+  "delta": {
+    "tip_radius_mm": 0.05,
+    "terminal_diameter_mm": 0.1,
+    "tip_axial_reduction_mm": 0.05,
+    "expected_analytic_cavity_loss_mm3": 0.00013089969389957473,
+    "old_minus_new_mm3": 0.00013089969391002037,
+    "new_minus_old_mm3": 0.0,
+    "valid": true,
+    "old_volume_mm3": 26374.45481153041,
+    "new_volume_mm3": 26374.45468059604,
+    "insert_start_mm": 6.45,
+    "insert_length_mm": 4,
+    "screw_tip_mm": 10.45,
+    "roof_terminal_world_z_mm": 14.7
+  },
+  "rows": [
+    {
+      "stage": "native_battery_M4_flat",
+      "removed_mm3": 19813.563822522672,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "reset",
+      "removed_mm3": 1062.215193100128,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "power",
+      "removed_mm3": 1633.3255880789657,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "front_insert_original_benchmark",
+      "removed_mm3": 730.1142429467873,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "stage": "shared_route",
+      "removed_mm3": 514.7111844588653,
+      "valid": true,
+      "solids": 1
+    }
+  ],
+  "raw_strict_pass": true,
+  "scope": "actual compact center hardware/shared route; complete key crossovers and rear joint separate"
+}

@@ -1,0 +1,7 @@
+b9d7679df0a13553c70aff7f4233bb1fbf7d5a55fada8c8700224b143c44725b  ./README.md
+d3c82e4609c3254e5abd0ce3a702ba444ce5d8a86584bad8b8a402375b7958a3  ./audit_raw_stl.py
+7b51f62f44368a1e5a1939ed137794ca999e2e759bd47d4cbd669e7d33edf699  ./print_geometry.py
+da9382e5442e31e0a9a6f6ce5a7cb5fbf929597249cc62ea3a09962e06689b44  ./reports/left-regular-thumb-stacked-miter-proof.json
+ff0d991433b5d9b20681a20bb72dfdc3e62bc7f7ec299ef8270d1299943ecd07  ./reports/left-regular-thumb-stacked-miter-support.json
+39401780af4feb4a38f3613603fc074ea8233d0584077c41d7b9904821700a0f  ./reports/left-regular-thumb-stacked-miter-topology.json
+0fc5b1dfb6cd859f4fb8b19aee81688b6fae8bb3f58ccd75512325a6ec959238  ./test_left_thumb.py

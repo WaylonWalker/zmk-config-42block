@@ -1,0 +1,36 @@
+{
+  "relief": {
+    "row": 2,
+    "source_elbow": [
+      -100.0,
+      52.0,
+      0.9
+    ],
+    "source_bore_radius": 1.0,
+    "floor_chord": 0.4358898943540673,
+    "allowance_chord": 0.5651327277728656,
+    "floor_corner_allowance": 0.075,
+    "explicit_local_relief_bounds": [
+      [
+        -99.56411010564594,
+        52.43588989435407,
+        0
+      ],
+      [
+        -99.43486727222714,
+        52.56513272777286,
+        0.075
+      ]
+    ],
+    "method": "dimensioned source-informed floor continuation before native row subtraction; original void sampled 567 per row; no exact original R1 fillet claim"
+  },
+  "local_base_components": 2,
+  "after_relief_and_trunk_components": 3,
+  "local_components_mm3": [
+    0.05188039945042444,
+    0.0667197413011108,
+    0.8300345601461063
+  ],
+  "local_relief_removed_mm3": 0.00014242166546907242,
+  "valid": true
+}

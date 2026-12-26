@@ -1,0 +1,62 @@
+[
+  {
+    "triangles": 5780,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 299.63703041788057,
+    "topology_pass": true,
+    "file": "mx-measured-material-amber_clear.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 888,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 2,
+    "mesh_signed_volume_mm3": 1.6146673054552942,
+    "topology_pass": false,
+    "file": "mx-measured-material-copper.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 94810,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 3,
+    "mesh_signed_volume_mm3": 6.309518570114247,
+    "topology_pass": false,
+    "file": "mx-measured-material-metal.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 2288,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 173.7133549429891,
+    "topology_pass": true,
+    "file": "mx-measured-material-stem.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 6798,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 355.03546714188917,
+    "topology_pass": true,
+    "file": "mx-measured-material-yellow.stl",
+    "raw_closed_topology_no_faults": true
+  }
+]

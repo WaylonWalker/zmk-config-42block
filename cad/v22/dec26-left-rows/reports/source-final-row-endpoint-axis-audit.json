@@ -1,0 +1,107 @@
+{
+  "source": "original analytic cylinder report, not used as geometry",
+  "rows": [
+    {
+      "side": "right",
+      "source_face": 2777,
+      "start_local": [
+        135.19999999999973,
+        23.000000000000213,
+        0.9
+      ],
+      "end_local": [
+        175.489492811491,
+        23.00000000000023,
+        0.9
+      ],
+      "radius": 1.0,
+      "angular_span_deg": 308.3161344736958,
+      "source_sketch_untrimmed_terminal_x": 173.2
+    },
+    {
+      "side": "right",
+      "source_face": 2934,
+      "start_local": [
+        135.20000000000005,
+        4.000000000000146,
+        0.9
+      ],
+      "end_local": [
+        173.20000000000067,
+        4.000000000000163,
+        0.9
+      ],
+      "radius": 1.0,
+      "angular_span_deg": 308.31613447370006,
+      "source_sketch_untrimmed_terminal_x": 173.2
+    },
+    {
+      "side": "right",
+      "source_face": 3130,
+      "start_local": [
+        135.19999999999987,
+        42.00000000000017,
+        0.9
+      ],
+      "end_local": [
+        179.72000000000065,
+        42.0000000000002,
+        0.9
+      ],
+      "radius": 1.0,
+      "angular_span_deg": 308.3161344736811,
+      "source_sketch_untrimmed_terminal_x": 173.2
+    },
+    {
+      "side": "left",
+      "source_face": 1960,
+      "start_local": [
+        -137.99999999999955,
+        23.0,
+        0.9
+      ],
+      "end_local": [
+        -159.99999999999997,
+        23.00000000000001,
+        0.9
+      ],
+      "radius": 1.0,
+      "angular_span_deg": 308.31613447369995,
+      "source_sketch_untrimmed_terminal_x": -176
+    },
+    {
+      "side": "left",
+      "source_face": 1984,
+      "start_local": [
+        -137.99999999999966,
+        42.00000000000005,
+        0.9
+      ],
+      "end_local": [
+        -160.00000000000043,
+        42.000000000000064,
+        0.9
+      ],
+      "radius": 1.0,
+      "angular_span_deg": 308.3161344736976,
+      "source_sketch_untrimmed_terminal_x": -176
+    },
+    {
+      "side": "left",
+      "source_face": 2895,
+      "start_local": [
+        -137.9999999999999,
+        3.999999999999927,
+        0.9
+      ],
+      "end_local": [
+        -160.00000000000017,
+        3.999999999999936,
+        0.9
+      ],
+      "radius": 1.0,
+      "angular_span_deg": 308.31613447368807,
+      "source_sketch_untrimmed_terminal_x": -176
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "inward_shift_mm": 16.5,
+  "stock_width_mm": 289.0,
+  "rows": [
+    {
+      "row": 0,
+      "component": "source_transverse_battery",
+      "channel_mm3": 54.38573795401389,
+      "guard_mm3": 91.21656730186388
+    },
+    {
+      "row": 0,
+      "component": "native_reset",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 0,
+      "component": "native_power",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 0,
+      "component": "native_front_insert",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 0,
+      "component": "new_M4_battery_tool",
+      "channel_mm3": 51.61166749922599,
+      "guard_mm3": 86.88952663721554
+    },
+    {
+      "row": 0,
+      "component": "positive_battery",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 1,
+      "component": "source_transverse_battery",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 1,
+      "component": "native_reset",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 1,
+      "component": "native_power",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 1,
+      "component": "native_front_insert",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 1,
+      "component": "new_M4_battery_tool",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 1,
+      "component": "positive_battery",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 2,
+      "component": "source_transverse_battery",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 2,
+      "component": "native_reset",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 2,
+      "component": "native_power",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 2,
+      "component": "native_front_insert",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 2,
+      "component": "new_M4_battery_tool",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    },
+    {
+      "row": 2,
+      "component": "positive_battery",
+      "channel_mm3": 0.0,
+      "guard_mm3": 0.0
+    }
+  ],
+  "hit_count": 2
+}

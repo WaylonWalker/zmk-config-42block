@@ -1,0 +1,280 @@
+[
+  {
+    "hand": "right",
+    "exact_wire_witness_pass": true,
+    "branch_join_mm3": 1.1042925670265875,
+    "tests": [
+      {
+        "terminal_trim_mm": 1.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.05,
+        "bend_radius_mm": 1.0,
+        "missing_channel_mm3": 9.702048614229131e-06
+      },
+      {
+        "terminal_trim_mm": 1.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.05,
+        "bend_radius_mm": 0.85,
+        "missing_channel_mm3": 0.0012060114136536674
+      },
+      {
+        "terminal_trim_mm": 1.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.05,
+        "bend_radius_mm": 1.1,
+        "missing_channel_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "exact_wire_witness_pass": false,
+    "branch_join_mm3": 1.4052110824576751,
+    "tests": [
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.05,
+        "bend_radius_mm": 1.0,
+        "missing_channel_mm3": 0.5742146096626861
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.05,
+        "bend_radius_mm": 0.85,
+        "missing_channel_mm3": 0.45640492010411615
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.05,
+        "bend_radius_mm": 1.1,
+        "missing_channel_mm3": 0.6527544027017262
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.05,
+        "bend_radius_mm": 1.2,
+        "missing_channel_mm3": 0.7312941957407654
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.05,
+        "bend_radius_mm": 0.7,
+        "missing_channel_mm3": 0.3385952305455461
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.1,
+        "bend_radius_mm": 1.0,
+        "missing_channel_mm3": 0.5807093473441982
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.1,
+        "bend_radius_mm": 0.85,
+        "missing_channel_mm3": 0.4628996467103528
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.1,
+        "bend_radius_mm": 1.1,
+        "missing_channel_mm3": 0.6592491477667555
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.1,
+        "bend_radius_mm": 1.2,
+        "missing_channel_mm3": 0.7377889481893128
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.1,
+        "bend_radius_mm": 0.7,
+        "missing_channel_mm3": 0.3450899460765059
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.15,
+        "bend_radius_mm": 1.0,
+        "missing_channel_mm3": 0.5887398955409917
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.15,
+        "bend_radius_mm": 0.85,
+        "missing_channel_mm3": 0.4709301725070537
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.15,
+        "bend_radius_mm": 1.1,
+        "missing_channel_mm3": 0.6672797108969439
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.15,
+        "bend_radius_mm": 1.2,
+        "missing_channel_mm3": 0.7458195262528953
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.15,
+        "bend_radius_mm": 0.7,
+        "missing_channel_mm3": 0.3531204494731166
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.2,
+        "bend_radius_mm": 1.0,
+        "missing_channel_mm3": 0.5985351414073968
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.2,
+        "bend_radius_mm": 0.85,
+        "missing_channel_mm3": 0.4807254271886155
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.2,
+        "bend_radius_mm": 1.1,
+        "missing_channel_mm3": 0.6770749508865785
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.2,
+        "bend_radius_mm": 1.2,
+        "missing_channel_mm3": 0.7556147603657577
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.2,
+        "bend_radius_mm": 0.7,
+        "missing_channel_mm3": 0.3629157129698344
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.25,
+        "bend_radius_mm": 1.0,
+        "missing_channel_mm3": 0.6103547918922084
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.25,
+        "bend_radius_mm": 0.85,
+        "missing_channel_mm3": 0.4925450718667898
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.25,
+        "bend_radius_mm": 1.1,
+        "missing_channel_mm3": 0.6888946052424809
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.25,
+        "bend_radius_mm": 1.2,
+        "missing_channel_mm3": 0.7674344185927527
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.25,
+        "bend_radius_mm": 0.7,
+        "missing_channel_mm3": 0.37473535184137063
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.3,
+        "bend_radius_mm": 1.0,
+        "missing_channel_mm3": 0.624506651911355
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.3,
+        "bend_radius_mm": 0.85,
+        "missing_channel_mm3": 0.5066969317823342
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.3,
+        "bend_radius_mm": 1.1,
+        "missing_channel_mm3": 0.7030464653306935
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.3,
+        "bend_radius_mm": 1.2,
+        "missing_channel_mm3": 0.7815862787500325
+      },
+      {
+        "terminal_trim_mm": 4.0,
+        "wire_od_mm": 1.0,
+        "wire_z_mm": 0.8,
+        "row_channel_y_offset_mm": -0.3,
+        "bend_radius_mm": 0.7,
+        "missing_channel_mm3": 0.38888721165331464
+      }
+    ]
+  }
+]

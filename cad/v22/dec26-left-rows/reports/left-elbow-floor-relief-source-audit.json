@@ -1,0 +1,67 @@
+{
+  "method": "Lean summarized original-owner read-only QC; detailed samples retained privately; no original CAD geometry is an operand.",
+  "full_private_report_sha256": "77b8572ea863622200eb364b4a189bfb39432bd4804bb80bf97407f5e75656b8",
+  "summary": {
+    "method": "source reference parity in exact source-informed chord continuation volume; source original topology imperfect, sampled only",
+    "q0": 0.4358898943540673,
+    "qhi": 0.5651327277728656,
+    "zclear": 0.075,
+    "rows": [
+      {
+        "row": 2,
+        "bounds": [
+          [
+            -99.56411010564594,
+            52.43588989435407,
+            0
+          ],
+          [
+            -99.43486727222714,
+            52.56513272777286,
+            0.075
+          ]
+        ],
+        "count": 567,
+        "material_count": 0
+      },
+      {
+        "row": 1,
+        "bounds": [
+          [
+            -99.56411010564594,
+            33.43588989435407,
+            0
+          ],
+          [
+            -99.43486727222714,
+            33.56513272777286,
+            0.075
+          ]
+        ],
+        "count": 567,
+        "material_count": 0
+      },
+      {
+        "row": 0,
+        "bounds": [
+          [
+            -99.56411010564594,
+            14.435889894354068,
+            0
+          ],
+          [
+            -99.43486727222714,
+            14.565132727772866,
+            0.075
+          ]
+        ],
+        "count": 567,
+        "material_count": 0
+      }
+    ]
+  },
+  "native_tool_source_file": "left_elbow_relief.py",
+  "native_tool_source_sha256": "2b5c9c324dbf7b3efeee3e3d33f7628e21f2b7208d12f93f6a13a8783b33b5e0",
+  "private_reference_qc_generator_file": "left_elbow_relief_source_check.py",
+  "private_reference_qc_generator_sha256": "0e2e2a1f37c264c7f32f1c5a4e76cbb8f496ddda02c57619f57cd7eaa2ce0cd8"
+}

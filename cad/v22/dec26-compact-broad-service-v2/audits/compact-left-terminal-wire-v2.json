@@ -1,0 +1,44 @@
+{
+  "best": {
+    "wire_od_mm": 1.0,
+    "wire_z_mm": 0.85,
+    "bend_radius_mm": 1.0,
+    "branch_start_y_mm": 40.5,
+    "missing_channel_mm3": 0.0,
+    "wire_length_mm": 3.808382193386197
+  },
+  "tests": [
+    {
+      "wire_od_mm": 1.0,
+      "wire_z_mm": 0.85,
+      "bend_radius_mm": 1.0,
+      "branch_start_y_mm": 39.6,
+      "missing_channel_mm3": 0.36231299578000736,
+      "wire_length_mm": 3.808382193386197
+    },
+    {
+      "wire_od_mm": 1.0,
+      "wire_z_mm": 0.85,
+      "bend_radius_mm": 1.0,
+      "branch_start_y_mm": 39.9,
+      "missing_channel_mm3": 0.17055890434034854,
+      "wire_length_mm": 3.808382193386197
+    },
+    {
+      "wire_od_mm": 1.0,
+      "wire_z_mm": 0.85,
+      "bend_radius_mm": 1.0,
+      "branch_start_y_mm": 40.2,
+      "missing_channel_mm3": 0.03699527184473256,
+      "wire_length_mm": 3.808382193386197
+    },
+    {
+      "wire_od_mm": 1.0,
+      "wire_z_mm": 0.85,
+      "bend_radius_mm": 1.0,
+      "branch_start_y_mm": 40.5,
+      "missing_channel_mm3": 0.0,
+      "wire_length_mm": 3.808382193386197
+    }
+  ]
+}

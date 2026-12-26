@@ -1,0 +1,16 @@
+[
+  {
+    "device": "TPS43",
+    "minimum_footprint_mm2": 1720,
+    "actual_compact_center_top_coverage_mm2": 1720.0000000000243,
+    "cap_rim_overlap_mm2": 0.0,
+    "top_surface_pass": true
+  },
+  {
+    "device": "TPS65",
+    "minimum_footprint_mm2": 3185,
+    "actual_compact_center_top_coverage_mm2": 3101.422190066002,
+    "cap_rim_overlap_mm2": 122.35574157324027,
+    "top_surface_pass": false
+  }
+]

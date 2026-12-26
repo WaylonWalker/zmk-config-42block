@@ -1,0 +1,8 @@
+{
+  "scope": "independent source review and actual complete compact raw STL numerical area check; no geometry modifications",
+  "left": {"triangles": 476100, "vertices": 237844, "minimum_triangle_area_mm2": 4.098e-9, "exact_zero_area": 0, "below_5e_minus_10_area": 0, "boundary": 0, "nonmanifold": 0, "winding": 0, "components": 1},
+  "right": {"triangles": 466290, "vertices": 232931, "minimum_triangle_area_mm2": 3.876e-9, "exact_zero_area": 0, "below_5e_minus_10_area": 0, "boundary": 0, "nonmanifold": 0, "winding": 0, "components": 1},
+  "center": {"triangles": 125408, "vertices": 62706, "minimum_triangle_area_mm2": 1.00044e-11, "nonzero_numerical_near_sliver_count": 1, "next_minimum_triangle_area_mm2": 1.55e-7, "exact_zero_area": 0, "boundary": 0, "nonmanifold": 0, "winding": 0, "components": 1, "near_sliver_xyz_mm": [-40.7937,-4.11482,22.05]},
+  "verified_source": "18 actual cuts on each side plus native rim and shared route, protected marker Z2.35..2.6 strictly disjoint from rim Z22..23 and route Z-1.5..2; center 36 position records with eight actual crossovers, signed yaw and conservative source seam bound correct",
+  "status": "sides exact and numerical pass; center exact topology pass with one numerical nonzero sliver caution; physical/slicer/full joint and route integration not certified"
+}

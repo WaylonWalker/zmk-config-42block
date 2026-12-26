@@ -1,0 +1,209 @@
+{
+  "status": "native source-axis miter interim, explicit source local elbow and partial mouth continuations",
+  "stages": [
+    {
+      "stage": "source-partial-mouth-continuation",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 0.2156062827561982,
+      "components": [
+        {
+          "volume": 292801.2956081594,
+          "center": [
+            -131.4099965777314,
+            -24.47139586482342,
+            10.159287670860161
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "branch-1",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 6.238048009865452,
+      "components": [
+        {
+          "volume": 292795.0575601495,
+          "center": [
+            -131.41076588014928,
+            -24.473297554849623,
+            10.15948556451516
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "branch-2",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 17.9526168347802,
+      "components": [
+        {
+          "volume": 292777.10494331474,
+          "center": [
+            -131.41181971911115,
+            -24.478746818904735,
+            10.160056627382945
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "branch-6",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 17.952415921841748,
+      "components": [
+        {
+          "volume": 292759.1525273929,
+          "center": [
+            -131.41162520502183,
+            -24.483464644802062,
+            10.160627751177444
+          ]
+        }
+      ]
+    },
+    {
+      "stage": "branch-5",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 17.952229839225765,
+      "components": [
+        {
+          "volume": 292741.2002975537,
+          "center": [
+            -131.41027187588998,
+            -24.488304802829692,
+            10.161198940115343
+          ]
+        }
+      ]
+    }
+  ],
+  "valid": true,
+  "solids": 1,
+  "native_remaining_mm3": 292741.2002975537,
+  "fragment_coverage": {
+    "fragment_local_crop_volume_mm3": 0.03535668188065535,
+    "global_fragment_volume_mm3": 0.035356683954346185,
+    "source_tool_coverage_mm3": 0.03535668188065535,
+    "source_tool": {
+      "row": 2,
+      "branch_axis_x": -101.33,
+      "trunk_axis_x": -100.0,
+      "branch_z": 0.8,
+      "trunk_z": 0.9,
+      "analytic_lower_intersection_z": 0.10692964765021462,
+      "source_common_y": [
+        52.6,
+        59.6
+      ],
+      "source_entry_preserve_mm": 0.25,
+      "explicit_relief_y": [
+        52.85,
+        59.6
+      ],
+      "method": "native dimensioned source-informed mouth continuation, preserves original near-entry web, no component deletion"
+    }
+  },
+  "tool_guard": {
+    "tool_zmin": -0.20000009999999996,
+    "tool_zmax": 1.9000001,
+    "exact_tool_overlap_above_z2_1_mm3": 0.0,
+    "marker_tool_overlap_mm3": [
+      {
+        "key": 1,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 2,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 3,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 4,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 5,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 6,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 7,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 8,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 9,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 10,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 11,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 12,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 13,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 14,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 15,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 16,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 17,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 18,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 19,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 20,
+        "intrusion_mm3": 0.0
+      },
+      {
+        "key": 21,
+        "intrusion_mm3": 0.0
+      }
+    ]
+  },
+  "actual_upper_guard_z": [
+    2.15,
+    2.3
+  ],
+  "actual_upper_before_mm3": 246.93934962493427,
+  "actual_upper_after_mm3": 246.93934788838877,
+  "actual_upper_delta_mm3": -1.7365454993978346e-06
+}

@@ -1,0 +1,113 @@
+{
+  "standard": {
+    "head_d_mm": 7.5,
+    "entry_d_mm": 8.3,
+    "entry_chamfer_mm": 0.4,
+    "shaft_d_mm": 4.5,
+    "bearing_z_mm": 3.1880952380952383,
+    "nominal_head_depth_mm": 4.0,
+    "plate_thickness_mm": 3.0
+  },
+  "stations": [
+    {
+      "hand": "left",
+      "xy_mm": [
+        -129.5,
+        -93.0
+      ],
+      "common_native_screw_to_plate_overlap_mm3": 0.0,
+      "common_native_screw_to_case_overlap_mm3": 0.0,
+      "driver_to_plate_overlap_mm3": 0.0,
+      "bearing_annulus_supported_mm2": 19.986498302872704,
+      "bearing_annulus_missing_mm3": 0.0,
+      "plate_to_existing_case_socket_overlap_mm3": 0.0,
+      "nominal_engagement_mm": 4.0,
+      "head_face_recess_from_plate_underside_mm": 2.1880952380952383,
+      "nominal_head_radial_clearance_mm": 0.25,
+      "shaft_radial_clearance_mm": 0.25
+    },
+    {
+      "hand": "left",
+      "xy_mm": [
+        -136.5,
+        63.0
+      ],
+      "common_native_screw_to_plate_overlap_mm3": 0.0,
+      "common_native_screw_to_case_overlap_mm3": 0.0,
+      "driver_to_plate_overlap_mm3": 0.0,
+      "bearing_annulus_supported_mm2": 19.986498302872697,
+      "bearing_annulus_missing_mm3": 0.0,
+      "plate_to_existing_case_socket_overlap_mm3": 0.0,
+      "nominal_engagement_mm": 4.0,
+      "head_face_recess_from_plate_underside_mm": 2.1880952380952383,
+      "nominal_head_radial_clearance_mm": 0.25,
+      "shaft_radial_clearance_mm": 0.25
+    },
+    {
+      "hand": "right",
+      "xy_mm": [
+        129.5,
+        -93.0
+      ],
+      "common_native_screw_to_plate_overlap_mm3": 0.0,
+      "common_native_screw_to_case_overlap_mm3": 0.0,
+      "driver_to_plate_overlap_mm3": 0.0,
+      "bearing_annulus_supported_mm2": 19.986498302872718,
+      "bearing_annulus_missing_mm3": 0.0,
+      "plate_to_existing_case_socket_overlap_mm3": 0.0,
+      "nominal_engagement_mm": 4.0,
+      "head_face_recess_from_plate_underside_mm": 2.1880952380952383,
+      "nominal_head_radial_clearance_mm": 0.25,
+      "shaft_radial_clearance_mm": 0.25
+    },
+    {
+      "hand": "right",
+      "xy_mm": [
+        136.5,
+        63.0
+      ],
+      "common_native_screw_to_plate_overlap_mm3": 0.0,
+      "common_native_screw_to_case_overlap_mm3": 0.0,
+      "driver_to_plate_overlap_mm3": 0.0,
+      "bearing_annulus_supported_mm2": 19.986498302872697,
+      "bearing_annulus_missing_mm3": 0.0,
+      "plate_to_existing_case_socket_overlap_mm3": 0.0,
+      "nominal_engagement_mm": 4.0,
+      "head_face_recess_from_plate_underside_mm": 2.1880952380952383,
+      "nominal_head_radial_clearance_mm": 0.25,
+      "shaft_radial_clearance_mm": 0.25
+    },
+    {
+      "hand": "center",
+      "xy_mm": [
+        0.0,
+        -4.0
+      ],
+      "common_native_screw_to_plate_overlap_mm3": 0.0,
+      "common_native_screw_to_case_overlap_mm3": 0.0,
+      "driver_to_plate_overlap_mm3": 0.0,
+      "bearing_annulus_supported_mm2": 19.98649830287276,
+      "bearing_annulus_missing_mm3": 0.0,
+      "plate_to_existing_case_socket_overlap_mm3": 0.0,
+      "nominal_engagement_mm": 4.0,
+      "head_face_recess_from_plate_underside_mm": 2.1880952380952383,
+      "nominal_head_radial_clearance_mm": 0.25,
+      "shaft_radial_clearance_mm": 0.25
+    }
+  ],
+  "native_material_deltas": [
+    {
+      "part": 0,
+      "old_material_removed_mm3": 0.0,
+      "new_material_added_mm3": 17.00443123624992,
+      "changed_material_outside_old_recess_mm3": 0.0
+    },
+    {
+      "part": 1,
+      "old_material_removed_mm3": 0.0,
+      "new_material_added_mm3": 25.506646854375795,
+      "changed_material_outside_old_recess_mm3": 0.0
+    }
+  ],
+  "scope": "actual standard broad plate BReps with prior source-native case M4 sockets unchanged; no physical screw/insert/slicer validation, compact prior case representative only"
+}

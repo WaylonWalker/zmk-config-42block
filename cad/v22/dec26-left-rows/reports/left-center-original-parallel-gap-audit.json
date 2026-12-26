@@ -1,0 +1,70 @@
+{
+  "method": "Lean summarized original-owner read-only QC; detailed samples retained privately; no original CAD geometry is an operand.",
+  "full_private_report_sha256": "02122a4ae59048253b5e7514a8ceaa329e46c598fb79d6b85aaa27d7d8efd61a",
+  "summary": {
+    "method": "actual original owner meshes left+center source local frame analytic gap sampled; odd parity uncertain; not exact BRep",
+    "rows": [
+      {
+        "row": 2,
+        "source_common_y": [
+          52.6,
+          59.6
+        ],
+        "stations": 141,
+        "total_samples": 3384,
+        "stations_material": 4,
+        "stations_odd": 0,
+        "material_y_bounds": [
+          52.61,
+          52.75957142857143
+        ],
+        "absent_y_bounds": [
+          52.80942857142857,
+          59.59
+        ]
+      },
+      {
+        "row": 1,
+        "source_common_y": [
+          33.6,
+          40.6
+        ],
+        "stations": 36,
+        "total_samples": 864,
+        "stations_material": 1,
+        "stations_odd": 0,
+        "material_y_bounds": [
+          33.61,
+          33.61
+        ],
+        "absent_y_bounds": [
+          33.80942857142857,
+          40.59
+        ]
+      },
+      {
+        "row": 0,
+        "source_common_y": [
+          14.6,
+          21.6
+        ],
+        "stations": 36,
+        "total_samples": 864,
+        "stations_material": 1,
+        "stations_odd": 0,
+        "material_y_bounds": [
+          14.61,
+          14.61
+        ],
+        "absent_y_bounds": [
+          14.80942857142857,
+          21.59
+        ]
+      }
+    ]
+  },
+  "native_tool_source_file": "left_parallel_mouth_relief.py",
+  "native_tool_source_sha256": "a5b1740742f0ba50eb0f205af41a17fa6a141f8ce5998f42eba9f58841b369e3",
+  "private_reference_qc_generator_file": "left_center_parallel_gap_probe.py",
+  "private_reference_qc_generator_sha256": "7b9ebc733351edfa5b6c3e950dbbf0242b4efe506a07f4ad321c9468df8a0270"
+}

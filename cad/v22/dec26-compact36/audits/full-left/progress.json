@@ -1,0 +1,218 @@
+{
+  "part": "left",
+  "status": "actual full native side 18 lower, rim and shared route",
+  "rows": [
+    {
+      "hand": "left",
+      "key": 1,
+      "status": "actual native cut",
+      "removed_mm3": 1841.910177996091,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233294,
+      "marker_after_mm3": 0.0004908738521233294
+    },
+    {
+      "hand": "left",
+      "key": 2,
+      "status": "actual native cut",
+      "removed_mm3": 1847.2443837219034,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233294,
+      "marker_after_mm3": 0.0004908738521233294
+    },
+    {
+      "hand": "left",
+      "key": 3,
+      "status": "actual native cut",
+      "removed_mm3": 1841.5959760474507,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233294,
+      "marker_after_mm3": 0.0004908738521233294
+    },
+    {
+      "hand": "left",
+      "key": 4,
+      "status": "actual native cut",
+      "removed_mm3": 1836.305282039335,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521234305,
+      "marker_after_mm3": 0.0004908738521234305
+    },
+    {
+      "hand": "left",
+      "key": 5,
+      "status": "actual native cut",
+      "removed_mm3": 1847.1675338848727,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233294,
+      "marker_after_mm3": 0.0004908738521233294
+    },
+    {
+      "hand": "left",
+      "key": 6,
+      "status": "actual native cut",
+      "removed_mm3": 1787.4731227023294,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233294,
+      "marker_after_mm3": 0.0004908738521233294
+    },
+    {
+      "hand": "left",
+      "key": 7,
+      "status": "actual native cut",
+      "removed_mm3": 1787.4711452485062,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233294,
+      "marker_after_mm3": 0.0004908738521233294
+    },
+    {
+      "hand": "left",
+      "key": 8,
+      "status": "actual native cut",
+      "removed_mm3": 1787.4673176708748,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233294,
+      "marker_after_mm3": 0.0004908738521233294
+    },
+    {
+      "hand": "left",
+      "key": 9,
+      "status": "actual native cut",
+      "removed_mm3": 1787.4677696642466,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.000490873852123433,
+      "marker_after_mm3": 0.000490873852123433
+    },
+    {
+      "hand": "left",
+      "key": 10,
+      "status": "actual native cut",
+      "removed_mm3": 1787.4662569643115,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233428,
+      "marker_after_mm3": 0.0004908738521233429
+    },
+    {
+      "hand": "left",
+      "key": 11,
+      "status": "actual native cut",
+      "removed_mm3": 1787.4656953576487,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233318,
+      "marker_after_mm3": 0.0004908738521233319
+    },
+    {
+      "hand": "left",
+      "key": 12,
+      "status": "actual native cut",
+      "removed_mm3": 1787.4657079305616,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233318,
+      "marker_after_mm3": 0.0004908738521233318
+    },
+    {
+      "hand": "left",
+      "key": 13,
+      "status": "actual native cut",
+      "removed_mm3": 1787.4640131607302,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233275,
+      "marker_after_mm3": 0.0004908738521233275
+    },
+    {
+      "hand": "left",
+      "key": 14,
+      "status": "actual native cut",
+      "removed_mm3": 1787.4647326898994,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521234286,
+      "marker_after_mm3": 0.0004908738521234286
+    },
+    {
+      "hand": "left",
+      "key": 15,
+      "status": "actual native cut",
+      "removed_mm3": 1787.464206106437,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233386,
+      "marker_after_mm3": 0.0004908738521233386
+    },
+    {
+      "hand": "left",
+      "key": 16,
+      "status": "actual native cut",
+      "removed_mm3": 1827.3562294895237,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521233551,
+      "marker_after_mm3": 0.0004908738521233552
+    },
+    {
+      "hand": "left",
+      "key": 17,
+      "status": "actual native cut",
+      "removed_mm3": 1815.6255424547999,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.000490873852123431,
+      "marker_after_mm3": 0.000490873852123431
+    },
+    {
+      "hand": "left",
+      "key": 18,
+      "status": "actual native cut",
+      "removed_mm3": 1841.558103920077,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0004908738521234196,
+      "marker_after_mm3": 0.0004908738521234195
+    },
+    {
+      "stage": "rim",
+      "removed_mm3": 129.44274619926,
+      "valid": true,
+      "marker_max_change_mm3": 0.0,
+      "proof": "all 18 exact native marker Z bounds strictly disjoint from cutter Z range",
+      "marker_z_mm": [
+        2.35,
+        2.6
+      ],
+      "tool_z_mm": [
+        21.9999999,
+        23.0000001
+      ]
+    },
+    {
+      "stage": "shared_route",
+      "removed_mm3": 197.9848462586815,
+      "valid": true,
+      "marker_max_change_mm3": 0.0,
+      "proof": "all 18 exact native marker Z bounds strictly disjoint from cutter Z range",
+      "marker_z_mm": [
+        2.35,
+        2.6
+      ],
+      "tool_z_mm": [
+        -1.5000001,
+        2.0000001
+      ]
+    }
+  ],
+  "native_resume_checkpoint": "checkpoint-left-18.step",
+  "final_volume_mm3": 258160.35134991692
+}

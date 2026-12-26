@@ -1,0 +1,267 @@
+{
+  "part": "center",
+  "status": "actual full compact center native lower/cap crossovers with approved flat M4/shared route",
+  "rows": [
+    {
+      "hand": "right",
+      "key": 1,
+      "status": "actual native cut",
+      "removed_mm3": 18.780548345210264,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 2,
+      "status": "disjoint",
+      "volume_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 3,
+      "status": "actual native cut",
+      "removed_mm3": 9.67011417588219,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 4,
+      "status": "actual native cut",
+      "removed_mm3": 18.788146309321746,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 5,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 72.0676919277703
+    },
+    {
+      "hand": "right",
+      "key": 6,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.916206947940054
+    },
+    {
+      "hand": "right",
+      "key": 7,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.916206947940054
+    },
+    {
+      "hand": "right",
+      "key": 8,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.916206947940054
+    },
+    {
+      "hand": "right",
+      "key": 9,
+      "status": "exact no overlap",
+      "volume_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 10,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.916206947940054
+    },
+    {
+      "hand": "right",
+      "key": 11,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.916206947940054
+    },
+    {
+      "hand": "right",
+      "key": 12,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.93811936646698
+    },
+    {
+      "hand": "right",
+      "key": 13,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.93811936646698
+    },
+    {
+      "hand": "right",
+      "key": 14,
+      "status": "exact no overlap",
+      "volume_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 15,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.93811936646698
+    },
+    {
+      "hand": "right",
+      "key": 16,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.93811936646698
+    },
+    {
+      "hand": "right",
+      "key": 17,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.93811936646698
+    },
+    {
+      "hand": "right",
+      "key": 18,
+      "status": "actual native cut",
+      "removed_mm3": 76.01162502981606,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 1,
+      "status": "actual native cut",
+      "removed_mm3": 5.0253363097435795,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 2,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 92.18782748387052
+    },
+    {
+      "hand": "left",
+      "key": 3,
+      "status": "actual native cut",
+      "removed_mm3": 5.021274162339978,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 4,
+      "status": "actual native cut",
+      "removed_mm3": 9.682517153007211,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 5,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 72.0676919277703
+    },
+    {
+      "hand": "left",
+      "key": 6,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.916206947940054
+    },
+    {
+      "hand": "left",
+      "key": 7,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.916206947940054
+    },
+    {
+      "hand": "left",
+      "key": 8,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.916206947940054
+    },
+    {
+      "hand": "left",
+      "key": 9,
+      "status": "exact no overlap",
+      "volume_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 10,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.916206947940054
+    },
+    {
+      "hand": "left",
+      "key": 11,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.916206947940054
+    },
+    {
+      "hand": "left",
+      "key": 12,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.93811936646698
+    },
+    {
+      "hand": "left",
+      "key": 13,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.93811936646698
+    },
+    {
+      "hand": "left",
+      "key": 14,
+      "status": "exact no overlap",
+      "volume_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 15,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.93811936646698
+    },
+    {
+      "hand": "left",
+      "key": 16,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.93811936646698
+    },
+    {
+      "hand": "left",
+      "key": 17,
+      "status": "disjoint conservative native seam bound",
+      "bound_mm": 43.93811936646698
+    },
+    {
+      "hand": "left",
+      "key": 18,
+      "status": "actual native cut",
+      "removed_mm3": 5.0211881295836065,
+      "valid": true,
+      "solids": 1,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "stage": "rim",
+      "hand": "right",
+      "removed_mm3": 68.7170745289186
+    },
+    {
+      "stage": "rim",
+      "hand": "left",
+      "removed_mm3": 68.71292442939011
+    }
+  ],
+  "resume_exact_native_checkpoint": "checkpoint-right-03.step",
+  "prefilter": "complete analytic native seam edge AABBs for candidate tool Y range, full source gap conservative .1; transformed bounding rectangle, only skip if strictly outside native center envelope",
+  "final_volume_mm3": 238955.6332866273
+}

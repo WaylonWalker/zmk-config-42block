@@ -1,0 +1,458 @@
+[
+  {
+    "hand": "right",
+    "pos": [
+      136,
+      62
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.6465150577668857,
+        "channel_overlap_mm3": 1.7844259283385748,
+        "guard_overlap_mm3": 3.2241142890539183
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.1042925669567543,
+        "channel_overlap_mm3": 0.11413149796267315,
+        "guard_overlap_mm3": 0.37683467732580433
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 0.6356295875448468,
+        "channel_overlap_mm3": 0.001214852441442238,
+        "guard_overlap_mm3": 0.03544550918198979
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 0.1823823207699117,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "pos": [
+      136.5,
+      63.5
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0,
+    "direct_M4_overlap": [
+      {
+        "feature": "access",
+        "socket_mm3": 0,
+        "boss_mm3": 0.11072064074304622
+      }
+    ],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.6465150577668857,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0.015644523944362547
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.1042925669567543,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 0.6356295875448468,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 0.1823823207699117,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "pos": [
+      136.5,
+      63
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.6465150577668857,
+        "channel_overlap_mm3": 0.0199533015416334,
+        "guard_overlap_mm3": 0.1587976973241284
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.1042925669567543,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 0.6356295875448468,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 0.1823823207699117,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "pos": [
+      136.8,
+      62.8
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.6465150577668857,
+        "channel_overlap_mm3": 0.009583084298287345,
+        "guard_overlap_mm3": 0.09827072772518927
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.1042925669567543,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 0.6356295875448468,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 0.1823823207699117,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "pos": [
+      137.0,
+      62.5
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.6465150577668857,
+        "channel_overlap_mm3": 0.018068588299253143,
+        "guard_overlap_mm3": 0.11797171505862267
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.1042925669567543,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 0.6356295875448468,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 0.1823823207699117,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "pos": [
+      136.8,
+      64
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0.10448712557874316,
+    "direct_M4_overlap": [
+      {
+        "feature": "access",
+        "socket_mm3": 0,
+        "boss_mm3": 0.5365955558209348
+      }
+    ],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.6465150577668857,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.1042925669567543,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 0.6356295875448468,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 0.1823823207699117,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "pos": [
+      -136,
+      62
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 10.281021068694315,
+        "guard_overlap_mm3": 17.729424705078827
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 7.198135465988655,
+        "guard_overlap_mm3": 12.317001726885684
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 5.656704059006046,
+        "guard_overlap_mm3": 9.610853503743376
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 4.115269053873012,
+        "guard_overlap_mm3": 6.961532120662176
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "pos": [
+      -136.5,
+      63.5
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0,
+    "direct_M4_overlap": [
+      {
+        "feature": "access",
+        "socket_mm3": 0,
+        "boss_mm3": 0.11072064074297668
+      }
+    ],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 3.0281577887406153,
+        "guard_overlap_mm3": 5.603554151916518
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 1.0649296092029839,
+        "guard_overlap_mm3": 2.398564050856083
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 0.4232153195744486,
+        "guard_overlap_mm3": 1.231621678799247
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 0.08122115648245647,
+        "guard_overlap_mm3": 0.4434439777119444
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "pos": [
+      -136.5,
+      63
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 5.216952207969609,
+        "guard_overlap_mm3": 8.867608776969474
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 2.4718938843906106,
+        "guard_overlap_mm3": 4.529353801772626
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 1.367403713847679,
+        "guard_overlap_mm3": 2.7574232815936983
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 0.5509358878747174,
+        "guard_overlap_mm3": 1.3693471624644915
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "pos": [
+      -136.8,
+      62.8
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 5.30611798512446,
+        "guard_overlap_mm3": 8.962769446871299
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 2.4481741163856667,
+        "guard_overlap_mm3": 4.427142426684127
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 1.302955443891751,
+        "guard_overlap_mm3": 2.5954002386971213
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 0.47905727096795037,
+        "guard_overlap_mm3": 1.1967699457583314
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "pos": [
+      -137.0,
+      62.5
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 5.913571883039834,
+        "guard_overlap_mm3": 9.976940641077185
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 2.8896407627270797,
+        "guard_overlap_mm3": 5.0496629018944015
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 1.598023643659313,
+        "guard_overlap_mm3": 3.0016985138077947
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 0.6275745132166624,
+        "guard_overlap_mm3": 1.4065557343098938
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "pos": [
+      -136.8,
+      64
+    ],
+    "lower_outer_1mm_wall_guard_outside_mm3": 0.1044871255787246,
+    "direct_M4_overlap": [
+      {
+        "feature": "access",
+        "socket_mm3": 0,
+        "boss_mm3": 0.5365955558212336
+      }
+    ],
+    "key_cutter_overlap": [],
+    "route_guard_variants": [
+      {
+        "extra_terminal_trim_mm": 0.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 0.9383084586824793,
+        "guard_overlap_mm3": 2.355684132750036
+      },
+      {
+        "extra_terminal_trim_mm": 1.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 0.10102229160077544,
+        "guard_overlap_mm3": 0.5773484521713017
+      },
+      {
+        "extra_terminal_trim_mm": 1.5,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 0.00581097390996073,
+        "guard_overlap_mm3": 0.1491014024229854
+      },
+      {
+        "extra_terminal_trim_mm": 2.0,
+        "last_branch_join_mm3": 1.4052110814265497,
+        "channel_overlap_mm3": 0,
+        "guard_overlap_mm3": 0.01568106767381079
+      }
+    ]
+  }
+]

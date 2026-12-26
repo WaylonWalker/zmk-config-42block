@@ -1,0 +1,45 @@
+{
+  "scope": "read-only exact native slabs 0.08mm, real material intersection, pin-up positive ring top2.95 from source contact relief; no inferred removal",
+  "rows": [
+    {
+      "source": "original",
+      "z_mm": 1.0,
+      "slab_thickness": 0.08,
+      "case_material_valid": true,
+      "positive_section_valid": true,
+      "actual_common_valid": true,
+      "overlap_section_area_equiv_mm2": 38.76447299109756,
+      "available_positive_area_equiv_mm2": 3.4610377928424008
+    },
+    {
+      "source": "original",
+      "z_mm": 2.8,
+      "slab_thickness": 0.08,
+      "case_material_valid": true,
+      "positive_section_valid": true,
+      "actual_common_valid": true,
+      "overlap_section_area_equiv_mm2": 0.0,
+      "available_positive_area_equiv_mm2": 10.3024131502144
+    },
+    {
+      "source": "native",
+      "z_mm": 1.0,
+      "slab_thickness": 0.08,
+      "case_material_valid": true,
+      "positive_section_valid": true,
+      "actual_common_valid": true,
+      "overlap_section_area_equiv_mm2": 38.76447299109804,
+      "available_positive_area_equiv_mm2": 3.461037792842814
+    },
+    {
+      "source": "native",
+      "z_mm": 2.8,
+      "slab_thickness": 0.08,
+      "case_material_valid": true,
+      "positive_section_valid": true,
+      "actual_common_valid": true,
+      "overlap_section_area_equiv_mm2": 0.0,
+      "available_positive_area_equiv_mm2": 10.3024131502144
+    }
+  ]
+}

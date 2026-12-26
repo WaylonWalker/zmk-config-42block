@@ -1,0 +1,290 @@
+{
+  "static": [
+    {
+      "plate": 0,
+      "door_overlap_mm3": 0.0,
+      "seated_screw_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0
+    },
+    {
+      "plate": 1,
+      "door_overlap_mm3": 0.0,
+      "seated_screw_overlap_mm3": 0.0,
+      "driver_overlap_mm3": 0.0
+    }
+  ],
+  "path_samples": [
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -4.0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -3.75,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -3.5,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -3.25,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -3.0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -2.75,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -2.5,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -2.25,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -2.0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -1.75,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -1.5,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -1.25,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -1.0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -0.75,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -0.5,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -0.25,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": 0.0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.875,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.75,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.625,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.5,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.375,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.25,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.125,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -9.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -9.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -8.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -8.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -7.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -7.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -6.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -6.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -5.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -5.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -4.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -4.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -3.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -3.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -2.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -2.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -1.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -1.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -0.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": 0.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    }
+  ],
+  "maximum_path_overlap_mm3": 0.0,
+  "scope": "actual latest standard \u00d87.5+.4 entry 2mm flush door with actual seated common M4\u00d78 and each new native standard broad plate; physical assembly not verified"
+}

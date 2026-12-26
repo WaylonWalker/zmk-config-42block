@@ -1,0 +1,27 @@
+{
+  "source": "shared-center-route-coupon-RAW.stl",
+  "method": "raw STL triangle normal inclines from original vertical; exclude exact Z=0 floor; no slicing or hardware print",
+  "base_mm2": 150.43075561523438,
+  "downward_above_floor_mm2": 65.8165476794216,
+  "downward_beyond_45_1_deg_mm2": 32.90829831020804,
+  "downward_near_horizontal_roof_mm2": 0.0,
+  "maximum_downward_angle_from_vertical_deg": 88.5970007435376,
+  "worst_triangle_xyz": [
+    [
+      6.0,
+      48.5,
+      2.0
+    ],
+    [
+      -6.0,
+      48.58567428588867,
+      1.9979016780853271
+    ],
+    [
+      6.0,
+      48.58567428588867,
+      1.9979016780853271
+    ]
+  ],
+  "slicer": "not available in environment"
+}

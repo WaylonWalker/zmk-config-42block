@@ -1,0 +1,273 @@
+{
+  "status": "distinct native standard cap recess flush door successor; original source \u00d87.50 + .4\u00d745 \u00d88.30, no reference geometry operative",
+  "profile": {
+    "plate_bottom": -4,
+    "seat_z": 2.55,
+    "boss_top": 3.5,
+    "head_bore_d": 7.5,
+    "entry_chamfer": 0.4,
+    "shaft_bore_d": 4.5,
+    "overcut": 0.1
+  },
+  "nominal_M4": {
+    "shaft_radius": 2,
+    "screw_length": 8,
+    "head_radius": 3.5,
+    "head_height": 4,
+    "head_access_radius": 3.75,
+    "pass_radius": 2.25,
+    "insert_outer_radius": 3.15,
+    "insert_length": 4,
+    "pilot_radius": 2.8,
+    "insert_start": 6.45,
+    "pilot_depth": 4.5,
+    "cover_bottom": -2,
+    "cover_top": 0,
+    "seat_z": 2.55,
+    "boss_top": 3.5,
+    "boss_radius": 5.25,
+    "boss_clearance": 0.25,
+    "tab_width": 22,
+    "tab_height": 3
+  },
+  "world_visible_underside_z": -3.000000000000001,
+  "visible_panel_thickness_mm": 2,
+  "nominal_head_inset_mm": 2.55,
+  "thread_engagement_mm": 3.999999999999999,
+  "pilot_tip_clearance_mm": 0.3999999999999986,
+  "head_radial_clearance_mm": 0.25,
+  "static": {
+    "case_door": 0.0,
+    "case_screw": 0.0,
+    "door_screw": 0.0,
+    "door_battery_guard": 0.0,
+    "driver_case": 0.0,
+    "driver_door": 0.0,
+    "plate0_door": 0.0,
+    "plate0_screw": 0.0,
+    "plate0_driver": 0.0,
+    "plate1_door": 0.0,
+    "plate1_screw": 0.0,
+    "plate1_driver": 0.0
+  },
+  "door_path": [
+    {
+      "a": -10,
+      "y": 1,
+      "z": -4,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": -10,
+      "y": 1,
+      "z": -3,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": -10,
+      "y": 1,
+      "z": -2,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": -10,
+      "y": 1,
+      "z": -1,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": -10,
+      "y": 1,
+      "z": 0,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": -10,
+      "y": 0.75,
+      "z": 0,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": -10,
+      "y": 0.5,
+      "z": 0,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": -10,
+      "y": 0.25,
+      "z": 0,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": -10,
+      "y": 0,
+      "z": 0,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": -7.5,
+      "y": 0,
+      "z": 0,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": -5,
+      "y": 0,
+      "z": 0,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": -2.5,
+      "y": 0,
+      "z": 0,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "a": 0,
+      "y": 0,
+      "z": 0,
+      "case_overlap": 0.0,
+      "battery_guard_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "screw_path": [
+    {
+      "z": -10,
+      "case_overlap": 0.0,
+      "door_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "z": -8,
+      "case_overlap": 0.0,
+      "door_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "z": -6,
+      "case_overlap": 0.0,
+      "door_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "z": -4,
+      "case_overlap": 0.0,
+      "door_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "z": -2,
+      "case_overlap": 0.0,
+      "door_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "z": -1,
+      "case_overlap": 0.0,
+      "door_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "z": 0,
+      "case_overlap": 0.0,
+      "door_overlap": 0.0,
+      "plate_overlap": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "raw": {
+    "triangles": 6412,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 5556.2056684963645,
+    "topology_pass": true
+  }
+}

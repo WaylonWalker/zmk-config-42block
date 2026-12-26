@@ -1,0 +1,58 @@
+[
+  {
+    "hand": "left",
+    "station": "front",
+    "guard": "insert_guard",
+    "outside_actual_stock_mm3": 0,
+    "source_full_key_negative_overlap": []
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "guard": "bearing_guard",
+    "outside_actual_stock_mm3": 0,
+    "source_full_key_negative_overlap": []
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "guard": "insert_guard",
+    "outside_actual_stock_mm3": 0,
+    "source_full_key_negative_overlap": []
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "guard": "bearing_guard",
+    "outside_actual_stock_mm3": 0,
+    "source_full_key_negative_overlap": []
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "guard": "insert_guard",
+    "outside_actual_stock_mm3": 0,
+    "source_full_key_negative_overlap": []
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "guard": "bearing_guard",
+    "outside_actual_stock_mm3": 0,
+    "source_full_key_negative_overlap": []
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "guard": "insert_guard",
+    "outside_actual_stock_mm3": 0,
+    "source_full_key_negative_overlap": []
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "guard": "bearing_guard",
+    "outside_actual_stock_mm3": 0,
+    "source_full_key_negative_overlap": []
+  }
+]

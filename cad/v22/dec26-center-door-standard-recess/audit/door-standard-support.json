@@ -1,0 +1,29 @@
+{
+  "status": "GEOMETRIC SCREEN ONLY \u2013 NO SLICER OR PHYSICAL PRINT",
+  "mesh": "out/door-standard-RAW-REVIEW.stl",
+  "sampling": {
+    "layer_mm": 0.2,
+    "pixel_mm": 0.1,
+    "45deg_guard_mm": 0.25
+  },
+  "layers": 37,
+  "layers_with_steeper_overhang": 1,
+  "max_bounded_bridge_span_mm": 6.800000000000001,
+  "max_unbounded_patch_mm2": 0,
+  "layers_detail": [
+    {
+      "z_mm": 6.7001,
+      "overhang_area_mm2": 23.32,
+      "two_sided_bridge_area_mm2": 23.32,
+      "max_two_sided_bridge_span_mm": 6.800000000000001,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 1.5231546211727818
+    }
+  ],
+  "limitations": [
+    "Only X and Y straight bridge spans; no flow, material or actual slicer toolpaths",
+    "45 degree rule compares raster cross-sections, half-pixel tolerance; tiny false positives possible",
+    "Native battery and reset junctions geometrically experimental; preserve original support-free intent but physical validation pending"
+  ]
+}

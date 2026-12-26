@@ -1,0 +1,1831 @@
+{
+  "rows": [
+    {
+      "hand": "left",
+      "source": "left-row-0-trunk.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 14.092430563811973,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 47.86297969910847,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 59.222275182349364,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 40.301824352206644,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 14.092430563811973,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 19.592685762748136,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-0-branch-16.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 14.566962637861764,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 45.689209967791996,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 56.11979653673987,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 39.33690567993776,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 14.566962637861764,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 20.06795927615312,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-0-branch-13.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 51.52256695571177,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 83.70834117283776,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 91.34281829527333,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 78.15903160325541,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 51.52256695571177,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 57.02291769296474,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-0-branch-15.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 33.462878649861764,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 63.11502165677218,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 70.99861044416474,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 58.14274272373581,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 33.462878649861764,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 38.963391955576114,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-0-branch-14.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 70.83659682073176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 100.63945174330084,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 106.3870915669219,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 96.35084820974797,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 70.83659682073176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 76.33685881781457,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-0-branch-18.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 91.19591131843175,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 116.94673636990555,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 119.85510102079323,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 114.78589219442512,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 91.19591131843175,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 96.6961181521886,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-1-trunk.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 12.106389761731975,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 60.23797734550335,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 74.28965520948601,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 49.089480597657634,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 12.106389761731975,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 17.606673747247676,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-1-branch-8.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 68.85055601863176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 107.01657759665781,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 115.39665415317872,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 100.27724345173611,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 68.85055601863176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 74.37538557182586,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-1-branch-12.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 89.20987051643176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 120.28627428307648,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 125.82296999517158,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 115.82677000777093,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 89.20987051643176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 94.71008168742793,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-1-branch-7.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 49.53816766118304,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 92.10502166125745,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 102.43868894029302,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 83.8622312170548,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 49.53816766118304,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 55.175128253095615,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-1-branch-10.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 12.580921835771761,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 57.09424262386141,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 70.67960173208945,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 46.555684422154876,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 12.580921835771761,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 18.082027940230823,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-1-branch-9.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 31.476837847771762,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 71.8035834206485,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 82.98781369986679,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 63.25043980069486,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 31.476837847771762,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 36.97737872294906,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-2-trunk.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 15.469941203142767,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 75.42123708662493,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 90.8439753892034,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 62.588474694458505,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 15.469941203142767,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 21.795761013813546,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-2-branch-2.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 69.06808731410783,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 116.18432129083001,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 126.6355492246472,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 107.46890321306752,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 69.06808731410783,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 75.29674874831888,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-2-branch-4.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 12.906672555630351,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 71.79137256038796,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 86.96999849769544,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 59.24079131442227,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 12.906672555630351,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 19.42324476937749,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-2-branch-6.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 87.388970014604,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 126.42403416365104,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 134.23708249244962,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 119.9077989705972,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 87.388970014604,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 93.14732076874729,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-2-branch-3.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 30.93962053247974,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 83.9642973254541,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 97.23760466180438,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 73.0934862934047,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 30.93962053247974,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 37.27864967180574,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-row-2-branch-1.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 51.31771122212603,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 103.35174719631847,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 115.61081060821026,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 93.16068606577221,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 51.31771122212603,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 57.74250748674305,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "left",
+      "source": "left-thumb-row-miter-combined-tool.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 8.803957610649855,
+          "exact_if_needed": true,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 18.734242912093244,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 26.215460995882793,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 18.414511410460022,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 8.803957610649855,
+          "exact_if_needed": true,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 5.181880386030626,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-0-trunk.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 1.057769256786976,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 45.52584507989021,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 57.3558896288299,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 37.61956720285213,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 1.057769256786976,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 16.80806673563005,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-0-branch-16.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 17.80426248095077,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 58.06363417942498,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 66.57960193686314,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 52.76443075551165,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 17.80426248095077,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 33.55485852511586,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-0-branch-14.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 74.07389666387176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 113.84112154157317,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 118.950599337811,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 109.85353410440965,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 74.07389666387176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 89.82411932149355,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-0-branch-13.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 54.75986679880177,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 96.5586251380457,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 103.24496251570682,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 91.53211035281478,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 54.75986679880177,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 70.51015044647663,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-0-branch-15.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 36.70017849294776,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 76.04635208460454,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 82.70353387702373,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 71.64448014968869,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 36.70017849294776,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 52.45055980580264,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-0-branch-18.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 94.43321116161178,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 130.46632076606778,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 133.0777857926388,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 128.34926587780788,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 94.43321116161178,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 110.18339267731926,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-1-trunk.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 7.309661698586789,
+          "exact_if_needed": true,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 58.3982162333563,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 72.81052855517882,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 46.912385313061705,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 7.309661698586789,
+          "exact_if_needed": true,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 14.822065793434211,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-1-branch-12.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 92.44717035952178,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 133.47939723996754,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 138.48794752306915,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 129.29274401494607,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 92.44717035952178,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 108.19735520708156,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-1-branch-8.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 72.08785586178176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 119.52861409367196,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 127.08445861121452,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 113.32642480362203,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 72.08785586178176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 87.90421979436637,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-1-branch-9.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 34.71413769086176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 83.41664281597077,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 93.21528336828645,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 75.86838036667405,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 34.71413769086176,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 50.46453401035478,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-1-branch-7.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 52.808063889164565,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 103.93679195482488,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 113.1933603289122,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 96.4634999840995,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 52.808063889164565,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 68.73666166198231,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-1-branch-10.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 15.81822167886476,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 67.42903119157012,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 79.25943433909376,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 58.3709238962038,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 15.81822167886476,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 31.56885522102357,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-2-trunk.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 11.407645843781232,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 73.96012944984321,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 89.63842960390677,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 60.895910823243916,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 11.407645843781232,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 19.672386284310452,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-2-branch-1.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 54.880988311216704,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 114.03571964596523,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 125.25155232664335,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 104.66272704610068,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 54.880988311216704,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 70.83552110026513,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-2-branch-6.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 90.72146335745403,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 139.0468918058154,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 146.1852459957424,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 132.97252820962316,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 90.72146335745403,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 106.7161526906278,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-2-branch-3.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 34.48128654650814,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 94.10433003852151,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 106.11457765600346,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 84.26796985216654,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 34.48128654650814,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 50.55918907620007,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-2-branch-2.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 72.58028978960571,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 127.81384205345168,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 137.38149132320035,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 119.74956435124649,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 72.58028978960571,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 88.70227872364396,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-row-2-branch-4.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 16.431295685742445,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 80.27429775927953,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 94.09182998239092,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 68.93652413662683,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 16.431295685742445,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 32.064564803850736,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    },
+    {
+      "hand": "right",
+      "source": "right-thumb-row-miter-combined-tool.step",
+      "hardware": [
+        {
+          "component": "source_transverse_battery",
+          "distance_lower_bound_mm": 9.684516569440973,
+          "exact_if_needed": true,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_reset",
+          "distance_lower_bound_mm": 19.437305090321786,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_power",
+          "distance_lower_bound_mm": 28.72190934111287,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "native_front_insert",
+          "distance_lower_bound_mm": 18.414511410460022,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "new_M4_battery_tool",
+          "distance_lower_bound_mm": 9.684516569440973,
+          "exact_if_needed": true,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        },
+        {
+          "component": "physical_battery",
+          "distance_lower_bound_mm": 5.1818803860233285,
+          "exact_if_needed": false,
+          "actual_overlap_mm3": 0.0,
+          "guard_pass": true
+        }
+      ]
+    }
+  ],
+  "minimum_guard_mm": 0.4,
+  "all_pass": true,
+  "scope": "native source routes shifted rigidly; outer row end must be trimmed for five columns, source side electrical isolation/actual sequential cut separate; exact center shared route replacement checked separately"
+}

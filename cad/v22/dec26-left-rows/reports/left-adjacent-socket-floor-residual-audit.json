@@ -1,0 +1,69 @@
+{
+  "fragment": {
+    "volume_mm3": 0.0013966124919534044,
+    "center_local": [
+      -137.52164372523112,
+      32.10744110207335,
+      0.010918959851918842
+    ],
+    "bounds_local": [
+      -137.5641102056599,
+      31.335050925647824,
+      -1.000063815366006e-07,
+      -137.4999998999546,
+      32.80945887849832,
+      0.033974696247908553
+    ]
+  },
+  "uncovered_residuals": [
+    {
+      "volume_mm3": 0.00013960960534127966,
+      "center_local": [
+        -137.52704825083006,
+        31.502822684643917,
+        0.00953687699977432
+      ],
+      "bounds_local": [
+        -137.5641102056599,
+        31.335050925647824,
+        -1.000063815366006e-07,
+        -137.4999998999546,
+        31.580000100004284,
+        0.033974696247908553
+      ]
+    }
+  ],
+  "candidate_relief": {
+    "row": 1,
+    "source_trunk_x": -138.0,
+    "source_trunk_z": 0.9,
+    "source_radius": 1.0,
+    "source_adjacent_socket_inner_plane_x": -137.5,
+    "source_socket_right_wall": 9.0,
+    "source_socket_wall_thickness": 0.5,
+    "source_socket_inner_corner_radius": 0.5,
+    "source_socket_straight_y": [
+      31.58,
+      34.28
+    ],
+    "source_include_rounded_corner": false,
+    "source_trunk_common_y": [
+      31.58,
+      33.0
+    ],
+    "analytic_crossing_height_z": 0.033974596215561426,
+    "explicit_local_bounds": [
+      [
+        -137.56411010564594,
+        31.58,
+        0
+      ],
+      [
+        -137.5,
+        33.0,
+        0.033974596215561426
+      ]
+    ],
+    "method": "native source-informed lower gap continuation where original adjacent socket source geometry has no mesh material, not component deletion"
+  }
+}

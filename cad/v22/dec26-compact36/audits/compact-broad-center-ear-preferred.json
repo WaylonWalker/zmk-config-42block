@@ -1,0 +1,54 @@
+[
+  {
+    "hand": "left",
+    "position_xy": [
+      -60,
+      68.5
+    ],
+    "center_lower_1mm_wall_outside_mm3": 0,
+    "center_insert_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "full_key_overlap": [],
+    "shared_route_guard_overlap_mm3": 0,
+    "actual_source_row2_trunk_distance_mm": 0.9044070084887259
+  },
+  {
+    "hand": "left",
+    "position_xy": [
+      -65,
+      69.5
+    ],
+    "center_lower_1mm_wall_outside_mm3": 0,
+    "center_insert_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "full_key_overlap": [],
+    "shared_route_guard_overlap_mm3": 0,
+    "actual_source_row2_trunk_distance_mm": 1.3309587125057196
+  },
+  {
+    "hand": "right",
+    "position_xy": [
+      60,
+      68.5
+    ],
+    "center_lower_1mm_wall_outside_mm3": 0,
+    "center_insert_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "full_key_overlap": [],
+    "shared_route_guard_overlap_mm3": 0,
+    "actual_source_row2_trunk_distance_mm": 0.9044070084887825
+  },
+  {
+    "hand": "right",
+    "position_xy": [
+      65,
+      69.5
+    ],
+    "center_lower_1mm_wall_outside_mm3": 0,
+    "center_insert_guard_outside_mm3": 0,
+    "direct_M4_overlap": [],
+    "full_key_overlap": [],
+    "shared_route_guard_overlap_mm3": 0,
+    "actual_source_row2_trunk_distance_mm": 1.3309587125057782
+  }
+]

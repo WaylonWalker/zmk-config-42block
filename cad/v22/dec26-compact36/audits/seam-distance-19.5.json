@@ -1,0 +1,28 @@
+{
+  "inward_shift_mm": 19.5,
+  "stock_width_mm": 283.0,
+  "shoulder_gap_mm": 101.0,
+  "minimum_exact_distance_mm": 0.0,
+  "rows": [
+    {
+      "hand": "right",
+      "hardware": "original_battery_tool",
+      "minimum_exact_seam_distance_mm": 0.0
+    },
+    {
+      "hand": "right",
+      "hardware": "new_M4_battery_tool",
+      "minimum_exact_seam_distance_mm": 0.0
+    },
+    {
+      "hand": "left",
+      "hardware": "original_battery_tool",
+      "minimum_exact_seam_distance_mm": 7.08681381174077
+    },
+    {
+      "hand": "left",
+      "hardware": "new_M4_battery_tool",
+      "minimum_exact_seam_distance_mm": 7.08681381174077
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "rows": [
+    {
+      "hand": "left",
+      "station": [
+        -129.5,
+        -93.0
+      ],
+      "source_case": "../joined-compact36/proof-16.5/narrow36/left-representative-rim.step",
+      "insert_guard_missing_mm3": 0.0,
+      "roof_guard_missing_mm3": 0.0,
+      "before_plate_overlap_mm3": 297.6028419278843,
+      "after_plate_overlap_mm3": 0.0,
+      "screw_material_overlap_mm3": 0.0,
+      "insert_wall_missing_mm3": 0.0,
+      "valid": true
+    },
+    {
+      "hand": "left",
+      "station": [
+        -136.5,
+        63.0
+      ],
+      "source_case": "../joined-compact36/proof-16.5/narrow36/left-representative-rim.step",
+      "insert_guard_missing_mm3": 0.0,
+      "roof_guard_missing_mm3": 0.0,
+      "before_plate_overlap_mm3": 297.6028419278856,
+      "after_plate_overlap_mm3": 0.0,
+      "screw_material_overlap_mm3": 0.0,
+      "insert_wall_missing_mm3": 0.0,
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "station": [
+        129.5,
+        -93.0
+      ],
+      "source_case": "../joined-compact36/proof-16.5/narrow36/right-representative-rim.step",
+      "insert_guard_missing_mm3": 0.0,
+      "roof_guard_missing_mm3": 0.0,
+      "before_plate_overlap_mm3": 297.6028419299684,
+      "after_plate_overlap_mm3": 0.0,
+      "screw_material_overlap_mm3": 0.0,
+      "insert_wall_missing_mm3": 0.0,
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "station": [
+        136.5,
+        63.0
+      ],
+      "source_case": "../joined-compact36/proof-16.5/narrow36/right-representative-rim.step",
+      "insert_guard_missing_mm3": 0.0,
+      "roof_guard_missing_mm3": 0.0,
+      "before_plate_overlap_mm3": 297.6028419299683,
+      "after_plate_overlap_mm3": 0.0,
+      "screw_material_overlap_mm3": 0.0,
+      "insert_wall_missing_mm3": 0.0,
+      "valid": true
+    },
+    {
+      "hand": "center",
+      "station": [
+        0.0,
+        -4.0
+      ],
+      "source_case": "../battery-cone-native-equivalent/out-flat/compact-center-flat-roof.step",
+      "insert_guard_missing_mm3": 0.0,
+      "roof_guard_missing_mm3": 0.0,
+      "before_plate_overlap_mm3": 297.60284192984363,
+      "after_plate_overlap_mm3": 0.0,
+      "screw_material_overlap_mm3": 0.0,
+      "insert_wall_missing_mm3": 0.0,
+      "valid": true
+    }
+  ],
+  "source_full_population": false,
+  "scope": "case local fit, actual source insert guard and screw witnesses; direct rear scarf and all source routes still separate"
+}

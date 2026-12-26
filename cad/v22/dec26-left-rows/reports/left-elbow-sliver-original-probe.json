@@ -1,0 +1,32 @@
+{
+  "method": "Lean summarized original-owner read-only QC; detailed samples retained privately; no original CAD geometry is an operand.",
+  "full_private_report_sha256": "ddebda64cb02db5298e2dc1d37ea68bd8bb07b0e5919b1e25961b52f1351a846",
+  "summary": {
+    "source": "actual original left STL occupancy, audit only",
+    "location": [
+      -99.54662176831975,
+      52.46661340118317,
+      0.0036183968
+    ],
+    "samples": 250,
+    "material_count": 0,
+    "sample_bounds": {
+      "x": [
+        -99.56662176831975,
+        -99.52662176831976
+      ],
+      "y": [
+        52.446613401183164,
+        52.48661340118317
+      ],
+      "z": [
+        0.0005,
+        0.05
+      ]
+    }
+  },
+  "native_tool_source_file": "left_elbow_relief.py",
+  "native_tool_source_sha256": "2b5c9c324dbf7b3efeee3e3d33f7628e21f2b7208d12f93f6a13a8783b33b5e0",
+  "private_reference_qc_generator_file": "left_elbow_sliver_probe.py",
+  "private_reference_qc_generator_sha256": "8161f2127f7813003e923b51d7d713e957c6e1077132e4fa9c812b6be4419bbe"
+}

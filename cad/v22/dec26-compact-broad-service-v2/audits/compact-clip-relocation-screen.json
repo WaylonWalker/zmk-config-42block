@@ -1,0 +1,821 @@
+[
+  {
+    "y": -38.0,
+    "checks": [
+      {
+        "hand": "left",
+        "feature": "upper",
+        "aperture_distance_mm": 43.95619131261811,
+        "distance_to_other_clip_min_mm": 11.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.46428735962517187,
+            "distance_mm": 0.0
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 129.94500134794063
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 75.86782660672355
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 187.5236206437162
+          }
+        ]
+      },
+      {
+        "hand": "left",
+        "feature": "lower",
+        "aperture_distance_mm": 45.40321921163658,
+        "distance_to_other_clip_min_mm": 11.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.13238627313169388,
+            "distance_mm": 0.0
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 131.44801905882005
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 75.86782660672355
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 188.3821355383346
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "upper",
+        "aperture_distance_mm": 43.19009901970588,
+        "distance_to_other_clip_min_mm": 11.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0018615864551922053,
+            "distance_mm": 0.0
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 132.1770087902554
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 70.37268984577388
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 184.02045571421786
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "lower",
+        "aperture_distance_mm": 44.69092686828256,
+        "distance_to_other_clip_min_mm": 11.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.001296427182670239,
+            "distance_mm": 0.0
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 133.38251278911804
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 71.87736172317209
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 185.52354097787864
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "y": -36.0,
+    "checks": [
+      {
+        "hand": "left",
+        "feature": "upper",
+        "aperture_distance_mm": 42.03206233268706,
+        "distance_to_other_clip_min_mm": 9.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.011407631106821529,
+            "distance_mm": 0.0
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 128.312770933996
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 75.86911557060047
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 186.39105578131253
+          }
+        ]
+      },
+      {
+        "hand": "left",
+        "feature": "lower",
+        "aperture_distance_mm": 43.47457482804007,
+        "distance_to_other_clip_min_mm": 9.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 0.9632699448950429
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 129.81581735564825
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 75.8881455339094
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 187.23889671230762
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "upper",
+        "aperture_distance_mm": 41.23134393289448,
+        "distance_to_other_clip_min_mm": 9.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 0.412604482419249
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 130.57833215077054
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 70.42071485763745
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 182.85527296313577
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "lower",
+        "aperture_distance_mm": 42.7321997451597,
+        "distance_to_other_clip_min_mm": 9.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 1.6722130200960068
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 131.7760081258431
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 71.92538447671299
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 184.35837119140874
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "y": -35.0,
+    "checks": [
+      {
+        "hand": "left",
+        "feature": "upper",
+        "aperture_distance_mm": 41.0724586065159,
+        "distance_to_other_clip_min_mm": 8.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 0.5351986908231539
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 127.500350660164
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 75.87905720677557
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 185.83017846240415
+          }
+        ]
+      },
+      {
+        "hand": "left",
+        "feature": "lower",
+        "aperture_distance_mm": 42.51249833110811,
+        "distance_to_other_clip_min_mm": 8.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 1.9257511402195406
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 129.0034115949114
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 75.9178138604778
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 186.67260948281856
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "upper",
+        "aperture_distance_mm": 40.25326768673989,
+        "distance_to_other_clip_min_mm": 8.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 1.239465572842358
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 129.78300653730489
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 70.46527611741419
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 182.27796468190908
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "lower",
+        "aperture_distance_mm": 41.75413818161057,
+        "distance_to_other_clip_min_mm": 8.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 2.6410448192769187
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 130.97666175559812
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 71.96994364285416
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 183.7810693784713
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "y": -34.0,
+    "checks": [
+      {
+        "hand": "left",
+        "feature": "upper",
+        "aperture_distance_mm": 40.11463722693229,
+        "distance_to_other_clip_min_mm": 7.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 1.4032206799119
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 126.6904546243228
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 75.90212242940171
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 185.27294809895957
+          }
+        ]
+      },
+      {
+        "hand": "left",
+        "feature": "lower",
+        "aperture_distance_mm": 41.55204466542359,
+        "distance_to_other_clip_min_mm": 7.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 2.8904194406692008
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 128.1935301776375
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 75.96062825399419
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 186.10992021784364
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "upper",
+        "aperture_distance_mm": 39.27613265021273,
+        "distance_to_other_clip_min_mm": 7.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 2.184139809221624
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 128.99042108836105
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 70.52350567775929
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 181.7042225158066
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "lower",
+        "aperture_distance_mm": 40.777018325448566,
+        "distance_to_other_clip_min_mm": 7.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 3.6105028557139622
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 130.17998237667211
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 72.02817047033331
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 183.20733367037053
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "y": -33.0,
+    "checks": [
+      {
+        "hand": "left",
+        "feature": "upper",
+        "aperture_distance_mm": 39.15871604177923,
+        "distance_to_other_clip_min_mm": 6.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 2.352594559557131
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 125.88312979468051
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 75.93835036387512
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 184.71939757808016
+          }
+        ]
+      },
+      {
+        "hand": "left",
+        "feature": "lower",
+        "aperture_distance_mm": 40.59331798831536,
+        "distance_to_other_clip_min_mm": 6.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 3.85643391900321
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 127.38622007223532
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 76.0165707696797
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 185.55086153230067
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "upper",
+        "aperture_distance_mm": 38.3,
+        "distance_to_other_clip_min_mm": 6.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 3.144477818882454
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 128.2006258645969
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 70.5953708732208
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 181.13407976446132
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "lower",
+        "aperture_distance_mm": 39.80090137811082,
+        "distance_to_other_clip_min_mm": 6.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 4.580262509902455
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 129.3860185027451
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 72.10003229774854
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 182.63719736601848
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "y": -32.0,
+    "checks": [
+      {
+        "hand": "left",
+        "feature": "upper",
+        "aperture_distance_mm": 38.204823255720044,
+        "distance_to_other_clip_min_mm": 5.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 3.3141297943857073
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 125.07842417170183
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 75.98772218382005
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 184.16955996366377
+          }
+        ]
+      },
+      {
+        "hand": "left",
+        "feature": "lower",
+        "aperture_distance_mm": 39.63643135258028,
+        "distance_to_other_clip_min_mm": 5.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 4.82334977996623
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 126.58152927932808
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 76.08561419052738
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 184.99546622353765
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "upper",
+        "aperture_distance_mm": 37.32493626057719,
+        "distance_to_other_clip_min_mm": 5.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 4.109512994007033
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 127.4136719847099
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 70.68083153238302
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 180.5675699319992
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "lower",
+        "aperture_distance_mm": 38.825853890399245,
+        "distance_to_other_clip_min_mm": 5.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 5.550190437379078
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 128.59481967343038
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 72.18548895867576
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 182.07069396880968
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "y": -31.0,
+    "checks": [
+      {
+        "hand": "left",
+        "feature": "upper",
+        "aperture_distance_mm": 37.253098560757174,
+        "distance_to_other_clip_min_mm": 4.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 4.279637096023932
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 124.27638681124512
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 76.050212290198
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 183.62346849242434
+          }
+        ]
+      },
+      {
+        "hand": "left",
+        "feature": "lower",
+        "aperture_distance_mm": 38.68150765154707,
+        "distance_to_other_clip_min_mm": 4.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 5.790904104041236
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 125.77950685488894
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 76.16772373219433
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 184.44376726762263
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "upper",
+        "aperture_distance_mm": 36.35101389307092,
+        "distance_to_other_clip_min_mm": 4.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 5.076567303762787
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 126.62961164716772
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 70.77984008929039
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 180.00472672360627
+          }
+        ]
+      },
+      {
+        "hand": "right",
+        "feature": "lower",
+        "aperture_distance_mm": 37.851948351458155,
+        "distance_to_other_clip_min_mm": 4.0,
+        "station": [
+          {
+            "station": "left-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 6.520221791231562
+          },
+          {
+            "station": "left-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 127.80643647561705
+          },
+          {
+            "station": "right-front",
+            "overlap_mm3": 0.0,
+            "distance_mm": 72.28449289305557
+          },
+          {
+            "station": "right-rear",
+            "overlap_mm3": 0.0,
+            "distance_mm": 181.5078571831885
+          }
+        ]
+      }
+    ]
+  }
+]

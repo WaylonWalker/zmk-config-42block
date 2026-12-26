@@ -1,0 +1,210 @@
+[
+  {
+    "hand": "left",
+    "center_ear_xy": [
+      -65,
+      67
+    ],
+    "lower_wall_1mm_outside_center_mm3": 0,
+    "insert_guard_outside_center_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "center_ear_xy": [
+      -70,
+      67
+    ],
+    "lower_wall_1mm_outside_center_mm3": 14.799233118627566,
+    "insert_guard_outside_center_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "center_ear_xy": [
+      -75,
+      67
+    ],
+    "lower_wall_1mm_outside_center_mm3": 183.89203120345624,
+    "insert_guard_outside_center_mm3": 24.070398107775205,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [
+      {
+        "key": 1,
+        "overlap_mm3": 16.84445064439494
+      }
+    ],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "center_ear_xy": [
+      -65,
+      69
+    ],
+    "lower_wall_1mm_outside_center_mm3": 0,
+    "insert_guard_outside_center_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "center_ear_xy": [
+      -70,
+      69
+    ],
+    "lower_wall_1mm_outside_center_mm3": 0,
+    "insert_guard_outside_center_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "center_ear_xy": [
+      -75,
+      69
+    ],
+    "lower_wall_1mm_outside_center_mm3": 106.98311676403753,
+    "insert_guard_outside_center_mm3": 0.8888788324255783,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [
+      {
+        "key": 1,
+        "overlap_mm3": 0.1497730104628366
+      }
+    ],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "center_ear_xy": [
+      -80,
+      68
+    ],
+    "lower_wall_1mm_outside_center_mm3": 309.80628293185896,
+    "insert_guard_outside_center_mm3": 56.73971179247855,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [
+      {
+        "key": 1,
+        "overlap_mm3": 43.6727459713904
+      }
+    ],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "center_ear_xy": [
+      65,
+      67
+    ],
+    "lower_wall_1mm_outside_center_mm3": 0,
+    "insert_guard_outside_center_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "center_ear_xy": [
+      70,
+      67
+    ],
+    "lower_wall_1mm_outside_center_mm3": 14.799233118513813,
+    "insert_guard_outside_center_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [
+      {
+        "key": 1,
+        "overlap_mm3": 1.1860861179001705
+      }
+    ],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "center_ear_xy": [
+      75,
+      67
+    ],
+    "lower_wall_1mm_outside_center_mm3": 183.8920312033894,
+    "insert_guard_outside_center_mm3": 24.070398107684536,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [
+      {
+        "key": 1,
+        "overlap_mm3": 44.493001243486475
+      }
+    ],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "center_ear_xy": [
+      65,
+      69
+    ],
+    "lower_wall_1mm_outside_center_mm3": 0,
+    "insert_guard_outside_center_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "center_ear_xy": [
+      70,
+      69
+    ],
+    "lower_wall_1mm_outside_center_mm3": 0,
+    "insert_guard_outside_center_mm3": 0,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [
+      {
+        "key": 1,
+        "overlap_mm3": 0.038170990484030075
+      }
+    ],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "center_ear_xy": [
+      75,
+      69
+    ],
+    "lower_wall_1mm_outside_center_mm3": 106.98311676395204,
+    "insert_guard_outside_center_mm3": 0.8888788324026109,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [
+      {
+        "key": 1,
+        "overlap_mm3": 18.136649294852937
+      }
+    ],
+    "shared_route_guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "center_ear_xy": [
+      80,
+      68
+    ],
+    "lower_wall_1mm_outside_center_mm3": 309.8062829318312,
+    "insert_guard_outside_center_mm3": 56.73971179243339,
+    "direct_M4_overlap": [],
+    "key_cutter_overlap": [
+      {
+        "key": 1,
+        "overlap_mm3": 56.161354956141096
+      }
+    ],
+    "shared_route_guard_overlap_mm3": 0
+  }
+]

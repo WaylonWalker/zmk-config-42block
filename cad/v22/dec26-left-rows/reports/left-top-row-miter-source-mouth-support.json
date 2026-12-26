@@ -1,0 +1,27 @@
+{
+  "source": "left-top-row-miter-source-mouth.stl",
+  "method": "raw STL triangle normal inclines from original vertical; exclude exact Z=0 floor; no slicing or hardware print",
+  "base_mm2": 18246.989186169092,
+  "downward_above_floor_mm2": 6734.332848147396,
+  "downward_beyond_45_1_deg_mm2": 2296.6245220181204,
+  "downward_near_horizontal_roof_mm2": 1447.3690777635213,
+  "maximum_downward_angle_from_vertical_deg": 90.0,
+  "worst_triangle_xyz": [
+    [
+      -62.20763397216797,
+      -12.818828582763672,
+      2.549999952316284
+    ],
+    [
+      -62.23709487915039,
+      -12.855923652648926,
+      2.549999952316284
+    ],
+    [
+      -62.228477478027344,
+      -12.843897819519043,
+      2.549999952316284
+    ]
+  ],
+  "slicer": "not available in environment"
+}

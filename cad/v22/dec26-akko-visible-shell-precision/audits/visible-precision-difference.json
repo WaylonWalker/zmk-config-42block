@@ -1,0 +1,165 @@
+{
+  "scope": "separate V2 baseline and V3 visible-only precision positive, actual native directed differences, original negative unchanged",
+  "rows": [
+    {
+      "part": "box-cross-stem",
+      "old_volume_mm3": 173.72471129890306,
+      "new_volume_mm3": 173.72471129890306,
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "directions_valid": true,
+      "old_faces": 57,
+      "new_faces": 57,
+      "old_bbox_mm": [
+        5.57,
+        5.57,
+        10.505
+      ],
+      "new_bbox_mm": [
+        5.57,
+        5.57,
+        10.505
+      ]
+    },
+    {
+      "part": "clear-amber-shell",
+      "old_volume_mm3": 289.1391021049334,
+      "new_volume_mm3": 299.64366871711906,
+      "removed_mm3": 0.24138397235766232,
+      "added_mm3": 10.745950391164497,
+      "directions_valid": true,
+      "old_faces": 161,
+      "new_faces": 207,
+      "old_bbox_mm": [
+        15.650000200000001,
+        15.650000200000001,
+        9.850000000000001
+      ],
+      "new_bbox_mm": [
+        15.650000200000001,
+        15.650000200000001,
+        9.850000000000001
+      ]
+    },
+    {
+      "part": "contact-leaf-estimate-0",
+      "old_volume_mm3": 0.8073594296503255,
+      "new_volume_mm3": 0.8073594296503255,
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "directions_valid": true,
+      "old_faces": 10,
+      "new_faces": 10,
+      "old_bbox_mm": [
+        1.6000000000000005,
+        0.2200000000000002,
+        2.33
+      ],
+      "new_bbox_mm": [
+        1.6000000000000005,
+        0.2200000000000002,
+        2.33
+      ]
+    },
+    {
+      "part": "contact-leaf-estimate-1",
+      "old_volume_mm3": 0.8073594296503271,
+      "new_volume_mm3": 0.8073594296503271,
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "directions_valid": true,
+      "old_faces": 10,
+      "new_faces": 10,
+      "old_bbox_mm": [
+        1.5999999999999999,
+        0.22000000000000064,
+        2.33
+      ],
+      "new_bbox_mm": [
+        1.5999999999999999,
+        0.22000000000000064,
+        2.33
+      ]
+    },
+    {
+      "part": "contact-pin-0",
+      "old_volume_mm3": 1.2069985249302793,
+      "new_volume_mm3": 1.2069985249302793,
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "directions_valid": true,
+      "old_faces": 15,
+      "new_faces": 15,
+      "old_bbox_mm": [
+        1.0500002,
+        0.32000019999999996,
+        3.8500001
+      ],
+      "new_bbox_mm": [
+        1.0500002,
+        0.32000019999999996,
+        3.8500001
+      ]
+    },
+    {
+      "part": "contact-pin-1",
+      "old_volume_mm3": 1.0245387679858131,
+      "new_volume_mm3": 1.0245387679858131,
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "directions_valid": true,
+      "old_faces": 15,
+      "new_faces": 15,
+      "old_bbox_mm": [
+        0.7500001999999997,
+        0.38000020000000045,
+        3.8500001
+      ],
+      "new_bbox_mm": [
+        0.7500001999999997,
+        0.38000020000000045,
+        3.8500001
+      ]
+    },
+    {
+      "part": "spring-estimate",
+      "old_volume_mm3": 4.093112389590277,
+      "new_volume_mm3": 4.093112389590277,
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "directions_valid": true,
+      "old_faces": 3,
+      "new_faces": 3,
+      "old_bbox_mm": [
+        3.560019871821037,
+        3.560019871820548,
+        5.070000199999756
+      ],
+      "new_bbox_mm": [
+        3.560019871821037,
+        3.560019871820548,
+        5.070000199999756
+      ]
+    },
+    {
+      "part": "yellow-bottom-molding",
+      "old_volume_mm3": 355.08385812091626,
+      "new_volume_mm3": 355.08385812091626,
+      "removed_mm3": 0,
+      "added_mm3": 0,
+      "directions_valid": true,
+      "old_faces": 143,
+      "new_faces": 143,
+      "old_bbox_mm": [
+        14.84,
+        13.74,
+        8.77
+      ],
+      "new_bbox_mm": [
+        14.84,
+        13.74,
+        8.77
+      ]
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "side": "left",
+  "status": "source regular+stacked thumb native source-axis miter interim",
+  "valid": true,
+  "solids": 1,
+  "removed_mm3": 558.2715532688308,
+  "final_volume_mm3": 291230.73465461796,
+  "stages": [
+    {
+      "stage": "combined-stacked-source-thumb",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 558.2715532688308,
+      "components": [
+        {
+          "volume": 291230.73465461796,
+          "center": [
+            -131.56822935524227,
+            -24.733307539144185,
+            10.208647018228312
+          ]
+        }
+      ]
+    }
+  ],
+  "tool_guard": {
+    "tool_zmin": -1.1,
+    "tool_zmax": 2.9000000999999997,
+    "switch_seat_guard_zmin": 3.0,
+    "switch_seat_tool_overlap_mm3": 0.0,
+    "marker_tool_overlaps": [
+      {
+        "key": 1,
+        "mm3": 0.0
+      },
+      {
+        "key": 2,
+        "mm3": 0.0
+      },
+      {
+        "key": 3,
+        "mm3": 0.0
+      },
+      {
+        "key": 4,
+        "mm3": 0.0
+      },
+      {
+        "key": 5,
+        "mm3": 0.0
+      },
+      {
+        "key": 6,
+        "mm3": 0.0
+      },
+      {
+        "key": 7,
+        "mm3": 0.0
+      },
+      {
+        "key": 8,
+        "mm3": 0.0
+      },
+      {
+        "key": 9,
+        "mm3": 0.0
+      },
+      {
+        "key": 10,
+        "mm3": 0.0
+      },
+      {
+        "key": 11,
+        "mm3": 0.0
+      },
+      {
+        "key": 12,
+        "mm3": 0.0
+      },
+      {
+        "key": 13,
+        "mm3": 0.0
+      },
+      {
+        "key": 14,
+        "mm3": 0.0
+      },
+      {
+        "key": 15,
+        "mm3": 0.0
+      },
+      {
+        "key": 16,
+        "mm3": 0.0
+      },
+      {
+        "key": 17,
+        "mm3": 0.0
+      },
+      {
+        "key": 18,
+        "mm3": 0.0
+      },
+      {
+        "key": 19,
+        "mm3": 0.0
+      },
+      {
+        "key": 20,
+        "mm3": 0.0
+      },
+      {
+        "key": 21,
+        "mm3": 0.0
+      }
+    ]
+  },
+  "actual_seat_local_guard_z": [
+    3.0,
+    3.15
+  ],
+  "actual_seat_before_mm3": 241.97245854685207,
+  "actual_seat_after_mm3": 241.97245854685207,
+  "actual_seat_delta_mm3": 0.0
+}

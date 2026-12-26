@@ -1,0 +1,758 @@
+[
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "insert_guard",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "bearing_guard",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "access",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "pilot",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "screw",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "driver",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "heater",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "insert_guard",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "bearing_guard",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "access",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "pilot",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "screw",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "driver",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "heater",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "insert_guard",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "bearing_guard",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "access",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "pilot",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "screw",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "driver",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "heater",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "insert_guard",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "bearing_guard",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "access",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "pilot",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "screw",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "driver",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "heater",
+    "center_hardware": [
+      {
+        "name": "battery",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "battery_M4",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "reset",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "power",
+        "intersect_mm3": 0
+      },
+      {
+        "name": "front_insert",
+        "intersect_mm3": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,318 @@
+[
+  {
+    "row": 1,
+    "valid": true,
+    "solids": 1,
+    "removed_mm3": 476.0952548480127,
+    "components": [
+      {
+        "volume": 292265.10504125594,
+        "center": [
+          -131.4485876236585,
+          -24.5987783937718,
+          10.17628171140042
+        ]
+      }
+    ],
+    "partial_mouth": {
+      "row": 1,
+      "branch_axis_x": -101.33,
+      "trunk_axis_x": -100.0,
+      "branch_z": 0.8,
+      "trunk_z": 0.9,
+      "analytic_lower_intersection_z": 0.10692964765021462,
+      "source_common_y": [
+        33.6,
+        40.6
+      ],
+      "source_entry_preserve_mm": 0.25,
+      "explicit_relief_y": [
+        33.85,
+        40.6
+      ],
+      "method": "native dimensioned source-informed mouth continuation, preserves original near-entry web, no component deletion"
+    },
+    "adjacent_floor": {
+      "row": 1,
+      "source_trunk_x": -138.0,
+      "source_trunk_z": 0.9,
+      "source_radius": 1.0,
+      "source_adjacent_socket_inner_plane_x": -137.5,
+      "source_socket_right_wall": 9.0,
+      "source_socket_wall_thickness": 0.5,
+      "source_socket_inner_corner_radius": 0.5,
+      "source_socket_straight_y": [
+        31.58,
+        34.28
+      ],
+      "source_include_rounded_corner": true,
+      "source_trunk_common_y": [
+        31.08,
+        33.0
+      ],
+      "analytic_crossing_height_z": 0.033974596215561426,
+      "explicit_local_bounds": [
+        [
+          -137.56411010564594,
+          31.08,
+          0
+        ],
+        [
+          -137.5,
+          33.0,
+          0.033974596215561426
+        ]
+      ],
+      "method": "native source-informed lower gap continuation where original adjacent socket source geometry has no mesh material, not component deletion"
+    },
+    "tool_guard": {
+      "tool_zmin": -0.20000009999999996,
+      "tool_zmax": 1.9000001,
+      "exact_tool_overlap_above_z2_1_mm3": 0.0,
+      "marker_tool_overlap_mm3": [
+        {
+          "key": 1,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 2,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 3,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 4,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 5,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 6,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 7,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 8,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 9,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 10,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 11,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 12,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 13,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 14,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 15,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 16,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 17,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 18,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 19,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 20,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 21,
+          "intrusion_mm3": 0.0
+        }
+      ]
+    }
+  },
+  {
+    "row": 0,
+    "valid": true,
+    "solids": 1,
+    "removed_mm3": 476.0988343837671,
+    "components": [
+      {
+        "volume": 291789.0062068722,
+        "center": [
+          -131.48378789309143,
+          -24.67878130737071,
+          10.191413756872725
+        ]
+      }
+    ],
+    "partial_mouth": {
+      "row": 0,
+      "branch_axis_x": -101.33,
+      "trunk_axis_x": -100.0,
+      "branch_z": 0.8,
+      "trunk_z": 0.9,
+      "analytic_lower_intersection_z": 0.10692964765021462,
+      "source_common_y": [
+        14.6,
+        21.6
+      ],
+      "source_entry_preserve_mm": 0.25,
+      "explicit_relief_y": [
+        14.85,
+        21.6
+      ],
+      "method": "native dimensioned source-informed mouth continuation, preserves original near-entry web, no component deletion"
+    },
+    "adjacent_floor": {
+      "row": 0,
+      "source_trunk_x": -138.0,
+      "source_trunk_z": 0.9,
+      "source_radius": 1.0,
+      "source_adjacent_socket_inner_plane_x": -137.5,
+      "source_socket_right_wall": 9.0,
+      "source_socket_wall_thickness": 0.5,
+      "source_socket_inner_corner_radius": 0.5,
+      "source_socket_straight_y": [
+        12.58,
+        15.280000000000001
+      ],
+      "source_include_rounded_corner": true,
+      "source_trunk_common_y": [
+        12.08,
+        14.0
+      ],
+      "analytic_crossing_height_z": 0.033974596215561426,
+      "explicit_local_bounds": [
+        [
+          -137.56411010564594,
+          12.08,
+          0
+        ],
+        [
+          -137.5,
+          14.0,
+          0.033974596215561426
+        ]
+      ],
+      "method": "native source-informed lower gap continuation where original adjacent socket source geometry has no mesh material, not component deletion"
+    },
+    "tool_guard": {
+      "tool_zmin": -0.20000009999999996,
+      "tool_zmax": 1.9000001,
+      "exact_tool_overlap_above_z2_1_mm3": 0.0,
+      "marker_tool_overlap_mm3": [
+        {
+          "key": 1,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 2,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 3,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 4,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 5,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 6,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 7,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 8,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 9,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 10,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 11,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 12,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 13,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 14,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 15,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 16,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 17,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 18,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 19,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 20,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 21,
+          "intrusion_mm3": 0.0
+        }
+      ]
+    }
+  }
+]

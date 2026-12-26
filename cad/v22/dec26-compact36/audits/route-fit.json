@@ -1,0 +1,339 @@
+{
+  "params": {
+    "inward_per_hand": 16.5,
+    "shared_x": 44.0,
+    "crossbar_y": 48.5,
+    "shared_z": 0.25,
+    "shared_radius": 1.75,
+    "branch_z": 0.9,
+    "branch_radius": 1.0,
+    "wall_guard": 0.4,
+    "wire_od": 1.0,
+    "wire_lane": 1.1,
+    "wire_z": 0.5
+  },
+  "channel_valid": true,
+  "channel_solids": 1,
+  "guard_valid": true,
+  "hardware": [
+    {
+      "component": "source_transverse_battery",
+      "channel_overlap_mm3": 0.0,
+      "guard_overlap_mm3": 0.0
+    },
+    {
+      "component": "native_reset",
+      "channel_overlap_mm3": 0.0,
+      "guard_overlap_mm3": 0.0
+    },
+    {
+      "component": "native_power",
+      "channel_overlap_mm3": 0.0,
+      "guard_overlap_mm3": 0.0
+    },
+    {
+      "component": "native_front_insert",
+      "channel_overlap_mm3": 0.0,
+      "guard_overlap_mm3": 0.0
+    },
+    {
+      "component": "new_M4_battery_tool",
+      "channel_overlap_mm3": 0.0,
+      "guard_overlap_mm3": 0.0
+    },
+    {
+      "component": "positive_battery",
+      "channel_overlap_mm3": 0.0,
+      "guard_overlap_mm3": 0.0
+    }
+  ],
+  "wire_witness": [
+    {
+      "lane": "crossbar-lane0",
+      "wire_od_mm": 1.0,
+      "missing_channel_mm3": 0.0
+    },
+    {
+      "lane": "leg-1-lane0",
+      "wire_od_mm": 1.0,
+      "missing_channel_mm3": 0.0
+    },
+    {
+      "lane": "leg1-lane0",
+      "wire_od_mm": 1.0,
+      "missing_channel_mm3": 0.0
+    },
+    {
+      "lane": "crossbar-lane1",
+      "wire_od_mm": 1.0,
+      "missing_channel_mm3": 0.0
+    },
+    {
+      "lane": "leg-1-lane1",
+      "wire_od_mm": 1.0,
+      "missing_channel_mm3": 0.0
+    },
+    {
+      "lane": "leg1-lane1",
+      "wire_od_mm": 1.0,
+      "missing_channel_mm3": 0.0
+    },
+    {
+      "lane": "crossbar-lane2",
+      "wire_od_mm": 1.0,
+      "missing_channel_mm3": 0.0
+    },
+    {
+      "lane": "leg-1-lane2",
+      "wire_od_mm": 1.0,
+      "missing_channel_mm3": 0.0
+    },
+    {
+      "lane": "leg1-lane2",
+      "wire_od_mm": 1.0,
+      "missing_channel_mm3": 0.0
+    }
+  ],
+  "marker_overlap": [
+    {
+      "hand": "right",
+      "key": 1,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 2,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 3,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 4,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 5,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 6,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 7,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 8,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 9,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 10,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 11,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 12,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 13,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 14,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 15,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 16,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 17,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "key": 18,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 1,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 2,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 3,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 4,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 5,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 6,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 7,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 8,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 9,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 10,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 11,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 12,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 13,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 14,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 15,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 16,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 17,
+      "channel_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "key": 18,
+      "channel_mm3": 0.0
+    }
+  ],
+  "mouth_join": [
+    {
+      "hand": "right",
+      "row": 0,
+      "actual_source_trunk_overlap_mm3": 13.884993385124332
+    },
+    {
+      "hand": "left",
+      "row": 0,
+      "actual_source_trunk_overlap_mm3": 5.048885736642729
+    },
+    {
+      "hand": "right",
+      "row": 1,
+      "actual_source_trunk_overlap_mm3": 19.217701010819734
+    },
+    {
+      "hand": "left",
+      "row": 1,
+      "actual_source_trunk_overlap_mm3": 11.667093658401486
+    },
+    {
+      "hand": "right",
+      "row": 2,
+      "actual_source_trunk_overlap_mm3": 18.406788293553532
+    },
+    {
+      "hand": "left",
+      "row": 2,
+      "actual_source_trunk_overlap_mm3": 13.722346067654984
+    }
+  ],
+  "native_switch_void_overlap": [
+    {
+      "hand": "right",
+      "key": 4,
+      "merged_existing_cutter_void_mm3": 29.22802540165813
+    },
+    {
+      "hand": "right",
+      "key": 9,
+      "merged_existing_cutter_void_mm3": 14.488550308240491
+    },
+    {
+      "hand": "left",
+      "key": 4,
+      "merged_existing_cutter_void_mm3": 26.3494776173318
+    },
+    {
+      "hand": "left",
+      "key": 9,
+      "merged_existing_cutter_void_mm3": 11.170901952099465
+    }
+  ],
+  "above_floor_guard_outside_native_stock_mm3": 0.0,
+  "channel_z_bounds_mm": [
+    -1.5000001,
+    2.0000001
+  ],
+  "status": "actual hardware clearance candidate only; existing wire/column guide merges allowed by owner, no actual physical wire bend, source R1 route finish or full-case sequential cut proof"
+}

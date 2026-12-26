@@ -1,0 +1,227 @@
+{
+  "parameters": {
+    "inward_mm": 16.5,
+    "right_rear_dead_trim_mm": 1.0,
+    "left_rear_dead_trim_mm": 4.0,
+    "diameter_mm": 2.0,
+    "guard_mm": 0.4
+  },
+  "rows": [
+    {
+      "hand": "right",
+      "row": 0,
+      "dead_terminal_trim_mm": 0.0,
+      "branches": [
+        {
+          "source_key": 16,
+          "col": 0,
+          "trunk_join_mm3": 1.6465194352646957
+        },
+        {
+          "source_key": 15,
+          "col": 1,
+          "trunk_join_mm3": 1.6465194376778696
+        },
+        {
+          "source_key": 13,
+          "col": 2,
+          "trunk_join_mm3": 4.577224683003095
+        },
+        {
+          "source_key": 14,
+          "col": 3,
+          "trunk_join_mm3": 6.325591681524239
+        },
+        {
+          "source_key": 18,
+          "col": 4,
+          "trunk_join_mm3": 1.6465194366802298
+        }
+      ],
+      "solids": 1,
+      "valid": true,
+      "rear_M4_socket_overlap_mm3": 0.0,
+      "rear_M4_guard_overlap_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "row": 1,
+      "dead_terminal_trim_mm": 0.0,
+      "branches": [
+        {
+          "source_key": 10,
+          "col": 0,
+          "trunk_join_mm3": 1.646519435264815
+        },
+        {
+          "source_key": 9,
+          "col": 1,
+          "trunk_join_mm3": 1.6465194360631583
+        },
+        {
+          "source_key": 7,
+          "col": 2,
+          "trunk_join_mm3": 4.577224680567665
+        },
+        {
+          "source_key": 8,
+          "col": 3,
+          "trunk_join_mm3": 6.3255916819221465
+        },
+        {
+          "source_key": 12,
+          "col": 4,
+          "trunk_join_mm3": 1.6465194384707853
+        }
+      ],
+      "solids": 1,
+      "valid": true,
+      "rear_M4_socket_overlap_mm3": 0.0,
+      "rear_M4_guard_overlap_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "row": 2,
+      "dead_terminal_trim_mm": 1.0,
+      "branches": [
+        {
+          "source_key": 4,
+          "col": 0,
+          "trunk_join_mm3": 1.6465194376723202
+        },
+        {
+          "source_key": 3,
+          "col": 1,
+          "trunk_join_mm3": 1.6465194342788128
+        },
+        {
+          "source_key": 1,
+          "col": 2,
+          "trunk_join_mm3": 4.577224682690675
+        },
+        {
+          "source_key": 2,
+          "col": 3,
+          "trunk_join_mm3": 6.325591684340296
+        },
+        {
+          "source_key": 6,
+          "col": 4,
+          "trunk_join_mm3": 1.1042976181286377
+        }
+      ],
+      "solids": 1,
+      "valid": true,
+      "rear_M4_socket_overlap_mm3": 0.0,
+      "rear_M4_guard_overlap_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "row": 0,
+      "dead_terminal_trim_mm": 0.0,
+      "branches": [
+        {
+          "source_key": 16,
+          "col": 0,
+          "trunk_join_mm3": 1.4052110848667927
+        },
+        {
+          "source_key": 15,
+          "col": 1,
+          "trunk_join_mm3": 1.4052110851674788
+        },
+        {
+          "source_key": 13,
+          "col": 2,
+          "trunk_join_mm3": 5.85036450648572
+        },
+        {
+          "source_key": 14,
+          "col": 3,
+          "trunk_join_mm3": 1.405211082983858
+        },
+        {
+          "source_key": 18,
+          "col": 4,
+          "trunk_join_mm3": 1.4052110829838866
+        }
+      ],
+      "solids": 1,
+      "valid": true,
+      "rear_M4_socket_overlap_mm3": 0.0,
+      "rear_M4_guard_overlap_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "row": 1,
+      "dead_terminal_trim_mm": 0.0,
+      "branches": [
+        {
+          "source_key": 10,
+          "col": 0,
+          "trunk_join_mm3": 1.4052110829843496
+        },
+        {
+          "source_key": 9,
+          "col": 1,
+          "trunk_join_mm3": 1.4052110853826376
+        },
+        {
+          "source_key": 7,
+          "col": 2,
+          "trunk_join_mm3": 5.850364506796373
+        },
+        {
+          "source_key": 8,
+          "col": 3,
+          "trunk_join_mm3": 1.4052110851590858
+        },
+        {
+          "source_key": 12,
+          "col": 4,
+          "trunk_join_mm3": 1.4052110829827729
+        }
+      ],
+      "solids": 1,
+      "valid": true,
+      "rear_M4_socket_overlap_mm3": 0.0,
+      "rear_M4_guard_overlap_mm3": 0.0
+    },
+    {
+      "hand": "left",
+      "row": 2,
+      "dead_terminal_trim_mm": 4.0,
+      "branches": [
+        {
+          "source_key": 4,
+          "col": 0,
+          "trunk_join_mm3": 1.4052110814270486
+        },
+        {
+          "source_key": 3,
+          "col": 1,
+          "trunk_join_mm3": 1.405211085161104
+        },
+        {
+          "source_key": 1,
+          "col": 2,
+          "trunk_join_mm3": 5.850364506796343
+        },
+        {
+          "source_key": 2,
+          "col": 3,
+          "trunk_join_mm3": 1.4052110843476915
+        },
+        {
+          "source_key": 6,
+          "col": 4,
+          "trunk_join_mm3": 1.4052110859083866
+        }
+      ],
+      "solids": 1,
+      "valid": true,
+      "rear_M4_socket_overlap_mm3": 0.0,
+      "rear_M4_guard_overlap_mm3": 0.0
+    }
+  ]
+}

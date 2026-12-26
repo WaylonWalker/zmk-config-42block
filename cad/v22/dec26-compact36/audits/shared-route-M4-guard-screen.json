@@ -1,0 +1,226 @@
+[
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "access",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "shaft",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "pilot",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "insert_guard",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "bearing_guard",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "screw",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "driver",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "front",
+    "feature": "heater",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "access",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "shaft",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "pilot",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "insert_guard",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "bearing_guard",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "screw",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "driver",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "feature": "heater",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "access",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "shaft",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "pilot",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "insert_guard",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "bearing_guard",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "screw",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "driver",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "feature": "heater",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "access",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "shaft",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "pilot",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "insert_guard",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "bearing_guard",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "screw",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "driver",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "feature": "heater",
+    "channel_overlap_mm3": 0,
+    "guard_overlap_mm3": 0
+  }
+]

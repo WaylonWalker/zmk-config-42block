@@ -1,0 +1,23 @@
+{
+  "fragment_local_crop_volume_mm3": 0.03535668188065535,
+  "global_fragment_volume_mm3": 0.035356683954346185,
+  "source_tool_coverage_mm3": 0.03535668188065535,
+  "source_tool": {
+    "row": 2,
+    "branch_axis_x": -101.33,
+    "trunk_axis_x": -100.0,
+    "branch_z": 0.8,
+    "trunk_z": 0.9,
+    "analytic_lower_intersection_z": 0.10692964765021462,
+    "source_common_y": [
+      52.6,
+      59.6
+    ],
+    "source_entry_preserve_mm": 0.25,
+    "explicit_relief_y": [
+      52.85,
+      59.6
+    ],
+    "method": "native dimensioned source-informed mouth continuation, preserves original near-entry web, no component deletion"
+  }
+}

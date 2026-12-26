@@ -1,0 +1,69 @@
+[
+  {
+    "center_xy": [
+      0,
+      0
+    ],
+    "coverage_mm2": 3101.422190066002,
+    "cap_rim_overlap_mm2": 122.35574157324027,
+    "top_surface_pass": false
+  },
+  {
+    "center_xy": [
+      0,
+      10
+    ],
+    "coverage_mm2": 3133.079846571956,
+    "cap_rim_overlap_mm2": 71.94926938813197,
+    "top_surface_pass": false
+  },
+  {
+    "center_xy": [
+      0,
+      15
+    ],
+    "coverage_mm2": 3167.336345061927,
+    "cap_rim_overlap_mm2": 28.493608688645384,
+    "top_surface_pass": false
+  },
+  {
+    "center_xy": [
+      0,
+      20
+    ],
+    "coverage_mm2": 3185.0000000000446,
+    "cap_rim_overlap_mm2": 0.0,
+    "top_surface_pass": true,
+    "6mm_existing_hardware_void_overlap_mm3": 0.0
+  },
+  {
+    "center_xy": [
+      0,
+      25
+    ],
+    "coverage_mm2": 3185.0000000000446,
+    "cap_rim_overlap_mm2": 0.0,
+    "top_surface_pass": true,
+    "6mm_existing_hardware_void_overlap_mm3": 0.0
+  },
+  {
+    "center_xy": [
+      0,
+      30
+    ],
+    "coverage_mm2": 3185.0000000000446,
+    "cap_rim_overlap_mm2": 0.0,
+    "top_surface_pass": true,
+    "6mm_existing_hardware_void_overlap_mm3": 0.0
+  },
+  {
+    "center_xy": [
+      0,
+      35
+    ],
+    "coverage_mm2": 3185.0000000000446,
+    "cap_rim_overlap_mm2": 0.0,
+    "top_surface_pass": true,
+    "6mm_existing_hardware_void_overlap_mm3": 0.0
+  }
+]

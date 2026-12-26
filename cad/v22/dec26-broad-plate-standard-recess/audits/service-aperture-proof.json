@@ -1,0 +1,472 @@
+{
+  "params": {
+    "clearance_mm": 0.3,
+    "front_lead_mm": 1.1,
+    "visible_front_relief_mm": 0.35,
+    "lead_rise_mm": 0.45,
+    "plate_split_shift_mm": -3.0
+  },
+  "plate_split_x_mm": -38.005,
+  "boss_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "clip_keepouts": [
+    {
+      "plate": 0,
+      "y": -44.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 49.76163149591399
+    },
+    {
+      "plate": 0,
+      "y": -44.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 51.219456049208546
+    },
+    {
+      "plate": 0,
+      "y": -22.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 28.815857228826186
+    },
+    {
+      "plate": 0,
+      "y": -22.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 30.202318762657093
+    },
+    {
+      "plate": 0,
+      "y": 0.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 11.148624534242517
+    },
+    {
+      "plate": 0,
+      "y": 0.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 12.022070947033647
+    },
+    {
+      "plate": 0,
+      "y": 22.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 8.599999999999998
+    },
+    {
+      "plate": 0,
+      "y": 22.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 8.600000000000001
+    },
+    {
+      "plate": 0,
+      "y": 44.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 8.840015220691336
+    },
+    {
+      "plate": 0,
+      "y": 44.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 9.205924625881782
+    },
+    {
+      "plate": 0,
+      "y": 66.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 23.38862582361212
+    },
+    {
+      "plate": 0,
+      "y": 66.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 24.72430016382824
+    },
+    {
+      "plate": 1,
+      "y": -44.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 49.08389750187436
+    },
+    {
+      "plate": 1,
+      "y": -44.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 50.58465124426109
+    },
+    {
+      "plate": 1,
+      "y": -22.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 27.65301147940481
+    },
+    {
+      "plate": 1,
+      "y": -22.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 29.154128985393704
+    },
+    {
+      "plate": 1,
+      "y": 0.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 7.998986451781077
+    },
+    {
+      "plate": 1,
+      "y": 0.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 9.500992050354636
+    },
+    {
+      "plate": 1,
+      "y": 22.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 3.1000000000000014
+    },
+    {
+      "plate": 1,
+      "y": 22.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 4.6025015644561975
+    },
+    {
+      "plate": 1,
+      "y": 44.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 4.290987332063812
+    },
+    {
+      "plate": 1,
+      "y": 44.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 5.793346995775938
+    },
+    {
+      "plate": 1,
+      "y": 66.0,
+      "feature": "upper",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 21.957781555606825
+    },
+    {
+      "plate": 1,
+      "y": 66.0,
+      "feature": "lower",
+      "aperture_overlap_mm3": 0.0,
+      "minimum_exact_clearance_mm": 23.459063512296968
+    }
+  ],
+  "actual_static": {
+    "left_door_mm3": 0.0,
+    "right_door_mm3": 0.0,
+    "left_screw_mm3": 0.0,
+    "right_screw_mm3": 0.0,
+    "driver_access_mm3": 0.0
+  },
+  "path_samples": [
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -4.0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -3.75,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -3.5,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -3.25,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -3.0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -2.75,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -2.5,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -2.25,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -2.0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -1.75,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -1.5,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -1.25,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -1.0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -0.75,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -0.5,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": -0.25,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 1,
+      "vertical_mm": 0.0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.875,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.75,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.625,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.5,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.375,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.25,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.125,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "rearward_mm": 0.0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -9.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -9.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -8.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -8.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -7.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -7.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -6.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -6.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -5.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -5.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -4.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -4.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -3.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -3.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -2.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -2.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -1.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -1.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -0.5,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": 0.0,
+      "rearward_mm": 0,
+      "vertical_mm": 0,
+      "plate_overlap_mm3": 0.0
+    }
+  ],
+  "aperture_removed_mm3": 6565.808356430018,
+  "native_valid": [
+    true,
+    true
+  ],
+  "status": "native source service aperture candidate; physical battery/door/plate print and hidden M4 overlay integration pending"
+}

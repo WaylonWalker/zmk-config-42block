@@ -1,0 +1,14 @@
+[
+  {
+    "dead_terminal_trim_mm": 3.0,
+    "last_branch_join_mm3": 1.4052110814265497,
+    "socket_channel_overlap_mm3": 0.002409907724123597,
+    "socket_guard_overlap_mm3": 0.1052635329554493
+  },
+  {
+    "dead_terminal_trim_mm": 4.0,
+    "last_branch_join_mm3": 1.4052110814265497,
+    "socket_channel_overlap_mm3": 0.0,
+    "socket_guard_overlap_mm3": 0.0
+  }
+]

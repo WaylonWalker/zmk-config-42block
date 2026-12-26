@@ -1,0 +1,166 @@
+[
+  {
+    "hand": "left",
+    "station": "front",
+    "actual_stock_access_opening_slab_mm3": 7.548655975410567,
+    "covered_by_plate_missing_mm3": 0.0,
+    "missing_bounds": null,
+    "features": [
+      {
+        "feature": "access",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "shaft",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "pilot",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "insert_guard",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "bearing_guard",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "screw",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "driver",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "heater",
+        "aperture_overlap_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "hand": "left",
+    "station": "rear",
+    "actual_stock_access_opening_slab_mm3": 6.5027638673374595,
+    "covered_by_plate_missing_mm3": 0.0,
+    "missing_bounds": null,
+    "features": [
+      {
+        "feature": "access",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "shaft",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "pilot",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "insert_guard",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "bearing_guard",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "screw",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "driver",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "heater",
+        "aperture_overlap_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "front",
+    "actual_stock_access_opening_slab_mm3": 7.548655975410413,
+    "covered_by_plate_missing_mm3": 0.0,
+    "missing_bounds": null,
+    "features": [
+      {
+        "feature": "access",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "shaft",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "pilot",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "insert_guard",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "bearing_guard",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "screw",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "driver",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "heater",
+        "aperture_overlap_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "hand": "right",
+    "station": "rear",
+    "actual_stock_access_opening_slab_mm3": 6.502764334377713,
+    "covered_by_plate_missing_mm3": 0.0,
+    "missing_bounds": null,
+    "features": [
+      {
+        "feature": "access",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "shaft",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "pilot",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "insert_guard",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "bearing_guard",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "screw",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "driver",
+        "aperture_overlap_mm3": 0.0
+      },
+      {
+        "feature": "heater",
+        "aperture_overlap_mm3": 0.0
+      }
+    ]
+  }
+]

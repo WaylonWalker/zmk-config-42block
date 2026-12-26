@@ -1,0 +1,54 @@
+[
+  {
+    "position_xy": [
+      129.5,
+      -93
+    ],
+    "socket_outside_actual_stock_mm3": 0,
+    "insert_guard_outside_stock_mm3": 0,
+    "key_cutter_overlap": [],
+    "direct_M4_overlap": []
+  },
+  {
+    "position_xy": [
+      127.391461131602,
+      67
+    ],
+    "socket_outside_actual_stock_mm3": 0,
+    "insert_guard_outside_stock_mm3": 0,
+    "key_cutter_overlap": [],
+    "direct_M4_overlap": [
+      {
+        "feature": "rear-access",
+        "socket_overlap_mm3": 109.20513218791245,
+        "positive_boss_overlap_mm3": 108.32834946195615
+      },
+      {
+        "feature": "rear-driver",
+        "socket_overlap_mm3": 10.601413308629638,
+        "positive_boss_overlap_mm3": 11.550532041805486
+      }
+    ]
+  },
+  {
+    "position_xy": [
+      132,
+      65
+    ],
+    "socket_outside_actual_stock_mm3": 0,
+    "insert_guard_outside_stock_mm3": 0,
+    "key_cutter_overlap": [],
+    "direct_M4_overlap": [
+      {
+        "feature": "rear-access",
+        "socket_overlap_mm3": 10.754435579840909,
+        "positive_boss_overlap_mm3": 12.426514270625118
+      },
+      {
+        "feature": "rear-driver",
+        "socket_overlap_mm3": 0,
+        "positive_boss_overlap_mm3": 0.006402267256780384
+      }
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+{
+  "inward_shift_mm": 19.0,
+  "stock_width_mm": 284.0,
+  "shoulder_gap_mm": 102.0,
+  "minimum_exact_distance_mm": 0.0,
+  "rows": [
+    {
+      "hand": "right",
+      "index": 4,
+      "component": "original_battery_tool",
+      "exact_distance_mm": 0.47188343664264
+    },
+    {
+      "hand": "right",
+      "index": 4,
+      "component": "new_M4_battery_tool",
+      "exact_distance_mm": 0.7218834366426399
+    },
+    {
+      "hand": "right",
+      "index": 9,
+      "component": "original_battery_tool",
+      "exact_distance_mm": 0.0
+    },
+    {
+      "hand": "right",
+      "index": 9,
+      "component": "new_M4_battery_tool",
+      "exact_distance_mm": 0.0
+    },
+    {
+      "hand": "right",
+      "index": 14,
+      "component": "original_battery_tool",
+      "exact_distance_mm": 3.902876282092608
+    },
+    {
+      "hand": "right",
+      "index": 14,
+      "component": "new_M4_battery_tool",
+      "exact_distance_mm": 3.902876282092608
+    }
+  ]
+}

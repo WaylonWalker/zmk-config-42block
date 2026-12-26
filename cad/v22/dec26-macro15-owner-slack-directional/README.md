@@ -1,0 +1,2 @@
+# Final owner-slack full body additional directional support screen
+Actual direct raw successor, selected eight conservative X/Y worst/risk layers tested against 16 candidate straight anchored directions. Zero unbounded all eight; max shortest anchor32.55mm preexisting nRF roof; new pocket junction30.15mm at Z6.9; measured previous battery roof30mm. Read alongside full 90-layer X/Y and full height new pocket delta reports from `dec26-macro15-owner-slack-final`. No slicer/physical support-off certification. This changes no geometry.
