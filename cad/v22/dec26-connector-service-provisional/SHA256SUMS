@@ -1,0 +1,6 @@
+e0c7f20f3e5a77e5dee14c621a8e5109a135fad343f0d341b4048115ffd77ef9  ./README.md
+a2b8a12db54da8369841fe084b915a499630dce4f14b11856048207ff61441e7  ./SOURCE-ARCHIVE-PROVENANCE.json
+028f85e7d58769c9a72b1f96e27bc5630ed2c518f8c5cf1f2f37704727dbbb26  ./audit.json
+e85a7381eb0e8977cc9f191b74d3cebcd1efeee3e16bed9168f259b8e5ee4055  ./build_service_coupon.py
+c137fc38991c580b7e2c7eb84e51b0e71caae10c13f6ec88613f35b891b29670  ./render_service_coupon.py
+c93015c2e9069f816ad735dde2ad74758bdef4e3944807b57b85e8ea3912b926  ./service_motion_screen.py

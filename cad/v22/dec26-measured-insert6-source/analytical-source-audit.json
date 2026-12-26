@@ -1,0 +1,71 @@
+{
+  "scope": "analytical source dimensions, not CAD or physical fit proof",
+  "measured": {
+    "length_mm": 6.0,
+    "observed_max_od_mm": 6.01,
+    "probable_lead_od_mm": 5.16,
+    "other_od_mm": 5.87,
+    "partial_axial_mm": [
+      1.85,
+      1.55,
+      4.44,
+      3.24
+    ],
+    "internal_reads_mm": [
+      3.39,
+      4.24
+    ]
+  },
+  "existing": [
+    {
+      "family": "V2 baseline",
+      "straight_from_insert_face_mm": 4.4,
+      "actual_insert_rear_margin_mm": -1.6
+    },
+    {
+      "family": "V2 deeper",
+      "straight_from_insert_face_mm": 5.2,
+      "actual_insert_rear_margin_mm": -0.8
+    },
+    {
+      "family": "V3 baseline",
+      "straight_from_insert_face_mm": 5.4,
+      "actual_insert_rear_margin_mm": -0.6
+    },
+    {
+      "family": "V3 deeper 7.9",
+      "straight_from_insert_face_mm": 11.9,
+      "actual_insert_rear_margin_mm": 5.9
+    },
+    {
+      "family": "common old",
+      "straight_from_insert_face_mm": 4.5,
+      "actual_insert_rear_margin_mm": -1.5
+    },
+    {
+      "family": "common rooted",
+      "straight_from_insert_face_mm": 5.4,
+      "actual_insert_rear_margin_mm": -0.6
+    },
+    {
+      "family": "filled taper preferred",
+      "straight_from_insert_face_mm": 7.2,
+      "actual_insert_rear_margin_mm": 1.2
+    }
+  ],
+  "proposed": {
+    "actual_insert_len_mm": 6.0,
+    "actual_insert_od_mm": 6.01,
+    "pilot_d_mm": 5.6,
+    "unchanged_screw_len_mm": 8.0,
+    "grip_mm": 4.0,
+    "nominal_thread_projection_mm": 4.0,
+    "straight_after_insert_mm": 1.4,
+    "straight_from_insert_face_mm": 7.4,
+    "absolute_straight_axis_end_mm": 11.4,
+    "diametral_interference_mm": 0.41,
+    "radial_interference_mm": 0.205,
+    "probable_lead_diametral_clearance_mm": 0.44
+  },
+  "native_gate": "pending"
+}

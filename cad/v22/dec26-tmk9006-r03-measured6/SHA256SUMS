@@ -1,0 +1,14 @@
+490a149db228c0e4989db9368edf4027250c249f815c6e1abc7cea8b25084264  ./ORIGINAL-archive-SHA256SUMS.txt
+5d6f7a5564ed1f07d8dc7883c94f48eed9b88ad6533dbe5789b53256a5b1800a  ./README.md
+e2793783f4d014d6869f74e3799b4c09d75d6efd15056f53cf66a1a58990ab18  ./SOURCE-ARCHIVE-PROVENANCE.json
+7da644fb051185d9dbcf4b136683e6bf6ed1b40b78ed190552cd2cb606aee4bf  ./helper/part_label.py
+705ed617c02e073a9ffb0dc2c50f998f803d3e890832ec25e70bfeaaf5b28eb1  ./proof/engineering-audit.json
+6b66c668f3c61d895c80d0150c1034b0190be3f5856727301823884e35ce93fb  ./proof/label-audit.json
+9458ed99b1bf892fd33e6fa68c1f1849979ddd51039de03a74627e288803fd3d  ./source-repo/cad/v22/dec26-common-m4-station-dfm/raw_audit.py
+a9e2789b075245a7905dfc2e2d38b44251feaebd73fe9bfab40a0afbe00a2465  ./source-repo/cad/v22/dec26-determinate-alignment-coupon/datum_audit.py
+aa8b5f788257a5f886b707742e41a767868a437604918532b2bc2935a0571d3d  ./source-repo/cad/v22/dec26-determinate-alignment-coupon/determinate.py
+3eaf47540e4be5cff02b8dac56cd1a8f70614d4bcb2a5687d88735b80cfbdbea  ./source-repo/cad/v22/dec26-determinate-alignment-coupon/verify_v3.py
+8f46314f01c9a0ab51e35e529cf6d35aafdf23f512ebd0ceccedab7e2039e96d  ./source/analytical-source-audit.json
+8cbf6c21ba57b76fe33a63f900638ff0304621b751513a1b2347dca32093279b  ./source/measured_insert.py
+0d0cf11629c08e344bdce9b1592e8577df2be0bdccd28eabb9a64af35369b46f  ./source/render-label-depth.cpp
+8cf5df747e326a9f145c5b783c35179a5ba11ed16e778b03716be8fa92f95850  ./source/v3_measured_candidate.py

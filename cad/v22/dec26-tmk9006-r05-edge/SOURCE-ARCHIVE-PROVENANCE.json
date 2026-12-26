@@ -1,0 +1,21 @@
+{
+  "archive_manifest_verified": true,
+  "archive_name": "TMK-9006-R05-outer-edge-proof.zip",
+  "archive_sha256": "8464fed88cdc7f88deaf816c8ee4e3e1894f53e38369837eb6653267209c965f",
+  "excluded_binary_hashes": {
+    "proof/TMK-9006-R05-compact.step": {
+      "bytes": 445969,
+      "sha256": "66a3dfbbf1d2b3337d179ba8ab702ea0b818816727cb40c5d72820243aee5471"
+    },
+    "proof/TMK-9006-R05-compact.stl": {
+      "bytes": 574884,
+      "sha256": "09dbf2dd7a0e3cca9db0623aae1ddda06ae70b2edf767f56a7b1b3b2831374d2"
+    }
+  },
+  "source_stage": "cad/v22/dec26-tmk9006-r05-edge",
+  "source_text_sha256": {
+    "README.md": "3928c750c782a02fa1f346a06e8e9807fbcafc2261f8a4a0cc46a79259f78ce9",
+    "edge_successor.py": "dbabe16d155da21d8e424fc15daeecba9c05fb34582c88d8afcb3f7607465328",
+    "proof/TMK-9006-R05-audit.json": "f9a3e2dc18c8baaa8aa511aabb19e3ed375e87103dff997c33355c720751ccd8"
+  }
+}

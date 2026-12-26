@@ -1,0 +1,305 @@
+{
+  "part_number": "TMK-9006-R05",
+  "lines": [
+    "9006",
+    "R05"
+  ],
+  "glyph_mm": [
+    2.8,
+    4.4,
+    0.86
+  ],
+  "text_gap_mm": 0.9,
+  "engraving_depth_mm": 0.5,
+  "tag": false,
+  "fit_nominal_mm": 0.25,
+  "fit_basis": "matched receiver clearance; not pilot size",
+  "tool_bounds": [
+    1.174999899999995,
+    10.875000100000006,
+    -6.700000100000003,
+    7.200000100000005,
+    22.499999899999995,
+    23.100000100000006
+  ],
+  "guard_overlap_mm3": {
+    "mate": 0,
+    "driver": 0,
+    "heater": 0,
+    "screw": 0,
+    "pilot": 0,
+    "insert_wall": 0,
+    "roof_shell": 0,
+    "head_access": 0,
+    "shaft": 0,
+    "bearing": 0
+  },
+  "removed_mm3": 32.83018976571375,
+  "outside_safe_removed_mm3": 0,
+  "actual_glyph_screen": {
+    "pixel_mm": 0.02,
+    "passed": true,
+    "components": [
+      {
+        "component": 0,
+        "projected_area_mm2": 9.8108,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.24165205691686,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              0.894427190999916
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 97.40693929139316,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              0.894427190999916
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 1,
+        "projected_area_mm2": 9.6236,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.4846003574546,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              1.08
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.23766573839312,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              1.08
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 2,
+        "projected_area_mm2": 9.634,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.48515673655803,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              1.08
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.2395681959726,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              1.08
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 3,
+        "projected_area_mm2": 9.7824,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.23945044160942,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              0.92
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 97.39941118743866,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              0.92
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 4,
+        "projected_area_mm2": 9.6164,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.13897092467036,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              0.88
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 96.95936109146874,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              0.88
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 5,
+        "projected_area_mm2": 9.5884,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.48270827249593,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              1.08
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.23119602853448,
+            "native_counter_count": 1,
+            "raster_hole_count": 1,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [
+              1.08
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 6,
+        "projected_area_mm2": 8.9828,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.90012022977245,
+            "native_counter_count": 0,
+            "raster_hole_count": 0,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 96.22834750857194,
+            "native_counter_count": 0,
+            "raster_hole_count": 0,
+            "raster_extra_holes_pixels": [],
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      }
+    ],
+    "scope": "projected disk-opening connectivity and >=65% area retention, counter inscribed diameter; not exact minimum microscopic stroke or physical slicer certificate"
+  },
+  "raw": {
+    "triangles": 11496,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding": 0,
+    "components": 1,
+    "volume": 6340.04380336957,
+    "pass": true
+  },
+  "file_sha256": {
+    "TMK-9006-R05-compact.step": "66a3dfbbf1d2b3337d179ba8ab702ea0b818816727cb40c5d72820243aee5471",
+    "TMK-9006-R05-compact.stl": "09dbf2dd7a0e3cca9db0623aae1ddda06ae70b2edf767f56a7b1b3b2831374d2"
+  },
+  "edge_trial": {
+    "radius_mm": 0.8,
+    "bed_chamfer_mm": 0.35,
+    "edge_guard_overlap_mm3": {
+      "mate": 0,
+      "driver": 0,
+      "heater": 0,
+      "screw": 0,
+      "pilot": 0,
+      "insert_wall": 0,
+      "roof_shell": 0,
+      "head_access": 0,
+      "shaft": 0,
+      "bearing": 0
+    },
+    "edge_loss_mm3": 7.368902300146999,
+    "outside_safe_mm3": 0,
+    "preserved_exterior_bbox_mm": [
+      12.0,
+      18.0,
+      23.0
+    ],
+    "scope": "outer two vertical corners radius; 45deg outer bed edge only, top rim and functional seam deliberately untouched"
+  },
+  "scope": "calibration candidate, physical readability and fit untested"
+}

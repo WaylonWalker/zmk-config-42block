@@ -1,0 +1,417 @@
+{
+  "archives": [
+    {
+      "archive_manifest_verified": true,
+      "archive_name": "Measured-6mm-M4-insert-source-preparation.zip",
+      "archive_sha256": "88f73d03f35523b670520501bc5394691838a9f8886aa1392acd22c43f46bf38",
+      "excluded_binary_hashes": {},
+      "source_stage": "cad/v22/dec26-measured-insert6-source",
+      "source_text_sha256": {
+        "README.md": "377baac9168c2ee92ffb5b0d1465698030524f25da3f3af636fa3761866488f4",
+        "analytical-source-audit.json": "8f46314f01c9a0ab51e35e529cf6d35aafdf23f512ebd0ceccedab7e2039e96d",
+        "measured_insert.py": "8cbf6c21ba57b76fe33a63f900638ff0304621b751513a1b2347dca32093279b",
+        "shaft-analytical.json": "c2967da6517184ea8190eff8c03f874cefc6fae2db7c4e6f325a89fc04a85983",
+        "shaft-native-proposed-audit.md": "02aa54dac0cd8a2e4dfa5c239da14f78ca7e1455e1a58ee93c51a1e2c2c31f34",
+        "shaft_take_up.py": "23921505969e770b3837d68a999fb622f17a08e1fbf3f158cb5eaa0885a1355a",
+        "source_audit.py": "9257aa59b27cda5ab75db7a266d4653a55dc069683a980f93a269c81fa99935d",
+        "tighter-shaft-provisional.json": "8cd9049169de749569c89c2f9ee206467f431d5816832e59ba4c7629942a3fd3"
+      }
+    },
+    {
+      "archive_manifest_verified": true,
+      "archive_name": "TMK-9006-R03-measured6-labelled-source-proof.zip",
+      "archive_sha256": "100e3616d1730d10c7fd79f21add477c571fe5c69cdc37b42cea35705007e09d",
+      "excluded_binary_hashes": {
+        "proof/TMK-9006-R03-measured6-candidate.step": {
+          "bytes": 1918248,
+          "sha256": "1f2bac85577675d2e9036c7facb936875c87eacb5ffe29f318859c71ff34ef72"
+        },
+        "proof/TMK-9006-R03-measured6-candidate.stl": {
+          "bytes": 1760084,
+          "sha256": "1e04ae3f7e6925ea3bcc77a3a5fb9d24f453bc0ec7161e1425dbd5feb7393d63"
+        },
+        "proof/TMK-9006-R03-native-review.png": {
+          "bytes": 91656,
+          "sha256": "655276a256971f153134096b4ad9bcc600a9f9690c6910504e79e124c7e898ab"
+        }
+      },
+      "source_stage": "cad/v22/dec26-tmk9006-r03-measured6",
+      "source_text_sha256": {
+        "README.md": "5d6f7a5564ed1f07d8dc7883c94f48eed9b88ad6533dbe5789b53256a5b1800a",
+        "helper/part_label.py": "7da644fb051185d9dbcf4b136683e6bf6ed1b40b78ed190552cd2cb606aee4bf",
+        "proof/engineering-audit.json": "705ed617c02e073a9ffb0dc2c50f998f803d3e890832ec25e70bfeaaf5b28eb1",
+        "proof/label-audit.json": "6b66c668f3c61d895c80d0150c1034b0190be3f5856727301823884e35ce93fb",
+        "source-repo/cad/v22/dec26-common-m4-station-dfm/raw_audit.py": "9458ed99b1bf892fd33e6fa68c1f1849979ddd51039de03a74627e288803fd3d",
+        "source-repo/cad/v22/dec26-determinate-alignment-coupon/datum_audit.py": "a9e2789b075245a7905dfc2e2d38b44251feaebd73fe9bfab40a0afbe00a2465",
+        "source-repo/cad/v22/dec26-determinate-alignment-coupon/determinate.py": "aa8b5f788257a5f886b707742e41a767868a437604918532b2bc2935a0571d3d",
+        "source-repo/cad/v22/dec26-determinate-alignment-coupon/verify_v3.py": "3eaf47540e4be5cff02b8dac56cd1a8f70614d4bcb2a5687d88735b80cfbdbea",
+        "source/analytical-source-audit.json": "8f46314f01c9a0ab51e35e529cf6d35aafdf23f512ebd0ceccedab7e2039e96d",
+        "source/measured_insert.py": "8cbf6c21ba57b76fe33a63f900638ff0304621b751513a1b2347dca32093279b",
+        "source/render-label-depth.cpp": "0d0cf11629c08e344bdce9b1592e8577df2be0bdccd28eabb9a64af35369b46f",
+        "source/v3_measured_candidate.py": "8cf5df747e326a9f145c5b783c35179a5ba11ed16e778b03716be8fa92f95850"
+      }
+    },
+    {
+      "archive_manifest_verified": true,
+      "archive_name": "TMK-tagless-R02-R04-source-proof.zip",
+      "archive_sha256": "d19458d94628a40b77865fde3fde39495d38c1a93f1fbfaf4675ebaeecbe5248",
+      "excluded_binary_hashes": {
+        "input/engineering-measured6-side.step": {
+          "bytes": 159729,
+          "sha256": "5fb57c64b4ae09213f21cbdafb3f8fab3dd37b751930968f7da80b97637662fa"
+        },
+        "proof/TMK-9005-9006-tagless-native.png": {
+          "bytes": 49089,
+          "sha256": "18b36c1a447005e82090de0b21a053578e4f288a3cb75a743b316bea2d98347a"
+        },
+        "proof/TMK-9005-R02-and-9006-R04-print-plate.stl": {
+          "bytes": 660584,
+          "sha256": "0b5454f16033a71d126c1fb582525994e3b6560b65fe81fe34e7d0f63e50e351"
+        },
+        "proof/TMK-9005-R02-compact.step": {
+          "bytes": 681106,
+          "sha256": "10d592063515327d1d1d7f8f755330ef6bc09f49a1ab184b42f53567e59abe50"
+        },
+        "proof/TMK-9005-R02-compact.stl": {
+          "bytes": 104084,
+          "sha256": "0cf9f1ec55df17b9b69099773cb4ebc9964d912c2f29fc718ce712a84238f675"
+        },
+        "proof/TMK-9006-R04-compact.step": {
+          "bytes": 424877,
+          "sha256": "bf7cb5e78a4b3e0651637eb17dda361a1eae8f7e909062008f9d0cba06a42b08"
+        },
+        "proof/TMK-9006-R04-compact.stl": {
+          "bytes": 556584,
+          "sha256": "16662470ff16010ce2d6886fe7fa625be269c24d10f7762237420a17157b1ab9"
+        }
+      },
+      "source_stage": "cad/v22/dec26-tmk9005-r02-9006-r04-tagless",
+      "source_text_sha256": {
+        "README.md": "4b5cd87143e13605c274df82c1a452e03421dac7e892a8d98a2cf808c5c3f586",
+        "compact.py": "ae9ef34220f6d83127cfd931d540ec26a11960abbdc6ffe400eb30ea5ca02dd9",
+        "helper/part_label.py": "7da644fb051185d9dbcf4b136683e6bf6ed1b40b78ed190552cd2cb606aee4bf",
+        "measured_insert.py": "8cbf6c21ba57b76fe33a63f900638ff0304621b751513a1b2347dca32093279b",
+        "proof/TMK-9005-R02-audit.json": "5fd8e4ab00ecf6db9ee1f311f3c449447185e034852c79ae17054532dd8b7b87",
+        "proof/TMK-9006-R04-audit.json": "411346d0bb27d3a6463bdb329b84aa7c91af0bde94ba0486349afb7578abfd99",
+        "proof/print-plate-audit.json": "57a3df9f3872a7b17d475bf84431334671b1ae932cf6355e149566c02963838e",
+        "render-compact.cpp": "1eb988a9f9629fba04ba1f33672626e8b5ad9576437c2158155996c486c2d1f6",
+        "source-repo/cad/v22/dec26-common-m4-station-dfm/raw_audit.py": "9458ed99b1bf892fd33e6fa68c1f1849979ddd51039de03a74627e288803fd3d",
+        "source-repo/cad/v22/dec26-determinate-alignment-coupon/datum_audit.py": "a9e2789b075245a7905dfc2e2d38b44251feaebd73fe9bfab40a0afbe00a2465",
+        "source-repo/cad/v22/dec26-determinate-alignment-coupon/determinate.py": "aa8b5f788257a5f886b707742e41a767868a437604918532b2bc2935a0571d3d",
+        "source-repo/cad/v22/dec26-determinate-alignment-coupon/verify_v3.py": "3eaf47540e4be5cff02b8dac56cd1a8f70614d4bcb2a5687d88735b80cfbdbea",
+        "v3_measured_candidate.py": "8cf5df747e326a9f145c5b783c35179a5ba11ed16e778b03716be8fa92f95850"
+      }
+    },
+    {
+      "archive_manifest_verified": true,
+      "archive_name": "TMK-9006-R05-outer-edge-proof.zip",
+      "archive_sha256": "8464fed88cdc7f88deaf816c8ee4e3e1894f53e38369837eb6653267209c965f",
+      "excluded_binary_hashes": {
+        "proof/TMK-9006-R05-compact.step": {
+          "bytes": 445969,
+          "sha256": "66a3dfbbf1d2b3337d179ba8ab702ea0b818816727cb40c5d72820243aee5471"
+        },
+        "proof/TMK-9006-R05-compact.stl": {
+          "bytes": 574884,
+          "sha256": "09dbf2dd7a0e3cca9db0623aae1ddda06ae70b2edf767f56a7b1b3b2831374d2"
+        }
+      },
+      "source_stage": "cad/v22/dec26-tmk9006-r05-edge",
+      "source_text_sha256": {
+        "README.md": "3928c750c782a02fa1f346a06e8e9807fbcafc2261f8a4a0cc46a79259f78ce9",
+        "edge_successor.py": "dbabe16d155da21d8e424fc15daeecba9c05fb34582c88d8afcb3f7607465328",
+        "proof/TMK-9006-R05-audit.json": "f9a3e2dc18c8baaa8aa511aabb19e3ed375e87103dff997c33355c720751ccd8"
+      }
+    },
+    {
+      "archive_manifest_verified": false,
+      "archive_name": "TMK-9061-9062-R01-native-source.zip",
+      "archive_sha256": "7f75e7871f808be033374a170e62b41afeb59bc1674c1ab770e88983651c1e19",
+      "excluded_binary_hashes": {},
+      "source_stage": "cad/v22/dec26-connector-service-provisional",
+      "source_text_sha256": {
+        "README.md": "e0c7f20f3e5a77e5dee14c621a8e5109a135fad343f0d341b4048115ffd77ef9",
+        "audit.json": "028f85e7d58769c9a72b1f96e27bc5630ed2c518f8c5cf1f2f37704727dbbb26",
+        "build_service_coupon.py": "e85a7381eb0e8977cc9f191b74d3cebcd1efeee3e16bed9168f259b8e5ee4055",
+        "render_service_coupon.py": "c137fc38991c580b7e2c7eb84e51b0e71caae10c13f6ec88613f35b891b29670",
+        "service_motion_screen.py": "c93015c2e9069f816ad735dde2ad74758bdef4e3944807b57b85e8ea3912b926"
+      }
+    }
+  ],
+  "base_commit": "c12a1e3a9785dba78eb42135f87d6c1bb28ac4f5",
+  "changed_catalog_records": [
+    "TMK-9005 R02",
+    "TMK-9006 R04"
+  ],
+  "files": {
+    "cad/v22/dec26-catalog-calibration-successor/README.md": {
+      "bytes": 2464,
+      "sha256": "e66315142a3229a1b4f36e2eb688c5bb9bb265ca26ace80453e0cc5de959d5eb"
+    },
+    "cad/v22/dec26-catalog-calibration-successor/SHA256SUMS": {
+      "bytes": 420,
+      "sha256": "fd12266e760ceea7878f8fbf179d012188568de4813350e383d630b52b4dec06"
+    },
+    "cad/v22/dec26-catalog-calibration-successor/catalog.json": {
+      "bytes": 317781,
+      "sha256": "32319849cc1bec2329a9ecea808109dded0477d104438f60a07766960aeca927"
+    },
+    "cad/v22/dec26-catalog-calibration-successor/prior-catalog.sha256": {
+      "bytes": 109,
+      "sha256": "7cd8f491eb3ccf522345d3a0058b972cce9391745feee636e60945f64f247f22"
+    },
+    "cad/v22/dec26-catalog-calibration-successor/test_successor.py": {
+      "bytes": 2164,
+      "sha256": "1600478d74a25c5f4b4ef4ee97dd00bcc6b85e5d67e2f2aab2fc537c7a2d20d3"
+    },
+    "cad/v22/dec26-catalog-calibration-successor/update_catalog.py": {
+      "bytes": 5469,
+      "sha256": "8e2db0501e86e26f36ee23d830c9c967748f0dd24089d100846d276542651e98"
+    },
+    "cad/v22/dec26-connector-service-provisional/README.md": {
+      "bytes": 3050,
+      "sha256": "e0c7f20f3e5a77e5dee14c621a8e5109a135fad343f0d341b4048115ffd77ef9"
+    },
+    "cad/v22/dec26-connector-service-provisional/SHA256SUMS": {
+      "bytes": 534,
+      "sha256": "bd3fa4d5a60369e59fcf5dff37129630572a703a890d5f812eb3d230ab6b4688"
+    },
+    "cad/v22/dec26-connector-service-provisional/SOURCE-ARCHIVE-PROVENANCE.json": {
+      "bytes": 783,
+      "sha256": "a2b8a12db54da8369841fe084b915a499630dce4f14b11856048207ff61441e7"
+    },
+    "cad/v22/dec26-connector-service-provisional/audit.json": {
+      "bytes": 6313,
+      "sha256": "028f85e7d58769c9a72b1f96e27bc5630ed2c518f8c5cf1f2f37704727dbbb26"
+    },
+    "cad/v22/dec26-connector-service-provisional/build_service_coupon.py": {
+      "bytes": 10752,
+      "sha256": "e85a7381eb0e8977cc9f191b74d3cebcd1efeee3e16bed9168f259b8e5ee4055"
+    },
+    "cad/v22/dec26-connector-service-provisional/render_service_coupon.py": {
+      "bytes": 2717,
+      "sha256": "c137fc38991c580b7e2c7eb84e51b0e71caae10c13f6ec88613f35b891b29670"
+    },
+    "cad/v22/dec26-connector-service-provisional/service_motion_screen.py": {
+      "bytes": 1395,
+      "sha256": "c93015c2e9069f816ad735dde2ad74758bdef4e3944807b57b85e8ea3912b926"
+    },
+    "cad/v22/dec26-measured-insert6-source/ORIGINAL-archive-SHA256SUMS.txt": {
+      "bytes": 719,
+      "sha256": "d18cfa56b693fd2acb61f16c1a58647743b904f34a992eeca4c1800886c60a27"
+    },
+    "cad/v22/dec26-measured-insert6-source/README.md": {
+      "bytes": 4488,
+      "sha256": "377baac9168c2ee92ffb5b0d1465698030524f25da3f3af636fa3761866488f4"
+    },
+    "cad/v22/dec26-measured-insert6-source/SHA256SUMS": {
+      "bytes": 918,
+      "sha256": "cd570d3fc5de5b0a8e3da3665685932a40d1055506f3efb66bc8ae2f0129383f"
+    },
+    "cad/v22/dec26-measured-insert6-source/SOURCE-ARCHIVE-PROVENANCE.json": {
+      "bytes": 1091,
+      "sha256": "cf95315a5ce2d2238c65c84824ca3bffe40a36da1c7aac294cb5ee172002f2b2"
+    },
+    "cad/v22/dec26-measured-insert6-source/analytical-source-audit.json": {
+      "bytes": 1766,
+      "sha256": "8f46314f01c9a0ab51e35e529cf6d35aafdf23f512ebd0ceccedab7e2039e96d"
+    },
+    "cad/v22/dec26-measured-insert6-source/measured_insert.py": {
+      "bytes": 3129,
+      "sha256": "8cbf6c21ba57b76fe33a63f900638ff0304621b751513a1b2347dca32093279b"
+    },
+    "cad/v22/dec26-measured-insert6-source/shaft-analytical.json": {
+      "bytes": 19137,
+      "sha256": "c2967da6517184ea8190eff8c03f874cefc6fae2db7c4e6f325a89fc04a85983"
+    },
+    "cad/v22/dec26-measured-insert6-source/shaft-native-proposed-audit.md": {
+      "bytes": 3043,
+      "sha256": "02aa54dac0cd8a2e4dfa5c239da14f78ca7e1455e1a58ee93c51a1e2c2c31f34"
+    },
+    "cad/v22/dec26-measured-insert6-source/shaft_take_up.py": {
+      "bytes": 1311,
+      "sha256": "23921505969e770b3837d68a999fb622f17a08e1fbf3f158cb5eaa0885a1355a"
+    },
+    "cad/v22/dec26-measured-insert6-source/source_audit.py": {
+      "bytes": 5097,
+      "sha256": "9257aa59b27cda5ab75db7a266d4653a55dc069683a980f93a269c81fa99935d"
+    },
+    "cad/v22/dec26-measured-insert6-source/tighter-shaft-provisional.json": {
+      "bytes": 535,
+      "sha256": "8cd9049169de749569c89c2f9ee206467f431d5816832e59ba4c7629942a3fd3"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/ORIGINAL-archive-SHA256SUMS.txt": {
+      "bytes": 2074,
+      "sha256": "1b710df76f1f9f29d3a53160d566e2f7baef9d0f54c95324a35195bf8ad00167"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/README.md": {
+      "bytes": 1693,
+      "sha256": "4b5cd87143e13605c274df82c1a452e03421dac7e892a8d98a2cf808c5c3f586"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/SHA256SUMS": {
+      "bytes": 1636,
+      "sha256": "5579552b606f553d36ceaf64ad4b4a44ed452241b8a7cfbdcdebe2c0de4c0315"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/SOURCE-ARCHIVE-PROVENANCE.json": {
+      "bytes": 2856,
+      "sha256": "a701dd7141e2d644f3d229e9847c7f26dfffca2f3903299ae97c2bb98011c229"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/SOURCE-ONLY-REPLAY.md": {
+      "bytes": 1421,
+      "sha256": "bc5dd4a35e8b8edb9ada2accdfb9afe2a0d1a2eb0d424ef7fe6a7fcc71c8a673"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/compact.py": {
+      "bytes": 5546,
+      "sha256": "ae9ef34220f6d83127cfd931d540ec26a11960abbdc6ffe400eb30ea5ca02dd9"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/helper/part_label.py": {
+      "bytes": 24240,
+      "sha256": "7da644fb051185d9dbcf4b136683e6bf6ed1b40b78ed190552cd2cb606aee4bf"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/measured_insert.py": {
+      "bytes": 3129,
+      "sha256": "8cbf6c21ba57b76fe33a63f900638ff0304621b751513a1b2347dca32093279b"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/proof/TMK-9005-R02-audit.json": {
+      "bytes": 10500,
+      "sha256": "5fd8e4ab00ecf6db9ee1f311f3c449447185e034852c79ae17054532dd8b7b87"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/proof/TMK-9006-R04-audit.json": {
+      "bytes": 7974,
+      "sha256": "411346d0bb27d3a6463bdb329b84aa7c91af0bde94ba0486349afb7578abfd99"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/proof/print-plate-audit.json": {
+      "bytes": 513,
+      "sha256": "57a3df9f3872a7b17d475bf84431334671b1ae932cf6355e149566c02963838e"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/render-compact.cpp": {
+      "bytes": 4486,
+      "sha256": "1eb988a9f9629fba04ba1f33672626e8b5ad9576437c2158155996c486c2d1f6"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/source-repo/cad/v22/dec26-common-m4-station-dfm/raw_audit.py": {
+      "bytes": 1188,
+      "sha256": "9458ed99b1bf892fd33e6fa68c1f1849979ddd51039de03a74627e288803fd3d"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/source-repo/cad/v22/dec26-determinate-alignment-coupon/datum_audit.py": {
+      "bytes": 1772,
+      "sha256": "a9e2789b075245a7905dfc2e2d38b44251feaebd73fe9bfab40a0afbe00a2465"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/source-repo/cad/v22/dec26-determinate-alignment-coupon/determinate.py": {
+      "bytes": 5624,
+      "sha256": "aa8b5f788257a5f886b707742e41a767868a437604918532b2bc2935a0571d3d"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/source-repo/cad/v22/dec26-determinate-alignment-coupon/verify_v3.py": {
+      "bytes": 5054,
+      "sha256": "3eaf47540e4be5cff02b8dac56cd1a8f70614d4bcb2a5687d88735b80cfbdbea"
+    },
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/v3_measured_candidate.py": {
+      "bytes": 9207,
+      "sha256": "8cf5df747e326a9f145c5b783c35179a5ba11ed16e778b03716be8fa92f95850"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/ORIGINAL-archive-SHA256SUMS.txt": {
+      "bytes": 1620,
+      "sha256": "490a149db228c0e4989db9368edf4027250c249f815c6e1abc7cea8b25084264"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/README.md": {
+      "bytes": 1418,
+      "sha256": "5d6f7a5564ed1f07d8dc7883c94f48eed9b88ad6533dbe5789b53256a5b1800a"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/SHA256SUMS": {
+      "bytes": 1491,
+      "sha256": "5ead95f876d82e6750ac5a244839f98479aeb5c1efa5b478ad05cca45b2de4e5"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/SOURCE-ARCHIVE-PROVENANCE.json": {
+      "bytes": 2186,
+      "sha256": "e2793783f4d014d6869f74e3799b4c09d75d6efd15056f53cf66a1a58990ab18"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/helper/part_label.py": {
+      "bytes": 24240,
+      "sha256": "7da644fb051185d9dbcf4b136683e6bf6ed1b40b78ed190552cd2cb606aee4bf"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/proof/engineering-audit.json": {
+      "bytes": 7686,
+      "sha256": "705ed617c02e073a9ffb0dc2c50f998f803d3e890832ec25e70bfeaaf5b28eb1"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/proof/label-audit.json": {
+      "bytes": 21557,
+      "sha256": "6b66c668f3c61d895c80d0150c1034b0190be3f5856727301823884e35ce93fb"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/source-repo/cad/v22/dec26-common-m4-station-dfm/raw_audit.py": {
+      "bytes": 1188,
+      "sha256": "9458ed99b1bf892fd33e6fa68c1f1849979ddd51039de03a74627e288803fd3d"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/source-repo/cad/v22/dec26-determinate-alignment-coupon/datum_audit.py": {
+      "bytes": 1772,
+      "sha256": "a9e2789b075245a7905dfc2e2d38b44251feaebd73fe9bfab40a0afbe00a2465"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/source-repo/cad/v22/dec26-determinate-alignment-coupon/determinate.py": {
+      "bytes": 5624,
+      "sha256": "aa8b5f788257a5f886b707742e41a767868a437604918532b2bc2935a0571d3d"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/source-repo/cad/v22/dec26-determinate-alignment-coupon/verify_v3.py": {
+      "bytes": 5054,
+      "sha256": "3eaf47540e4be5cff02b8dac56cd1a8f70614d4bcb2a5687d88735b80cfbdbea"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/source/analytical-source-audit.json": {
+      "bytes": 1766,
+      "sha256": "8f46314f01c9a0ab51e35e529cf6d35aafdf23f512ebd0ceccedab7e2039e96d"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/source/measured_insert.py": {
+      "bytes": 3129,
+      "sha256": "8cbf6c21ba57b76fe33a63f900638ff0304621b751513a1b2347dca32093279b"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/source/render-label-depth.cpp": {
+      "bytes": 4485,
+      "sha256": "0d0cf11629c08e344bdce9b1592e8577df2be0bdccd28eabb9a64af35369b46f"
+    },
+    "cad/v22/dec26-tmk9006-r03-measured6/source/v3_measured_candidate.py": {
+      "bytes": 9207,
+      "sha256": "8cf5df747e326a9f145c5b783c35179a5ba11ed16e778b03716be8fa92f95850"
+    },
+    "cad/v22/dec26-tmk9006-r05-edge/ORIGINAL-archive-SHA256SUMS.txt": {
+      "bytes": 461,
+      "sha256": "4d5dcd3769b4889fa64e09f633be09769c597c6fcaedeb0bb4495ef8f166e95d"
+    },
+    "cad/v22/dec26-tmk9006-r05-edge/README.md": {
+      "bytes": 636,
+      "sha256": "3928c750c782a02fa1f346a06e8e9807fbcafc2261f8a4a0cc46a79259f78ce9"
+    },
+    "cad/v22/dec26-tmk9006-r05-edge/SHA256SUMS": {
+      "bytes": 551,
+      "sha256": "30c960830b188a57398e1c421d4137f9abefaedc1c6cc313e8b1d230a2db487e"
+    },
+    "cad/v22/dec26-tmk9006-r05-edge/SOURCE-ARCHIVE-PROVENANCE.json": {
+      "bytes": 889,
+      "sha256": "f5aad11e69a7abf12ac6f193cbd1944497500697b5d5ffecce7562741edb3a14"
+    },
+    "cad/v22/dec26-tmk9006-r05-edge/SOURCE-ONLY-REPLAY.md": {
+      "bytes": 603,
+      "sha256": "ad6d433a0a81bc25c97e17362a720a1398d3beac733ec7923d30e7c95eba199b"
+    },
+    "cad/v22/dec26-tmk9006-r05-edge/edge_successor.py": {
+      "bytes": 7581,
+      "sha256": "dbabe16d155da21d8e424fc15daeecba9c05fb34582c88d8afcb3f7607465328"
+    },
+    "cad/v22/dec26-tmk9006-r05-edge/proof/TMK-9006-R05-audit.json": {
+      "bytes": 8556,
+      "sha256": "f9a3e2dc18c8baaa8aa511aabb19e3ed375e87103dff997c33355c720751ccd8"
+    }
+  },
+  "native_current_catalog_complete": false,
+  "physical_status": "pending",
+  "prior_catalog_sha256": "edd01a49ed586dd423878432e376801df55f85874f758d49f5d71e15aff768b2",
+  "r05_status": "engineering alternative, not selected",
+  "reserved_inactive": [
+    "TMK-9061 R01",
+    "TMK-9062 R01"
+  ],
+  "schema_version": 1,
+  "scope": "source-only consolidation of 5 actual durable engineering archives; no heavy native replay, no release",
+  "tests": {
+    "actual_durable_archive_manifest_verification": 4,
+    "all_other_153_records_unchanged": true,
+    "connector_zip_crc_and_exact_library_sha": true,
+    "source_syntax": true,
+    "successor_unit": 5
+  }
+}

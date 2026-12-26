@@ -1,0 +1,328 @@
+{
+  "scope": "Generic widened local source V9a two-key + actual source lap generic coupon; connector body only approximate conservative rectangular envelope derived from authentic manufacturer reference; no actual case/real connector/terminal fit",
+  "service": {
+    "seam_x": -30,
+    "lap_y": -16.5,
+    "stock_z": 23,
+    "bay_y0": -2,
+    "bay_y1": 22,
+    "bay_x0": -43,
+    "bay_x1": -14.9,
+    "bay_shoulder": 8.0,
+    "gh_width": 18.25,
+    "gh_depth": 7.15,
+    "gh_height": 4.35,
+    "board_t": 1.0,
+    "board_z": 6.85,
+    "release": 5.0
+  },
+  "threaded_source": {
+    "width": 30.0,
+    "length": 53.0,
+    "height": 10.1,
+    "pitch": 19.0,
+    "tunnel_x": -11.2,
+    "tunnel_width": 1.5,
+    "tunnel_floor_z": 2.35,
+    "entry_extra_radius": 0.45,
+    "entry_length": 1.6,
+    "window_width": 2.8,
+    "window_right_x": -9.35,
+    "window_peak_clearance": 0.3,
+    "window_offset_y": 2.54,
+    "row_offset_y": 14.0,
+    "row_center_z": 0.9,
+    "row_radius": 1.0,
+    "branch_x": 6.9,
+    "branch_start_y": 6.0,
+    "branch_center_z": 0.8,
+    "mouth_width": 1.6,
+    "mouth_height": 1.25,
+    "guard_diameter": 0.8,
+    "bare_diameter": 0.511,
+    "protect_x_min": -9.2
+  },
+  "lap": {
+    "params": {
+      "x": -4.6089047,
+      "seat": 5.5,
+      "grip": 4.0,
+      "insert_od": 6.3,
+      "insert_len": 4.0,
+      "wall": 1.0,
+      "side_reach": 9.0,
+      "body_height": 23.0,
+      "center_gap": 0.4,
+      "inner_rail": 4.35,
+      "outer_rail": 6.4,
+      "clearance": 0.25,
+      "stock_half_x": 15.0,
+      "stock_half_y": 10.0,
+      "head_r": 3.5,
+      "head_h": 4.0,
+      "shaft_r": 2.5,
+      "pilot_r": 2.8
+    },
+    "interface": 9.5,
+    "upper_return_start": 13.5,
+    "rail_slope_deg": 44.08089521628576,
+    "upper_return_deg": 44.08089521628576,
+    "designed_central_bridge_span_mm": 8.7,
+    "bearing_radial_bridge_mm": 1.25,
+    "engagement_mm": 4.0,
+    "guard_missing": [
+      0.0,
+      0.0
+    ],
+    "fit": {
+      "screw": [
+        0.0,
+        0.0
+      ],
+      "driver": 0.0,
+      "heater": 0.0,
+      "mating": 0.0
+    },
+    "separation": [
+      [
+        0.1,
+        0.0
+      ],
+      [
+        0.5,
+        0.0
+      ],
+      [
+        2,
+        0.0
+      ],
+      [
+        5,
+        0.0
+      ],
+      [
+        10,
+        0.0
+      ],
+      [
+        20,
+        0.0
+      ]
+    ],
+    "cover_pct": 100.0
+  },
+  "raw": {
+    "side": {
+      "triangles": 75430,
+      "vertices": 37685,
+      "duplicate": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "winding_conflicts": 0,
+      "components": 1,
+      "signed_volume_mm3": 25870.419542266056,
+      "downward_over_45_mm2": 381.2616411322498,
+      "near_horizontal_roof_mm2": 197.62399428605738,
+      "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+      "topology_pass": true
+    },
+    "center": {
+      "triangles": 1526,
+      "vertices": 763,
+      "duplicate": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "winding_conflicts": 0,
+      "components": 1,
+      "signed_volume_mm3": 12072.564983968741,
+      "downward_over_45_mm2": 28.085267396127314,
+      "near_horizontal_roof_mm2": 24.533517674917675,
+      "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+      "topology_pass": true
+    }
+  },
+  "marker_before": [
+    0.0009817477042468109,
+    0.0009817477042468091
+  ],
+  "marker_after": [
+    0.0009817477042468109,
+    0.0009817477042468091
+  ],
+  "tools": [
+    {
+      "name": "service bay",
+      "negative": [
+        0.0,
+        0.0
+      ],
+      "fastener_8_guards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rear row exit",
+      "negative": [
+        0.0,
+        0.0
+      ],
+      "fastener_8_guards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "column window transition",
+      "negative": [
+        0.0,
+        0.0
+      ],
+      "fastener_8_guards": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "wire_guards": [
+    {
+      "wire": 0,
+      "length_mm": 19.793236878991927,
+      "min_bend_radius_mm": 0.8,
+      "body_overlap_mm3": [
+        0,
+        0
+      ],
+      "guard_od_mm": 1.0
+    },
+    {
+      "wire": 1,
+      "length_mm": 35.799429026253634,
+      "min_bend_radius_mm": 0.8,
+      "body_overlap_mm3": [
+        0,
+        0
+      ],
+      "guard_od_mm": 1.0
+    },
+    {
+      "wire": 2,
+      "length_mm": 22.626604453504065,
+      "min_bend_radius_mm": 0.8,
+      "body_overlap_mm3": [
+        0,
+        0
+      ],
+      "guard_od_mm": 1.0
+    }
+  ],
+  "wire_pair_overlap": [
+    0,
+    0.0,
+    0
+  ],
+  "disconnect": [
+    {
+      "dx": 0,
+      "body_overlap_mm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "dx": 0.5,
+      "body_overlap_mm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "dx": 1,
+      "body_overlap_mm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "dx": 2,
+      "body_overlap_mm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "dx": 3,
+      "body_overlap_mm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "dx": 4,
+      "body_overlap_mm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "dx": 5,
+      "body_overlap_mm3": [
+        0,
+        0
+      ]
+    }
+  ],
+  "separation": [
+    {
+      "dx": 0.1,
+      "body_overlap_mm3": 0
+    },
+    {
+      "dx": 0.5,
+      "body_overlap_mm3": 0
+    },
+    {
+      "dx": 2,
+      "body_overlap_mm3": 0
+    },
+    {
+      "dx": 5,
+      "body_overlap_mm3": 0
+    },
+    {
+      "dx": 10,
+      "body_overlap_mm3": 0.0
+    },
+    {
+      "dx": 20,
+      "body_overlap_mm3": 0.0
+    }
+  ],
+  "comparison": {
+    "gh_service_span_y_mm": 24,
+    "inline_two_pocket_span_y_mm": 30,
+    "inline_exceeds_current_bay": true
+  },
+  "support": "new tall bay roof 45deg, narrow rear/column transitions 45deg, small board ledges sloped; actual slicer/print not established",
+  "physical": "board rail end capture, final board keeper, real pin insertion/latch/strain relief and sockets/diode solder pending"
+}

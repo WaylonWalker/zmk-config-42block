@@ -1,0 +1,20 @@
+{
+  "shell_count": 2,
+  "triangle_counts": [
+    2080,
+    11130
+  ],
+  "translation_mm": [
+    16,
+    0,
+    0
+  ],
+  "minimum_x_gap_mm": 6.0,
+  "normals_same": true,
+  "original_mesh_sha256": {
+    "TMK-9005-R02-compact.stl": "0cf9f1ec55df17b9b69099773cb4ebc9964d912c2f29fc718ce712a84238f675",
+    "TMK-9006-R04-compact.stl": "16662470ff16010ce2d6886fe7fa625be269c24d10f7762237420a17157b1ab9"
+  },
+  "combined_sha256": "0b5454f16033a71d126c1fb582525994e3b6560b65fe81fe34e7d0f63e50e351",
+  "file_size": 660584
+}

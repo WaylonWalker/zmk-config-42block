@@ -1,0 +1,8 @@
+377baac9168c2ee92ffb5b0d1465698030524f25da3f3af636fa3761866488f4  ./README.md
+8f46314f01c9a0ab51e35e529cf6d35aafdf23f512ebd0ceccedab7e2039e96d  ./analytical-source-audit.json
+8cbf6c21ba57b76fe33a63f900638ff0304621b751513a1b2347dca32093279b  ./measured_insert.py
+c2967da6517184ea8190eff8c03f874cefc6fae2db7c4e6f325a89fc04a85983  ./shaft-analytical.json
+02aa54dac0cd8a2e4dfa5c239da14f78ca7e1455e1a58ee93c51a1e2c2c31f34  ./shaft-native-proposed-audit.md
+23921505969e770b3837d68a999fb622f17a08e1fbf3f158cb5eaa0885a1355a  ./shaft_take_up.py
+9257aa59b27cda5ab75db7a266d4653a55dc069683a980f93a269c81fa99935d  ./source_audit.py
+8cd9049169de749569c89c2f9ee206467f431d5816832e59ba4c7629942a3fd3  ./tighter-shaft-provisional.json

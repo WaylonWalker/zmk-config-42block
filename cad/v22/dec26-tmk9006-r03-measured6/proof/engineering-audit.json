@@ -1,0 +1,419 @@
+{
+  "scope": "isolated native measured 6mm V3 side engineering candidate. Same datum/contact and original center. Intended M4x8, no physical fit/torque or production claim; original old exports untouched.",
+  "part_number": "TMK-9006",
+  "revision": "R03",
+  "fit": "NOM .25 S shared matched center receptor profile",
+  "insert_len_mm": 6.0,
+  "observed_od_mm": 6.01,
+  "pilot_d_mm": 5.6,
+  "shaft_d_mm": 5.7,
+  "grip_mm": 4.0,
+  "straight_from_insert_face_mm": 7.4,
+  "rear_relief_mm": 1.4,
+  "original_entry_native_directional_mm3": [
+    0,
+    0
+  ],
+  "nominal_guards_mm3": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "full_length_08_ring_guard_missing_mm3": 0,
+  "actual_datum": {
+    "rows": [
+      {
+        "axis": "Z",
+        "area": 1.2599999999999734,
+        "center": [
+          -2.999999999999999,
+          -5.25,
+          4.6
+        ],
+        "bounds": [
+          -3.3499999999999996,
+          -2.65,
+          -6.15,
+          -4.35,
+          4.595,
+          4.6
+        ],
+        "volume": 0.0062999999999998665
+      },
+      {
+        "axis": "Z",
+        "area": 1.2599999999999734,
+        "center": [
+          -2.999999999999999,
+          5.25,
+          4.6000000000000005
+        ],
+        "bounds": [
+          -3.3499999999999996,
+          -2.65,
+          4.35,
+          6.15,
+          4.595,
+          4.6
+        ],
+        "volume": 0.0062999999999998665
+      },
+      {
+        "axis": "Z",
+        "area": 0.7000000000001094,
+        "center": [
+          -7.900000000000001,
+          -4.8500000000000005,
+          9.500000000000002
+        ],
+        "bounds": [
+          -8.25,
+          -7.55,
+          -5.35,
+          -4.35,
+          9.495,
+          9.5
+        ],
+        "volume": 0.0035000000000005474
+      },
+      {
+        "axis": "X",
+        "area": 2.7899999999999996,
+        "center": [
+          0.05,
+          -8.399999999999999,
+          9.4
+        ],
+        "bounds": [
+          0.045,
+          0.05,
+          -8.85,
+          -7.95,
+          7.8500000000000005,
+          10.950000000000001
+        ],
+        "volume": 0.013949999999999999
+      },
+      {
+        "axis": "X",
+        "area": 2.790000000000001,
+        "center": [
+          0.05,
+          8.399999999999999,
+          9.4
+        ],
+        "bounds": [
+          0.045,
+          0.05,
+          7.949999999999999,
+          8.850000000000001,
+          7.8500000000000005,
+          10.950000000000001
+        ],
+        "volume": 0.013950000000000004
+      },
+      {
+        "axis": "Y",
+        "area": 2.429999999999948,
+        "center": [
+          -1.3249999999999995,
+          -7.449999999999998,
+          6.699999999999999
+        ],
+        "bounds": [
+          -2.0,
+          -0.6499999999999999,
+          -7.455,
+          -7.45,
+          5.8,
+          7.6
+        ],
+        "volume": 0.012149999999999741
+      }
+    ],
+    "counts": {
+      "X": 2,
+      "Y": 1,
+      "Z": 3
+    },
+    "rank": 6,
+    "reaction_fractions": [
+      0.2417345183870428,
+      0.3041654000361909,
+      0.16120686276331347,
+      0.2809129683739798,
+      0.38355005601469483,
+      0.24184476264797522
+    ],
+    "wrench_residual": 4.002966042486721e-16,
+    "force_components": [
+      0.6644630243886747,
+      0.24184476264797522,
+      0.7071067811865476
+    ],
+    "insert_centroid": [
+      -2.8487588292792774,
+      0.7429133385358266,
+      10.749747468305832
+    ],
+    "all_compressive": true
+  },
+  "offset": [
+    {
+      "dx": 0.0,
+      "du": -0.35,
+      "dv": -0.35,
+      "actual_projection_mm": 4.0,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.0,
+      "du": -0.35,
+      "dv": 0.35,
+      "actual_projection_mm": 4.0,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.0,
+      "du": 0.35,
+      "dv": -0.35,
+      "actual_projection_mm": 4.0,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.0,
+      "du": 0.35,
+      "dv": 0.35,
+      "actual_projection_mm": 4.0,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.0,
+      "du": 0,
+      "dv": 0,
+      "actual_projection_mm": 4.0,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.3,
+      "du": -0.35,
+      "dv": -0.35,
+      "actual_projection_mm": 3.8006610926833977,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.3,
+      "du": -0.35,
+      "dv": 0.35,
+      "actual_projection_mm": 3.8006610926833977,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.3,
+      "du": 0.35,
+      "dv": -0.35,
+      "actual_projection_mm": 3.8006610926833977,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.3,
+      "du": 0.35,
+      "dv": 0.35,
+      "actual_projection_mm": 3.8006610926833977,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.3,
+      "du": 0,
+      "dv": 0,
+      "actual_projection_mm": 3.8006610926833977,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.5,
+      "du": -0.25,
+      "dv": -0.25,
+      "actual_projection_mm": 3.6677684878056627,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.5,
+      "du": -0.25,
+      "dv": 0.25,
+      "actual_projection_mm": 3.6677684878056627,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.5,
+      "du": 0.25,
+      "dv": -0.25,
+      "actual_projection_mm": 3.6677684878056627,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.5,
+      "du": 0.25,
+      "dv": 0.25,
+      "actual_projection_mm": 3.6677684878056627,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    },
+    {
+      "dx": 0.5,
+      "du": 0,
+      "dv": 0,
+      "actual_projection_mm": 3.6677684878056627,
+      "guard_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pass_case": true
+    }
+  ],
+  "roof_shell": [
+    {
+      "wall_mm": 0.8,
+      "missing_mm3": 0
+    },
+    {
+      "wall_mm": 1.2,
+      "missing_mm3": 0
+    },
+    {
+      "wall_mm": 1.6,
+      "missing_mm3": 0
+    }
+  ],
+  "nominal_source_assembled_XYZ_mm": [
+    34.5,
+    18.0,
+    23.0
+  ],
+  "actual_native_bounds": [
+    -9.950000100000006,
+    12.000000100000003,
+    -9.000000100000003,
+    9.000000100000003,
+    -1.0000000355272045e-07,
+    23.000000100000005
+  ],
+  "direct_raw": {
+    "triangles": 10842,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding": 0,
+    "components": 1,
+    "volume": 6380.2473259945045,
+    "pass": true
+  },
+  "engineering_file_sha256": {
+    "engineering-measured6-side.step": "5fb57c64b4ae09213f21cbdafb3f8fab3dd37b751930968f7da80b97637662fa",
+    "engineering-measured6-side.stl": "d8c3437631f1db46c3233d1f72f681dbae196f6f3c66db03fe4072c0813912d7"
+  }
+}
