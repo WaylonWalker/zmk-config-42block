@@ -1,0 +1,60 @@
+{
+  "artifact_name": "joined42-native-review-4bc5d663782b",
+  "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938274509",
+  "blockers": "Right-front taper, complete mechanical assembly, wiring and physical fit.",
+  "expires_at": "2027-01-09T22:31:44Z",
+  "independent_validation": {
+    "completed_checks": 12,
+    "expected_checks": 12,
+    "facet_limit": 1000000,
+    "failed": [],
+    "failed_checks": 0,
+    "passed": true,
+    "schema": 1,
+    "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+    "state": "verified",
+    "unverified": [],
+    "unverified_checks": 0,
+    "verified": [
+      "cad/center.step",
+      "cad/center.stl",
+      "cad/left.step",
+      "cad/left.stl",
+      "cad/right.step",
+      "cad/right.stl",
+      "components/power-grip-installed.stl",
+      "components/power-grip.step",
+      "components/power-grip.stl",
+      "components/power-holder-installed.stl",
+      "components/power-holder.step",
+      "components/power-holder.stl"
+    ],
+    "verified_checks": 12
+  },
+  "package_closure_passed": true,
+  "physical": "pending",
+  "render_hashes": {
+    "front.png": "967340ae19ac76f2782ca5e2e98bf602d4aefe64ec3a0cc47c624fb4f57091c4",
+    "isometric.png": "263de8fbb2476470cbd0888954fa49b0c2d677eccfbba6c78a4181507c1dac30",
+    "proof-sheet.png": "3703b80ece0ad04355dcf29f011f8d74e17464da38dd375bc89443c4f669962e",
+    "rear.png": "091a9395105a6ab9383c9df7d90298d640ef3aebc955dc3be3158e2d83bb91ac",
+    "section.png": "abf3aff942802df2b42035c4fdfe5702e6171338ac4fd1db22572973b8190913",
+    "sections/v9a-switch.png": "b50edcb59bbeada23b4812b382b9117cf3dbfaee340a360a5fc1f334200727b9",
+    "top.png": "355f254c2ca67612543d07a4d17bfba2016815529ed0a2f6df291955580c7582",
+    "underside.png": "299d06c9b637acb8e1f862cb11c99778f4a148bffe240b58f0d9aba5e0eda6f7"
+  },
+  "render_input_sha256": {
+    "cad/center.stl": "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8",
+    "cad/left.stl": "b0782180980647e1283a7d7a146317f252948ee2b8950becca00b66a4f969fdb",
+    "cad/right.stl": "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad",
+    "components/power-grip-installed.stl": "d0ef4b9acca4a663e79e01ff0b0d2d28fce69b6f4c5a489b587bf4e8149bb488",
+    "components/power-holder-installed.stl": "d5a29063f4b313e87305c1824f92d7a5e4b62b7fe8cd2899be80a750bc8c5f8a"
+  },
+  "requested": true,
+  "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+  "scope": "Full native lower population and center crossover",
+  "sha256sums": "94567e616fd4c52de0a7610b6b6bc99a30c4d8c77e50c3342959daf5b9b2e9df",
+  "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+  "state": "verified",
+  "validation": "native engineering proof"
+}

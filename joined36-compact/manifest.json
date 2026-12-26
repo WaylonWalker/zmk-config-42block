@@ -1,0 +1,50 @@
+{
+  "artifact_name": "joined36-compact-native-review-4bc5d663782b",
+  "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938894802",
+  "blockers": "Complete fastening, wiring, service and physical fit.",
+  "expires_at": "2027-01-09T22:27:37Z",
+  "independent_validation": {
+    "completed_checks": 6,
+    "expected_checks": 6,
+    "facet_limit": 1000000,
+    "failed": [],
+    "failed_checks": 0,
+    "passed": true,
+    "schema": 1,
+    "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+    "state": "verified",
+    "unverified": [],
+    "unverified_checks": 0,
+    "verified": [
+      "cad/center.step",
+      "cad/center.stl",
+      "cad/left.step",
+      "cad/left.stl",
+      "cad/right.step",
+      "cad/right.stl"
+    ],
+    "verified_checks": 6
+  },
+  "package_closure_passed": true,
+  "physical": "pending",
+  "render_hashes": {
+    "front.png": "fee83f035314c818a990739534cf75e22b8547dcf85d7819adf04065cb1fabf8",
+    "isometric.png": "154e9107d8921fe582882fc1030912550ce9f07a263d5eda48042291a9de913e",
+    "rear.png": "5cc8f92f2729d77cd07b2af28992aff83774984f3195bddfc5699a3701821ab8",
+    "section.png": "ddcfe7dfefcc61cf9047f1e8e2fec0321300d364162e8846efc773e3c384d1fd",
+    "top.png": "b7c82a5bb1f131223faf41203fbe7633ec863837bd9608bf555c0ea57860e785",
+    "underside.png": "8d96d2874d45415546d66b020a12241196cad5235bd5aa2ebb47cb42a62a14a1"
+  },
+  "render_input_sha256": {
+    "cad/center.stl": "1b0d679c820cc17cc9ac6ffa6ef49fcb1f5a25217a1214478a358ab804e3623b",
+    "cad/left.stl": "c8b521192bfaea00d57abea917f7d508d009f47e55ea1ace236f9e3be0b5f1eb",
+    "cad/right.stl": "bf33c77e0a4950d3ee3fffc72229a842de4c0820fa9afe9dba9399af8178dbf9"
+  },
+  "requested": true,
+  "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+  "scope": "Full native compact 289 mm lower population and center crossover",
+  "sha256sums": "31f56fafd3819ebfdbe0946f19b87ae9d8b6964d436397b89a43eb205581711e",
+  "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+  "state": "verified",
+  "validation": "native engineering proof"
+}

@@ -1,0 +1,49 @@
+{
+  "artifact_name": "battery-exit-native-review-4bc5d663782b",
+  "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938829287",
+  "blockers": "Nominal jacket clearance is 0.10 mm. Actual jacket OD, assembly and service remain open.",
+  "expires_at": "2027-01-09T22:32:34Z",
+  "independent_validation": {
+    "completed_checks": 6,
+    "expected_checks": 6,
+    "facet_limit": 1000000,
+    "failed": [],
+    "failed_checks": 0,
+    "passed": true,
+    "schema": 1,
+    "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+    "state": "verified",
+    "unverified": [],
+    "unverified_checks": 0,
+    "verified": [
+      "cad/battery-exit-guard-battery-negative-direct-RAW.stl",
+      "cad/battery-exit-guard-battery-positive-feed-RAW.stl",
+      "cad/battery-exit-guard.step",
+      "cad/battery-exit-nominal-battery-negative-direct-RAW.stl",
+      "cad/battery-exit-nominal-battery-positive-feed-RAW.stl",
+      "cad/battery-exit-nominal.step"
+    ],
+    "verified_checks": 6
+  },
+  "package_closure_passed": true,
+  "physical": "pending",
+  "render_hashes": {
+    "front.png": "4d1f2976b5b03a72373a19aeb30d142f40376d8e490df1d5c7ca2779ce2a2d33",
+    "isometric.png": "9b4af79acf2009da4943fd506bb976e8a59ef94210b9e6e1cb8fbf3dc5d6dedc",
+    "rear.png": "293f753edf09267ff0b05857f6391e1ce06f169a1cfd2ac734d40eccafb2b8f3",
+    "section.png": "e7f6ae4d53131e98b053c9a67c98ac97c762e23a24aef5ecc6b6a3d111d6fd86",
+    "top.png": "05731402841a6eca235b2814bc9e4eb3ee09f727da97c35d14b921a95c534103",
+    "underside.png": "61ef94af5b039141674c11e1fb20d8551cd63d9486a4a962329e62fc6a96a26f"
+  },
+  "render_input_sha256": {
+    "cad/battery-exit-nominal-battery-negative-direct-RAW.stl": "ecfd69a94762bd39b47e447c0339379a9c9e2612d5ef23df2de1ed29daa4c874",
+    "cad/battery-exit-nominal-battery-positive-feed-RAW.stl": "8356e853508601d77b8442eb46e425b85b81dd06fe7e301e02c2b38cf3816290"
+  },
+  "requested": true,
+  "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+  "scope": "Source-only Macro15 battery exit clearance fixture",
+  "sha256sums": "567debd7a5876cd5c5cee0933eec67b7ec668156f8f84325e04c453bf1fba9d9",
+  "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+  "state": "verified",
+  "validation": "native engineering proof"
+}

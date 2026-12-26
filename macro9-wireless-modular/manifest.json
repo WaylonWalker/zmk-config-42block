@@ -1,0 +1,61 @@
+{
+  "artifact_name": "macro9-wireless-modular-native-review-4bc5d663782b",
+  "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17939017678",
+  "blockers": "Installed controller, retention, battery clearance, insulation and physical fit.",
+  "expires_at": "2027-01-09T22:33:06Z",
+  "independent_validation": {
+    "completed_checks": 15,
+    "expected_checks": 15,
+    "facet_limit": 1000000,
+    "failed": [],
+    "failed_checks": 0,
+    "passed": true,
+    "schema": 1,
+    "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+    "state": "verified",
+    "unverified": [],
+    "unverified_checks": 0,
+    "verified": [
+      "cad/battery-door.step",
+      "cad/battery-door.stl",
+      "cad/bottom-cover.step",
+      "cad/bottom-cover.stl",
+      "cad/lower-electronics-base.step",
+      "cad/lower-electronics-base.stl",
+      "cad/mechanical-housing-assembly.step",
+      "cad/upper-key-module.step",
+      "cad/upper-key-module.stl",
+      "components/barrier-envelope.step",
+      "components/barrier-envelope.stl",
+      "print/battery-door-PRINT.stl",
+      "print/bottom-cover-PRINT.stl",
+      "print/lower-electronics-base-PRINT.stl",
+      "print/upper-key-module-PRINT.stl"
+    ],
+    "verified_checks": 15
+  },
+  "package_closure_passed": true,
+  "physical": "pending",
+  "render_hashes": {
+    "exploded.png": "9be70b5fbc080db39c8d4d22d9fc7dfe8cdec63d2f5d574bfdcb44461d45e8fa",
+    "front.png": "1094da9f8133987ff77c7a66738f3ca71d684b2dfaa8f2f0c8e1a012da4b9f25",
+    "isometric.png": "e630d0808c8f4e73e301d0b57bae0d7785f48b3a0bb2c66630372d002eb3a802",
+    "rear.png": "3dc15b8dfe520f0bee798e30a32735d751bc9017690247b5ab115bb4c913d6ef",
+    "section.png": "b86b43f9c8b57fe8ba7c04bfeaf8b8b1d4895e1517a0d8a3d446a39d665aa4f2",
+    "top.png": "c1bb4f6fec064b7c2490648921bf69c4499990485b47b25be6351366320a8410",
+    "underside.png": "5e84a3b8a08afc25572d95aa63ef5599873d61983502361e26de9bf9bc39e402"
+  },
+  "render_input_sha256": {
+    "cad/battery-door.stl": "53e9c82dbcfbf4dae06d9abe721ff398db570e2ba58568715d51eac60c220d80",
+    "cad/bottom-cover.stl": "b515611ee772fa2830aec31961db138306fc4f0940027dd6b3f1e6839c24319a",
+    "cad/lower-electronics-base.stl": "b58ff9cdaa2254b39240dcd4a16b524cc0ea23cfd04fa92ea9f7b7c338b1bd3e",
+    "cad/upper-key-module.stl": "ca2a46ef2cff7be6f95d389dac642bf38741be6d4793b0b44565b63b1867377c"
+  },
+  "requested": true,
+  "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+  "scope": "Nine native cuts and nominal four-body wireless mechanical housing assembly",
+  "sha256sums": "7ed38b9422aa8970e0555c444bea364a6101238308e558ee0ec41434bbce4e56",
+  "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+  "state": "verified",
+  "validation": "native engineering proof"
+}

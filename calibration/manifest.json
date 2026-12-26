@@ -1,0 +1,49 @@
+{
+  "artifact_name": "calibration-native-review-4bc5d663782b",
+  "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938897359",
+  "blockers": "Insertion, retention, bridges, fastener fit and support release require physical tests.",
+  "expires_at": "2027-01-09T22:28:27Z",
+  "independent_validation": {
+    "completed_checks": 7,
+    "expected_checks": 7,
+    "facet_limit": 1000000,
+    "failed": [],
+    "failed_checks": 0,
+    "passed": true,
+    "schema": 1,
+    "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+    "state": "verified",
+    "unverified": [],
+    "unverified_checks": 0,
+    "verified": [
+      "print/calibration/SECOND-front-lap-fit-plate.step",
+      "print/calibration/SECOND-front-lap-fit-plate.stl",
+      "print/calibration/START-HERE-native-fit-plate.step",
+      "print/calibration/START-HERE-native-fit-plate.stl",
+      "print/calibration/gap-0p15-coprint.stl",
+      "print/calibration/gap-0p2-coprint.stl",
+      "print/calibration/gap-0p25-coprint.stl"
+    ],
+    "verified_checks": 7
+  },
+  "package_closure_passed": true,
+  "physical": "pending",
+  "render_hashes": {
+    "front.png": "065e9abfb3b61a063cb7a278ea111377be42df3bc26773296f7df4b076a57316",
+    "isometric.png": "8a523426f40d917099f325605a21c2aa6f0d4983661a6e096cc22764a04275c2",
+    "rear.png": "90975e35fd3ebb3b1fd656d2bc584d00e0664291e0588a50005e41c65fde2b87",
+    "section.png": "f43d1f7399c56ef6022f61c5b0f2e0e2e14f825254385f1c47647d4bbea071cf",
+    "top.png": "16a106ccfa9666bf0ae2e37fddd5e6dbdfb73e1a6152c63f79a3929e50b662b9",
+    "underside.png": "4c01682637a3052313c72832cc24890506f7dced989319d95cb4f5083ccf11b5"
+  },
+  "render_input_sha256": {
+    "print/calibration/START-HERE-native-fit-plate.stl": "8510cef92fa803ed016d74edd66ebd907012faa487d2a7426af0ff2dd3606898"
+  },
+  "requested": true,
+  "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+  "scope": "Native MX, M4, removable support and front-lap calibration coupons",
+  "sha256sums": "efe24e21915bbdf604f19163b6ebea73e6cd027084d61251953e746f66d71e23",
+  "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+  "state": "verified",
+  "validation": "native engineering proof"
+}

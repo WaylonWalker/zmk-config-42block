@@ -1,0 +1,474 @@
+{
+  "products": {
+    "battery-exit": {
+      "artifact_name": "battery-exit-native-review-4bc5d663782b",
+      "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938829287",
+      "blockers": "Nominal jacket clearance is 0.10 mm. Actual jacket OD, assembly and service remain open.",
+      "expires_at": "2027-01-09T22:32:34Z",
+      "independent_validation": {
+        "completed_checks": 6,
+        "expected_checks": 6,
+        "facet_limit": 1000000,
+        "failed": [],
+        "failed_checks": 0,
+        "passed": true,
+        "schema": 1,
+        "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+        "state": "verified",
+        "unverified": [],
+        "unverified_checks": 0,
+        "verified": [
+          "cad/battery-exit-guard-battery-negative-direct-RAW.stl",
+          "cad/battery-exit-guard-battery-positive-feed-RAW.stl",
+          "cad/battery-exit-guard.step",
+          "cad/battery-exit-nominal-battery-negative-direct-RAW.stl",
+          "cad/battery-exit-nominal-battery-positive-feed-RAW.stl",
+          "cad/battery-exit-nominal.step"
+        ],
+        "verified_checks": 6
+      },
+      "package_closure_passed": true,
+      "physical": "pending",
+      "render_hashes": {
+        "front.png": "4d1f2976b5b03a72373a19aeb30d142f40376d8e490df1d5c7ca2779ce2a2d33",
+        "isometric.png": "9b4af79acf2009da4943fd506bb976e8a59ef94210b9e6e1cb8fbf3dc5d6dedc",
+        "rear.png": "293f753edf09267ff0b05857f6391e1ce06f169a1cfd2ac734d40eccafb2b8f3",
+        "section.png": "e7f6ae4d53131e98b053c9a67c98ac97c762e23a24aef5ecc6b6a3d111d6fd86",
+        "top.png": "05731402841a6eca235b2814bc9e4eb3ee09f727da97c35d14b921a95c534103",
+        "underside.png": "61ef94af5b039141674c11e1fb20d8551cd63d9486a4a962329e62fc6a96a26f"
+      },
+      "render_input_sha256": {
+        "cad/battery-exit-nominal-battery-negative-direct-RAW.stl": "ecfd69a94762bd39b47e447c0339379a9c9e2612d5ef23df2de1ed29daa4c874",
+        "cad/battery-exit-nominal-battery-positive-feed-RAW.stl": "8356e853508601d77b8442eb46e425b85b81dd06fe7e301e02c2b38cf3816290"
+      },
+      "requested": true,
+      "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+      "scope": "Source-only Macro15 battery exit clearance fixture",
+      "sha256sums": "567debd7a5876cd5c5cee0933eec67b7ec668156f8f84325e04c453bf1fba9d9",
+      "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+      "state": "verified",
+      "validation": "native engineering proof"
+    },
+    "calibration": {
+      "artifact_name": "calibration-native-review-4bc5d663782b",
+      "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938897359",
+      "blockers": "Insertion, retention, bridges, fastener fit and support release require physical tests.",
+      "expires_at": "2027-01-09T22:28:27Z",
+      "independent_validation": {
+        "completed_checks": 7,
+        "expected_checks": 7,
+        "facet_limit": 1000000,
+        "failed": [],
+        "failed_checks": 0,
+        "passed": true,
+        "schema": 1,
+        "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+        "state": "verified",
+        "unverified": [],
+        "unverified_checks": 0,
+        "verified": [
+          "print/calibration/SECOND-front-lap-fit-plate.step",
+          "print/calibration/SECOND-front-lap-fit-plate.stl",
+          "print/calibration/START-HERE-native-fit-plate.step",
+          "print/calibration/START-HERE-native-fit-plate.stl",
+          "print/calibration/gap-0p15-coprint.stl",
+          "print/calibration/gap-0p2-coprint.stl",
+          "print/calibration/gap-0p25-coprint.stl"
+        ],
+        "verified_checks": 7
+      },
+      "package_closure_passed": true,
+      "physical": "pending",
+      "render_hashes": {
+        "front.png": "065e9abfb3b61a063cb7a278ea111377be42df3bc26773296f7df4b076a57316",
+        "isometric.png": "8a523426f40d917099f325605a21c2aa6f0d4983661a6e096cc22764a04275c2",
+        "rear.png": "90975e35fd3ebb3b1fd656d2bc584d00e0664291e0588a50005e41c65fde2b87",
+        "section.png": "f43d1f7399c56ef6022f61c5b0f2e0e2e14f825254385f1c47647d4bbea071cf",
+        "top.png": "16a106ccfa9666bf0ae2e37fddd5e6dbdfb73e1a6152c63f79a3929e50b662b9",
+        "underside.png": "4c01682637a3052313c72832cc24890506f7dced989319d95cb4f5083ccf11b5"
+      },
+      "render_input_sha256": {
+        "print/calibration/START-HERE-native-fit-plate.stl": "8510cef92fa803ed016d74edd66ebd907012faa487d2a7426af0ff2dd3606898"
+      },
+      "requested": true,
+      "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+      "scope": "Native MX, M4, removable support and front-lap calibration coupons",
+      "sha256sums": "efe24e21915bbdf604f19163b6ebea73e6cd027084d61251953e746f66d71e23",
+      "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+      "state": "verified",
+      "validation": "native engineering proof"
+    },
+    "configurator-coupon": {
+      "artifact_name": "configurator-coupon-native-review-4bc5d663782b",
+      "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17940010155",
+      "blockers": "Whole-layout editability and physical fit require separate qualification.",
+      "expires_at": "2027-01-09T22:33:10Z",
+      "independent_validation": {
+        "completed_checks": 4,
+        "expected_checks": 4,
+        "facet_limit": 1000000,
+        "failed": [],
+        "failed_checks": 0,
+        "passed": true,
+        "schema": 1,
+        "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+        "state": "verified",
+        "unverified": [],
+        "unverified_checks": 0,
+        "verified": [
+          "cad/pitch-21.step",
+          "cad/pitch-21.stl",
+          "cad/pitch-24.step",
+          "cad/pitch-24.stl"
+        ],
+        "verified_checks": 4
+      },
+      "package_closure_passed": true,
+      "physical": "pending",
+      "render_hashes": {
+        "front.png": "8c392e4c15f4505a69b777ee51ea51f05a3befa2dd489d9ea7be747baf6b0140",
+        "isometric.png": "751fcb85d44af8aa0b18fe92027cae07992b419bee2b874e7c477ea0f50fa1b6",
+        "rear.png": "8c392e4c15f4505a69b777ee51ea51f05a3befa2dd489d9ea7be747baf6b0140",
+        "section.png": "4cad2d54eec2dbdfc9c06c991c4eb731855b75919e97d854566133adb674c526",
+        "top.png": "52762cf14996c1fcedd979b919704b31f78451e16905edde3806a9252e15cc8f",
+        "underside.png": "f24e00730d5b7e5e9012e4af295afb5b3f411c37e5c19d55e92415a8c270a84b"
+      },
+      "render_input_sha256": {
+        "cad/pitch-24.stl": "5af76f3b398a695a5fa3125dad7f8792e2050d37ae676450a05b251cb3630d61"
+      },
+      "requested": true,
+      "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+      "scope": "Studio HTTP regeneration of two-key rounded native coupons at 21 and 24 mm pitch",
+      "sha256sums": "dc312e50b7954589725fecb5ae2bf7bbc42e28a30b080464f5b2da1fced75379",
+      "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+      "state": "verified",
+      "validation": "native engineering proof"
+    },
+    "joined36-compact": {
+      "artifact_name": "joined36-compact-native-review-4bc5d663782b",
+      "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938894802",
+      "blockers": "Complete fastening, wiring, service and physical fit.",
+      "expires_at": "2027-01-09T22:27:37Z",
+      "independent_validation": {
+        "completed_checks": 6,
+        "expected_checks": 6,
+        "facet_limit": 1000000,
+        "failed": [],
+        "failed_checks": 0,
+        "passed": true,
+        "schema": 1,
+        "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+        "state": "verified",
+        "unverified": [],
+        "unverified_checks": 0,
+        "verified": [
+          "cad/center.step",
+          "cad/center.stl",
+          "cad/left.step",
+          "cad/left.stl",
+          "cad/right.step",
+          "cad/right.stl"
+        ],
+        "verified_checks": 6
+      },
+      "package_closure_passed": true,
+      "physical": "pending",
+      "render_hashes": {
+        "front.png": "fee83f035314c818a990739534cf75e22b8547dcf85d7819adf04065cb1fabf8",
+        "isometric.png": "154e9107d8921fe582882fc1030912550ce9f07a263d5eda48042291a9de913e",
+        "rear.png": "5cc8f92f2729d77cd07b2af28992aff83774984f3195bddfc5699a3701821ab8",
+        "section.png": "ddcfe7dfefcc61cf9047f1e8e2fec0321300d364162e8846efc773e3c384d1fd",
+        "top.png": "b7c82a5bb1f131223faf41203fbe7633ec863837bd9608bf555c0ea57860e785",
+        "underside.png": "8d96d2874d45415546d66b020a12241196cad5235bd5aa2ebb47cb42a62a14a1"
+      },
+      "render_input_sha256": {
+        "cad/center.stl": "1b0d679c820cc17cc9ac6ffa6ef49fcb1f5a25217a1214478a358ab804e3623b",
+        "cad/left.stl": "c8b521192bfaea00d57abea917f7d508d009f47e55ea1ace236f9e3be0b5f1eb",
+        "cad/right.stl": "bf33c77e0a4950d3ee3fffc72229a842de4c0820fa9afe9dba9399af8178dbf9"
+      },
+      "requested": true,
+      "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+      "scope": "Full native compact 289 mm lower population and center crossover",
+      "sha256sums": "31f56fafd3819ebfdbe0946f19b87ae9d8b6964d436397b89a43eb205581711e",
+      "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+      "state": "verified",
+      "validation": "native engineering proof"
+    },
+    "joined36-narrow": {
+      "artifact_name": "joined36-narrow-native-review-4bc5d663782b",
+      "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17939501568",
+      "blockers": "Complete fastening, wiring, service and physical fit.",
+      "expires_at": "2027-01-09T22:25:36Z",
+      "independent_validation": {
+        "completed_checks": 6,
+        "expected_checks": 6,
+        "facet_limit": 1000000,
+        "failed": [],
+        "failed_checks": 0,
+        "passed": true,
+        "schema": 1,
+        "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+        "state": "verified",
+        "unverified": [],
+        "unverified_checks": 0,
+        "verified": [
+          "cad/center.step",
+          "cad/center.stl",
+          "cad/left.step",
+          "cad/left.stl",
+          "cad/right.step",
+          "cad/right.stl"
+        ],
+        "verified_checks": 6
+      },
+      "package_closure_passed": true,
+      "physical": "pending",
+      "render_hashes": {
+        "front.png": "930d257335f49a637f3b464989008889633905f4d1c1e2b724629ba2f1863dd3",
+        "isometric.png": "c78e80c70d8394ce23c0f19886f6d5f87a83e0d9788257733bcd4f13457ab51a",
+        "rear.png": "c0bcd35dfe4e2226af3fb4e9eda911f0e246fe9a5ebcbc8e3605ae68a18291c8",
+        "section.png": "f33f398872ae444b428edaecdd48eac2883fd14ee3e5c174f4edac69563e94ef",
+        "top.png": "75a6deeb882f29fa330b6f6c385b310bda9946ab05360e13169fa1cf1fab0406",
+        "underside.png": "296493aac98e1e8b7d62abab9466475682385e0dd346ff279ca59780cfc128ed"
+      },
+      "render_input_sha256": {
+        "cad/center.stl": "8fdc43ce617f93d23200565560b4259f1f030c3a1d5f48eeff3c77b1bc264a71",
+        "cad/left.stl": "b7646b74a6ebc4e82f56d922c5b02af5dfabc408b76d870fd217816c45869ec5",
+        "cad/right.stl": "c4075ffb4197e6dfa421bad274aff62bf964edfdcbae807814d23eaa0ea0d983"
+      },
+      "requested": true,
+      "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+      "scope": "Full native narrow 322 mm lower population and center crossover",
+      "sha256sums": "180f8e6fe11ac80ab798d7d895e217dbdb8d48a1737a1755a1c2f7a46d63c623",
+      "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+      "state": "verified",
+      "validation": "native engineering proof"
+    },
+    "joined42": {
+      "artifact_name": "joined42-native-review-4bc5d663782b",
+      "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938274509",
+      "blockers": "Right-front taper, complete mechanical assembly, wiring and physical fit.",
+      "expires_at": "2027-01-09T22:31:44Z",
+      "independent_validation": {
+        "completed_checks": 12,
+        "expected_checks": 12,
+        "facet_limit": 1000000,
+        "failed": [],
+        "failed_checks": 0,
+        "passed": true,
+        "schema": 1,
+        "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+        "state": "verified",
+        "unverified": [],
+        "unverified_checks": 0,
+        "verified": [
+          "cad/center.step",
+          "cad/center.stl",
+          "cad/left.step",
+          "cad/left.stl",
+          "cad/right.step",
+          "cad/right.stl",
+          "components/power-grip-installed.stl",
+          "components/power-grip.step",
+          "components/power-grip.stl",
+          "components/power-holder-installed.stl",
+          "components/power-holder.step",
+          "components/power-holder.stl"
+        ],
+        "verified_checks": 12
+      },
+      "package_closure_passed": true,
+      "physical": "pending",
+      "render_hashes": {
+        "front.png": "967340ae19ac76f2782ca5e2e98bf602d4aefe64ec3a0cc47c624fb4f57091c4",
+        "isometric.png": "263de8fbb2476470cbd0888954fa49b0c2d677eccfbba6c78a4181507c1dac30",
+        "proof-sheet.png": "3703b80ece0ad04355dcf29f011f8d74e17464da38dd375bc89443c4f669962e",
+        "rear.png": "091a9395105a6ab9383c9df7d90298d640ef3aebc955dc3be3158e2d83bb91ac",
+        "section.png": "abf3aff942802df2b42035c4fdfe5702e6171338ac4fd1db22572973b8190913",
+        "sections/v9a-switch.png": "b50edcb59bbeada23b4812b382b9117cf3dbfaee340a360a5fc1f334200727b9",
+        "top.png": "355f254c2ca67612543d07a4d17bfba2016815529ed0a2f6df291955580c7582",
+        "underside.png": "299d06c9b637acb8e1f862cb11c99778f4a148bffe240b58f0d9aba5e0eda6f7"
+      },
+      "render_input_sha256": {
+        "cad/center.stl": "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8",
+        "cad/left.stl": "b0782180980647e1283a7d7a146317f252948ee2b8950becca00b66a4f969fdb",
+        "cad/right.stl": "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad",
+        "components/power-grip-installed.stl": "d0ef4b9acca4a663e79e01ff0b0d2d28fce69b6f4c5a489b587bf4e8149bb488",
+        "components/power-holder-installed.stl": "d5a29063f4b313e87305c1824f92d7a5e4b62b7fe8cd2899be80a750bc8c5f8a"
+      },
+      "requested": true,
+      "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+      "scope": "Full native lower population and center crossover",
+      "sha256sums": "94567e616fd4c52de0a7610b6b6bc99a30c4d8c77e50c3342959daf5b9b2e9df",
+      "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+      "state": "verified",
+      "validation": "native engineering proof"
+    },
+    "macro15": {
+      "artifact_name": "macro15-native-review-4bc5d663782b",
+      "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938962676",
+      "blockers": "Full installed wiring and print validation. Removable sled is a separate configuration.",
+      "expires_at": "2027-01-09T22:32:08Z",
+      "independent_validation": {
+        "completed_checks": 9,
+        "expected_checks": 9,
+        "facet_limit": 1000000,
+        "failed": [],
+        "failed_checks": 0,
+        "passed": true,
+        "schema": 1,
+        "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+        "state": "verified",
+        "unverified": [],
+        "unverified_checks": 0,
+        "verified": [
+          "cad/battery-door.step",
+          "cad/battery-door.stl",
+          "cad/bottom-cover.step",
+          "cad/bottom-cover.stl",
+          "cad/case.step",
+          "cad/case.stl",
+          "print/battery-door-PRINT.stl",
+          "print/bottom-cover-PRINT.stl",
+          "print/case-PRINT.stl"
+        ],
+        "verified_checks": 9
+      },
+      "package_closure_passed": true,
+      "physical": "pending",
+      "render_hashes": {
+        "exploded.png": "8f1ed557dbd0709fe5796b5516d680a68d74b32fef74c8c9d97074fae259d51a",
+        "front.png": "5f10b520e1fdbce679e8887c52836cd450dc874e1a2c042e034aa9923510bb33",
+        "isometric.png": "ad3997320501a481252c19a711d28edcfc6361d410cbf43223dbfa2212ab5875",
+        "rear.png": "5b542825ac7b593f1f6181575a9153b489010a6c806945eba620d01008f27b41",
+        "section.png": "1b314a9aa791699795eec916bab6ede61f146800aa71f10dbeff410964dc19d2",
+        "top.png": "6ce0753cb85739ac819fa4ac4a80b0f7a397fdfdb7531212cfda750b65474fa4",
+        "underside.png": "7dc7279d2e13b7651980dffbf1b58f896353d0bcde11ba512edade1e29433e07"
+      },
+      "render_input_sha256": {
+        "cad/battery-door.stl": "c86033efd045fddcb9a819788aad6f655494dc3a8d564031c7088fd7b5e00826",
+        "cad/bottom-cover.stl": "60d945ade6bd4973d8708325692f1eb8b520f78f1d6087147024439d6dabe0d7",
+        "cad/case.stl": "92521162ca8f9554db6188a103e7a092bc12e82638424c0898482cfd2a4ceac1"
+      },
+      "requested": true,
+      "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+      "scope": "Direct-board 15-cut case, bottom cover and battery door",
+      "sha256sums": "c9e47613ea1d4fb428f12d82989bb3b00c4ad5791a0f6e1aabee087e9392cda2",
+      "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+      "state": "verified",
+      "validation": "native engineering proof"
+    },
+    "macro9-usb": {
+      "artifact_name": "macro9-usb-native-review-4bc5d663782b",
+      "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938403982",
+      "blockers": "Controller capture, plug insertion, reset, wiring and physical fit.",
+      "expires_at": "2027-01-09T22:30:18Z",
+      "independent_validation": {
+        "completed_checks": 7,
+        "expected_checks": 7,
+        "facet_limit": 1000000,
+        "failed": [],
+        "failed_checks": 0,
+        "passed": true,
+        "schema": 1,
+        "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+        "state": "verified",
+        "unverified": [],
+        "unverified_checks": 0,
+        "verified": [
+          "cad/bottom-cover.step",
+          "cad/bottom-cover.stl",
+          "cad/case.step",
+          "cad/case.stl",
+          "cad/mechanical-housing-assembly.step",
+          "print/bottom-cover-PRINT.stl",
+          "print/case-PRINT.stl"
+        ],
+        "verified_checks": 7
+      },
+      "package_closure_passed": true,
+      "physical": "pending",
+      "render_hashes": {
+        "exploded.png": "8dcc0090d4153442b6f290fd37ceb991ba78c3874cdfabf7aab478afd3381302",
+        "front.png": "19af5f3fcb3bf4ab7042e252eae443acf021d87d087c3b639a138c72d206ab11",
+        "isometric.png": "27ff5e2446588263597577bee8fef7ff6168fe0a12105e03fa0d84ee1aa06d99",
+        "rear.png": "b984104589067a8151001a9710bda133aa768b8e9b13000a411e1dcf53f5d3dd",
+        "section.png": "fa89ba0f20978fa6f0e4cd9e97d0b583dbcd41b909bd4aa603cc861568ce238e",
+        "top.png": "1a8fa3edd7e8ddf0ba8021ae3a81d97589af20ff17e7471000ac836d4fc5ec6a",
+        "underside.png": "87283f7d721fcdfb73a5ae143e835a874bb1d152a208a19e52e9209cb14ffa09"
+      },
+      "render_input_sha256": {
+        "cad/bottom-cover.stl": "d58e1f8548bbe17914fcb9b1f2b4a314cf2a4efac3db55ff8d6c226b7c77ad6f",
+        "cad/case.stl": "15496f51f25a67b1910cd1ae4410d873c4b35ae7205fec5aa8d5f60703abad7c"
+      },
+      "requested": true,
+      "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+      "scope": "Nine native USB cuts and nominal case/cover mechanical housing assembly",
+      "sha256sums": "f0d0f2e131b0c85dbf67449886425fb025ebd101c0b61d9c90623dff83db0c49",
+      "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+      "state": "verified",
+      "validation": "native engineering proof"
+    },
+    "macro9-wireless-modular": {
+      "artifact_name": "macro9-wireless-modular-native-review-4bc5d663782b",
+      "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17939017678",
+      "blockers": "Installed controller, retention, battery clearance, insulation and physical fit.",
+      "expires_at": "2027-01-09T22:33:06Z",
+      "independent_validation": {
+        "completed_checks": 15,
+        "expected_checks": 15,
+        "facet_limit": 1000000,
+        "failed": [],
+        "failed_checks": 0,
+        "passed": true,
+        "schema": 1,
+        "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+        "state": "verified",
+        "unverified": [],
+        "unverified_checks": 0,
+        "verified": [
+          "cad/battery-door.step",
+          "cad/battery-door.stl",
+          "cad/bottom-cover.step",
+          "cad/bottom-cover.stl",
+          "cad/lower-electronics-base.step",
+          "cad/lower-electronics-base.stl",
+          "cad/mechanical-housing-assembly.step",
+          "cad/upper-key-module.step",
+          "cad/upper-key-module.stl",
+          "components/barrier-envelope.step",
+          "components/barrier-envelope.stl",
+          "print/battery-door-PRINT.stl",
+          "print/bottom-cover-PRINT.stl",
+          "print/lower-electronics-base-PRINT.stl",
+          "print/upper-key-module-PRINT.stl"
+        ],
+        "verified_checks": 15
+      },
+      "package_closure_passed": true,
+      "physical": "pending",
+      "render_hashes": {
+        "exploded.png": "9be70b5fbc080db39c8d4d22d9fc7dfe8cdec63d2f5d574bfdcb44461d45e8fa",
+        "front.png": "1094da9f8133987ff77c7a66738f3ca71d684b2dfaa8f2f0c8e1a012da4b9f25",
+        "isometric.png": "e630d0808c8f4e73e301d0b57bae0d7785f48b3a0bb2c66630372d002eb3a802",
+        "rear.png": "3dc15b8dfe520f0bee798e30a32735d751bc9017690247b5ab115bb4c913d6ef",
+        "section.png": "b86b43f9c8b57fe8ba7c04bfeaf8b8b1d4895e1517a0d8a3d446a39d665aa4f2",
+        "top.png": "c1bb4f6fec064b7c2490648921bf69c4499990485b47b25be6351366320a8410",
+        "underside.png": "5e84a3b8a08afc25572d95aa63ef5599873d61983502361e26de9bf9bc39e402"
+      },
+      "render_input_sha256": {
+        "cad/battery-door.stl": "53e9c82dbcfbf4dae06d9abe721ff398db570e2ba58568715d51eac60c220d80",
+        "cad/bottom-cover.stl": "b515611ee772fa2830aec31961db138306fc4f0940027dd6b3f1e6839c24319a",
+        "cad/lower-electronics-base.stl": "b58ff9cdaa2254b39240dcd4a16b524cc0ea23cfd04fa92ea9f7b7c338b1bd3e",
+        "cad/upper-key-module.stl": "ca2a46ef2cff7be6f95d389dac642bf38741be6d4793b0b44565b63b1867377c"
+      },
+      "requested": true,
+      "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+      "scope": "Nine native cuts and nominal four-body wireless mechanical housing assembly",
+      "sha256sums": "7ed38b9422aa8970e0555c444bea364a6101238308e558ee0ec41434bbce4e56",
+      "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+      "state": "verified",
+      "validation": "native engineering proof"
+    }
+  }
+}

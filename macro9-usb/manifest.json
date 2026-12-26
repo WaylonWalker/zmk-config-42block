@@ -1,0 +1,51 @@
+{
+  "artifact_name": "macro9-usb-native-review-4bc5d663782b",
+  "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938403982",
+  "blockers": "Controller capture, plug insertion, reset, wiring and physical fit.",
+  "expires_at": "2027-01-09T22:30:18Z",
+  "independent_validation": {
+    "completed_checks": 7,
+    "expected_checks": 7,
+    "facet_limit": 1000000,
+    "failed": [],
+    "failed_checks": 0,
+    "passed": true,
+    "schema": 1,
+    "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+    "state": "verified",
+    "unverified": [],
+    "unverified_checks": 0,
+    "verified": [
+      "cad/bottom-cover.step",
+      "cad/bottom-cover.stl",
+      "cad/case.step",
+      "cad/case.stl",
+      "cad/mechanical-housing-assembly.step",
+      "print/bottom-cover-PRINT.stl",
+      "print/case-PRINT.stl"
+    ],
+    "verified_checks": 7
+  },
+  "package_closure_passed": true,
+  "physical": "pending",
+  "render_hashes": {
+    "exploded.png": "8dcc0090d4153442b6f290fd37ceb991ba78c3874cdfabf7aab478afd3381302",
+    "front.png": "19af5f3fcb3bf4ab7042e252eae443acf021d87d087c3b639a138c72d206ab11",
+    "isometric.png": "27ff5e2446588263597577bee8fef7ff6168fe0a12105e03fa0d84ee1aa06d99",
+    "rear.png": "b984104589067a8151001a9710bda133aa768b8e9b13000a411e1dcf53f5d3dd",
+    "section.png": "fa89ba0f20978fa6f0e4cd9e97d0b583dbcd41b909bd4aa603cc861568ce238e",
+    "top.png": "1a8fa3edd7e8ddf0ba8021ae3a81d97589af20ff17e7471000ac836d4fc5ec6a",
+    "underside.png": "87283f7d721fcdfb73a5ae143e835a874bb1d152a208a19e52e9209cb14ffa09"
+  },
+  "render_input_sha256": {
+    "cad/bottom-cover.stl": "d58e1f8548bbe17914fcb9b1f2b4a314cf2a4efac3db55ff8d6c226b7c77ad6f",
+    "cad/case.stl": "15496f51f25a67b1910cd1ae4410d873c4b35ae7205fec5aa8d5f60703abad7c"
+  },
+  "requested": true,
+  "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+  "scope": "Nine native USB cuts and nominal case/cover mechanical housing assembly",
+  "sha256sums": "f0d0f2e131b0c85dbf67449886425fb025ebd101c0b61d9c90623dff83db0c49",
+  "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+  "state": "verified",
+  "validation": "native engineering proof"
+}

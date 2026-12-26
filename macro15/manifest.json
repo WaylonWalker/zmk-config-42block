@@ -1,0 +1,54 @@
+{
+  "artifact_name": "macro15-native-review-4bc5d663782b",
+  "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17938962676",
+  "blockers": "Full installed wiring and print validation. Removable sled is a separate configuration.",
+  "expires_at": "2027-01-09T22:32:08Z",
+  "independent_validation": {
+    "completed_checks": 9,
+    "expected_checks": 9,
+    "facet_limit": 1000000,
+    "failed": [],
+    "failed_checks": 0,
+    "passed": true,
+    "schema": 1,
+    "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+    "state": "verified",
+    "unverified": [],
+    "unverified_checks": 0,
+    "verified": [
+      "cad/battery-door.step",
+      "cad/battery-door.stl",
+      "cad/bottom-cover.step",
+      "cad/bottom-cover.stl",
+      "cad/case.step",
+      "cad/case.stl",
+      "print/battery-door-PRINT.stl",
+      "print/bottom-cover-PRINT.stl",
+      "print/case-PRINT.stl"
+    ],
+    "verified_checks": 9
+  },
+  "package_closure_passed": true,
+  "physical": "pending",
+  "render_hashes": {
+    "exploded.png": "8f1ed557dbd0709fe5796b5516d680a68d74b32fef74c8c9d97074fae259d51a",
+    "front.png": "5f10b520e1fdbce679e8887c52836cd450dc874e1a2c042e034aa9923510bb33",
+    "isometric.png": "ad3997320501a481252c19a711d28edcfc6361d410cbf43223dbfa2212ab5875",
+    "rear.png": "5b542825ac7b593f1f6181575a9153b489010a6c806945eba620d01008f27b41",
+    "section.png": "1b314a9aa791699795eec916bab6ede61f146800aa71f10dbeff410964dc19d2",
+    "top.png": "6ce0753cb85739ac819fa4ac4a80b0f7a397fdfdb7531212cfda750b65474fa4",
+    "underside.png": "7dc7279d2e13b7651980dffbf1b58f896353d0bcde11ba512edade1e29433e07"
+  },
+  "render_input_sha256": {
+    "cad/battery-door.stl": "c86033efd045fddcb9a819788aad6f655494dc3a8d564031c7088fd7b5e00826",
+    "cad/bottom-cover.stl": "60d945ade6bd4973d8708325692f1eb8b520f78f1d6087147024439d6dabe0d7",
+    "cad/case.stl": "92521162ca8f9554db6188a103e7a092bc12e82638424c0898482cfd2a4ceac1"
+  },
+  "requested": true,
+  "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+  "scope": "Direct-board 15-cut case, bottom cover and battery door",
+  "sha256sums": "c9e47613ea1d4fb428f12d82989bb3b00c4ad5791a0f6e1aabee087e9392cda2",
+  "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+  "state": "verified",
+  "validation": "native engineering proof"
+}

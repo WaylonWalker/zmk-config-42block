@@ -1,0 +1,46 @@
+{
+  "artifact_name": "configurator-coupon-native-review-4bc5d663782b",
+  "artifact_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607/artifacts/17940010155",
+  "blockers": "Whole-layout editability and physical fit require separate qualification.",
+  "expires_at": "2027-01-09T22:33:10Z",
+  "independent_validation": {
+    "completed_checks": 4,
+    "expected_checks": 4,
+    "facet_limit": 1000000,
+    "failed": [],
+    "failed_checks": 0,
+    "passed": true,
+    "schema": 1,
+    "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+    "state": "verified",
+    "unverified": [],
+    "unverified_checks": 0,
+    "verified": [
+      "cad/pitch-21.step",
+      "cad/pitch-21.stl",
+      "cad/pitch-24.step",
+      "cad/pitch-24.stl"
+    ],
+    "verified_checks": 4
+  },
+  "package_closure_passed": true,
+  "physical": "pending",
+  "render_hashes": {
+    "front.png": "8c392e4c15f4505a69b777ee51ea51f05a3befa2dd489d9ea7be747baf6b0140",
+    "isometric.png": "751fcb85d44af8aa0b18fe92027cae07992b419bee2b874e7c477ea0f50fa1b6",
+    "rear.png": "8c392e4c15f4505a69b777ee51ea51f05a3befa2dd489d9ea7be747baf6b0140",
+    "section.png": "4cad2d54eec2dbdfc9c06c991c4eb731855b75919e97d854566133adb674c526",
+    "top.png": "52762cf14996c1fcedd979b919704b31f78451e16905edde3806a9252e15cc8f",
+    "underside.png": "f24e00730d5b7e5e9012e4af295afb5b3f411c37e5c19d55e92415a8c270a84b"
+  },
+  "render_input_sha256": {
+    "cad/pitch-24.stl": "5af76f3b398a695a5fa3125dad7f8792e2050d37ae676450a05b251cb3630d61"
+  },
+  "requested": true,
+  "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52016258607",
+  "scope": "Studio HTTP regeneration of two-key rounded native coupons at 21 and 24 mm pitch",
+  "sha256sums": "dc312e50b7954589725fecb5ae2bf7bbc42e28a30b080464f5b2da1fced75379",
+  "source_revision": "4bc5d663782b4a69ed5959e2196ebde162d3683a",
+  "state": "verified",
+  "validation": "native engineering proof"
+}
