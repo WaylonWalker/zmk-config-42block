@@ -1,0 +1,309 @@
+{
+  "scope": "four isolated hidden pilot/stock feasibility checks against exact actual 9-key slab before final upper bay/capture and future 4mm service roofs; not final assembly or physical",
+  "source_hashes": {
+    "lower-capture.step": "5f6c47bc03b71c5c886ae387b97e7959b13ce67241d2d71bd2950165a15c46bb",
+    "upper-row3-local.step": "924839abf056e446236886acac15f00c20e86fd527732b1796d3866daea073ea",
+    "measured-maximum-envelope.step": "9c34b25fa8053520d50b210c5aa5697810f879989f3899314eda1b35af9778d6"
+  },
+  "source_witness_sha256": "29bfee0eb23d979b173c6021d50d95770df52b3ba8b97b35c8cee3e058c87c69",
+  "dimensions": {
+    "M4x8": true,
+    "seat_z": 7.0,
+    "head_bottom_z": 3.0,
+    "screw_tip_z": 15.0,
+    "insert_start": 11.0,
+    "insert_end": 17.0,
+    "straight_end": 17.5,
+    "apex_z": 20.25,
+    "guard_apex_z": 22.55,
+    "radial_guard_mm": 2.3,
+    "normal_roof_guard_mm": 1.626345596729059,
+    "nominal_engagement_mm": 4,
+    "measured_OD": 6.01,
+    "lead_diameter_probable": 5.16
+  },
+  "stations": [
+    {
+      "xy": [
+        -38,
+        34
+      ],
+      "old_upper_stock_missing_mm3": 0,
+      "extended_upper_guard_missing_mm3": 0,
+      "pilot_source_stock_missing_mm3": 0,
+      "lower_existing_stock_witness_missing_mm3": 0,
+      "driver_lower_overlap_mm3": 0,
+      "M4x8_lower_overlap_mm3": 0,
+      "conservative_head_lower_overlap_mm3": 0,
+      "measured_insert_lower_overlap_mm3": 0,
+      "source_marker_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_wire_exit_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "service_pilot_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fixture_overlap_mm3": {
+        "pack-clearance": 0,
+        "terminal-guard": 0,
+        "reference-sled-frame": 0,
+        "reference-board-moving": 0,
+        "power-holder": 0,
+        "power-grip": 0,
+        "bottom-cover": 0,
+        "battery-door": 0
+      },
+      "pass": true
+    },
+    {
+      "xy": [
+        38,
+        34
+      ],
+      "old_upper_stock_missing_mm3": 0,
+      "extended_upper_guard_missing_mm3": 0,
+      "pilot_source_stock_missing_mm3": 0,
+      "lower_existing_stock_witness_missing_mm3": 0,
+      "driver_lower_overlap_mm3": 0,
+      "M4x8_lower_overlap_mm3": 0,
+      "conservative_head_lower_overlap_mm3": 0,
+      "measured_insert_lower_overlap_mm3": 0,
+      "source_marker_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_wire_exit_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "service_pilot_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fixture_overlap_mm3": {
+        "pack-clearance": 0,
+        "terminal-guard": 0,
+        "reference-sled-frame": 0,
+        "reference-board-moving": 0,
+        "power-holder": 0,
+        "power-grip": 0,
+        "bottom-cover": 0,
+        "battery-door": 0
+      },
+      "pass": true
+    },
+    {
+      "xy": [
+        -10,
+        -35
+      ],
+      "old_upper_stock_missing_mm3": 0,
+      "extended_upper_guard_missing_mm3": 0,
+      "pilot_source_stock_missing_mm3": 0,
+      "lower_existing_stock_witness_missing_mm3": 0,
+      "driver_lower_overlap_mm3": 0,
+      "M4x8_lower_overlap_mm3": 0,
+      "conservative_head_lower_overlap_mm3": 0,
+      "measured_insert_lower_overlap_mm3": 0,
+      "source_marker_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_wire_exit_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "service_pilot_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fixture_overlap_mm3": {
+        "pack-clearance": 0,
+        "terminal-guard": 0,
+        "reference-sled-frame": 0,
+        "reference-board-moving": 0,
+        "power-holder": 0,
+        "power-grip": 0,
+        "bottom-cover": 0,
+        "battery-door": 0
+      },
+      "pass": true
+    },
+    {
+      "xy": [
+        38,
+        -34
+      ],
+      "old_upper_stock_missing_mm3": 0,
+      "extended_upper_guard_missing_mm3": 0,
+      "pilot_source_stock_missing_mm3": 0,
+      "lower_existing_stock_witness_missing_mm3": 0,
+      "driver_lower_overlap_mm3": 0,
+      "M4x8_lower_overlap_mm3": 0,
+      "conservative_head_lower_overlap_mm3": 0,
+      "measured_insert_lower_overlap_mm3": 0,
+      "source_marker_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "source_wire_exit_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "service_pilot_overlap_mm3": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "fixture_overlap_mm3": {
+        "pack-clearance": 0,
+        "terminal-guard": 0,
+        "reference-sled-frame": 0,
+        "reference-board-moving": 0,
+        "power-holder": 0,
+        "power-grip": 0,
+        "bottom-cover": 0,
+        "battery-door": 0
+      },
+      "pass": true
+    }
+  ],
+  "all_four_local_pass": true,
+  "coupon_native_checks": {
+    "lower_upper_overlap_mm3": 0,
+    "M4x8_lower_overlap_mm3": 0,
+    "M4x8_upper_overlap_mm3": 0,
+    "head_guard_overlap_mm3": 0,
+    "driver_lower_overlap_mm3": 0,
+    "measured_insert_lower_overlap_mm3": 0,
+    "probable_lead_upper_overlap_mm3": 0,
+    "roof_guard_material_missing_mm3": 0,
+    "insert_wall_material_missing_mm3": 0,
+    "measured_insert_upper_melt_interference_mm3_expected": 22.4314427855292,
+    "old4_measured6_interference_mm3": 38.68918476785633,
+    "hypothetical_wrong_screws_upper_overlap_mm3": {
+      "10": 0,
+      "12": 2.719572040457563
+    },
+    "upper_lift_sample_mm3": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "coupon_exports": {
+    "TMK-H6L-R01": {
+      "raw": {
+        "triangles": 8056,
+        "vertices": 4028,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 1,
+        "mesh_signed_volume_mm3": 13594.220175519062,
+        "topology_pass": true
+      },
+      "step_sha256": "46071fb009274037c8dc53e93970f3146dfd461b68d0ea431d27206971df1216",
+      "stl_sha256": "66b2cf0dc5e4603c70ac209fd7673ac353a55c36dca7f8cc594a3b2a34f354e9",
+      "world_z": 0,
+      "native_valid": true
+    },
+    "TMK-H6U-R01": {
+      "raw": {
+        "triangles": 9020,
+        "vertices": 4512,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 1,
+        "mesh_signed_volume_mm3": 12752.922692556009,
+        "topology_pass": true
+      },
+      "step_sha256": "6f785440847dbd8d09bc68da01cc34c390d7613311a9e6f40e160a166e9af1e1",
+      "stl_sha256": "b9fec6b8e7b368edd5994eaf9b9cb4195d4021e4f0bca76d1f3e702ed4e28243",
+      "world_z": 11.0,
+      "native_valid": true
+    }
+  },
+  "coupon_stage": "isolated measured6 structural diagnostic only, not physically tested, not final case approval",
+  "remaining": "Final upper native features and all whole-case interfaces, actual heat-set technique, supplier quality, print/slicer/physical torque, measured harness and heat tool diameter remain unverified. Five service stations unchanged 4mm."
+}

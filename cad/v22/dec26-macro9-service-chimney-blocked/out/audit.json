@@ -1,0 +1,128 @@
+{
+  "scope": "isolated coupon and rear station native local geometry guard only; no final case geometry or physical release",
+  "station_world_xy": [
+    9.0,
+    33.5
+  ],
+  "source_hashes": {
+    "lower-capture.step": "5f6c47bc03b71c5c886ae387b97e7959b13ce67241d2d71bd2950165a15c46bb",
+    "upper-row3-local.step": "924839abf056e446236886acac15f00c20e86fd527732b1796d3866daea073ea",
+    "battery-door.step": "73f650a0494ce0f1262799b7fbc04b206f4584d5fd7c6d3f8d80c93707e12621",
+    "measured-maximum-envelope.step": "9c34b25fa8053520d50b210c5aa5697810f879989f3899314eda1b35af9778d6"
+  },
+  "dimensions": {
+    "seat_z": 2.45,
+    "external_plate_z": -2.0,
+    "plate_thickness": 2.0,
+    "seam_z": 11.0,
+    "insert_start": 6.45,
+    "insert_end": 12.45,
+    "straight_end_4": 10.95,
+    "straight_end_6": 12.95,
+    "pilot_apex_6": 15.65,
+    "chimney_radius": 5.15,
+    "chimney_top": 18.0,
+    "pocket_radius": 5.4,
+    "pocket_top": 18.5,
+    "radial_clearance": 0.25,
+    "roof_normal_shell_nominal": 1.626345596729059,
+    "upper_guard_top": 20.8,
+    "flat_head_seat_unchanged": true
+  },
+  "checks": {
+    "lower_upper_4": 0,
+    "lower_upper_6": 0,
+    "plate_lower_4": 0,
+    "plate_lower_6": 0,
+    "insert_upper_6": 0,
+    "lead_lower_6": 0,
+    "insert_shell_missing_6": 0,
+    "lower_roof_guard_missing": 0,
+    "upper_roof_guard_missing": 0,
+    "m4x8": {
+      "lower4": 0,
+      "upper4": 0,
+      "lower6": 0,
+      "upper6": 0,
+      "plate": 0
+    },
+    "nominal_insert_melt_interference_mm3_expected": 22.40932073726014,
+    "wrong_screw_hypothetical": {
+      "10": {
+        "lower6": 0,
+        "upper6": 0
+      },
+      "12": {
+        "lower6": 2.7195720404575603,
+        "upper6": 0
+      }
+    },
+    "upward_upper_mate_motion": [
+      {
+        "dz": 0,
+        "lower_overlap": 0,
+        "insert_overlap": 0
+      },
+      {
+        "dz": 0.25,
+        "lower_overlap": 0,
+        "insert_overlap": 0
+      },
+      {
+        "dz": 0.5,
+        "lower_overlap": 0,
+        "insert_overlap": 0
+      },
+      {
+        "dz": 1,
+        "lower_overlap": 0,
+        "insert_overlap": 0
+      },
+      {
+        "dz": 2,
+        "lower_overlap": 0,
+        "insert_overlap": 0
+      },
+      {
+        "dz": 4,
+        "lower_overlap": 0,
+        "insert_overlap": 0
+      },
+      {
+        "dz": 6,
+        "lower_overlap": 0,
+        "insert_overlap": 0
+      },
+      {
+        "dz": 8,
+        "lower_overlap": 0,
+        "insert_overlap": 0
+      },
+      {
+        "dz": 12,
+        "lower_overlap": 0,
+        "insert_overlap": 0
+      }
+    ],
+    "sub_10p95_material_difference_mm3": 0
+  },
+  "generic_stage": "passed",
+  "actual_local_guard": {
+    "lower_anchor_missing_mm3": 0,
+    "upper_required_full_stock_missing_mm3": 27.500396186709377,
+    "measured_insert_interference_with_old_upper_before_new_pocket_mm3": 41.08530817178242,
+    "pack-clearance_chimney_overlap_mm3": 0,
+    "pack-clearance_pocket_overlap_mm3": 0,
+    "terminal-guard_chimney_overlap_mm3": 0,
+    "terminal-guard_pocket_overlap_mm3": 0,
+    "reference-sled-frame_chimney_overlap_mm3": 0,
+    "reference-sled-frame_pocket_overlap_mm3": 0,
+    "power-holder_chimney_overlap_mm3": 0,
+    "power-holder_pocket_overlap_mm3": 0,
+    "power-grip_chimney_overlap_mm3": 0,
+    "power-grip_pocket_overlap_mm3": 0,
+    "lower_anchor_required_mm3": 17.629701674088675
+  },
+  "actual_local_pass": false,
+  "scope_limit": "actual local current native key slab and lower at rear hatch station only; final upper features, adjacent stations, guide/cover paths, physical heat, material/force, slicer and final module replay not qualified"
+}

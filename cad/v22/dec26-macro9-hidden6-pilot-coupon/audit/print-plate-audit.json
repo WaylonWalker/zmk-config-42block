@@ -1,0 +1,37 @@
+{
+  "combined_sha256": "b3eda7039a7388aa71bcc52bb1bb3d048bc7577333e55bb795f6e51307409e2b",
+  "lower_stl_sha256": "66b2cf0dc5e4603c70ac209fd7673ac353a55c36dca7f8cc594a3b2a34f354e9",
+  "upper_stl_sha256": "b9fec6b8e7b368edd5994eaf9b9cb4195d4021e4f0bca76d1f3e702ed4e28243",
+  "lower_original_triangle_bytes_unchanged": true,
+  "upper_normals_unchanged": true,
+  "upper_translation_mm": [
+    40,
+    0,
+    0
+  ],
+  "gap_mm": 10.0,
+  "bounds_mm": [
+    [
+      -16.0,
+      -20.0,
+      0.0
+    ],
+    [
+      54.0,
+      20.0,
+      18.0
+    ]
+  ],
+  "raw": {
+    "triangles": 17076,
+    "vertices": 8540,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 2,
+    "mesh_signed_volume_mm3": 26347.142859584874,
+    "topology_pass": false
+  },
+  "expected_two_shell_pass": true
+}

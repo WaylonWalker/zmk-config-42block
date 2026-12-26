@@ -1,0 +1,54 @@
+{
+  "minimum_cylinder_wall_mm": 1.6,
+  "plane_normal_roof_wall_mm": 1.626345596729059,
+  "current_key_slab_sha256": "924839abf056e446236886acac15f00c20e86fd527732b1796d3866daea073ea",
+  "scope": "exact local missing stock diagnostic, no modified case or print approval",
+  "original_conservative": {
+    "missing_mm3": 27.500396186709377,
+    "components": [
+      {
+        "volume_mm3": 27.500404857868244,
+        "bounds_mm": [
+          6.323883310611554,
+          11.676116689388436,
+          25.7999999,
+          30.698698682683602,
+          10.999999899999972,
+          13.7500001
+        ]
+      }
+    ]
+  },
+  "normal_guard": {
+    "missing_mm3": 21.60739200722888,
+    "components": [
+      {
+        "volume_mm3": 21.60739948550999,
+        "bounds_mm": [
+          7.499999899999999,
+          10.5000001,
+          26.4999999,
+          30.698698682683602,
+          10.999999899999617,
+          13.750000107283379
+        ]
+      }
+    ]
+  },
+  "pocket": {
+    "missing_mm3": 10.55179600234565,
+    "components": [
+      {
+        "volume_mm3": 10.551793893218903,
+        "bounds_mm": [
+          7.4999999,
+          10.5000001,
+          28.0999999,
+          30.698698682683602,
+          10.999999898615927,
+          13.549004352447175
+        ]
+      }
+    ]
+  }
+}
