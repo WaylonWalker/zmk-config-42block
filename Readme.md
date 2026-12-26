@@ -2,9 +2,11 @@
 
 A family of handwired, 3D-printed ergonomic keyboards with MX hot-swap seats and a 19 mm key pitch. Choose a three-piece monoblock or two independent halves. The thumb positions stay relative to the finger keys between layouts.
 
-**Engineering previews, not released print kits.** The native CAD is being rebuilt from editable source. CI generates actual CAD and proof renders; the gallery link will be enabled after the first successful gallery publish.
+**Engineering previews, not released print kits.** The native CAD is being rebuilt from editable source. CI generates actual CAD and proof renders. Each preview is labeled with its source commit and verified geometry scope.
 
-[Native CAD CI runs](https://github.com/WaylonWalker/zmk-config-42block/actions/workflows/native-cad-proof.yml) · [Native CAD source](cad/v22/native-proof-ci/README.md)
+[![Native Porta John CAD gallery](https://raw.githubusercontent.com/WaylonWalker/zmk-config-42block/cad-gallery/gallery.png)](https://github.com/WaylonWalker/zmk-config-42block/tree/cad-gallery)
+
+[Gallery and STEP/STL downloads](https://github.com/WaylonWalker/zmk-config-42block/tree/cad-gallery) · [Native CAD CI runs](https://github.com/WaylonWalker/zmk-config-42block/actions/workflows/native-cad-proof.yml) · [Native CAD source](cad/v22/native-proof-ci/README.md)
 
 ## Choose a layout
 
