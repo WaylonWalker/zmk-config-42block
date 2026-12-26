@@ -6,16 +6,11 @@ from urllib.parse import urlparse
 from concurrent.futures import ThreadPoolExecutor
 import argparse,json,subprocess,sys,uuid,math,hashlib,mimetypes,threading,re
 from native_assets import BASE,REPO,V22,OLD,RUNTIME,digest,stl_info,catalog_key,pin
-MODELS={'original42','wide36','narrow36','extended54','split36','macro3','macro9','macro15'}
+from preset_contract import MODELS,normalize,payload as preset_payload
 LOCK=threading.Lock();JOBS={};PREVIEW_POOL=ThreadPoolExecutor(max_workers=1);HEAVY_POOL=ThreadPoolExecutor(max_workers=1)
 FILES={'/':'index.html','/index.html':'index.html','/style.css':'style.css','/viewer.js':'viewer.js','/app.js':'app.js'}
 def validate(data):
- m=data.get('model','original42');a=data.get('assembly','joined');o=float(data.get('offset',9.5))
- if m not in MODELS or a not in ('joined','split') or o not in (6,9.5,12):raise ValueError('Invalid source model/assembly/offset')
- if m.startswith('macro'):a='joined'
- if a=='split' and m in ('wide36','narrow36'):m='split36'
- if m=='split36'and a!='split':raise ValueError('36 standalone is split only')
- return m,a,o
+ return normalize(data.get('model','original42'),data.get('assembly','joined'),data.get('offset',9.5))
 def setjob(job_id,**kw):
  with LOCK:JOBS[job_id]=dict(JOBS.get(job_id,{}),**kw)
 def public_manifest(key):
@@ -116,6 +111,7 @@ class H(BaseHTTPRequestHandler):
   path=urlparse(self.path).path
   try:
    if path in FILES:return self.send_file(BASE/FILES[path])
+   if path=='/api/preset-contract':return self.send_json(preset_payload())
    if re.fullmatch(r'/api/status/[a-zA-Z0-9-]+',path):
     k=path.rsplit('/',1)[-1];j=JOBS.get(k)
     if j is None:return self.send_json(dict(state='missing'),404)

@@ -6,11 +6,13 @@ from pathlib import Path
 import sys,json,math,hashlib,struct,subprocess,os
 from dataclasses import replace
 import cadquery as cq
+from preset_contract import normalize,selection
 BASE=Path(__file__).resolve().parent
 V22=BASE.parent;REPO=V22.parent.parent
 RUNTIME=BASE/'runtime';RUNTIME.mkdir(exist_ok=True)
 OLD=V22/'dec26-configurator-compact-candidate'
 FAM=V22/'dec26-compact36';COMBINED=FAM/'combined-candidate'
+JOINED_FAM=V22/'dec26-joined-family-full-source-ci'
 CAP_STD=V22/'dec25-followup/standard-cap-transverse'
 CAP_SADDLE=V22/'dec25-swarm/saddle-v23'
 MAC15=V22/'dec26-macro15-cold-source-rebuild/source'
@@ -52,18 +54,27 @@ def cap_assets():
   caps[n]=save(q,d,n)
  a=dict(scope='Actual standard and saddle source-native cap BReps; direct review tessellation, not a physical cap-seat certification.',caps=caps,source_evidence=evidence)
  catalog.write_text(json.dumps(a,indent=2));return a
-def family_source():
- for p in (FAM,COMBINED):sys.path.insert(0,str(p))
+def family_source(contract):
+ # Each actual preview runs in its own subprocess. Refuse mixed module imports
+ # if another family was already loaded into the same Python interpreter.
+ paths=(JOINED_FAM,) if contract.source_family=='joined-family' else (FAM,COMBINED)
+ expected=(paths[-1]/'family.py').resolve()
+ current=sys.modules.get('family')
+ if current is not None and Path(current.__file__).resolve()!=expected:raise RuntimeError('Native family changed; use a fresh preview subprocess')
+ for p in paths:sys.path.insert(0,str(p))
  import family
- return family
+ assert Path(family.__file__).resolve()==expected
+ return family,paths
+
 def rrect(cx,cy,w,d,r,z0,z1):
  w0=cq.Sketch().rect(w,d).vertices().fillet(r)._faces.Faces()[0].outerWire().translate((cx,cy,z0))
  return cq.Solid.extrudeLinear(w0,[],V(0,0,z1-z0))
 def family_bodies(model,assembly,offset):
- f=family_source()
- name='split36' if assembly=='split' and model in ('narrow36','wide36','split36') else model
- preset=f.resolve(name)
- if name=='wide36':preset=replace(preset,outward_offset_mm=offset)
+ contract=selection(model,assembly,offset)
+ model,assembly,offset=normalize(model,assembly,offset)
+ f,paths=family_source(contract)
+ preset=f.resolve(contract.source_preset)
+ if model=='wide36':preset=replace(preset,outward_offset_mm=offset)
  if assembly=='split' and preset.outward_offset_mm:preset=replace(preset,outward_offset_mm=0.)
  parts,meta=f.build_assembly_stock(preset,electronics=f.Electronics(mode=assembly))
  tool,well_meta=(f.build_split_rounded_well(preset) if assembly=='split' else f.build_rounded_well(preset))
@@ -81,8 +92,21 @@ def family_bodies(model,assembly,offset):
  # family_spec's key frame is the actual native family layout, no JS copy.
  for k in keys:k['z']=17.
  scope='Native '+('independent two-half'if assembly=='split' else 'joined three-piece')+' stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification.'
- if model=='narrow36' and assembly=='joined':scope+=' 289mm latest compact candidate, not an integrated release.'
- evidence=[pin(p)for p in (COMBINED/'family.py',COMBINED/'split_stock.py',FAM/'case_outer.py',FAM/'cap_well_round.py',FAM/'family_rim.py',FAM/'layout_exact.py',FAM/'seam_native.py')]
+ # Guard actual source metadata AND native body bounds against the public SKU.
+ width=(specs['split_contract']['half_width_mm'] if assembly=='split' else specs['stock_width_mm'])
+ depth=specs['stock_depth_mm']
+ assert len(keys)==contract.keys and abs(width-contract.width_mm)<1e-6 and abs(depth-contract.depth_mm)<1e-6,(contract,width,depth,len(keys))
+ bbs={n:q.BoundingBox() for n,q in result.items()}
+ if assembly=='joined':
+  assert abs(max(b.xmax for b in bbs.values())-min(b.xmin for b in bbs.values())-contract.width_mm)<.01
+  assert abs(max(b.ymax for b in bbs.values())-min(b.ymin for b in bbs.values())-contract.depth_mm)<.01
+ else:
+  assert all(abs(b.xlen-contract.width_mm)<.01 and abs(b.ylen-contract.depth_mm)<.01 for b in bbs.values())
+ specs['preview_contract']={'model':model,'source_preset':contract.source_preset,'source_family':contract.source_family,'width_mm':contract.width_mm,'depth_mm':contract.depth_mm,'native_body_bounds_mm':{n:[b.xmin,b.ymin,b.zmin,b.xmax,b.ymax,b.zmax]for n,b in bbs.items()}}
+ if model=='compact289':scope+=' 289mm native compact candidate, not an integrated release.'
+ if model=='narrow322':scope+=' 322mm native narrow source, not a compact substitute or integrated release.'
+ libpaths=(paths[-1]/'family.py',paths[-1]/'split_stock.py',paths[0]/'case_outer.py',paths[0]/'cap_well_round.py',paths[0]/'family_rim.py',paths[0]/'layout_exact.py',paths[0]/'seam_native.py',BASE/'preset_contract.py')
+ evidence=[pin(p)for p in libpaths]
  return result,keys,specs,scope,evidence
 def macro_bodies(model):
  if model=='macro3':
@@ -117,9 +141,11 @@ def macro_bodies(model):
  keys=[dict(x=x,y=y,z=17.,rotation=0.,profile='standard',hand='whole',source_id=str(i+1))for i,(x,y)in enumerate(ks)]
  return {'whole':one(body,model)},keys,dict(key_count=len(keys),stock_width_mm=dim[0],stock_depth_mm=dim[1],stock_height_mm=dim[2],pitch_mm=pitch),scope,evidence
 def catalog_key(model,assembly,offset):
+ model,assembly,offset=normalize(model,assembly,offset)
  if model.startswith('macro'):return model
  return f'{model}-{assembly}'+(f'-{offset:g}'.replace('.','p')if model=='wide36'and assembly=='joined'else'')
 def scene_source(model='original42',assembly='joined',offset=9.5):
+ model,assembly,offset=normalize(model,assembly,offset)
  key=catalog_key(model,assembly,offset);d=RUNTIME/key;d.mkdir(exist_ok=True)
  caps=cap_assets()
  if model.startswith('macro'):parts,keys,spec,scope,evidence=macro_bodies(model)

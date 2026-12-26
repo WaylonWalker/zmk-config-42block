@@ -1,0 +1,47 @@
+{
+  "status": "actual native BRep inlay sample; conformal original top, nominal .32mm depth, no physical/slicer test",
+  "profile": "saddle",
+  "settings": {
+    "depth": 0.32,
+    "floor_z": 3.0,
+    "font": "Jost",
+    "font_kind": "bold",
+    "font_path": "Jost_700Bold-vector-union.ttf"
+  },
+  "source": "native-saddle-transverse.step",
+  "legends": [
+    {
+      "legend": {
+        "text": "RShft",
+        "x": 0,
+        "y": 2.8,
+        "max_width": 12,
+        "size": 5,
+        "color": "ivory"
+      },
+      "actual_font_size_mm": 6.8999999999999995,
+      "solids": 1,
+      "expected_font_solids": 1,
+      "volume_mm3": 4.381281911278473,
+      "bbox": [
+        -3.0354167652755044,
+        3.035416766666668,
+        -0.18750009999999967,
+        5.787500099763256,
+        4.3123836426460755,
+        4.916268756188085
+      ]
+    }
+  ],
+  "base_valid": true,
+  "base_solid_count": 1,
+  "base_legend_overlap_mm3": [
+    0
+  ],
+  "legend_outside_original_cap_mm3": [
+    0
+  ],
+  "volume_conservation_residual_mm3": 8.665417286657373e-05,
+  "volume_integration_tolerance": 1e-08,
+  "scope": "source actual original native cap shape; color bodies separated, no planar flatten; hold notes not manufactured in first proof"
+}

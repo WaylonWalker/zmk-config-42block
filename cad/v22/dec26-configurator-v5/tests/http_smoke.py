@@ -42,8 +42,8 @@ if __name__=='__main__':
   p=preview('original42');assert len(p['keys'])==42
   report.append(dict(model='original42',keys=42,instances=len(p['instances']),asset_count=len(p['assets']),source=p['source_evidence']))
   if u.all:
-   for m,aa,n in [('narrow36','joined',36),('wide36','joined',36),('extended54','joined',54),('split36','split',36),('original42','split',42),('extended54','split',54),('macro3','joined',3),('macro9','joined',9),('macro15','joined',15)]:
-    q=preview(m,aa);assert len(q['keys'])==n;report.append(dict(model=m,assembly=aa,keys=n,instances=len(q['instances']),asset_count=len(q['assets']),stock_width_mm=q['spec'].get('stock_width_mm'),scope=q['scope']))
+   for m,aa,n in [('narrow322','joined',36),('compact289','joined',36),('wide36','joined',36),('extended54','joined',54),('split36','split',36),('original42','split',42),('extended54','split',54),('macro3','joined',3),('macro9','joined',9),('macro15','joined',15)]:
+    q=preview(m,aa);assert len(q['keys'])==n;assert m not in ('narrow322','compact289') or abs(q['spec']['stock_width_mm']-{'narrow322':322,'compact289':289}[m])<1e-6;report.append(dict(model=m,assembly=aa,keys=n,instances=len(q['instances']),asset_count=len(q['assets']),stock_width_mm=q['spec'].get('stock_width_mm'),scope=q['scope']))
   if u.studio:
    j=post('/api/render',dict(key=p['key'],quality='draft',material='graphite',camera='iso',spacing=0,yaw=0))['job'];s=wait(j,{'rendered'});img=get(s['image']);assert img.startswith(b'\x89PNG\r\n\x1a\n') and s['meta']['native_mesh_only'];report.append(dict(studio=s['meta'],png_bytes=len(img),job=j));(R/'runtime/native-studio-proof.png').write_bytes(img);print('Actual native Cycles PNG',len(img),flush=True)
   if u.build:

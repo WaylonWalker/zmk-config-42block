@@ -1,0 +1,9 @@
+{
+ "status": "Historical tool observations only; actual native outputs lost in executor restart. Not retained proof, not a downloadable CAD asset, no promotion.",
+ "source_commit": "e8297ce1485d27114a0ea70bbb0aa1aef9f64658",
+ "preset": "split36",
+ "observed_native_source_prepare": {"key_count":36,"half_width_mm":128.83655151374165,"depth_mm":173.78,"native_stock_volume_mm3_each":402888.1671941434,"source_stock_features":"closed slim stock, R20 wrist, R15 palm, R8 finger corners, native top4mm and R2, no built-in finger yaw"},
+ "observed_left_native": {"completed_lower_cuts":18,"native_valid_one_solid":true,"native_rim_complete":true,"protected_closed_inside_wall_source_guard_passed":true,"raw_triangles":486884,"raw_vertices":243238,"degenerate":0,"boundary":0,"nonmanifold":0,"winding_conflicts":0,"components":1,"signed_volume_mm3":282733.2365001243,"independent_T3_raw_file_seen_before_restart":true,"actual_STEP_STL_retained":false},
+ "observed_right_native": {"completed_lower_cuts_before_transport_disconnected":4,"actual_final_native_shape_retained":false},
+ "plate_candidate_observations": {"right_3_accepted_locations_mm":[[148,-93],[58,-38],[154,44]],"right_source_stock_full_V9a_negative_protected_inside_strip_0_8_radial_receiving_socket_insert_wall_roof_conflicts_mm3":0,"left_front_candidate_tested_pass":[-148,-93],"left_other_stations_unverified":true,"actual_plate_not_built":true}
+}

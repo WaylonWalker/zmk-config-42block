@@ -1,0 +1,46 @@
+{
+ "scope":"Historical observations directly seen in actual command results before cloud scratch reset; not a regenerated JSON from lost CAD; no fabricated capture service completion.",
+ "initial_native_front": {
+  "source_upper_removed_mm3":0,"source_lower_removed_mm3":0,
+  "all_15_mating_pairs_mm3":0,"all_9_marker_each_mm3":0.00098174770424681,
+  "upper_raw_triangles":319756,"lower_raw_triangles":14374,
+  "cover_raw_triangles":7282,"door_raw_triangles":4856,
+  "each_printable_body_raw_components":1,"all_raw_topology_fault_counts":0,
+  "reference13_all_material_groups_and_four_header_groups_static_case_cover_pack_m4_mm3":0,
+  "reference_core_keeper_static_mm3":0,
+  "nine_board_male_downward_motion_poses_mm3":0,
+  "nominal_USB_13p2x6p4_guard_mm3":0,"larger_13p2x8_guard_mm3":24.28865,
+  "native_usb_shell_bbox_mm":[-37.45,-28.55,-39.7,-32.3,1.8,5.0]
+ },
+ "captured_native_front": {
+  "upper_raw_triangles":319772,"lower_raw_triangles":17634,
+  "each_body_components":1,"all_raw_topology_fault_counts":0,
+  "actual_seven_static_board_header_core_keeper_groups_vs_case_cover_door_pack_join_plate_screws_mm3":0,
+  "full_final_mating_motion_and_positive_capture":"not recovered; must replay",
+  "prior_upper_unbounded_patch_mm2":20.8125,"prior_upper_bounded_bridge_mm":22,
+  "closure_upper_unbounded_patch_mm2":0,"closure_upper_bridge_mm":22,
+  "captured_upper_unbounded_patch_mm2":0,"captured_upper_bridge_mm":16,
+  "captured_upper_max_layer_growth_mm":8,
+  "captured_lower_unbounded_patch_mm2":0,"captured_lower_bridge_mm":13,
+  "captured_lower_max_layer_growth_mm":5.75
+ },
+ "source_power_front_preflight":{
+  "position_mm":[22,-42,5.8],
+  "native_cut_volume_mm3":1633.3909292919661,
+  "all_pack_terminal_barrier_cover_door_fastener_structural_guards_mm3":0,
+  "pack_min_distance_mm":1.85,
+  "native_holder_case_overlap_mm3":0,
+  "native_smooth_grip_case_overlap_mm3":0,
+  "eight_holder_outward_removal_poses_mm3":0,
+  "true_native_grooved_grip_raw_triangles":65052,
+  "grooved_grip_raw_topology_fault_counts":0,
+  "grooved_grip_travel_minus1_0_plus1_holder_overlap_mm3":0
+ },
+ "rear_reset_preflight":{
+  "position_mm":[-24,40,6.35],"ear_yaw_minus90":true,
+  "all9_source_negative_pack_terminal_barrier_cover_door_fastener_structural_guard_mm3":0,
+  "positive_holder_outside_tool_mm3":0,
+  "holder_pack_distance_mm":16.92566058201434,
+  "captive_reset_actual_case_cut":"not run, interrupted by executor reset"
+ }
+}

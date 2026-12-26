@@ -1,0 +1,146 @@
+{
+  "scope": "Photo-informed LOWER positive visual only, inferred pocket microdimensions; negative frozen; unresolved physical seat",
+  "baseline_source_sha256": "4de41aead056cd0bdb058debc506712869f09de37ec7eaacae239970f735e1b8",
+  "negative_source_sha256": "f196f6a30ad958c89efb6eb2572e8f83e56f44e5a6694e3cddd9534a76d4a882",
+  "old_volume_mm3": 355.0838581209142,
+  "new_volume_mm3": 353.73618657049644,
+  "old_bbox": [
+    -7.42,
+    7.42,
+    -6.87,
+    6.869999999999999,
+    0.0,
+    8.77
+  ],
+  "new_bbox": [
+    -7.42,
+    7.42,
+    -6.87,
+    6.869999999999999,
+    0.0,
+    8.77
+  ],
+  "old_faces": 143,
+  "new_faces": 177,
+  "removed_mm3": 1.3476715491527345,
+  "added_mm3": 0,
+  "old_uncut_native_stock_mm3": 30.228466378159222,
+  "new_uncut_native_stock_mm3": 30.228466378159222,
+  "negative_valid": true,
+  "negative_volume_mm3": 9998.61621853306,
+  "other_components_unchanged": [
+    "clear-amber-shell",
+    "box-cross-stem",
+    "contact-pin-0",
+    "contact-pin-1",
+    "contact-leaf-estimate-0",
+    "contact-leaf-estimate-1",
+    "spring-estimate"
+  ],
+  "other_intersections": [
+    {
+      "part": "clear-amber-shell",
+      "old": 0,
+      "new": 0
+    },
+    {
+      "part": "box-cross-stem",
+      "old": 0,
+      "new": 0
+    },
+    {
+      "part": "contact-pin-0",
+      "old": 0,
+      "new": 0
+    },
+    {
+      "part": "contact-pin-1",
+      "old": 0,
+      "new": 0
+    },
+    {
+      "part": "contact-leaf-estimate-0",
+      "old": 0,
+      "new": 0
+    },
+    {
+      "part": "contact-leaf-estimate-1",
+      "old": 0,
+      "new": 0
+    },
+    {
+      "part": "spring-estimate",
+      "old": 0,
+      "new": 0
+    }
+  ],
+  "stem_travel": [
+    {
+      "travel": 0,
+      "lower_overlap_mm3": 0
+    },
+    {
+      "travel": 0.4125,
+      "lower_overlap_mm3": 0
+    },
+    {
+      "travel": 0.825,
+      "lower_overlap_mm3": 0
+    },
+    {
+      "travel": 1.2375,
+      "lower_overlap_mm3": 0
+    },
+    {
+      "travel": 1.65,
+      "lower_overlap_mm3": 0
+    },
+    {
+      "travel": 2.0625,
+      "lower_overlap_mm3": 0
+    },
+    {
+      "travel": 2.475,
+      "lower_overlap_mm3": 0
+    },
+    {
+      "travel": 2.8875,
+      "lower_overlap_mm3": 0
+    },
+    {
+      "travel": 3.3,
+      "lower_overlap_mm3": 0
+    }
+  ],
+  "editable_depth_variant_volume_mm3": 353.45903829431813,
+  "old-lower_raw": {
+    "triangles": 6798,
+    "vertices": 3397,
+    "duplicate": 0,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 355.03546714189315,
+    "downward_over_45_mm2": 175.26142511309013,
+    "near_horizontal_roof_mm2": 169.13953052309375,
+    "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+    "topology_pass": true
+  },
+  "new-lower_raw": {
+    "triangles": 8142,
+    "vertices": 4069,
+    "duplicate": 0,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 353.68782842802335,
+    "downward_over_45_mm2": 175.9071927690127,
+    "near_horizontal_roof_mm2": 166.08581896766967,
+    "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+    "topology_pass": true
+  }
+}

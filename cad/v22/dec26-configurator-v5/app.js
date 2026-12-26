@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const $=id=>document.getElementById(id);
-const joined=[['narrow36','36','Narrow',289,185],['wide36','36','Full width',360,185],['original42','42','Original',360,185],['extended54','54','Extended',360,204]];
+const joined=[['wide36','36','Full width · 360',360,185],['narrow322','36','Narrow · 322',322,185],['compact289','36','Compact · 289',289,185],['original42','42','Original',360,185],['extended54','54','Extended',360,204]];
 const split=[['split36','36','Standalone',128.8,173.78],['original42','42','Standalone',147.8,173.78],['extended54','54','Standalone',147.8,192.78]];
 const macro=[['macro3','3','Fit sample',70.1,40],['macro9','9','Compact',92,84],['macro15','15','Desk pad',116,148]];
 let product='keyboard',architecture='joined',model='original42',offset=9.5,spacing=0,yaw=0,view='fast',camera='iso',revision=0,manifest=null,meshData=new Map(),activeMeshes=[],rendered=null,buildOutput=null,buildInspect=false,requestBusy=false,renderGeneration=0;
@@ -28,14 +28,14 @@ function controls(){
  $('modelDepth').textContent=Number(d).toFixed(1).replace(/\.0$/,'');$('familyName').textContent=(r[2]+' '+r[1]).toUpperCase();$('viewTitle').textContent=product==='macro'?'Macro '+r[1]:'Porta John '+r[1]+(architecture==='split'?' Split':'');
  $('viewSubtitle').textContent=product==='macro'?r[2]+' · native review geometry':architecture==='split'?'Independent halves · native rounded capwell review':'Joined · native rounded capwell review';
  $('wideControls').hidden=!(model==='wide36'&&architecture==='joined');$('splitControls').hidden=architecture!=='split'||product==='macro';
- $('buildScope').hidden=!(model==='original42'&&architecture==='joined');$('proofKind').textContent=model==='macro3'?'Solid fit sample':model==='narrow36'&&architecture==='joined'?'289 mm compact candidate':'Native upper well';
+ $('buildScope').hidden=!(model==='original42'&&architecture==='joined');$('proofKind').textContent=model==='macro3'?'Solid fit sample':model==='compact289'&&architecture==='joined'?'289 mm compact candidate':model==='narrow322'&&architecture==='joined'?'322 mm narrow candidate':'Native upper well';
  $('proofScope').textContent=model==='macro3'?'Actual full negative sample; physical fit pending.':model==='macro9'?'Native stock/well study only; electronics not recovered.':'Actual stock, rounded well and provisional cap placement. Full switches/electronics not included.';
  $('buildLabel').textContent=model==='macro3'?'Build solid sample':model==='original42'&&architecture==='joined'?'Build upper seats':'Export upper proof';
  $('build').disabled=!manifest||requestBusy;$('download').disabled=!manifest;
 }
 function changeProduct(next){if(product===next)return;product=next;architecture='joined';model=next==='macro'?'macro9':'original42';loadPreview()}
 $('keyboardTab').onclick=()=>changeProduct('keyboard');$('macroTab').onclick=()=>changeProduct('macro');
-function changeAssembly(a){if(architecture===a)return;architecture=a;if(a==='split'&&(model==='narrow36'||model==='wide36'))model='split36';if(a==='joined'&&model==='split36')model='narrow36';spacing=yaw=0;$('splitSpacing').value=0;$('splitYaw').value=0;$('spacingValue').textContent='0 mm';$('yawValue').textContent='0°';loadPreview()}
+function changeAssembly(a){if(architecture===a)return;architecture=a;if(a==='split'&&['wide36','narrow322','compact289','narrow36'].includes(model))model='split36';if(a==='joined'&&model==='split36')model='narrow322';spacing=yaw=0;$('splitSpacing').value=0;$('splitYaw').value=0;$('spacingValue').textContent='0 mm';$('yawValue').textContent='0°';loadPreview()}
 $('joined').onclick=()=>changeAssembly('joined');$('split').onclick=()=>changeAssembly('split');
 $('wideOffset').onchange=()=>{offset=Number($('wideOffset').value);loadPreview()};
 function arrangement(){spacing=Number($('splitSpacing').value);yaw=Number($('splitYaw').value);$('spacingValue').textContent=spacing+' mm';$('yawValue').textContent=yaw+'°';rendered=null;renderGeneration++;if(manifest&&view==='fast'&&!buildInspect)applyScene(false);if(view==='studio')openStudio(false)}

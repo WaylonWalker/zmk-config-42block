@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980">
+<rect x="0" y="0" width="1440" height="980" rx="0" fill="#f6f8fa" stroke="none"/>
+<text x="45" y="54" font-family="Inter,Arial,sans-serif" font-size="38" fill="#173045" font-weight="bold" text-anchor="start">Interchangeable macropad bases</text>
+<text x="45" y="89" font-family="Inter,Arial,sans-serif" font-size="21" fill="#506375" font-weight="normal" text-anchor="start">Exact nominal source dimensions · schematic side profiles and tool paths, not a CAD render</text>
+<text x="45" y="139" font-family="Inter,Arial,sans-serif" font-size="25" fill="#173045" font-weight="bold" text-anchor="start">Side profile · front at left, rear at right</text>
+<text x="45" y="227" font-family="Inter,Arial,sans-serif" font-size="28" fill="#173045" font-weight="bold" text-anchor="start">Macro15</text>
+<text x="45" y="259" font-family="Inter,Arial,sans-serif" font-size="19" fill="#506375" font-weight="normal" text-anchor="start">116 × 148 mm body</text>
+<rect x="263" y="187" width="265" height="194" rx="12" fill="#ffffff" stroke="#dce4ea"/>
+<text x="280" y="218" font-family="Inter,Arial,sans-serif" font-size="20" fill="#203349" font-weight="bold" text-anchor="start">Flat panel</text>
+<line x1="276" y1="340" x2="518" y2="340" stroke="#b0bdc9" stroke-width="2" />
+<path d="M 280 340 L 445.76 340 L 445.76 337.76 L 280 337.76 Z" fill="#57707b" stroke="#344b57" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 280 337.76 L 445.76 337.76 L 442.76 330.76 L 277 330.76 Z" fill="#a7c3c5" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="280" y="368" font-family="Inter,Arial,sans-serif" font-size="18" fill="#506375" font-weight="normal" text-anchor="start">2 mm panel</text>
+<rect x="551" y="187" width="265" height="194" rx="12" fill="#ffffff" stroke="#dce4ea"/>
+<text x="568" y="218" font-family="Inter,Arial,sans-serif" font-size="20" fill="#203349" font-weight="bold" text-anchor="start">15° everyday</text>
+<line x1="564" y1="340" x2="806" y2="340" stroke="#b0bdc9" stroke-width="2" />
+<path d="M 568 340 L 728.111864965676 340 L 728.111864965676 292.0581550838062 L 568 334.96 Z" fill="#57707b" stroke="#344b57" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 568 334.96 L 728.111864965676 292.0581550838062 L 725.111864965676 285.0581550838062 L 565 327.96 Z" fill="#a7c3c5" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="568" y="365" font-family="Inter,Arial,sans-serif" font-size="17" fill="#506375" font-weight="normal" text-anchor="start">4.5 / 42.8 mm rise</text>
+<rect x="839" y="187" width="265" height="194" rx="12" fill="#ffffff" stroke="#dce4ea"/>
+<text x="856" y="218" font-family="Inter,Arial,sans-serif" font-size="20" fill="#203349" font-weight="bold" text-anchor="start">30° low wireless</text>
+<line x1="852" y1="340" x2="1094" y2="340" stroke="#b0bdc9" stroke-width="2" />
+<path d="M 856 340 L 999.5523709313086 340 L 999.5523709313086 252.07999999999998 L 856 334.96 Z" fill="#57707b" stroke="#344b57" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 856 334.96 L 999.5523709313086 252.07999999999998 L 996.5523709313086 245.07999999999998 L 853 327.96 Z" fill="#a7c3c5" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="856" y="365" font-family="Inter,Arial,sans-serif" font-size="17" fill="#506375" font-weight="normal" text-anchor="start">4.5 / 78.5 mm rise</text>
+<rect x="1127" y="187" width="265" height="194" rx="12" fill="#ffffff" stroke="#dce4ea"/>
+<text x="1144" y="218" font-family="Inter,Arial,sans-serif" font-size="20" fill="#203349" font-weight="bold" text-anchor="start">30° raised wired</text>
+<line x1="1140" y1="340" x2="1382" y2="340" stroke="#b0bdc9" stroke-width="2" />
+<path d="M 1144 340 L 1287.5523709313086 340 L 1287.5523709313086 245.35999999999999 L 1144 328.24 Z" fill="#57707b" stroke="#344b57" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 1144 328.24 L 1287.5523709313086 245.35999999999999 L 1284.5523709313086 238.35999999999999 L 1141 321.24 Z" fill="#a7c3c5" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="1144" y="365" font-family="Inter,Arial,sans-serif" font-size="17" fill="#506375" font-weight="normal" text-anchor="start">10.5 / 84.5 mm rise</text>
+<text x="45" y="457" font-family="Inter,Arial,sans-serif" font-size="28" fill="#173045" font-weight="bold" text-anchor="start">Compact Macro9</text>
+<text x="45" y="489" font-family="Inter,Arial,sans-serif" font-size="19" fill="#506375" font-weight="normal" text-anchor="start">92 × 84 mm body</text>
+<rect x="263" y="417" width="265" height="194" rx="12" fill="#ffffff" stroke="#dce4ea"/>
+<text x="280" y="448" font-family="Inter,Arial,sans-serif" font-size="20" fill="#203349" font-weight="bold" text-anchor="start">Flat panel</text>
+<line x1="276" y1="570" x2="518" y2="570" stroke="#b0bdc9" stroke-width="2" />
+<path d="M 280 570 L 374.08000000000004 570 L 374.08000000000004 567.76 L 280 567.76 Z" fill="#57707b" stroke="#344b57" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 280 567.76 L 374.08000000000004 567.76 L 371.08000000000004 560.76 L 277 560.76 Z" fill="#a7c3c5" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="280" y="598" font-family="Inter,Arial,sans-serif" font-size="18" fill="#506375" font-weight="normal" text-anchor="start">2 mm panel</text>
+<rect x="551" y="417" width="265" height="194" rx="12" fill="#ffffff" stroke="#dce4ea"/>
+<text x="568" y="448" font-family="Inter,Arial,sans-serif" font-size="20" fill="#203349" font-weight="bold" text-anchor="start">15° everyday</text>
+<line x1="564" y1="570" x2="806" y2="570" stroke="#b0bdc9" stroke-width="2" />
+<path d="M 568 570 L 658.8743017372756 570 L 658.8743017372756 540.6103042367548 L 568 564.96 Z" fill="#57707b" stroke="#344b57" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 568 564.96 L 658.8743017372756 540.6103042367548 L 655.8743017372756 533.6103042367548 L 565 557.96 Z" fill="#a7c3c5" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="568" y="595" font-family="Inter,Arial,sans-serif" font-size="17" fill="#506375" font-weight="normal" text-anchor="start">4.5 / 26.2 mm rise</text>
+<rect x="839" y="417" width="265" height="194" rx="12" fill="#ffffff" stroke="#dce4ea"/>
+<text x="856" y="448" font-family="Inter,Arial,sans-serif" font-size="20" fill="#203349" font-weight="bold" text-anchor="start">30° low wireless</text>
+<line x1="852" y1="570" x2="1094" y2="570" stroke="#b0bdc9" stroke-width="2" />
+<path d="M 856 570 L 937.47566998804 570 L 937.47566998804 517.92 L 856 564.96 Z" fill="#57707b" stroke="#344b57" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 856 564.96 L 937.47566998804 517.92 L 934.47566998804 510.91999999999996 L 853 557.96 Z" fill="#a7c3c5" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="856" y="595" font-family="Inter,Arial,sans-serif" font-size="17" fill="#506375" font-weight="normal" text-anchor="start">4.5 / 46.5 mm rise</text>
+<rect x="1127" y="417" width="265" height="194" rx="12" fill="#ffffff" stroke="#dce4ea"/>
+<text x="1144" y="448" font-family="Inter,Arial,sans-serif" font-size="20" fill="#203349" font-weight="bold" text-anchor="start">30° raised wired</text>
+<line x1="1140" y1="570" x2="1382" y2="570" stroke="#b0bdc9" stroke-width="2" />
+<path d="M 1144 570 L 1225.47566998804 570 L 1225.47566998804 511.2 L 1144 558.24 Z" fill="#57707b" stroke="#344b57" stroke-width="1" stroke-linejoin="round"/>
+<path d="M 1144 558.24 L 1225.47566998804 511.2 L 1222.47566998804 504.2 L 1141 551.24 Z" fill="#a7c3c5" stroke="none" stroke-width="1" stroke-linejoin="round"/>
+<text x="1144" y="595" font-family="Inter,Arial,sans-serif" font-size="17" fill="#506375" font-weight="normal" text-anchor="start">10.5 / 52.5 mm rise</text>
+<text x="45" y="678" font-family="Inter,Arial,sans-serif" font-size="27" fill="#173045" font-weight="bold" text-anchor="start">Broad cover screws · viewed from underside</text>
+<rect x="55" y="696" width="650" height="244" rx="12" fill="#ffffff" stroke="#dce4ea"/>
+<rect x="71" y="708" width="156.60000000000002" height="199.8" rx="9" fill="#e2eced" stroke="#7c9297"/>
+<circle cx="162.8" cy="897.675" r="7" fill="#24877f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="215.45000000000002" cy="897.675" r="7" fill="#24877f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="98.0" cy="718.125" r="7" fill="#d28a3c" stroke="#ffffff" stroke-width="2"/>
+<circle cx="200.60000000000002" cy="718.125" r="7" fill="#d28a3c" stroke="#ffffff" stroke-width="2"/>
+<text x="262.6" y="733" font-family="Inter,Arial,sans-serif" font-size="23" fill="#173045" font-weight="bold" text-anchor="start">Macro15</text>
+<circle cx="270.6" cy="763" r="6" fill="#24877f" stroke="none" stroke-width="2"/>
+<text x="287.6" y="770" font-family="Inter,Arial,sans-serif" font-size="18" fill="#506375" font-weight="normal" text-anchor="start">2 front: underside tool paths</text>
+<circle cx="270.6" cy="797" r="6" fill="#d28a3c" stroke="none" stroke-width="2"/>
+<text x="287.6" y="804" font-family="Inter,Arial,sans-serif" font-size="18" fill="#506375" font-weight="normal" text-anchor="start">2 rear: recessed rear tool ports</text>
+<text x="262.6" y="841" font-family="Inter,Arial,sans-serif" font-size="18" fill="#506375" font-weight="normal" text-anchor="start">Flat: all four underneath</text>
+<text x="262.6" y="871" font-family="Inter,Arial,sans-serif" font-size="18" fill="#203349" font-weight="bold" text-anchor="start">Battery door accessible via base</text>
+<text x="149.3" y="928.8" font-family="Inter,Arial,sans-serif" font-size="15" fill="#536678" font-weight="bold" text-anchor="middle">FRONT</text>
+<rect x="740" y="696" width="650" height="244" rx="12" fill="#ffffff" stroke="#dce4ea"/>
+<rect x="756" y="708" width="124.2" height="113.4" rx="9" fill="#e2eced" stroke="#7c9297"/>
+<circle cx="872.1" cy="778.2" r="7" fill="#24877f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="772.2" cy="745.8" r="7" fill="#24877f" stroke="#ffffff" stroke-width="2"/>
+<circle cx="872.1" cy="751.2" r="7" fill="#24877f" stroke="#ffffff" stroke-width="2"/>
+<text x="915.2" y="733" font-family="Inter,Arial,sans-serif" font-size="23" fill="#173045" font-weight="bold" text-anchor="start">Compact Macro9</text>
+<circle cx="923.2" cy="763" r="6" fill="#24877f" stroke="none" stroke-width="2"/>
+<text x="940.2" y="770" font-family="Inter,Arial,sans-serif" font-size="18" fill="#506375" font-weight="normal" text-anchor="start">All 3: underside tool paths</text>
+<text x="915.2" y="810" font-family="Inter,Arial,sans-serif" font-size="18" fill="#506375" font-weight="normal" text-anchor="start">Flat: separate door directly</text>
+<text x="915.2" y="841" font-family="Inter,Arial,sans-serif" font-size="18" fill="#203349" font-weight="bold" text-anchor="start">Tilt: remove broad base first</text>
+<text x="818.1" y="842.4" font-family="Inter,Arial,sans-serif" font-size="15" fill="#536678" font-weight="bold" text-anchor="middle">FRONT</text>
+<text x="45" y="967" font-family="Inter,Arial,sans-serif" font-size="18" fill="#506375" font-weight="normal" text-anchor="start">Same M4×8 SHCS and original seating geometry · 45° rejected by modeled tipping checks · physical print and actual plug fit pending</text>
+</svg>

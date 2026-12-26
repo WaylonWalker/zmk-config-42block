@@ -1,0 +1,269 @@
+--- /dev/null
++++ b/cad/v22/dec26-configurator-v5/preset_contract.py
+@@ -0,0 +1,51 @@
++"""Pure metadata/API contract for V5 native previews. No geometry generation.
++The three joined 36 widths are distinct real sources; standalone 36 is one
++canonical family regardless of a former joined width. Legacy narrow36 means
++289mm compact (its v5 historical geometry), never silently changes size.
++"""
++from dataclasses import dataclass,asdict
++
++@dataclass(frozen=True)
++class Preset:
++    model:str
++    label:str
++    keys:int
++    width_mm:float
++    depth_mm:float
++    source_family:str
++    source_preset:str
++    assembly:str
++
++JOINED={
++ 'wide36':Preset('wide36','Full width · 360',36,360,185,'compact-family','wide36','joined'),
++ 'narrow322':Preset('narrow322','Narrow · 322',36,322,185,'joined-family','narrow36','joined'),
++ 'compact289':Preset('compact289','Compact · 289',36,289,185,'compact-family','narrow36','joined'),
++ 'original42':Preset('original42','Original',42,360,185,'compact-family','original42','joined'),
++ 'extended54':Preset('extended54','Extended',54,360,204,'compact-family','extended54','joined'),
++}
++SPLIT={
++ 'split36':Preset('split36','Standalone',36,128.83655151374165,173.78,'compact-family','split36','split'),
++ 'original42':Preset('original42','Standalone',42,147.83655151374165,173.78,'compact-family','original42','split'),
++ 'extended54':Preset('extended54','Standalone',54,147.83655151374165,192.78,'compact-family','extended54','split'),
++}
++MACRO={'macro3','macro9','macro15'}
++JOINED_36={'wide36','narrow322','compact289','narrow36'}
++MODELS=set(JOINED)|set(SPLIT)|MACRO|{'narrow36'}
++
++def normalize(model='original42',assembly='joined',offset=9.5):
++    # Retain v5 legacy narrow36's actual old source geometry as explicit alias.
++    if model not in MODELS or assembly not in ('joined','split') or float(offset) not in (6.,9.5,12.):raise ValueError('Invalid source model/assembly/offset')
++    offset=float(offset)
++    if model in MACRO: return model,'joined',offset
++    if assembly=='split' and model in JOINED_36:model='split36'
++    if assembly=='joined' and model=='narrow36':model='compact289'
++    if model not in (SPLIT if assembly=='split' else JOINED):raise ValueError('36 standalone is split only')
++    return model,assembly,offset
++
++def selection(model,assembly,offset=9.5):
++    m,a,_=normalize(model,assembly,offset)
++    if m in MACRO:raise ValueError('Macro source selection is separate')
++    return (SPLIT if a=='split' else JOINED)[m]
++
++def payload():
++    return dict(schema=1,joined=[asdict(x) for x in JOINED.values()],split=[asdict(x) for x in SPLIT.values()],legacy_aliases={'joined':{'narrow36':'compact289'},'split':{n:'split36' for n in sorted(JOINED_36)}},scope='Source parameter contract only. Native preview still requires actual generated geometry and hash validation; no full lower or hardware proof.')
+--- a/cad/v22/dec26-configurator-v5/native_assets.py
++++ b/cad/v22/dec26-configurator-v5/native_assets.py
+@@ -6,11 +6,13 @@
+ import sys,json,math,hashlib,struct,subprocess,os
+ from dataclasses import replace
+ import cadquery as cq
++from preset_contract import normalize,selection
+ BASE=Path(__file__).resolve().parent
+ V22=BASE.parent;REPO=V22.parent.parent
+ RUNTIME=BASE/'runtime';RUNTIME.mkdir(exist_ok=True)
+ OLD=V22/'dec26-configurator-compact-candidate'
+ FAM=V22/'dec26-compact36';COMBINED=FAM/'combined-candidate'
++JOINED_FAM=V22/'dec26-joined-family-full-source-ci'
+ CAP_STD=V22/'dec25-followup/standard-cap-transverse'
+ CAP_SADDLE=V22/'dec25-swarm/saddle-v23'
+ MAC15=V22/'dec26-macro15-cold-source-rebuild/source'
+@@ -52,18 +54,27 @@
+   caps[n]=save(q,d,n)
+  a=dict(scope='Actual standard and saddle source-native cap BReps; direct review tessellation, not a physical cap-seat certification.',caps=caps,source_evidence=evidence)
+  catalog.write_text(json.dumps(a,indent=2));return a
+-def family_source():
+- for p in (FAM,COMBINED):sys.path.insert(0,str(p))
++def family_source(contract):
++ # Each actual preview runs in its own subprocess. Refuse mixed module imports
++ # if another family was already loaded into the same Python interpreter.
++ paths=(JOINED_FAM,) if contract.source_family=='joined-family' else (FAM,COMBINED)
++ expected=(paths[-1]/'family.py').resolve()
++ current=sys.modules.get('family')
++ if current is not None and Path(current.__file__).resolve()!=expected:raise RuntimeError('Native family changed; use a fresh preview subprocess')
++ for p in paths:sys.path.insert(0,str(p))
+  import family
+- return family
++ assert Path(family.__file__).resolve()==expected
++ return family,paths
++
+ def rrect(cx,cy,w,d,r,z0,z1):
+  w0=cq.Sketch().rect(w,d).vertices().fillet(r)._faces.Faces()[0].outerWire().translate((cx,cy,z0))
+  return cq.Solid.extrudeLinear(w0,[],V(0,0,z1-z0))
+ def family_bodies(model,assembly,offset):
+- f=family_source()
+- name='split36' if assembly=='split' and model in ('narrow36','wide36','split36') else model
+- preset=f.resolve(name)
+- if name=='wide36':preset=replace(preset,outward_offset_mm=offset)
++ contract=selection(model,assembly,offset)
++ model,assembly,offset=normalize(model,assembly,offset)
++ f,paths=family_source(contract)
++ preset=f.resolve(contract.source_preset)
++ if model=='wide36':preset=replace(preset,outward_offset_mm=offset)
+  if assembly=='split' and preset.outward_offset_mm:preset=replace(preset,outward_offset_mm=0.)
+  parts,meta=f.build_assembly_stock(preset,electronics=f.Electronics(mode=assembly))
+  tool,well_meta=(f.build_split_rounded_well(preset) if assembly=='split' else f.build_rounded_well(preset))
+@@ -81,8 +92,21 @@
+  # family_spec's key frame is the actual native family layout, no JS copy.
+  for k in keys:k['z']=17.
+  scope='Native '+('independent two-half'if assembly=='split' else 'joined three-piece')+' stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification.'
+- if model=='narrow36' and assembly=='joined':scope+=' 289mm latest compact candidate, not an integrated release.'
+- evidence=[pin(p)for p in (COMBINED/'family.py',COMBINED/'split_stock.py',FAM/'case_outer.py',FAM/'cap_well_round.py',FAM/'family_rim.py',FAM/'layout_exact.py',FAM/'seam_native.py')]
++ # Guard actual source metadata AND native body bounds against the public SKU.
++ width=(specs['split_contract']['half_width_mm'] if assembly=='split' else specs['stock_width_mm'])
++ depth=specs['stock_depth_mm']
++ assert len(keys)==contract.keys and abs(width-contract.width_mm)<1e-6 and abs(depth-contract.depth_mm)<1e-6,(contract,width,depth,len(keys))
++ bbs={n:q.BoundingBox() for n,q in result.items()}
++ if assembly=='joined':
++  assert abs(max(b.xmax for b in bbs.values())-min(b.xmin for b in bbs.values())-contract.width_mm)<.01
++  assert abs(max(b.ymax for b in bbs.values())-min(b.ymin for b in bbs.values())-contract.depth_mm)<.01
++ else:
++  assert all(abs(b.xlen-contract.width_mm)<.01 and abs(b.ylen-contract.depth_mm)<.01 for b in bbs.values())
++ specs['preview_contract']={'model':model,'source_preset':contract.source_preset,'source_family':contract.source_family,'width_mm':contract.width_mm,'depth_mm':contract.depth_mm,'native_body_bounds_mm':{n:[b.xmin,b.ymin,b.zmin,b.xmax,b.ymax,b.zmax]for n,b in bbs.items()}}
++ if model=='compact289':scope+=' 289mm native compact candidate, not an integrated release.'
++ if model=='narrow322':scope+=' 322mm native narrow source, not a compact substitute or integrated release.'
++ libpaths=(paths[-1]/'family.py',paths[-1]/'split_stock.py',paths[0]/'case_outer.py',paths[0]/'cap_well_round.py',paths[0]/'family_rim.py',paths[0]/'layout_exact.py',paths[0]/'seam_native.py',BASE/'preset_contract.py')
++ evidence=[pin(p)for p in libpaths]
+  return result,keys,specs,scope,evidence
+ def macro_bodies(model):
+  if model=='macro3':
+@@ -117,9 +141,11 @@
+  keys=[dict(x=x,y=y,z=17.,rotation=0.,profile='standard',hand='whole',source_id=str(i+1))for i,(x,y)in enumerate(ks)]
+  return {'whole':one(body,model)},keys,dict(key_count=len(keys),stock_width_mm=dim[0],stock_depth_mm=dim[1],stock_height_mm=dim[2],pitch_mm=pitch),scope,evidence
+ def catalog_key(model,assembly,offset):
++ model,assembly,offset=normalize(model,assembly,offset)
+  if model.startswith('macro'):return model
+  return f'{model}-{assembly}'+(f'-{offset:g}'.replace('.','p')if model=='wide36'and assembly=='joined'else'')
+ def scene_source(model='original42',assembly='joined',offset=9.5):
++ model,assembly,offset=normalize(model,assembly,offset)
+  key=catalog_key(model,assembly,offset);d=RUNTIME/key;d.mkdir(exist_ok=True)
+  caps=cap_assets()
+  if model.startswith('macro'):parts,keys,spec,scope,evidence=macro_bodies(model)
+--- a/cad/v22/dec26-configurator-v5/server.py
++++ b/cad/v22/dec26-configurator-v5/server.py
+@@ -6,16 +6,11 @@
+ from concurrent.futures import ThreadPoolExecutor
+ import argparse,json,subprocess,sys,uuid,math,hashlib,mimetypes,threading,re
+ from native_assets import BASE,REPO,V22,OLD,RUNTIME,digest,stl_info,catalog_key,pin
+-MODELS={'original42','wide36','narrow36','extended54','split36','macro3','macro9','macro15'}
++from preset_contract import MODELS,normalize,payload as preset_payload
+ LOCK=threading.Lock();JOBS={};PREVIEW_POOL=ThreadPoolExecutor(max_workers=1);HEAVY_POOL=ThreadPoolExecutor(max_workers=1)
+ FILES={'/':'index.html','/index.html':'index.html','/style.css':'style.css','/viewer.js':'viewer.js','/app.js':'app.js'}
+ def validate(data):
+- m=data.get('model','original42');a=data.get('assembly','joined');o=float(data.get('offset',9.5))
+- if m not in MODELS or a not in ('joined','split') or o not in (6,9.5,12):raise ValueError('Invalid source model/assembly/offset')
+- if m.startswith('macro'):a='joined'
+- if a=='split' and m in ('wide36','narrow36'):m='split36'
+- if m=='split36'and a!='split':raise ValueError('36 standalone is split only')
+- return m,a,o
++ return normalize(data.get('model','original42'),data.get('assembly','joined'),data.get('offset',9.5))
+ def setjob(job_id,**kw):
+  with LOCK:JOBS[job_id]=dict(JOBS.get(job_id,{}),**kw)
+ def public_manifest(key):
+@@ -116,6 +111,7 @@
+   path=urlparse(self.path).path
+   try:
+    if path in FILES:return self.send_file(BASE/FILES[path])
++   if path=='/api/preset-contract':return self.send_json(preset_payload())
+    if re.fullmatch(r'/api/status/[a-zA-Z0-9-]+',path):
+     k=path.rsplit('/',1)[-1];j=JOBS.get(k)
+     if j is None:return self.send_json(dict(state='missing'),404)
+--- a/cad/v22/dec26-configurator-v5/app.js
++++ b/cad/v22/dec26-configurator-v5/app.js
+@@ -1,6 +1,6 @@
+ (()=>{'use strict';
+ const $=id=>document.getElementById(id);
+-const joined=[['narrow36','36','Narrow',289,185],['wide36','36','Full width',360,185],['original42','42','Original',360,185],['extended54','54','Extended',360,204]];
++const joined=[['wide36','36','Full width · 360',360,185],['narrow322','36','Narrow · 322',322,185],['compact289','36','Compact · 289',289,185],['original42','42','Original',360,185],['extended54','54','Extended',360,204]];
+ const split=[['split36','36','Standalone',128.8,173.78],['original42','42','Standalone',147.8,173.78],['extended54','54','Standalone',147.8,192.78]];
+ const macro=[['macro3','3','Fit sample',70.1,40],['macro9','9','Compact',92,84],['macro15','15','Desk pad',116,148]];
+ let product='keyboard',architecture='joined',model='original42',offset=9.5,spacing=0,yaw=0,view='fast',camera='iso',revision=0,manifest=null,meshData=new Map(),activeMeshes=[],rendered=null,buildOutput=null,buildInspect=false,requestBusy=false,renderGeneration=0;
+@@ -28,14 +28,14 @@
+  $('modelDepth').textContent=Number(d).toFixed(1).replace(/\.0$/,'');$('familyName').textContent=(r[2]+' '+r[1]).toUpperCase();$('viewTitle').textContent=product==='macro'?'Macro '+r[1]:'Porta John '+r[1]+(architecture==='split'?' Split':'');
+  $('viewSubtitle').textContent=product==='macro'?r[2]+' · native review geometry':architecture==='split'?'Independent halves · native rounded capwell review':'Joined · native rounded capwell review';
+  $('wideControls').hidden=!(model==='wide36'&&architecture==='joined');$('splitControls').hidden=architecture!=='split'||product==='macro';
+- $('buildScope').hidden=!(model==='original42'&&architecture==='joined');$('proofKind').textContent=model==='macro3'?'Solid fit sample':model==='narrow36'&&architecture==='joined'?'289 mm compact candidate':'Native upper well';
++ $('buildScope').hidden=!(model==='original42'&&architecture==='joined');$('proofKind').textContent=model==='macro3'?'Solid fit sample':model==='compact289'&&architecture==='joined'?'289 mm compact candidate':model==='narrow322'&&architecture==='joined'?'322 mm narrow candidate':'Native upper well';
+  $('proofScope').textContent=model==='macro3'?'Actual full negative sample; physical fit pending.':model==='macro9'?'Native stock/well study only; electronics not recovered.':'Actual stock, rounded well and provisional cap placement. Full switches/electronics not included.';
+  $('buildLabel').textContent=model==='macro3'?'Build solid sample':model==='original42'&&architecture==='joined'?'Build upper seats':'Export upper proof';
+  $('build').disabled=!manifest||requestBusy;$('download').disabled=!manifest;
+ }
+ function changeProduct(next){if(product===next)return;product=next;architecture='joined';model=next==='macro'?'macro9':'original42';loadPreview()}
+ $('keyboardTab').onclick=()=>changeProduct('keyboard');$('macroTab').onclick=()=>changeProduct('macro');
+-function changeAssembly(a){if(architecture===a)return;architecture=a;if(a==='split'&&(model==='narrow36'||model==='wide36'))model='split36';if(a==='joined'&&model==='split36')model='narrow36';spacing=yaw=0;$('splitSpacing').value=0;$('splitYaw').value=0;$('spacingValue').textContent='0 mm';$('yawValue').textContent='0°';loadPreview()}
++function changeAssembly(a){if(architecture===a)return;architecture=a;if(a==='split'&&['wide36','narrow322','compact289','narrow36'].includes(model))model='split36';if(a==='joined'&&model==='split36')model='narrow322';spacing=yaw=0;$('splitSpacing').value=0;$('splitYaw').value=0;$('spacingValue').textContent='0 mm';$('yawValue').textContent='0°';loadPreview()}
+ $('joined').onclick=()=>changeAssembly('joined');$('split').onclick=()=>changeAssembly('split');
+ $('wideOffset').onchange=()=>{offset=Number($('wideOffset').value);loadPreview()};
+ function arrangement(){spacing=Number($('splitSpacing').value);yaw=Number($('splitYaw').value);$('spacingValue').textContent=spacing+' mm';$('yawValue').textContent=yaw+'°';rendered=null;renderGeneration++;if(manifest&&view==='fast'&&!buildInspect)applyScene(false);if(view==='studio')openStudio(false)}
+--- a/cad/v22/dec26-configurator-v5/README.md
++++ b/cad/v22/dec26-configurator-v5/README.md
+@@ -31,7 +31,7 @@
+ ## UI
+ 
+ - Choose **Keyboard** or **Macropad**, then the layout. Keyboard presets:
+-  36 narrow (latest 289mm compact candidate), 36 full width, 42 original,
++  36 full-width 360mm (shoulders open), 36 narrow 322mm, 36 compact 289mm, 42 original,
+   54 extended. **Split** gives standalone 36/42/54, no duplicate wide/narrow.
+ - Fast preview is actual native BRep tessellation. Body and cap models are
+   generated from source, with real depth buffering, shared GPU meshes,
+@@ -59,11 +59,9 @@
+ There is **no procedural cap proxy** in the V5 viewer. Standard and saddle
+ meshes are regenerated by the accepted native shell/loft/dish source in
+ `dec25-followup/standard-cap-transverse` and `dec25-swarm/saddle-v23`.
+-The actual shared body source is the compact-family combined candidate
+-(`dec26-compact36`), including native wrist stock, joined seams/standalone
+-closed outlines, rounded-well analytic arcs and 1mm equal-offset inner rim.
++The 289mm compact candidate and legacy previews use the compact-family combined candidate (`dec26-compact36`). The 322mm narrow preview uses the independent committed `dec26-joined-family-full-source-ci` native source (preset `narrow36`, no compact shift), including its own compatible family/rim modules. Native wrist stock, joined seams/standalone closed outlines, rounded-well analytic arcs and 1mm equal-offset inner rim remain source features. The API legacy joined `narrow36` alias still resolves to `compact289` (the historical geometry); new canonical IDs are `wide36`, `narrow322`, `compact289`. All joined 36 IDs collapse to `split36` for standalone. `/api/preset-contract` exposes canonical dimensions and source mapping without generating CAD.
+ The cap pose uses the prior Z17 nominal review datum, **not measured engagement**.
+-The latest 289mm narrow layout is an actual source candidate, not a release.
++Both 322mm narrow and 289mm compact layouts are actual distinct native source candidates, not a release. Preview geometry remains upper-well scope only.
+ 
+ Macropad 3 is actual native fixed full-negative solid sample source. Macro9
+ is an explicitly native 92×84 stock/well **study**; its later integrated
+--- a/cad/v22/dec26-configurator-v5/tests/http_smoke.py
++++ b/cad/v22/dec26-configurator-v5/tests/http_smoke.py
+@@ -42,8 +42,8 @@
+   p=preview('original42');assert len(p['keys'])==42
+   report.append(dict(model='original42',keys=42,instances=len(p['instances']),asset_count=len(p['assets']),source=p['source_evidence']))
+   if u.all:
+-   for m,aa,n in [('narrow36','joined',36),('wide36','joined',36),('extended54','joined',54),('split36','split',36),('original42','split',42),('extended54','split',54),('macro3','joined',3),('macro9','joined',9),('macro15','joined',15)]:
+-    q=preview(m,aa);assert len(q['keys'])==n;report.append(dict(model=m,assembly=aa,keys=n,instances=len(q['instances']),asset_count=len(q['assets']),stock_width_mm=q['spec'].get('stock_width_mm'),scope=q['scope']))
++   for m,aa,n in [('narrow322','joined',36),('compact289','joined',36),('wide36','joined',36),('extended54','joined',54),('split36','split',36),('original42','split',42),('extended54','split',54),('macro3','joined',3),('macro9','joined',9),('macro15','joined',15)]:
++    q=preview(m,aa);assert len(q['keys'])==n;assert m not in ('narrow322','compact289') or abs(q['spec']['stock_width_mm']-{'narrow322':322,'compact289':289}[m])<1e-6;report.append(dict(model=m,assembly=aa,keys=n,instances=len(q['instances']),asset_count=len(q['assets']),stock_width_mm=q['spec'].get('stock_width_mm'),scope=q['scope']))
+   if u.studio:
+    j=post('/api/render',dict(key=p['key'],quality='draft',material='graphite',camera='iso',spacing=0,yaw=0))['job'];s=wait(j,{'rendered'});img=get(s['image']);assert img.startswith(b'\x89PNG\r\n\x1a\n') and s['meta']['native_mesh_only'];report.append(dict(studio=s['meta'],png_bytes=len(img),job=j));(R/'runtime/native-studio-proof.png').write_bytes(img);print('Actual native Cycles PNG',len(img),flush=True)
+   if u.build:
+--- /dev/null
++++ b/cad/v22/dec26-configurator-v5/tests/preset_contract_test.py
+@@ -0,0 +1,31 @@
++"""Lightweight source metadata/API tests only. Never generate CAD or placeholder meshes."""
++from pathlib import Path
++import json,sys,unittest,subprocess,os,threading,urllib.request
++ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
++import preset_contract as c
++import server
++from native_assets import catalog_key
++class Contract(unittest.TestCase):
++ def test_public_joined_widths_and_alias(self):
++  self.assertEqual([(c.JOINED[n].width_mm,c.JOINED[n].source_preset,c.JOINED[n].source_family)for n in ['wide36','narrow322','compact289']],[(360,'wide36','compact-family'),(322,'narrow36','joined-family'),(289,'narrow36','compact-family')]);self.assertEqual(server.validate(dict(model='narrow36',assembly='joined')),('compact289','joined',9.5));self.assertEqual(catalog_key('narrow36','joined',9.5),'compact289-joined');self.assertEqual(len({catalog_key(x,'joined',9.5)for x in ['wide36','narrow322','compact289']}),3)
++ def test_split_canonicalization(self):
++  self.assertEqual(set(c.SPLIT),{'split36','original42','extended54'})
++  for n in ['wide36','narrow36','narrow322','compact289','split36']:
++   self.assertEqual(server.validate(dict(model=n,assembly='split'))[0],'split36');self.assertEqual(catalog_key(n,'split',9.5),'split36-split')
++  with self.assertRaises(ValueError):server.validate(dict(model='split36',assembly='joined'))
++ def test_actual_committed_family_metadata(self):
++  # One fresh subprocess per source family, matching actual preview process model.
++  code="""import sys,json; from preset_contract import selection; from native_assets import family_source; c=selection(sys.argv[1],sys.argv[2]); f,p=family_source(c); x=f.family_spec(f.resolve(c.source_preset),electronics=f.Electronics(mode=sys.argv[2])); print(json.dumps(dict(width=x['split_contract']['half_width_mm'] if sys.argv[2]=='split' else x['stock_width_mm'],depth=x['stock_depth_mm'],keys=len(x['keys']),source=f.__file__)))"""
++  for n,a,w,d,count in [('wide36','joined',360,185,36),('narrow322','joined',322,185,36),('compact289','joined',289,185,36),('split36','split',128.83655151374165,173.78,36),('original42','split',147.83655151374165,173.78,42),('extended54','split',147.83655151374165,192.78,54)]:
++   q=subprocess.run([sys.executable,'-c',code,n,a],cwd=ROOT,check=True,capture_output=True,text=True,env=dict(os.environ,PYTHONDONTWRITEBYTECODE='1'));r=json.loads(q.stdout);self.assertAlmostEqual(r['width'],w,places=6);self.assertAlmostEqual(r['depth'],d,places=6);self.assertEqual(r['keys'],count);self.assertIn('dec26-joined-family-full-source-ci' if n=='narrow322' else 'dec26-compact36',r['source'])
++ def test_actual_metadata_http_endpoint(self):
++  # Real HTTP GET, no POST /api/preview, no geometry/render job scheduled.
++  h=server.ThreadingHTTPServer(('127.0.0.1',0),server.H);t=threading.Thread(target=h.serve_forever,daemon=True);t.start()
++  try:
++   with urllib.request.urlopen(f'http://127.0.0.1:{h.server_port}/api/preset-contract',timeout=5)as r:self.assertEqual(json.load(r),c.payload())
++   self.assertFalse(server.JOBS)
++  finally:h.shutdown();h.server_close();t.join(timeout=5)
++ def test_ui_names(self):
++  s=(ROOT/'app.js').read_text();self.assertIn("['wide36','36','Full width · 360',360,185]",s);self.assertIn("['narrow322','36','Narrow · 322',322,185]",s);self.assertIn("['compact289','36','Compact · 289',289,185]",s)
++  split=s.split('const split=')[1].split(';')[0];self.assertNotIn('wide36',split);self.assertNotIn('compact289',split);self.assertNotIn('narrow322',split)
++if __name__=='__main__':unittest.main()

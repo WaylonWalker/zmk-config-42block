@@ -1,0 +1,10 @@
+Source branch: a3aa6aeae28826c1612ba841fed81b34b90f6c67
+AST check changed Python sources: PASS
+Unified patch git apply --check against committed original V5 files: PASS
+Actual metadata contract tests: 5/5 PASS in 20.672 seconds.
+- test_actual_committed_family_metadata: PASS (fresh child interpreter source metadata for six layouts)
+- test_actual_metadata_http_endpoint: PASS (real HTTP GET 200; no queued jobs)
+- test_public_joined_widths_and_alias: PASS
+- test_split_canonicalization: PASS
+- test_ui_names: PASS
+No heavy CAD or render generated, no full native HTTP smoke executed.

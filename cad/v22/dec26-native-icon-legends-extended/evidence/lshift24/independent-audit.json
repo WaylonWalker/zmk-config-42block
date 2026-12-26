@@ -1,0 +1,150 @@
+{
+  "scope": "native CAD partition and unchanged binary STL independent audit; no physical fit, slicer or global crossing certification",
+  "positions": [
+    {
+      "position": 24,
+      "profile": "standard",
+      "labels": [
+        "L Shift",
+        null,
+        null
+      ],
+      "icons": [
+        {
+          "file": "ivory-legend-0.stl",
+          "kind": "shift",
+          "firmware_label": "LShft",
+          "designed_stroke_mm": 0.8,
+          "requested_outline_scale_mm": 6.8999999999999995,
+          "actual_native_component_count": 1
+        }
+      ],
+      "raw": [
+        {
+          "file": "cap-with-inlay-recess.stl",
+          "expected_components": 1,
+          "independent": {
+            "input": "native-lshift-review/24-left-17/cap-with-inlay-recess.stl",
+            "sha256": "bc04191479a6b8c9294f2655277bb01fad6d8c61541cd205df649c935c4803e5",
+            "passed": true,
+            "faces": 49678,
+            "audited_faces": 49678,
+            "vertices": 24841,
+            "edges": 74517,
+            "edge_face_components": 1,
+            "expected_components": 1,
+            "component_count_matches": true,
+            "repeated_vertex_faces": 0,
+            "duplicate_faces": 0,
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "inconsistent_winding_edges": 0,
+            "nonmanifold_vertices": 0,
+            "disconnected_vertex_links": 0,
+            "vertex_link_examples": [],
+            "zero_area_faces": 0,
+            "nonfinite_normal_faces": 0,
+            "signed_volume_mm3": 1083.8624319149285
+          }
+        },
+        {
+          "file": "ivory-legend-0.stl",
+          "expected_components": 1,
+          "independent": {
+            "input": "native-lshift-review/24-left-17/ivory-legend-0.stl",
+            "sha256": "03b3e9188d28bd4a7a59fd2b8043d11f60c7f5defd5f4a1f922f99cbaa1e96e5",
+            "passed": true,
+            "faces": 1068,
+            "audited_faces": 1068,
+            "vertices": 534,
+            "edges": 1602,
+            "edge_face_components": 1,
+            "expected_components": 1,
+            "component_count_matches": true,
+            "repeated_vertex_faces": 0,
+            "duplicate_faces": 0,
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "inconsistent_winding_edges": 0,
+            "nonmanifold_vertices": 0,
+            "disconnected_vertex_links": 0,
+            "vertex_link_examples": [],
+            "zero_area_faces": 0,
+            "nonfinite_normal_faces": 0,
+            "signed_volume_mm3": 4.381108943534215
+          }
+        }
+      ],
+      "exact_material_difference_mm3": [
+        0,
+        0
+      ],
+      "projected_per_component": {
+        "ivory-legend-0.stl": {
+          "file": "ivory-legend-0.stl",
+          "pixel_mm": 0.02,
+          "actual_raw_components": 1,
+          "components": [
+            {
+              "raw_component": 0,
+              "triangles": 1068,
+              "bounds_xy": [
+                -3.0352654457092285,
+                -0.1875,
+                3.0352933406829834,
+                5.787424564361572
+              ],
+              "screens": [
+                {
+                  "nozzle_mm": 0.4,
+                  "before_components": 1,
+                  "after_components": 1,
+                  "retained_percent": 99.91421463498327,
+                  "nonempty": true,
+                  "component_preserved": true
+                },
+                {
+                  "nozzle_mm": 0.2,
+                  "before_components": 1,
+                  "after_components": 1,
+                  "retained_percent": 99.97140487832776,
+                  "nonempty": true,
+                  "component_preserved": true
+                }
+              ]
+            }
+          ],
+          "limits": "Individual native glyph projection screen, not a slicer or print certification. Whole-color raster screen remains unchanged.",
+          "pass_each": {
+            "0.4": true,
+            "0.2": true
+          }
+        }
+      },
+      "source_raw_audit_sha256": "ece13f4dcb1c87a639b13941791f121bbc9d6f313b1ac6070cf4b4c3c35f2141",
+      "source_inlay_audit_sha256": "de80cce2b8e494b4f7aeb8c63aefdcc0fd129e52884bfa90321f04356197cbc0"
+    }
+  ],
+  "positions_count": 1,
+  "expected_positions": [
+    24
+  ],
+  "all_42": false,
+  "mapped_override_positions": [
+    0,
+    11,
+    12,
+    17,
+    18,
+    19,
+    24,
+    36,
+    37,
+    38,
+    39,
+    41
+  ],
+  "map_sha256": "7700bfb7abb4da064bae367743dc9fd7d42b7178f56a9501b3717bc50892063b",
+  "original_font_sha256": "91be837d35c480fed6cf2eeab95f78f5d868dbce9bdfcbfcc065bd053be47f1b",
+  "normalized_font_sha256": "1389daff567516dab23498702718d8377b13a86c15cc061fb7722b393dc9dd42"
+}

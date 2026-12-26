@@ -1,0 +1,116 @@
+{
+  "scope": "bounded post-reset native replay; actual source frame/keeper/headers and original native feature tools, not full case or physical fit",
+  "core": {
+    "rail_bottom": 6.830000000000001,
+    "rail_top": 11.23,
+    "rail_span": 33.94,
+    "core_width": 20.04,
+    "front": -39.93,
+    "end": -5.99,
+    "stop_y": -6.24,
+    "mounts": false
+  },
+  "static": {
+    "frame": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "female-metal": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "female-housing": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "male-metal": {
+      "lower": 0.0,
+      "upper": 0.0
+    },
+    "male-housing": {
+      "lower": 0.0,
+      "upper": 0.0
+    }
+  },
+  "capture": [
+    {
+      "axis": 0,
+      "sign": -1,
+      "distance_mm": 0.4,
+      "frame_contact_mm3": 25.47977596824923,
+      "female_metal_contact_mm3": 0.0
+    },
+    {
+      "axis": 0,
+      "sign": 1,
+      "distance_mm": 0.4,
+      "frame_contact_mm3": 25.479775968249726,
+      "female_metal_contact_mm3": 0.0
+    },
+    {
+      "axis": 1,
+      "sign": -1,
+      "distance_mm": 0.5,
+      "frame_contact_mm3": 5.118510594380879,
+      "female_metal_contact_mm3": 0.0
+    },
+    {
+      "axis": 1,
+      "sign": 1,
+      "distance_mm": 0.4,
+      "frame_contact_mm3": 0.15359999999999852,
+      "female_metal_contact_mm3": 0.0
+    },
+    {
+      "axis": 2,
+      "sign": -1,
+      "distance_mm": 0.35,
+      "frame_contact_mm3": 6.09232771578966,
+      "female_metal_contact_mm3": 0.0
+    },
+    {
+      "axis": 2,
+      "sign": 1,
+      "distance_mm": 0.4,
+      "frame_contact_mm3": 0.7611390587780291,
+      "female_metal_contact_mm3": 0.0
+    }
+  ],
+  "top_entry": [
+    {
+      "z": 0,
+      "lower_overlap_mm3": 0.0
+    },
+    {
+      "z": 0.25,
+      "lower_overlap_mm3": 0.0
+    },
+    {
+      "z": 0.5,
+      "lower_overlap_mm3": 0.0
+    },
+    {
+      "z": 1,
+      "lower_overlap_mm3": 0.0
+    },
+    {
+      "z": 2,
+      "lower_overlap_mm3": 0.0
+    },
+    {
+      "z": 4,
+      "lower_overlap_mm3": 0.0
+    },
+    {
+      "z": 8,
+      "lower_overlap_mm3": 0.0
+    },
+    {
+      "z": 14,
+      "lower_overlap_mm3": 0.0
+    }
+  ],
+  "local_static_pass": true,
+  "local_positive_frame_capture_pass": true,
+  "local_top_entry_pass": true
+}
