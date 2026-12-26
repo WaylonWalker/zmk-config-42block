@@ -1,0 +1,14 @@
+{
+  "min_distance_mm": 2.0148268188290097,
+  "point_on_thumb_tool": [
+    41.71407320914078,
+    25.96843733895483,
+    0.7999995446285527
+  ],
+  "point_on_battery_tool": [
+    39.71028388354955,
+    25.757830006416775,
+    0.800000241130693
+  ],
+  "reason": "AABB+1mm guard overlaps; exact shape clearance distance determined independently"
+}

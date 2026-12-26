@@ -1,0 +1,256 @@
+{
+  "status": "actual native full 15-key narrow merged candidate; physical fit and slicer not certified",
+  "parameters": {
+    "depth": 14.4,
+    "body": 18,
+    "horizontal_width": 8,
+    "x0": -51.5,
+    "x1": 50,
+    "y": -30.4,
+    "end_radius": 5,
+    "col_x_offset": -6.9,
+    "col_width": 2.4,
+    "col_depth": 2.1,
+    "row_y_offset": 14,
+    "row_branch_x": 6.9,
+    "row_trace_radius": 1,
+    "row_trace_z": 0.9,
+    "row_branch_z": 0.8,
+    "row_side_x": -52.75,
+    "row_side_width": 4.5,
+    "row_side_depth": 14.4,
+    "row_turn_radius": 4,
+    "crossing_x_shift": 0.6,
+    "crossing_width": 3.2,
+    "crossing_depth": 2.3,
+    "wire_assumed_diameter": 0.8,
+    "stock_width": 116,
+    "shared_spur_x": -49,
+    "shared_spur_end_y": -45.5,
+    "bend_end_radius": 5,
+    "stock_left": -59,
+    "stock_right": 57,
+    "back_y": 57,
+    "front_y": -91,
+    "rear_screw_y": 49.5,
+    "front_screw_y": -83.5,
+    "rear_screw_x": 38,
+    "center_screw_x": 10,
+    "front_right_screw_x": 49
+  },
+  "junction": {
+    "row_column_overlap_mm3": 240.74348249712986,
+    "spur_column_overlap_mm3": 245.0448601782422
+  },
+  "steps": [
+    {
+      "stage": "five full native MX row 1",
+      "removed_mm3": 9235.815134177305,
+      "valid": true,
+      "method": "single native multi-tool boolean"
+    },
+    {
+      "stage": "five full native MX row 2",
+      "removed_mm3": 8937.363934084686,
+      "valid": true,
+      "method": "single native multi-tool boolean"
+    },
+    {
+      "stage": "five full native MX row 3",
+      "removed_mm3": 8937.363934702036,
+      "valid": true,
+      "method": "single native multi-tool boolean"
+    },
+    {
+      "stage": "native merged full-depth cavity",
+      "removed_mm3": 15803.780917845463,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    },
+    {
+      "stage": "battery_M4",
+      "removed_mm3": 644.9574677247729,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    },
+    {
+      "stage": "nRF",
+      "removed_mm3": 20883.58669752424,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    },
+    {
+      "stage": "power",
+      "removed_mm3": 1633.3258569766476,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    },
+    {
+      "stage": "reset",
+      "removed_mm3": 1062.215227940731,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    },
+    {
+      "stage": "battery_cavity",
+      "removed_mm3": 16564.39167664814,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    },
+    {
+      "stage": "battery_rim",
+      "removed_mm3": 2.9151502531021833e-05,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    },
+    {
+      "stage": "battery_latch",
+      "removed_mm3": 415.9891164425353,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    },
+    {
+      "stage": "five 2.1mm column routes",
+      "removed_mm3": 1051.816018301004,
+      "valid": true,
+      "method": "single native multi-tool boolean"
+    },
+    {
+      "stage": "three native row traces",
+      "removed_mm3": 826.0023528939346,
+      "valid": true,
+      "method": "single native multi-tool boolean"
+    },
+    {
+      "stage": "five native row branches 1",
+      "removed_mm3": 99.44380193564575,
+      "valid": true,
+      "method": "single native multi-tool boolean"
+    },
+    {
+      "stage": "five native row branches 2",
+      "removed_mm3": 99.44449002930196,
+      "valid": true,
+      "method": "single native multi-tool boolean"
+    },
+    {
+      "stage": "five native row branches 3",
+      "removed_mm3": 69.6636357587995,
+      "valid": true,
+      "method": "single native multi-tool boolean"
+    },
+    {
+      "stage": "actual front power/reset service routes",
+      "removed_mm3": 205.83706831920426,
+      "valid": true,
+      "method": "single native multi-tool boolean"
+    },
+    {
+      "stage": "native M4 pilot recess 1",
+      "removed_mm3": 644.9574421072903,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    },
+    {
+      "stage": "native M4 pilot recess 2",
+      "removed_mm3": 644.9574534676503,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    },
+    {
+      "stage": "native M4 pilot recess 3",
+      "removed_mm3": 644.9574662608793,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    },
+    {
+      "stage": "native M4 pilot recess 4",
+      "removed_mm3": 644.9574720447708,
+      "valid": true,
+      "method": "native serial-tool boolean"
+    }
+  ],
+  "M4_guards": [
+    {
+      "xy": [
+        -38,
+        49.5
+      ],
+      "outside_or_preexisting_cut_mm3": 0.0
+    },
+    {
+      "xy": [
+        38,
+        49.5
+      ],
+      "outside_or_preexisting_cut_mm3": 0.0
+    },
+    {
+      "xy": [
+        10,
+        -83.5
+      ],
+      "outside_or_preexisting_cut_mm3": 0.0
+    },
+    {
+      "xy": [
+        49,
+        -83.5
+      ],
+      "outside_or_preexisting_cut_mm3": 0.0
+    }
+  ],
+  "marker_volumes": [
+    0.0009817477042467905,
+    0.0009817477042467905,
+    0.0009817477042467987,
+    0.0009817477042468011,
+    0.0009817477042468011,
+    0.0009817477042468028,
+    0.0009817477042468028,
+    0.0009817477042468054,
+    0.0009817477042468054,
+    0.0009817477042468094,
+    0.0009817477042468109,
+    0.0009817477042468159,
+    0.0009817477042468159,
+    0.0009817477042468174,
+    0.0009817477042468174
+  ],
+  "expected_marker_volume": 0.0009817477042468104,
+  "part_overlap_mm3": {
+    "body_cover": 0.0,
+    "body_battery_door": 0.0,
+    "cover_battery_door": 0.0
+  },
+  "case_raw": {
+    "triangles": 642799,
+    "degenerate": 5,
+    "boundary_edges": 5,
+    "nonmanifold_edges": 5,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 172669.8304454796,
+    "topology_pass": false
+  },
+  "bottom-cover_raw": {
+    "triangles": 8040,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 29775.838328860613,
+    "topology_pass": true
+  },
+  "battery-door_raw": {
+    "triangles": 3760,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 4299.450443185668,
+    "topology_pass": true
+  }
+}

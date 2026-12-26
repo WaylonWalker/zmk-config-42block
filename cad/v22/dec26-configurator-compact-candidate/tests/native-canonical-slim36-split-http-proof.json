@@ -1,0 +1,860 @@
+{
+  "status": "NATIVE_FAMILY_INDEPENDENT_CLOSED_STOCK",
+  "mode": "family-independent",
+  "family": "split36",
+  "family_stage": "independent",
+  "valid": true,
+  "solids": 2,
+  "keys": 0,
+  "planned_key_count": 36,
+  "volume_mm3": 805776.3329283302,
+  "parts": [
+    {
+      "label": "left",
+      "valid": true,
+      "step_reload_valid": true,
+      "volume_mm3": 402888.16573418677,
+      "mesh_audit_passed": true,
+      "mesh": {
+        "triangles": 7952,
+        "vertices_exact_float32": 3978,
+        "zero_area_triangles": 0,
+        "duplicate_triangles": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "components": 1,
+        "signed_volume_mm3": 402815.38110978965,
+        "directed_strict_intersections": 0,
+        "directed_aabb_candidate_pairs": 19132,
+        "limitations": "Excludes shared-vertex pairs and coplanar overlaps; not a comprehensive strict certificate."
+      },
+      "print_orientation": {
+        "orientation": "Z+ up, STL base at minimum Z",
+        "bed_z_mm": 0.0,
+        "downward_faces_away_from_bed": {
+          "triangles": 7,
+          "area_mm2": 30.462032971936505,
+          "z_range_mm": [
+            0.0,
+            11.99596881866455
+          ]
+        },
+        "downward_steeper_than_45deg_from_vertical": {
+          "triangles": 0,
+          "area_mm2": 0.0,
+          "z_range_mm": null
+        },
+        "near_horizontal_downward_faces": {
+          "triangles": 0,
+          "area_mm2": 0.0,
+          "z_range_mm": null
+        },
+        "status": "REQUIRES_SLICER_BRIDGE_AND_PHYSICAL_PROOF",
+        "limits": "Counts potentially unsupported downward surface area only. Some are designed bridges; no bridge span or support eligibility established. Empty risk count is not certification."
+      }
+    },
+    {
+      "label": "right",
+      "valid": true,
+      "step_reload_valid": true,
+      "volume_mm3": 402888.1671941434,
+      "mesh_audit_passed": true,
+      "mesh": {
+        "triangles": 7952,
+        "vertices_exact_float32": 3978,
+        "zero_area_triangles": 0,
+        "duplicate_triangles": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "components": 1,
+        "signed_volume_mm3": 402815.38102929963,
+        "directed_strict_intersections": 0,
+        "directed_aabb_candidate_pairs": 18790,
+        "limitations": "Excludes shared-vertex pairs and coplanar overlaps; not a comprehensive strict certificate."
+      },
+      "print_orientation": {
+        "orientation": "Z+ up, STL base at minimum Z",
+        "bed_z_mm": 0.0,
+        "downward_faces_away_from_bed": {
+          "triangles": 7,
+          "area_mm2": 30.462032971936505,
+          "z_range_mm": [
+            0.0,
+            11.99596881866455
+          ]
+        },
+        "downward_steeper_than_45deg_from_vertical": {
+          "triangles": 0,
+          "area_mm2": 0.0,
+          "z_range_mm": null
+        },
+        "near_horizontal_downward_faces": {
+          "triangles": 0,
+          "area_mm2": 0.0,
+          "z_range_mm": null
+        },
+        "status": "REQUIRES_SLICER_BRIDGE_AND_PHYSICAL_PROOF",
+        "limits": "Counts potentially unsupported downward surface area only. Some are designed bridges; no bridge span or support eligibility established. Empty risk count is not certification."
+      }
+    }
+  ],
+  "mesh_audit_passed": true,
+  "outward_offset_mm": 0.0,
+  "shoulder_posture_note": "Standalone split: physical gap/angle user-adjustable; no baked-in yaw or shoulder translation",
+  "stock_width_mm": 328.0,
+  "stock_depth_mm": 173.78,
+  "layout_parameters": {
+    "pitch": 19,
+    "shoulder_gap": 140,
+    "middle_stagger": 8,
+    "ring_stagger": 4,
+    "pinky_stagger": -10,
+    "thumb_offset": 5,
+    "cluster_yaw": 6,
+    "inner_thumb_yaw": -8,
+    "outer_thumb_yaw": 8,
+    "cap_clearance": 20
+  },
+  "stock_parameters": {
+    "half_width": 164.0,
+    "back_y": 65.78,
+    "front_y": -48,
+    "wrist_depth": 60,
+    "palm_tip_width": 70,
+    "palm_root_width": 85,
+    "height": 23,
+    "wrist_start_radius": 40,
+    "wrist_tangent_radius": 80,
+    "wrist_revolve_radius": 60,
+    "wrist_rim_radius": 140,
+    "wrist_center_x": 119.0,
+    "wrist_center_y": -40,
+    "wrist_lift": 1,
+    "blend_radius": 20,
+    "outside_corner_radius": 15,
+    "chamfer": 4,
+    "chamfer_fillet": 2
+  },
+  "native_stock_features": [
+    {
+      "feature": "key-envelope driven closed slim extrude",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 415568.49087756826,
+      "faces": 13
+    },
+    {
+      "feature": "source wrist subtract",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 408205.4874658046,
+      "faces": 15
+    },
+    {
+      "feature": "source R20 palm transition",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 408190.18744509446,
+      "faces": 16
+    },
+    {
+      "feature": "source R15 preserves palm corners",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 406852.02837405785,
+      "faces": 19
+    },
+    {
+      "feature": "intentional R8 slim finger contour corners",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 406599.98113492073,
+      "faces": 26
+    },
+    {
+      "feature": "source 4mm perimeter chamfer",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 402974.50724925625,
+      "faces": 52
+    },
+    {
+      "feature": "source R2 bevel transitions",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 402888.1671941434,
+      "faces": 112
+    }
+  ],
+  "source_layout": [
+    {
+      "x": 107.99999999999999,
+      "y": 45.99999999999999,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 2,
+      "col": 2,
+      "profile": "standard",
+      "source_id": "r2c2",
+      "hand": "right"
+    },
+    {
+      "x": 126.99999999999999,
+      "y": 42.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 2,
+      "col": 3,
+      "profile": "standard",
+      "source_id": "r2c3",
+      "hand": "right"
+    },
+    {
+      "x": 89.0,
+      "y": 37.99999999999999,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 2,
+      "col": 1,
+      "profile": "standard",
+      "source_id": "r2c1",
+      "hand": "right"
+    },
+    {
+      "x": 70.0,
+      "y": 38.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 2,
+      "col": 0,
+      "profile": "standard",
+      "source_id": "r2c0",
+      "hand": "right"
+    },
+    {
+      "x": 146.0,
+      "y": 27.999999999999993,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 2,
+      "col": 4,
+      "profile": "standard",
+      "source_id": "r2c4",
+      "hand": "right"
+    },
+    {
+      "x": 108.0,
+      "y": 26.999999999999993,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 1,
+      "col": 2,
+      "profile": "standard",
+      "source_id": "r1c2",
+      "hand": "right"
+    },
+    {
+      "x": 126.99999999999997,
+      "y": 22.999999999999993,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 1,
+      "col": 3,
+      "profile": "standard",
+      "source_id": "r1c3",
+      "hand": "right"
+    },
+    {
+      "x": 89.0,
+      "y": 19.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 1,
+      "col": 1,
+      "profile": "standard",
+      "source_id": "r1c1",
+      "hand": "right"
+    },
+    {
+      "x": 70.0,
+      "y": 19.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 1,
+      "col": 0,
+      "profile": "standard",
+      "source_id": "r1c0",
+      "hand": "right"
+    },
+    {
+      "x": 146.0,
+      "y": 8.999999999999995,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 1,
+      "col": 4,
+      "profile": "standard",
+      "source_id": "r1c4",
+      "hand": "right"
+    },
+    {
+      "x": 107.99999999999999,
+      "y": 7.999999999999998,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 0,
+      "col": 2,
+      "profile": "standard",
+      "source_id": "r0c2",
+      "hand": "right"
+    },
+    {
+      "x": 126.99999999999999,
+      "y": 3.9999999999999982,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 0,
+      "col": 3,
+      "profile": "standard",
+      "source_id": "r0c3",
+      "hand": "right"
+    },
+    {
+      "x": 89.0,
+      "y": 0.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 0,
+      "col": 1,
+      "profile": "standard",
+      "source_id": "r0c1",
+      "hand": "right"
+    },
+    {
+      "x": 69.99999999999999,
+      "y": 0.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 0,
+      "col": 0,
+      "profile": "standard",
+      "source_id": "r0c0",
+      "hand": "right"
+    },
+    {
+      "x": 145.99999999999997,
+      "y": -10.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 0,
+      "col": 4,
+      "profile": "standard",
+      "source_id": "r0c4",
+      "hand": "right"
+    },
+    {
+      "x": 95.29441169701634,
+      "y": -20.489050322184948,
+      "rotation": -8,
+      "mirror_x": false,
+      "row": null,
+      "col": null,
+      "profile": "saddle",
+      "source_id": "thumb1",
+      "hand": "right"
+    },
+    {
+      "x": 74.99999999999999,
+      "y": -19.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": null,
+      "col": null,
+      "profile": "saddle",
+      "source_id": "thumb2",
+      "hand": "right"
+    },
+    {
+      "x": 54.705588302983635,
+      "y": -20.489050322184948,
+      "rotation": 8,
+      "mirror_x": false,
+      "row": null,
+      "col": null,
+      "profile": "saddle",
+      "source_id": "thumb3",
+      "hand": "right"
+    },
+    {
+      "x": -107.99999999999999,
+      "y": 45.99999999999999,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 2,
+      "col": 2,
+      "profile": "standard",
+      "source_id": "r2c2",
+      "hand": "left"
+    },
+    {
+      "x": -126.99999999999999,
+      "y": 42.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 2,
+      "col": 3,
+      "profile": "standard",
+      "source_id": "r2c3",
+      "hand": "left"
+    },
+    {
+      "x": -89.0,
+      "y": 37.99999999999999,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 2,
+      "col": 1,
+      "profile": "standard",
+      "source_id": "r2c1",
+      "hand": "left"
+    },
+    {
+      "x": -70.0,
+      "y": 38.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 2,
+      "col": 0,
+      "profile": "standard",
+      "source_id": "r2c0",
+      "hand": "left"
+    },
+    {
+      "x": -146.0,
+      "y": 27.999999999999993,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 2,
+      "col": 4,
+      "profile": "standard",
+      "source_id": "r2c4",
+      "hand": "left"
+    },
+    {
+      "x": -108.0,
+      "y": 26.999999999999993,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 1,
+      "col": 2,
+      "profile": "standard",
+      "source_id": "r1c2",
+      "hand": "left"
+    },
+    {
+      "x": -126.99999999999997,
+      "y": 22.999999999999993,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 1,
+      "col": 3,
+      "profile": "standard",
+      "source_id": "r1c3",
+      "hand": "left"
+    },
+    {
+      "x": -89.0,
+      "y": 19.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 1,
+      "col": 1,
+      "profile": "standard",
+      "source_id": "r1c1",
+      "hand": "left"
+    },
+    {
+      "x": -70.0,
+      "y": 19.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 1,
+      "col": 0,
+      "profile": "standard",
+      "source_id": "r1c0",
+      "hand": "left"
+    },
+    {
+      "x": -146.0,
+      "y": 8.999999999999995,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 1,
+      "col": 4,
+      "profile": "standard",
+      "source_id": "r1c4",
+      "hand": "left"
+    },
+    {
+      "x": -107.99999999999999,
+      "y": 7.999999999999998,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 0,
+      "col": 2,
+      "profile": "standard",
+      "source_id": "r0c2",
+      "hand": "left"
+    },
+    {
+      "x": -126.99999999999999,
+      "y": 3.9999999999999982,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 0,
+      "col": 3,
+      "profile": "standard",
+      "source_id": "r0c3",
+      "hand": "left"
+    },
+    {
+      "x": -89.0,
+      "y": 0.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 0,
+      "col": 1,
+      "profile": "standard",
+      "source_id": "r0c1",
+      "hand": "left"
+    },
+    {
+      "x": -69.99999999999999,
+      "y": 0.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 0,
+      "col": 0,
+      "profile": "standard",
+      "source_id": "r0c0",
+      "hand": "left"
+    },
+    {
+      "x": -145.99999999999997,
+      "y": -10.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": 0,
+      "col": 4,
+      "profile": "standard",
+      "source_id": "r0c4",
+      "hand": "left"
+    },
+    {
+      "x": -95.29441169701634,
+      "y": -20.489050322184948,
+      "rotation": 8,
+      "mirror_x": false,
+      "row": null,
+      "col": null,
+      "profile": "saddle",
+      "source_id": "thumb1",
+      "hand": "left"
+    },
+    {
+      "x": -74.99999999999999,
+      "y": -19.0,
+      "rotation": 0,
+      "mirror_x": false,
+      "row": null,
+      "col": null,
+      "profile": "saddle",
+      "source_id": "thumb2",
+      "hand": "left"
+    },
+    {
+      "x": -54.705588302983635,
+      "y": -20.489050322184948,
+      "rotation": -8,
+      "mirror_x": false,
+      "row": null,
+      "col": null,
+      "profile": "saddle",
+      "source_id": "thumb3",
+      "hand": "left"
+    }
+  ],
+  "scope": "Actual TWO native closed standalone stock halves for split36, 36 planned source positions. Source-generated new inside edges/walls, not center deletion. Finger yaw normalized to 0\u00b0 by a rigid inverse transform preserving all relative thumb angles and distances; 8mm conservative margin from complete native cutter envelope; new shaped inside contour and native R8 finger-region corners. Desk arrangement is adjustable; stock coordinate spacing is not a physical constraint. Uncut stock; no switch holes, controller, USB connectors, M4, wiring, electronics or physical/support-free certificate.",
+  "assembly_mode": "split",
+  "half_width_mm": 128.83655151374165,
+  "nominal_coordinate_span_mm": 328.0,
+  "closed_stock_meta": {
+    "mode": "split",
+    "native_closed_inside_edge": {
+      "inside_x_mm": 35.16344848625836,
+      "conservative_negative_inner_extent_mm": 43.16344848625836,
+      "nominal_inside_wall_margin_mm": 8.0,
+      "parameter": {
+        "inside_wall_margin": 8.0,
+        "edge_margin_mm": 8.0,
+        "finger_corner_radius": 8.0,
+        "transition_run_mm": 20.0,
+        "transition_buffer_mm": 5.0,
+        "palm_corner_radius": 15.0,
+        "rail_start_y": 10.79,
+        "rail_length": 28.5,
+        "wire_sweep_center_y": 8.28,
+        "wire_bend_radius": 2.0,
+        "wire_radius": 1.5
+      },
+      "outline": [
+        [
+          52.0,
+          57.78
+        ],
+        [
+          90.0,
+          65.78
+        ],
+        [
+          126.0,
+          65.78
+        ],
+        [
+          145.0,
+          61.78
+        ],
+        [
+          164.0,
+          47.779999999999994
+        ],
+        [
+          164.0,
+          -108
+        ],
+        [
+          94.0,
+          -108
+        ],
+        [
+          79.0,
+          -48
+        ],
+        [
+          35.16344848625836,
+          -48
+        ],
+        [
+          35.16344848625836,
+          5.779999999999999
+        ],
+        [
+          51.999999999999986,
+          25.78
+        ]
+      ],
+      "inner_path": [
+        [
+          35.16344848625836,
+          -48
+        ],
+        [
+          35.16344848625836,
+          5.779999999999999
+        ],
+        [
+          51.999999999999986,
+          25.78
+        ],
+        [
+          51.999999999999986,
+          57.78
+        ]
+      ],
+      "rear_path": [
+        [
+          52.0,
+          57.78
+        ],
+        [
+          90.0,
+          65.78
+        ],
+        [
+          126.0,
+          65.78
+        ],
+        [
+          145.0,
+          61.78
+        ],
+        [
+          164.0,
+          47.779999999999994
+        ]
+      ],
+      "stages": [
+        {
+          "feature": "key-envelope driven closed slim extrude",
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 415568.49087756826,
+          "faces": 13
+        },
+        {
+          "feature": "source wrist subtract",
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 408205.4874658046,
+          "faces": 15
+        },
+        {
+          "feature": "source R20 palm transition",
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 408190.18744509446,
+          "faces": 16
+        },
+        {
+          "feature": "source R15 preserves palm corners",
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 406852.02837405785,
+          "faces": 19
+        },
+        {
+          "feature": "intentional R8 slim finger contour corners",
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 406599.98113492073,
+          "faces": 26
+        },
+        {
+          "feature": "source 4mm perimeter chamfer",
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 402974.50724925625,
+          "faces": 52
+        },
+        {
+          "feature": "source R2 bevel transitions",
+          "valid": true,
+          "solids": 1,
+          "volume_mm3": 402888.1671941434,
+          "faces": 112
+        }
+      ]
+    },
+    "gear": "two independent closed stock halves; no center deletion or firmware claim"
+  },
+  "split_contract": {
+    "halves": 2,
+    "right_inside_x_mm": 35.16344848625836,
+    "left_inside_x_mm": -35.16344848625836,
+    "negative_conservative_inner_extent_mm": 43.16344848625836,
+    "nominal_inner_margin_mm": 8.0,
+    "right_outline_mm": [
+      [
+        52.0,
+        57.78
+      ],
+      [
+        90.0,
+        65.78
+      ],
+      [
+        126.0,
+        65.78
+      ],
+      [
+        145.0,
+        61.78
+      ],
+      [
+        164.0,
+        47.779999999999994
+      ],
+      [
+        164.0,
+        -108
+      ],
+      [
+        94.0,
+        -108
+      ],
+      [
+        79.0,
+        -48
+      ],
+      [
+        35.16344848625836,
+        -48
+      ],
+      [
+        35.16344848625836,
+        5.779999999999999
+      ],
+      [
+        51.999999999999986,
+        25.78
+      ]
+    ],
+    "inner_path_mm": [
+      [
+        35.16344848625836,
+        -48
+      ],
+      [
+        35.16344848625836,
+        5.779999999999999
+      ],
+      [
+        51.999999999999986,
+        25.78
+      ],
+      [
+        51.999999999999986,
+        57.78
+      ]
+    ],
+    "rear_path_mm": [
+      [
+        52.0,
+        57.78
+      ],
+      [
+        90.0,
+        65.78
+      ],
+      [
+        126.0,
+        65.78
+      ],
+      [
+        145.0,
+        61.78
+      ],
+      [
+        164.0,
+        47.779999999999994
+      ]
+    ],
+    "half_width_mm": 128.83655151374165,
+    "internal_key_cluster_yaw_deg": 0,
+    "local_coordinate_datum_mm": [
+      70.0,
+      0
+    ],
+    "adjustable_physical_spacing": true,
+    "edge_margin_mm": 8.0,
+    "method": "key-envelope driven slim outline, shaped inner wall and native palm/perimeter features"
+  },
+  "http_verified_download_bytes": {
+    "left-stock.step": 1035501,
+    "left-stock.stl": 397684,
+    "right-stock.step": 1048648,
+    "right-stock.stl": 397684
+  }
+}

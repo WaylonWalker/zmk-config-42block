@@ -1,0 +1,18 @@
+[
+  {
+    "stage": "combined-stacked-source-thumb",
+    "valid": true,
+    "solids": 1,
+    "removed_mm3": 481.6247444252367,
+    "components": [
+      {
+        "volume": 291262.47132303,
+        "center": [
+          131.70753545135398,
+          -24.728324635518767,
+          10.208802546480372
+        ]
+      }
+    ]
+  }
+]

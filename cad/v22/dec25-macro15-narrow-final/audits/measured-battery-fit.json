@@ -1,0 +1,65 @@
+{
+  "status": "actual measured rectangular pouch-envelope in native case; taped lead/plug shape still separate verification",
+  "device": "EEMB LP653042 3.7V 820mAh 3Wh owner measured",
+  "params": {
+    "length": 43.5,
+    "width": 29.92,
+    "height": 6.46,
+    "lead_reach_including_plug": 78.04,
+    "floor_clearance": 0.5,
+    "side_clearance": 0.5,
+    "center_x": 12,
+    "center_y": -53.5,
+    "throat_y": -71.0,
+    "throat_x_start": -8,
+    "throat_x_end": -22,
+    "throat_width": 4.5,
+    "throat_depth": 4
+  },
+  "actual_pack_interference_mm3": {
+    "body": 0.0,
+    "cover": 0.0,
+    "door": 0.0
+  },
+  "clearance_envelope": [
+    {
+      "clear_each_side_mm": 0.25,
+      "body_overlap_mm3": 0.0,
+      "door_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "clear_each_side_mm": 0.5,
+      "body_overlap_mm3": 0.0,
+      "door_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "clear_each_side_mm": 0.75,
+      "body_overlap_mm3": 0.7665303688816706,
+      "door_overlap_mm3": 353.4750000000001,
+      "cover_overlap_mm3": 0.0
+    }
+  ],
+  "throat_intersections": {
+    "battery_M4": 0.0,
+    "nRF": 41.50125000000001,
+    "power": 0.0,
+    "reset": 0.0,
+    "battery_cavity": 39.92284731063911,
+    "battery_rim": 2.0102511994556247,
+    "battery_latch": 0.0
+  },
+  "throat_positive_door_overlap": 1.3192450253447603,
+  "throat_measured_pack_overlap": 0.0,
+  "throat_merged_trunk_overlap": 0.0,
+  "throat_new_M4_guard": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "nominal_route_centerline_length_mm": 46.818828548689375,
+  "lead_residual_before_bends_mm": 31.22117145131063,
+  "route_limit": "Orientation terminal facing nRF required for this route estimate; actual connector location and wire bend/taped strain relief are not represented by box. Plug sits in open nRF pocket, do not squeeze pouch or pull on taped terminal."
+}

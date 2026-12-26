@@ -1,0 +1,42 @@
+[
+  {
+    "label": "cone-1-0",
+    "old_minus_new_mm3": 0.0,
+    "new_minus_old_mm3": 0.0,
+    "valid": true,
+    "cone_faces": 9,
+    "raw_strict_pass": false
+  },
+  {
+    "label": "cone-1-45",
+    "old_minus_new_mm3": 0.0,
+    "new_minus_old_mm3": 0.0,
+    "valid": true,
+    "cone_faces": 9,
+    "raw_strict_pass": false
+  },
+  {
+    "label": "cone-2-0",
+    "old_minus_new_mm3": 0.0,
+    "new_minus_old_mm3": 0.0,
+    "valid": true,
+    "cone_faces": 10,
+    "raw_strict_pass": false
+  },
+  {
+    "label": "cone-2-45",
+    "old_minus_new_mm3": 0.0,
+    "new_minus_old_mm3": 0.0,
+    "valid": true,
+    "cone_faces": 10,
+    "raw_strict_pass": false
+  },
+  {
+    "label": "cone-4-0",
+    "old_minus_new_mm3": 0.0,
+    "new_minus_old_mm3": 0.0,
+    "valid": true,
+    "cone_faces": 12,
+    "raw_strict_pass": false
+  }
+]

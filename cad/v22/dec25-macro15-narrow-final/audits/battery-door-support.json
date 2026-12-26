@@ -1,0 +1,65 @@
+{
+  "status": "GEOMETRIC SCREEN ONLY \u2013 NO SLICER OR PHYSICAL PRINT",
+  "mesh": "narrow-merged/final-candidate/battery-door-RAW-REVIEW.stl",
+  "sampling": {
+    "layer_mm": 0.2,
+    "pixel_mm": 0.15,
+    "45deg_guard_mm": 0.275
+  },
+  "layers": 27,
+  "layers_with_steeper_overhang": 5,
+  "max_bounded_bridge_span_mm": 7.949999999999999,
+  "max_unbounded_patch_mm2": 7.042,
+  "layers_detail": [
+    {
+      "z_mm": 0.3001,
+      "overhang_area_mm2": 11.97,
+      "two_sided_bridge_area_mm2": 0.0,
+      "max_two_sided_bridge_span_mm": 0,
+      "unbounded_xy_area_mm2": 11.97,
+      "largest_unbounded_xy_patch_mm2": 7.042,
+      "max_dist_to_previous_material_mm": 0.3
+    },
+    {
+      "z_mm": 2.3001,
+      "overhang_area_mm2": 3.308,
+      "two_sided_bridge_area_mm2": 0.0,
+      "max_two_sided_bridge_span_mm": 0,
+      "unbounded_xy_area_mm2": 3.308,
+      "largest_unbounded_xy_patch_mm2": 3.308,
+      "max_dist_to_previous_material_mm": 0.3
+    },
+    {
+      "z_mm": 3.7001,
+      "overhang_area_mm2": 3.308,
+      "two_sided_bridge_area_mm2": 0.0,
+      "max_two_sided_bridge_span_mm": 0,
+      "unbounded_xy_area_mm2": 3.308,
+      "largest_unbounded_xy_patch_mm2": 3.308,
+      "max_dist_to_previous_material_mm": 0.3
+    },
+    {
+      "z_mm": 4.3001,
+      "overhang_area_mm2": 3.308,
+      "two_sided_bridge_area_mm2": 0.0,
+      "max_two_sided_bridge_span_mm": 0,
+      "unbounded_xy_area_mm2": 3.308,
+      "largest_unbounded_xy_patch_mm2": 3.308,
+      "max_dist_to_previous_material_mm": 0.3
+    },
+    {
+      "z_mm": 4.5001,
+      "overhang_area_mm2": 35.842,
+      "two_sided_bridge_area_mm2": 35.842,
+      "max_two_sided_bridge_span_mm": 7.949999999999999,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 2.0180436070610566
+    }
+  ],
+  "limitations": [
+    "Only X and Y straight bridge spans; no flow, material or actual slicer toolpaths",
+    "45 degree rule compares raster cross-sections, half-pixel tolerance; tiny false positives possible",
+    "Native lower tool geometrically experimental; preserve original support-free intent but physical validation pending"
+  ]
+}

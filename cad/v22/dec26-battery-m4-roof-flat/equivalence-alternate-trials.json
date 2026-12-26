@@ -1,0 +1,20 @@
+[
+  {
+    "label": "reverse",
+    "old_minus_new_mm3": 0.0,
+    "new_minus_old_mm3": 0.0,
+    "valid": true,
+    "cone_faces": 9,
+    "spline_faces": 0,
+    "raw_strict_pass": false
+  },
+  {
+    "label": "height-0.2",
+    "old_minus_new_mm3": 0.0,
+    "new_minus_old_mm3": 0.0,
+    "valid": true,
+    "cone_faces": 10,
+    "spline_faces": 0,
+    "raw_strict_pass": false
+  }
+]

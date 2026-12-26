@@ -1,0 +1,186 @@
+{
+  "status": "actual native center battery M4 geometry valid and raw clean, sampled static/path only; physical hardware unknown",
+  "scope_source_old_equivalence": {
+    "valid": true,
+    "expected_only_mm3": 0.0,
+    "actual_only_mm3": 0.0,
+    "scope": [
+      -30.5,
+      4.0,
+      -10.0,
+      40.75,
+      44.5,
+      17.0
+    ]
+  },
+  "actual_material_restored_mm3": 93.34116152755693,
+  "actual_material_removed_mm3": 8.184238227729196,
+  "outside_guard": {
+    "method": "unchanged outside operand fused solely with stock-derived replacement clipped to scope",
+    "outside_volume_mm3": 302611.4063467087
+  },
+  "static": {
+    "door_case_overlap_mm3": 0.0,
+    "screw_case_overlap_mm3": 0.0,
+    "screw_door_overlap_mm3": 0.0,
+    "battery_case_overlap_mm3": 0.0,
+    "door_battery_overlap_mm3": 0.0,
+    "battery_clearance_case_overlap_mm3": 0.0,
+    "terminal_worst_case_overlap_mm3": 0.9931099198416495
+  },
+  "door_path_samples": [
+    {
+      "angle": -10,
+      "dy": 1,
+      "dz": -4,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": -10,
+      "dy": 1,
+      "dz": -3,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": -10,
+      "dy": 1,
+      "dz": -2,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": -10,
+      "dy": 1,
+      "dz": -1,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": -10,
+      "dy": 1,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": -10,
+      "dy": 0.75,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": -10,
+      "dy": 0.5,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": -10,
+      "dy": 0.25,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": -10,
+      "dy": 0,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": -7.5,
+      "dy": 0,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": -5,
+      "dy": 0,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": -2.5,
+      "dy": 0,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    },
+    {
+      "angle": 0,
+      "dy": 0,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "example_battery_overlap_mm3": 0.0
+    }
+  ],
+  "screw_path_samples": [
+    {
+      "dz": -10,
+      "case_overlap_mm3": 0.0,
+      "door_overlap_mm3": 0.0
+    },
+    {
+      "dz": -8,
+      "case_overlap_mm3": 0.0,
+      "door_overlap_mm3": 0.0
+    },
+    {
+      "dz": -6,
+      "case_overlap_mm3": 0.0,
+      "door_overlap_mm3": 0.0
+    },
+    {
+      "dz": -4,
+      "case_overlap_mm3": 0.0,
+      "door_overlap_mm3": 0.0
+    },
+    {
+      "dz": -2,
+      "case_overlap_mm3": 0.0,
+      "door_overlap_mm3": 0.0
+    },
+    {
+      "dz": -1,
+      "case_overlap_mm3": 0.0,
+      "door_overlap_mm3": 0.0
+    },
+    {
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "door_overlap_mm3": 0.0
+    }
+  ],
+  "nominal_hardware": {
+    "M4_socket_head_diameter_mm": 7.0,
+    "head_height_mm": 4,
+    "length_mm": 8,
+    "pilot_diameter_mm": 5.6,
+    "insert_outer_diameter_mm": 6.3,
+    "insert_length_mm": 4,
+    "thread_engagement_mm": 3.999999999999999,
+    "head_recess_mm": 2.45
+  },
+  "raw": [
+    {
+      "triangles": 131972,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 331856.8682957412,
+      "topology_pass": true,
+      "tol": 0.025,
+      "ang": 0.1,
+      "relative": true
+    }
+  ]
+}

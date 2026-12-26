@@ -1,0 +1,2354 @@
+{
+  "original42": {
+    "preset": {
+      "name": "original42",
+      "rows": 3,
+      "columns": 6,
+      "stock_mode": "original",
+      "removed_column": null,
+      "outward_offset_mm": 0.0
+    },
+    "layout_parameters": {
+      "pitch": 19,
+      "shoulder_gap": 140,
+      "middle_stagger": 8,
+      "ring_stagger": 4,
+      "pinky_stagger": -10,
+      "thumb_offset": 5,
+      "cluster_yaw": 6,
+      "inner_thumb_yaw": -8,
+      "outer_thumb_yaw": 8,
+      "cap_clearance": 20
+    },
+    "stock_parameters": {
+      "half_width": 180,
+      "back_y": 77,
+      "front_y": -48,
+      "wrist_depth": 60,
+      "palm_tip_width": 70,
+      "palm_root_width": 85,
+      "height": 23,
+      "wrist_start_radius": 40,
+      "wrist_tangent_radius": 80,
+      "wrist_revolve_radius": 60,
+      "wrist_rim_radius": 140,
+      "wrist_center_x": 135,
+      "wrist_center_y": -40,
+      "wrist_lift": 1,
+      "blend_radius": 20,
+      "outside_corner_radius": 15,
+      "chamfer": 4,
+      "chamfer_fillet": 2
+    },
+    "key_count": 42,
+    "keys_per_hand": 21,
+    "stock_width_mm": 360,
+    "stock_depth_mm": 185,
+    "nominal_outline_mm": [
+      [
+        -180,
+        77
+      ],
+      [
+        180,
+        77
+      ],
+      [
+        180,
+        -108
+      ],
+      [
+        110,
+        -108
+      ],
+      [
+        95,
+        -48
+      ],
+      [
+        -95,
+        -48
+      ],
+      [
+        -110,
+        -108
+      ],
+      [
+        -180,
+        -108
+      ]
+    ],
+    "keys": [
+      {
+        "x": 102.60005538946146,
+        "y": 57.037081219847146,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r2c2",
+        "hand": "right"
+      },
+      {
+        "x": 121.91408525452925,
+        "y": 55.04503444045947,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r2c3",
+        "hand": "right"
+      },
+      {
+        "x": 84.5403670836055,
+        "y": 47.094865254815545,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r2c1",
+        "hand": "right"
+      },
+      {
+        "x": 65.6444510716083,
+        "y": 45.10882445273013,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r2c0",
+        "hand": "right"
+      },
+      {
+        "x": 161.1693157642708,
+        "y": 45.093809509474475,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r2c5",
+        "hand": "right"
+      },
+      {
+        "x": 142.2733997522736,
+        "y": 43.107768707389056,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r2c4",
+        "hand": "right"
+      },
+      {
+        "x": 104.58609619154687,
+        "y": 38.14116520784995,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r1c2",
+        "hand": "right"
+      },
+      {
+        "x": 123.90012605661467,
+        "y": 36.14911842846227,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r1c3",
+        "hand": "right"
+      },
+      {
+        "x": 86.52640788569092,
+        "y": 28.19894924281835,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r1c1",
+        "hand": "right"
+      },
+      {
+        "x": 67.63049187369371,
+        "y": 26.21290844073294,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r1c0",
+        "hand": "right"
+      },
+      {
+        "x": 163.15535656635623,
+        "y": 26.19789349747728,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r1c5",
+        "hand": "right"
+      },
+      {
+        "x": 144.25944055435903,
+        "y": 24.211852695391865,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r1c4",
+        "hand": "right"
+      },
+      {
+        "x": 106.57213699363228,
+        "y": 19.24524919585276,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r0c2",
+        "hand": "right"
+      },
+      {
+        "x": 125.8861668587001,
+        "y": 17.253202416465083,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r0c3",
+        "hand": "right"
+      },
+      {
+        "x": 88.51244868777633,
+        "y": 9.303033230821159,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r0c1",
+        "hand": "right"
+      },
+      {
+        "x": 69.61653267577913,
+        "y": 7.316992428735743,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r0c0",
+        "hand": "right"
+      },
+      {
+        "x": 165.14139736844163,
+        "y": 7.301977485480091,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r0c5",
+        "hand": "right"
+      },
+      {
+        "x": 146.24548135644443,
+        "y": 5.315936683394673,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r0c4",
+        "hand": "right"
+      },
+      {
+        "x": 96.91406788291287,
+        "y": -10.415830748031086,
+        "rotation": -2,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb1",
+        "hand": "right"
+      },
+      {
+        "x": 76.57518295470591,
+        "y": -11.056281266923182,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb2",
+        "hand": "right"
+      },
+      {
+        "x": 56.54759431031135,
+        "y": -14.658518083251508,
+        "rotation": 14,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb3",
+        "hand": "right"
+      },
+      {
+        "x": -102.60005538946146,
+        "y": 57.037081219847146,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r2c2",
+        "hand": "left"
+      },
+      {
+        "x": -121.91408525452925,
+        "y": 55.04503444045947,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r2c3",
+        "hand": "left"
+      },
+      {
+        "x": -84.5403670836055,
+        "y": 47.094865254815545,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r2c1",
+        "hand": "left"
+      },
+      {
+        "x": -65.6444510716083,
+        "y": 45.10882445273013,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r2c0",
+        "hand": "left"
+      },
+      {
+        "x": -161.1693157642708,
+        "y": 45.093809509474475,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r2c5",
+        "hand": "left"
+      },
+      {
+        "x": -142.2733997522736,
+        "y": 43.107768707389056,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r2c4",
+        "hand": "left"
+      },
+      {
+        "x": -104.58609619154687,
+        "y": 38.14116520784995,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r1c2",
+        "hand": "left"
+      },
+      {
+        "x": -123.90012605661467,
+        "y": 36.14911842846227,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r1c3",
+        "hand": "left"
+      },
+      {
+        "x": -86.52640788569092,
+        "y": 28.19894924281835,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r1c1",
+        "hand": "left"
+      },
+      {
+        "x": -67.63049187369371,
+        "y": 26.21290844073294,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r1c0",
+        "hand": "left"
+      },
+      {
+        "x": -163.15535656635623,
+        "y": 26.19789349747728,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r1c5",
+        "hand": "left"
+      },
+      {
+        "x": -144.25944055435903,
+        "y": 24.211852695391865,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r1c4",
+        "hand": "left"
+      },
+      {
+        "x": -106.57213699363228,
+        "y": 19.24524919585276,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r0c2",
+        "hand": "left"
+      },
+      {
+        "x": -125.8861668587001,
+        "y": 17.253202416465083,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r0c3",
+        "hand": "left"
+      },
+      {
+        "x": -88.51244868777633,
+        "y": 9.303033230821159,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r0c1",
+        "hand": "left"
+      },
+      {
+        "x": -69.61653267577913,
+        "y": 7.316992428735743,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r0c0",
+        "hand": "left"
+      },
+      {
+        "x": -165.14139736844163,
+        "y": 7.301977485480091,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r0c5",
+        "hand": "left"
+      },
+      {
+        "x": -146.24548135644443,
+        "y": 5.315936683394673,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r0c4",
+        "hand": "left"
+      },
+      {
+        "x": -96.91406788291287,
+        "y": -10.415830748031086,
+        "rotation": 2,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb1",
+        "hand": "left"
+      },
+      {
+        "x": -76.57518295470591,
+        "y": -11.056281266923182,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb2",
+        "hand": "left"
+      },
+      {
+        "x": -56.54759431031135,
+        "y": -14.658518083251508,
+        "rotation": -14,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb3",
+        "hand": "left"
+      }
+    ],
+    "assembly_mode": "joined",
+    "split_contract": {
+      "halves": 2,
+      "right_inside_x_mm": 35.99479711738729,
+      "left_inside_x_mm": -35.99479711738729,
+      "negative_conservative_inner_extent_mm": 43.99479711738729,
+      "nominal_inner_margin_mm": 8.0,
+      "right_outline_mm": null,
+      "inner_path_mm": null,
+      "half_width_mm": 144.0052028826127,
+      "internal_key_cluster_yaw_deg": 6,
+      "local_coordinate_datum_mm": [
+        70.0,
+        0
+      ],
+      "adjustable_physical_spacing": false,
+      "edge_margin_mm": null,
+      "method": "separate joined stock"
+    },
+    "usb_port_intent": [
+      {
+        "side": "right",
+        "edge": "rear",
+        "edge_label": "top/rear key-row edge",
+        "candidate_panel_y_mm": 77,
+        "holder_yaw_deg": 90,
+        "final_x_mm": null,
+        "mechanical_cut_verified": false
+      }
+    ],
+    "electronic_intent": "undetermined",
+    "pointing_module_intent": {
+      "device": "none",
+      "location": "joined_center",
+      "minimum_active_surface_mm": null,
+      "proposed_center_xy_mm": null,
+      "scope": "intent only; actual module board, holder, cable/depth and battery/controller/wire clearance not established; no physical cuts",
+      "compatibility": "interface names are proposals; pin voltage, driver, firmware and bus wiring unverified"
+    },
+    "electronic_warning": "Physical port count does not define controller topology; single master plus link vs independent dual controllers and power/firmware unverified.",
+    "variant_seam_rule": "original source seam path",
+    "shoulder_posture_note": "original ergonomic shoulder pose",
+    "scope": "layout, source stock, joined native seam proposal, standalone closed split outline, rounded cap wells, representative switch cuts; USB intent only, not complete wiring/hardware or physical fit",
+    "unresolved": "full repeated variant cut, selected M4 fastener and seam engagement check, routing and controller assignment, support-free physical print validation"
+  },
+  "wide36": {
+    "preset": {
+      "name": "wide36",
+      "rows": 3,
+      "columns": 5,
+      "stock_mode": "original",
+      "removed_column": 5,
+      "outward_offset_mm": 9.5
+    },
+    "layout_parameters": {
+      "pitch": 19,
+      "shoulder_gap": 140,
+      "middle_stagger": 8,
+      "ring_stagger": 4,
+      "pinky_stagger": -10,
+      "thumb_offset": 5,
+      "cluster_yaw": 6,
+      "inner_thumb_yaw": -8,
+      "outer_thumb_yaw": 8,
+      "cap_clearance": 20
+    },
+    "stock_parameters": {
+      "half_width": 180,
+      "back_y": 77,
+      "front_y": -48,
+      "wrist_depth": 60,
+      "palm_tip_width": 70,
+      "palm_root_width": 85,
+      "height": 23,
+      "wrist_start_radius": 40,
+      "wrist_tangent_radius": 80,
+      "wrist_revolve_radius": 60,
+      "wrist_rim_radius": 140,
+      "wrist_center_x": 135,
+      "wrist_center_y": -40,
+      "wrist_lift": 1,
+      "blend_radius": 20,
+      "outside_corner_radius": 15,
+      "chamfer": 4,
+      "chamfer_fillet": 2
+    },
+    "key_count": 36,
+    "keys_per_hand": 18,
+    "stock_width_mm": 360,
+    "stock_depth_mm": 185,
+    "nominal_outline_mm": [
+      [
+        -180,
+        77
+      ],
+      [
+        180,
+        77
+      ],
+      [
+        180,
+        -108
+      ],
+      [
+        110,
+        -108
+      ],
+      [
+        95,
+        -48
+      ],
+      [
+        -95,
+        -48
+      ],
+      [
+        -110,
+        -108
+      ],
+      [
+        -180,
+        -108
+      ]
+    ],
+    "keys": [
+      {
+        "x": 112.10005538946146,
+        "y": 57.037081219847146,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r2c2",
+        "hand": "right"
+      },
+      {
+        "x": 131.41408525452925,
+        "y": 55.04503444045947,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r2c3",
+        "hand": "right"
+      },
+      {
+        "x": 94.0403670836055,
+        "y": 47.094865254815545,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r2c1",
+        "hand": "right"
+      },
+      {
+        "x": 75.1444510716083,
+        "y": 45.10882445273013,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r2c0",
+        "hand": "right"
+      },
+      {
+        "x": 151.7733997522736,
+        "y": 43.107768707389056,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r2c4",
+        "hand": "right"
+      },
+      {
+        "x": 114.08609619154687,
+        "y": 38.14116520784995,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r1c2",
+        "hand": "right"
+      },
+      {
+        "x": 133.40012605661468,
+        "y": 36.14911842846227,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r1c3",
+        "hand": "right"
+      },
+      {
+        "x": 96.02640788569092,
+        "y": 28.19894924281835,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r1c1",
+        "hand": "right"
+      },
+      {
+        "x": 77.13049187369371,
+        "y": 26.21290844073294,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r1c0",
+        "hand": "right"
+      },
+      {
+        "x": 153.75944055435903,
+        "y": 24.211852695391865,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r1c4",
+        "hand": "right"
+      },
+      {
+        "x": 116.07213699363228,
+        "y": 19.24524919585276,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r0c2",
+        "hand": "right"
+      },
+      {
+        "x": 135.3861668587001,
+        "y": 17.253202416465083,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r0c3",
+        "hand": "right"
+      },
+      {
+        "x": 98.01244868777633,
+        "y": 9.303033230821159,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r0c1",
+        "hand": "right"
+      },
+      {
+        "x": 79.11653267577913,
+        "y": 7.316992428735743,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r0c0",
+        "hand": "right"
+      },
+      {
+        "x": 155.74548135644443,
+        "y": 5.315936683394673,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r0c4",
+        "hand": "right"
+      },
+      {
+        "x": 106.41406788291287,
+        "y": -10.415830748031086,
+        "rotation": -2,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb1",
+        "hand": "right"
+      },
+      {
+        "x": 86.07518295470591,
+        "y": -11.056281266923182,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb2",
+        "hand": "right"
+      },
+      {
+        "x": 66.04759431031135,
+        "y": -14.658518083251508,
+        "rotation": 14,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb3",
+        "hand": "right"
+      },
+      {
+        "x": -112.10005538946146,
+        "y": 57.037081219847146,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r2c2",
+        "hand": "left"
+      },
+      {
+        "x": -131.41408525452925,
+        "y": 55.04503444045947,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r2c3",
+        "hand": "left"
+      },
+      {
+        "x": -94.0403670836055,
+        "y": 47.094865254815545,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r2c1",
+        "hand": "left"
+      },
+      {
+        "x": -75.1444510716083,
+        "y": 45.10882445273013,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r2c0",
+        "hand": "left"
+      },
+      {
+        "x": -151.7733997522736,
+        "y": 43.107768707389056,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r2c4",
+        "hand": "left"
+      },
+      {
+        "x": -114.08609619154687,
+        "y": 38.14116520784995,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r1c2",
+        "hand": "left"
+      },
+      {
+        "x": -133.40012605661468,
+        "y": 36.14911842846227,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r1c3",
+        "hand": "left"
+      },
+      {
+        "x": -96.02640788569092,
+        "y": 28.19894924281835,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r1c1",
+        "hand": "left"
+      },
+      {
+        "x": -77.13049187369371,
+        "y": 26.21290844073294,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r1c0",
+        "hand": "left"
+      },
+      {
+        "x": -153.75944055435903,
+        "y": 24.211852695391865,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r1c4",
+        "hand": "left"
+      },
+      {
+        "x": -116.07213699363228,
+        "y": 19.24524919585276,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r0c2",
+        "hand": "left"
+      },
+      {
+        "x": -135.3861668587001,
+        "y": 17.253202416465083,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r0c3",
+        "hand": "left"
+      },
+      {
+        "x": -98.01244868777633,
+        "y": 9.303033230821159,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r0c1",
+        "hand": "left"
+      },
+      {
+        "x": -79.11653267577913,
+        "y": 7.316992428735743,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r0c0",
+        "hand": "left"
+      },
+      {
+        "x": -155.74548135644443,
+        "y": 5.315936683394673,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r0c4",
+        "hand": "left"
+      },
+      {
+        "x": -106.41406788291287,
+        "y": -10.415830748031086,
+        "rotation": 2,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb1",
+        "hand": "left"
+      },
+      {
+        "x": -86.07518295470591,
+        "y": -11.056281266923182,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb2",
+        "hand": "left"
+      },
+      {
+        "x": -66.04759431031135,
+        "y": -14.658518083251508,
+        "rotation": -14,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb3",
+        "hand": "left"
+      }
+    ],
+    "assembly_mode": "joined",
+    "split_contract": {
+      "halves": 2,
+      "right_inside_x_mm": 45.49479711738731,
+      "left_inside_x_mm": -45.49479711738731,
+      "negative_conservative_inner_extent_mm": 53.49479711738731,
+      "nominal_inner_margin_mm": 8.0,
+      "right_outline_mm": null,
+      "inner_path_mm": null,
+      "half_width_mm": 134.5052028826127,
+      "internal_key_cluster_yaw_deg": 6,
+      "local_coordinate_datum_mm": [
+        70.0,
+        0
+      ],
+      "adjustable_physical_spacing": false,
+      "edge_margin_mm": null,
+      "method": "separate joined stock"
+    },
+    "usb_port_intent": [
+      {
+        "side": "right",
+        "edge": "rear",
+        "edge_label": "top/rear key-row edge",
+        "candidate_panel_y_mm": 77,
+        "holder_yaw_deg": 90,
+        "final_x_mm": null,
+        "mechanical_cut_verified": false
+      }
+    ],
+    "electronic_intent": "undetermined",
+    "pointing_module_intent": {
+      "device": "none",
+      "location": "joined_center",
+      "minimum_active_surface_mm": null,
+      "proposed_center_xy_mm": null,
+      "scope": "intent only; actual module board, holder, cable/depth and battery/controller/wire clearance not established; no physical cuts",
+      "compatibility": "interface names are proposals; pin voltage, driver, firmware and bus wiring unverified"
+    },
+    "electronic_warning": "Physical port count does not define controller topology; single master plus link vs independent dual controllers and power/firmware unverified.",
+    "variant_seam_rule": "original path rigid X shift alongside wide36 key cluster",
+    "shoulder_posture_note": "wide36 user-requested +9.5 mm rigid outward world-X per side, 19mm total additional opening",
+    "scope": "layout, source stock, joined native seam proposal, standalone closed split outline, rounded cap wells, representative switch cuts; USB intent only, not complete wiring/hardware or physical fit",
+    "unresolved": "full repeated variant cut, selected M4 fastener and seam engagement check, routing and controller assignment, support-free physical print validation"
+  },
+  "narrow36": {
+    "preset": {
+      "name": "narrow36",
+      "rows": 3,
+      "columns": 5,
+      "stock_mode": "narrow",
+      "removed_column": 5,
+      "outward_offset_mm": 0.0
+    },
+    "layout_parameters": {
+      "pitch": 19,
+      "shoulder_gap": 140,
+      "middle_stagger": 8,
+      "ring_stagger": 4,
+      "pinky_stagger": -10,
+      "thumb_offset": 5,
+      "cluster_yaw": 6,
+      "inner_thumb_yaw": -8,
+      "outer_thumb_yaw": 8,
+      "cap_clearance": 20
+    },
+    "stock_parameters": {
+      "half_width": 161,
+      "back_y": 77,
+      "front_y": -48,
+      "wrist_depth": 60,
+      "palm_tip_width": 70,
+      "palm_root_width": 85,
+      "height": 23,
+      "wrist_start_radius": 40,
+      "wrist_tangent_radius": 80,
+      "wrist_revolve_radius": 60,
+      "wrist_rim_radius": 140,
+      "wrist_center_x": 116,
+      "wrist_center_y": -40,
+      "wrist_lift": 1,
+      "blend_radius": 20,
+      "outside_corner_radius": 15,
+      "chamfer": 4,
+      "chamfer_fillet": 2
+    },
+    "key_count": 36,
+    "keys_per_hand": 18,
+    "stock_width_mm": 322,
+    "stock_depth_mm": 185,
+    "nominal_outline_mm": [
+      [
+        -161,
+        77
+      ],
+      [
+        161,
+        77
+      ],
+      [
+        161,
+        -108
+      ],
+      [
+        91,
+        -108
+      ],
+      [
+        76,
+        -48
+      ],
+      [
+        -76,
+        -48
+      ],
+      [
+        -91,
+        -108
+      ],
+      [
+        -161,
+        -108
+      ]
+    ],
+    "keys": [
+      {
+        "x": 102.60005538946146,
+        "y": 57.037081219847146,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r2c2",
+        "hand": "right"
+      },
+      {
+        "x": 121.91408525452925,
+        "y": 55.04503444045947,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r2c3",
+        "hand": "right"
+      },
+      {
+        "x": 84.5403670836055,
+        "y": 47.094865254815545,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r2c1",
+        "hand": "right"
+      },
+      {
+        "x": 65.6444510716083,
+        "y": 45.10882445273013,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r2c0",
+        "hand": "right"
+      },
+      {
+        "x": 142.2733997522736,
+        "y": 43.107768707389056,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r2c4",
+        "hand": "right"
+      },
+      {
+        "x": 104.58609619154687,
+        "y": 38.14116520784995,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r1c2",
+        "hand": "right"
+      },
+      {
+        "x": 123.90012605661467,
+        "y": 36.14911842846227,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r1c3",
+        "hand": "right"
+      },
+      {
+        "x": 86.52640788569092,
+        "y": 28.19894924281835,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r1c1",
+        "hand": "right"
+      },
+      {
+        "x": 67.63049187369371,
+        "y": 26.21290844073294,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r1c0",
+        "hand": "right"
+      },
+      {
+        "x": 144.25944055435903,
+        "y": 24.211852695391865,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r1c4",
+        "hand": "right"
+      },
+      {
+        "x": 106.57213699363228,
+        "y": 19.24524919585276,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r0c2",
+        "hand": "right"
+      },
+      {
+        "x": 125.8861668587001,
+        "y": 17.253202416465083,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r0c3",
+        "hand": "right"
+      },
+      {
+        "x": 88.51244868777633,
+        "y": 9.303033230821159,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r0c1",
+        "hand": "right"
+      },
+      {
+        "x": 69.61653267577913,
+        "y": 7.316992428735743,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r0c0",
+        "hand": "right"
+      },
+      {
+        "x": 146.24548135644443,
+        "y": 5.315936683394673,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r0c4",
+        "hand": "right"
+      },
+      {
+        "x": 96.91406788291287,
+        "y": -10.415830748031086,
+        "rotation": -2,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb1",
+        "hand": "right"
+      },
+      {
+        "x": 76.57518295470591,
+        "y": -11.056281266923182,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb2",
+        "hand": "right"
+      },
+      {
+        "x": 56.54759431031135,
+        "y": -14.658518083251508,
+        "rotation": 14,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb3",
+        "hand": "right"
+      },
+      {
+        "x": -102.60005538946146,
+        "y": 57.037081219847146,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r2c2",
+        "hand": "left"
+      },
+      {
+        "x": -121.91408525452925,
+        "y": 55.04503444045947,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r2c3",
+        "hand": "left"
+      },
+      {
+        "x": -84.5403670836055,
+        "y": 47.094865254815545,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r2c1",
+        "hand": "left"
+      },
+      {
+        "x": -65.6444510716083,
+        "y": 45.10882445273013,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r2c0",
+        "hand": "left"
+      },
+      {
+        "x": -142.2733997522736,
+        "y": 43.107768707389056,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r2c4",
+        "hand": "left"
+      },
+      {
+        "x": -104.58609619154687,
+        "y": 38.14116520784995,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r1c2",
+        "hand": "left"
+      },
+      {
+        "x": -123.90012605661467,
+        "y": 36.14911842846227,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r1c3",
+        "hand": "left"
+      },
+      {
+        "x": -86.52640788569092,
+        "y": 28.19894924281835,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r1c1",
+        "hand": "left"
+      },
+      {
+        "x": -67.63049187369371,
+        "y": 26.21290844073294,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r1c0",
+        "hand": "left"
+      },
+      {
+        "x": -144.25944055435903,
+        "y": 24.211852695391865,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r1c4",
+        "hand": "left"
+      },
+      {
+        "x": -106.57213699363228,
+        "y": 19.24524919585276,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r0c2",
+        "hand": "left"
+      },
+      {
+        "x": -125.8861668587001,
+        "y": 17.253202416465083,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r0c3",
+        "hand": "left"
+      },
+      {
+        "x": -88.51244868777633,
+        "y": 9.303033230821159,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r0c1",
+        "hand": "left"
+      },
+      {
+        "x": -69.61653267577913,
+        "y": 7.316992428735743,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r0c0",
+        "hand": "left"
+      },
+      {
+        "x": -146.24548135644443,
+        "y": 5.315936683394673,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r0c4",
+        "hand": "left"
+      },
+      {
+        "x": -96.91406788291287,
+        "y": -10.415830748031086,
+        "rotation": 2,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb1",
+        "hand": "left"
+      },
+      {
+        "x": -76.57518295470591,
+        "y": -11.056281266923182,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb2",
+        "hand": "left"
+      },
+      {
+        "x": -56.54759431031135,
+        "y": -14.658518083251508,
+        "rotation": -14,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb3",
+        "hand": "left"
+      }
+    ],
+    "assembly_mode": "joined",
+    "split_contract": {
+      "halves": 2,
+      "right_inside_x_mm": 35.99479711738729,
+      "left_inside_x_mm": -35.99479711738729,
+      "negative_conservative_inner_extent_mm": 43.99479711738729,
+      "nominal_inner_margin_mm": 8.0,
+      "right_outline_mm": null,
+      "inner_path_mm": null,
+      "half_width_mm": 125.0052028826127,
+      "internal_key_cluster_yaw_deg": 6,
+      "local_coordinate_datum_mm": [
+        70.0,
+        0
+      ],
+      "adjustable_physical_spacing": false,
+      "edge_margin_mm": null,
+      "method": "separate joined stock"
+    },
+    "usb_port_intent": [
+      {
+        "side": "right",
+        "edge": "rear",
+        "edge_label": "top/rear key-row edge",
+        "candidate_panel_y_mm": 77,
+        "holder_yaw_deg": 90,
+        "final_x_mm": null,
+        "mechanical_cut_verified": false
+      }
+    ],
+    "electronic_intent": "undetermined",
+    "pointing_module_intent": {
+      "device": "none",
+      "location": "joined_center",
+      "minimum_active_surface_mm": null,
+      "proposed_center_xy_mm": null,
+      "scope": "intent only; actual module board, holder, cable/depth and battery/controller/wire clearance not established; no physical cuts",
+      "compatibility": "interface names are proposals; pin voltage, driver, firmware and bus wiring unverified"
+    },
+    "electronic_warning": "Physical port count does not define controller topology; single master plus link vs independent dual controllers and power/firmware unverified.",
+    "variant_seam_rule": "original source seam path",
+    "shoulder_posture_note": "original ergonomic shoulder pose",
+    "scope": "layout, source stock, joined native seam proposal, standalone closed split outline, rounded cap wells, representative switch cuts; USB intent only, not complete wiring/hardware or physical fit",
+    "unresolved": "full repeated variant cut, selected M4 fastener and seam engagement check, routing and controller assignment, support-free physical print validation"
+  },
+  "extended54": {
+    "preset": {
+      "name": "extended54",
+      "rows": 4,
+      "columns": 6,
+      "stock_mode": "rear_extension",
+      "removed_column": null,
+      "outward_offset_mm": 0.0
+    },
+    "layout_parameters": {
+      "pitch": 19,
+      "shoulder_gap": 140,
+      "middle_stagger": 8,
+      "ring_stagger": 4,
+      "pinky_stagger": -10,
+      "thumb_offset": 5,
+      "cluster_yaw": 6,
+      "inner_thumb_yaw": -8,
+      "outer_thumb_yaw": 8,
+      "cap_clearance": 20
+    },
+    "stock_parameters": {
+      "half_width": 180,
+      "back_y": 96,
+      "front_y": -48,
+      "wrist_depth": 60,
+      "palm_tip_width": 70,
+      "palm_root_width": 85,
+      "height": 23,
+      "wrist_start_radius": 40,
+      "wrist_tangent_radius": 80,
+      "wrist_revolve_radius": 60,
+      "wrist_rim_radius": 140,
+      "wrist_center_x": 135,
+      "wrist_center_y": -40,
+      "wrist_lift": 1,
+      "blend_radius": 20,
+      "outside_corner_radius": 15,
+      "chamfer": 4,
+      "chamfer_fillet": 2
+    },
+    "key_count": 54,
+    "keys_per_hand": 27,
+    "stock_width_mm": 360,
+    "stock_depth_mm": 204,
+    "nominal_outline_mm": [
+      [
+        -180,
+        96
+      ],
+      [
+        180,
+        96
+      ],
+      [
+        180,
+        -108
+      ],
+      [
+        110,
+        -108
+      ],
+      [
+        95,
+        -48
+      ],
+      [
+        -95,
+        -48
+      ],
+      [
+        -110,
+        -108
+      ],
+      [
+        -180,
+        -108
+      ]
+    ],
+    "keys": [
+      {
+        "x": 100.61401458737603,
+        "y": 75.93299723184434,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r3c2",
+        "hand": "right"
+      },
+      {
+        "x": 119.92804445244384,
+        "y": 73.94095045245666,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r3c3",
+        "hand": "right"
+      },
+      {
+        "x": 82.55432628152008,
+        "y": 65.99078126681273,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r3c1",
+        "hand": "right"
+      },
+      {
+        "x": 63.658410269522875,
+        "y": 64.00474046472732,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r3c0",
+        "hand": "right"
+      },
+      {
+        "x": 159.18327496218538,
+        "y": 63.98972552147167,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r3c5",
+        "hand": "right"
+      },
+      {
+        "x": 140.28735895018818,
+        "y": 62.00368471938625,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r3c4",
+        "hand": "right"
+      },
+      {
+        "x": 102.60005538946146,
+        "y": 57.037081219847146,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r2c2",
+        "hand": "right"
+      },
+      {
+        "x": 121.91408525452925,
+        "y": 55.04503444045947,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r2c3",
+        "hand": "right"
+      },
+      {
+        "x": 84.5403670836055,
+        "y": 47.094865254815545,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r2c1",
+        "hand": "right"
+      },
+      {
+        "x": 65.6444510716083,
+        "y": 45.10882445273013,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r2c0",
+        "hand": "right"
+      },
+      {
+        "x": 161.1693157642708,
+        "y": 45.093809509474475,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r2c5",
+        "hand": "right"
+      },
+      {
+        "x": 142.2733997522736,
+        "y": 43.107768707389056,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r2c4",
+        "hand": "right"
+      },
+      {
+        "x": 104.58609619154687,
+        "y": 38.14116520784995,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r1c2",
+        "hand": "right"
+      },
+      {
+        "x": 123.90012605661467,
+        "y": 36.14911842846227,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r1c3",
+        "hand": "right"
+      },
+      {
+        "x": 86.52640788569092,
+        "y": 28.19894924281835,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r1c1",
+        "hand": "right"
+      },
+      {
+        "x": 67.63049187369371,
+        "y": 26.21290844073294,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r1c0",
+        "hand": "right"
+      },
+      {
+        "x": 163.15535656635623,
+        "y": 26.19789349747728,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r1c5",
+        "hand": "right"
+      },
+      {
+        "x": 144.25944055435903,
+        "y": 24.211852695391865,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r1c4",
+        "hand": "right"
+      },
+      {
+        "x": 106.57213699363228,
+        "y": 19.24524919585276,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r0c2",
+        "hand": "right"
+      },
+      {
+        "x": 125.8861668587001,
+        "y": 17.253202416465083,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r0c3",
+        "hand": "right"
+      },
+      {
+        "x": 88.51244868777633,
+        "y": 9.303033230821159,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r0c1",
+        "hand": "right"
+      },
+      {
+        "x": 69.61653267577913,
+        "y": 7.316992428735743,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r0c0",
+        "hand": "right"
+      },
+      {
+        "x": 165.14139736844163,
+        "y": 7.301977485480091,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r0c5",
+        "hand": "right"
+      },
+      {
+        "x": 146.24548135644443,
+        "y": 5.315936683394673,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r0c4",
+        "hand": "right"
+      },
+      {
+        "x": 96.91406788291287,
+        "y": -10.415830748031086,
+        "rotation": -2,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb1",
+        "hand": "right"
+      },
+      {
+        "x": 76.57518295470591,
+        "y": -11.056281266923182,
+        "rotation": 6,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb2",
+        "hand": "right"
+      },
+      {
+        "x": 56.54759431031135,
+        "y": -14.658518083251508,
+        "rotation": 14,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb3",
+        "hand": "right"
+      },
+      {
+        "x": -100.61401458737603,
+        "y": 75.93299723184434,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r3c2",
+        "hand": "left"
+      },
+      {
+        "x": -119.92804445244384,
+        "y": 73.94095045245666,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r3c3",
+        "hand": "left"
+      },
+      {
+        "x": -82.55432628152008,
+        "y": 65.99078126681273,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r3c1",
+        "hand": "left"
+      },
+      {
+        "x": -63.658410269522875,
+        "y": 64.00474046472732,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r3c0",
+        "hand": "left"
+      },
+      {
+        "x": -159.18327496218538,
+        "y": 63.98972552147167,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r3c5",
+        "hand": "left"
+      },
+      {
+        "x": -140.28735895018818,
+        "y": 62.00368471938625,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 3,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r3c4",
+        "hand": "left"
+      },
+      {
+        "x": -102.60005538946146,
+        "y": 57.037081219847146,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r2c2",
+        "hand": "left"
+      },
+      {
+        "x": -121.91408525452925,
+        "y": 55.04503444045947,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r2c3",
+        "hand": "left"
+      },
+      {
+        "x": -84.5403670836055,
+        "y": 47.094865254815545,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r2c1",
+        "hand": "left"
+      },
+      {
+        "x": -65.6444510716083,
+        "y": 45.10882445273013,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r2c0",
+        "hand": "left"
+      },
+      {
+        "x": -161.1693157642708,
+        "y": 45.093809509474475,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r2c5",
+        "hand": "left"
+      },
+      {
+        "x": -142.2733997522736,
+        "y": 43.107768707389056,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 2,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r2c4",
+        "hand": "left"
+      },
+      {
+        "x": -104.58609619154687,
+        "y": 38.14116520784995,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r1c2",
+        "hand": "left"
+      },
+      {
+        "x": -123.90012605661467,
+        "y": 36.14911842846227,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r1c3",
+        "hand": "left"
+      },
+      {
+        "x": -86.52640788569092,
+        "y": 28.19894924281835,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r1c1",
+        "hand": "left"
+      },
+      {
+        "x": -67.63049187369371,
+        "y": 26.21290844073294,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r1c0",
+        "hand": "left"
+      },
+      {
+        "x": -163.15535656635623,
+        "y": 26.19789349747728,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r1c5",
+        "hand": "left"
+      },
+      {
+        "x": -144.25944055435903,
+        "y": 24.211852695391865,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 1,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r1c4",
+        "hand": "left"
+      },
+      {
+        "x": -106.57213699363228,
+        "y": 19.24524919585276,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 2,
+        "profile": "standard",
+        "source_id": "r0c2",
+        "hand": "left"
+      },
+      {
+        "x": -125.8861668587001,
+        "y": 17.253202416465083,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 3,
+        "profile": "standard",
+        "source_id": "r0c3",
+        "hand": "left"
+      },
+      {
+        "x": -88.51244868777633,
+        "y": 9.303033230821159,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 1,
+        "profile": "standard",
+        "source_id": "r0c1",
+        "hand": "left"
+      },
+      {
+        "x": -69.61653267577913,
+        "y": 7.316992428735743,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 0,
+        "profile": "standard",
+        "source_id": "r0c0",
+        "hand": "left"
+      },
+      {
+        "x": -165.14139736844163,
+        "y": 7.301977485480091,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 5,
+        "profile": "standard",
+        "source_id": "r0c5",
+        "hand": "left"
+      },
+      {
+        "x": -146.24548135644443,
+        "y": 5.315936683394673,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": 0,
+        "col": 4,
+        "profile": "standard",
+        "source_id": "r0c4",
+        "hand": "left"
+      },
+      {
+        "x": -96.91406788291287,
+        "y": -10.415830748031086,
+        "rotation": 2,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb1",
+        "hand": "left"
+      },
+      {
+        "x": -76.57518295470591,
+        "y": -11.056281266923182,
+        "rotation": -6,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb2",
+        "hand": "left"
+      },
+      {
+        "x": -56.54759431031135,
+        "y": -14.658518083251508,
+        "rotation": -14,
+        "mirror_x": false,
+        "row": null,
+        "col": null,
+        "profile": "saddle",
+        "source_id": "thumb3",
+        "hand": "left"
+      }
+    ],
+    "assembly_mode": "joined",
+    "split_contract": {
+      "halves": 2,
+      "right_inside_x_mm": 35.99479711738729,
+      "left_inside_x_mm": -35.99479711738729,
+      "negative_conservative_inner_extent_mm": 43.99479711738729,
+      "nominal_inner_margin_mm": 8.0,
+      "right_outline_mm": null,
+      "inner_path_mm": null,
+      "half_width_mm": 144.0052028826127,
+      "internal_key_cluster_yaw_deg": 6,
+      "local_coordinate_datum_mm": [
+        70.0,
+        0
+      ],
+      "adjustable_physical_spacing": false,
+      "edge_margin_mm": null,
+      "method": "separate joined stock"
+    },
+    "usb_port_intent": [
+      {
+        "side": "right",
+        "edge": "rear",
+        "edge_label": "top/rear key-row edge",
+        "candidate_panel_y_mm": 96,
+        "holder_yaw_deg": 90,
+        "final_x_mm": null,
+        "mechanical_cut_verified": false
+      }
+    ],
+    "electronic_intent": "undetermined",
+    "pointing_module_intent": {
+      "device": "none",
+      "location": "joined_center",
+      "minimum_active_surface_mm": null,
+      "proposed_center_xy_mm": null,
+      "scope": "intent only; actual module board, holder, cable/depth and battery/controller/wire clearance not established; no physical cuts",
+      "compatibility": "interface names are proposals; pin voltage, driver, firmware and bus wiring unverified"
+    },
+    "electronic_warning": "Physical port count does not define controller topology; single master plus link vs independent dual controllers and power/firmware unverified.",
+    "variant_seam_rule": "source path rear group translated +one row along native tangent",
+    "shoulder_posture_note": "original ergonomic shoulder pose",
+    "scope": "layout, source stock, joined native seam proposal, standalone closed split outline, rounded cap wells, representative switch cuts; USB intent only, not complete wiring/hardware or physical fit",
+    "unresolved": "full repeated variant cut, selected M4 fastener and seam engagement check, routing and controller assignment, support-free physical print validation"
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "method": "native G1 tangent circular bend path, radius .65 guard, exact BRep diff against hand-specific actual source stacked cavity; only provisional envelope, physical install not certified",
+  "rows": [
+    {
+      "side": "right",
+      "column": 0,
+      "results": [
+        {
+          "centerline_bend_radius_mm": 0.8,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.5,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 2.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 1.4176579265882e-05,
+          "pass_static": false
+        },
+        {
+          "centerline_bend_radius_mm": 3.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.1777992041500694,
+          "pass_static": false
+        },
+        {
+          "centerline_bend_radius_mm": 4.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.9205492461764522,
+          "pass_static": false
+        }
+      ]
+    },
+    {
+      "side": "right",
+      "column": 1,
+      "results": [
+        {
+          "centerline_bend_radius_mm": 0.8,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.5,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 2.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 1.11696546854171e-05,
+          "pass_static": false
+        },
+        {
+          "centerline_bend_radius_mm": 3.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.26547190518637964,
+          "pass_static": false
+        },
+        {
+          "centerline_bend_radius_mm": 4.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 1.2312337410118495,
+          "pass_static": false
+        }
+      ]
+    },
+    {
+      "side": "right",
+      "column": 2,
+      "results": [
+        {
+          "centerline_bend_radius_mm": 0.8,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.5,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 2.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 3.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.08453130807264822,
+          "pass_static": false
+        },
+        {
+          "centerline_bend_radius_mm": 4.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.570824817659457,
+          "pass_static": false
+        }
+      ]
+    },
+    {
+      "side": "left",
+      "column": 0,
+      "results": [
+        {
+          "centerline_bend_radius_mm": 0.8,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.5,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 2.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0017038512368794,
+          "pass_static": false
+        },
+        {
+          "centerline_bend_radius_mm": 3.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.3209942728333459,
+          "pass_static": false
+        },
+        {
+          "centerline_bend_radius_mm": 4.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 1.3905831970705707,
+          "pass_static": false
+        }
+      ]
+    },
+    {
+      "side": "left",
+      "column": 1,
+      "results": [
+        {
+          "centerline_bend_radius_mm": 0.8,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.5,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 2.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 3.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.17099311933379702,
+          "pass_static": false
+        },
+        {
+          "centerline_bend_radius_mm": 4.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.934257696238028,
+          "pass_static": false
+        }
+      ]
+    },
+    {
+      "side": "left",
+      "column": 2,
+      "results": [
+        {
+          "centerline_bend_radius_mm": 0.8,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 1.5,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 2.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 3.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        },
+        {
+          "centerline_bend_radius_mm": 4.0,
+          "valid_native": true,
+          "guard_outside_source_cavity_mm3": 0.0,
+          "pass_static": true
+        }
+      ]
+    }
+  ]
+}

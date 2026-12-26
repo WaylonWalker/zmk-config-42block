@@ -1,0 +1,551 @@
+[
+  {
+    "edge_ids": [
+      2,
+      3,
+      4
+    ],
+    "radius": 1.0,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3,
+      4
+    ],
+    "radius": 0.98,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3,
+      4
+    ],
+    "radius": 0.95,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3,
+      4
+    ],
+    "radius": 0.9,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3,
+      4
+    ],
+    "radius": 0.8,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3,
+      4
+    ],
+    "radius": 0.6,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3,
+      4
+    ],
+    "radius": 0.4,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3,
+      4
+    ],
+    "radius": 0.2,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3,
+      4
+    ],
+    "radius": 0.1,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2
+    ],
+    "radius": 1.0,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2
+    ],
+    "radius": 0.98,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2
+    ],
+    "radius": 0.95,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2
+    ],
+    "radius": 0.9,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2
+    ],
+    "radius": 0.8,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2
+    ],
+    "radius": 0.6,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2
+    ],
+    "radius": 0.4,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2
+    ],
+    "radius": 0.2,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2
+    ],
+    "radius": 0.1,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3
+    ],
+    "radius": 1.0,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3
+    ],
+    "radius": 0.98,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3
+    ],
+    "radius": 0.95,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3
+    ],
+    "radius": 0.9,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3
+    ],
+    "radius": 0.8,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3
+    ],
+    "radius": 0.6,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3
+    ],
+    "radius": 0.4,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3
+    ],
+    "radius": 0.2,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3
+    ],
+    "radius": 0.1,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      4
+    ],
+    "radius": 1.0,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      4
+    ],
+    "radius": 0.98,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      4
+    ],
+    "radius": 0.95,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      4
+    ],
+    "radius": 0.9,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      4
+    ],
+    "radius": 0.8,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      4
+    ],
+    "radius": 0.6,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      4
+    ],
+    "radius": 0.4,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      4
+    ],
+    "radius": 0.2,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      4
+    ],
+    "radius": 0.1,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3
+    ],
+    "radius": 1.0,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3
+    ],
+    "radius": 0.98,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3
+    ],
+    "radius": 0.95,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3
+    ],
+    "radius": 0.9,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3
+    ],
+    "radius": 0.8,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3
+    ],
+    "radius": 0.6,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3
+    ],
+    "radius": 0.4,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3
+    ],
+    "radius": 0.2,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      3
+    ],
+    "radius": 0.1,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      4
+    ],
+    "radius": 1.0,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      4
+    ],
+    "radius": 0.98,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      4
+    ],
+    "radius": 0.95,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      4
+    ],
+    "radius": 0.9,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      4
+    ],
+    "radius": 0.8,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      4
+    ],
+    "radius": 0.6,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      4
+    ],
+    "radius": 0.4,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      4
+    ],
+    "radius": 0.2,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      2,
+      4
+    ],
+    "radius": 0.1,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3,
+      4
+    ],
+    "radius": 1.0,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3,
+      4
+    ],
+    "radius": 0.98,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3,
+      4
+    ],
+    "radius": 0.95,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3,
+      4
+    ],
+    "radius": 0.9,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3,
+      4
+    ],
+    "radius": 0.8,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3,
+      4
+    ],
+    "radius": 0.6,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3,
+      4
+    ],
+    "radius": 0.4,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3,
+      4
+    ],
+    "radius": 0.2,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  },
+  {
+    "edge_ids": [
+      3,
+      4
+    ],
+    "radius": 0.1,
+    "valid": false,
+    "error": "StdFail_NotDone"
+  }
+]

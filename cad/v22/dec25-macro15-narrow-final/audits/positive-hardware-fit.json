@@ -1,0 +1,30 @@
+{
+  "status": "actual final native CAD positive-assembly envelope static fit; purchase tolerances and switch products unmeasured",
+  "case_interference_mm3": {
+    "power_holder": 0.0,
+    "power_grip": 0.0,
+    "reset_holder": 0.0,
+    "reset_body_placeholder": 0.0,
+    "reset_stem_placeholder": 0.0
+  },
+  "fit_scope": "native positive power holder/grip and reset holder; button envelopes placeholders; not physical actuator or voltage testing",
+  "M4_screw_case_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "cover_interference_mm3": {
+    "power_holder": 0.0,
+    "power_grip": 0.0,
+    "reset_holder": 0.0,
+    "reset_body_placeholder": 0.0,
+    "reset_stem_placeholder": 0.0
+  },
+  "M4_screw_cover_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

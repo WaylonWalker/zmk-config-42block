@@ -1,0 +1,39 @@
+{
+  "native_valid": true,
+  "native_solids": 1,
+  "material_removed_mm3": 809.9274070583051,
+  "components": [
+    {
+      "volume_mm3": 331043.4727450817,
+      "center": [
+        -0.04883946728671733,
+        21.362737281600637,
+        11.942959640270386
+      ],
+      "bounds": [
+        -108.537827621878,
+        -48.00000010000146,
+        -1.0009299247656635e-07,
+        108.5378276219439,
+        77.0,
+        23.00000010000122
+      ]
+    }
+  ],
+  "raw": [
+    {
+      "triangles": 136476,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 331047.1316839456,
+      "topology_pass": true,
+      "tol": 0.025,
+      "ang": 0.1,
+      "relative": true
+    }
+  ],
+  "status": "native fourth U actual center direct raw clean topology; physical validation pending"
+}

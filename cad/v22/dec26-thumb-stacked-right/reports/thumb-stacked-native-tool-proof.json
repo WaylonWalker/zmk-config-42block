@@ -1,0 +1,284 @@
+{
+  "source": "FS vertical copy/union chronology and independently measured exact original analytical cylinder axis height levels; sharp miter interim. Source distinct logical paths share physical cavities; no electrical isolation.",
+  "rows": [
+    {
+      "side": "right",
+      "source_row_levels": [
+        -0.1,
+        0.4,
+        0.9
+      ],
+      "source_column_levels": [
+        -0.1,
+        0.4,
+        0.9,
+        1.4,
+        1.9
+      ],
+      "native_combined_valid": true,
+      "native_combined_solids": 1,
+      "native_combined_volume_mm3": 900.5478873304638,
+      "different_logical_source_tool_overlaps": [
+        {
+          "first": "thumb-row",
+          "second": "thumb-column-0",
+          "overlap_mm3": 64.51178446151062
+        },
+        {
+          "first": "thumb-row",
+          "second": "thumb-column-1",
+          "overlap_mm3": 61.77365103271893
+        },
+        {
+          "first": "thumb-column-0",
+          "second": "thumb-column-1",
+          "overlap_mm3": 0.0
+        },
+        {
+          "first": "thumb-row",
+          "second": "thumb-column-2",
+          "overlap_mm3": 23.703284847811833
+        },
+        {
+          "first": "thumb-column-0",
+          "second": "thumb-column-2",
+          "overlap_mm3": 0.0
+        },
+        {
+          "first": "thumb-column-1",
+          "second": "thumb-column-2",
+          "overlap_mm3": 0.0
+        }
+      ],
+      "tool_zmin": -1.1,
+      "tool_zmax": 2.9000000999999997,
+      "switch_seat_guard_zmin": 3.0,
+      "switch_seat_tool_overlap_mm3": 0.0,
+      "marker_tool_overlaps": [
+        {
+          "key": 1,
+          "mm3": 0.0
+        },
+        {
+          "key": 2,
+          "mm3": 0.0
+        },
+        {
+          "key": 3,
+          "mm3": 0.0
+        },
+        {
+          "key": 4,
+          "mm3": 0.0
+        },
+        {
+          "key": 5,
+          "mm3": 0.0
+        },
+        {
+          "key": 6,
+          "mm3": 0.0
+        },
+        {
+          "key": 7,
+          "mm3": 0.0
+        },
+        {
+          "key": 8,
+          "mm3": 0.0
+        },
+        {
+          "key": 9,
+          "mm3": 0.0
+        },
+        {
+          "key": 10,
+          "mm3": 0.0
+        },
+        {
+          "key": 11,
+          "mm3": 0.0
+        },
+        {
+          "key": 12,
+          "mm3": 0.0
+        },
+        {
+          "key": 13,
+          "mm3": 0.0
+        },
+        {
+          "key": 14,
+          "mm3": 0.0
+        },
+        {
+          "key": 15,
+          "mm3": 0.0
+        },
+        {
+          "key": 16,
+          "mm3": 0.0
+        },
+        {
+          "key": 17,
+          "mm3": 0.0
+        },
+        {
+          "key": 18,
+          "mm3": 0.0
+        },
+        {
+          "key": 19,
+          "mm3": 0.0
+        },
+        {
+          "key": 20,
+          "mm3": 0.0
+        },
+        {
+          "key": 21,
+          "mm3": 0.0
+        }
+      ]
+    },
+    {
+      "side": "left",
+      "source_row_levels": [
+        -0.1,
+        0.4,
+        0.9
+      ],
+      "source_column_levels": [
+        -0.1,
+        0.4,
+        0.9,
+        1.9
+      ],
+      "native_combined_valid": true,
+      "native_combined_solids": 1,
+      "native_combined_volume_mm3": 925.9639344807199,
+      "different_logical_source_tool_overlaps": [
+        {
+          "first": "thumb-row",
+          "second": "thumb-column-0",
+          "overlap_mm3": 58.825909992336626
+        },
+        {
+          "first": "thumb-row",
+          "second": "thumb-column-1",
+          "overlap_mm3": 28.933746060688936
+        },
+        {
+          "first": "thumb-column-0",
+          "second": "thumb-column-1",
+          "overlap_mm3": 0.0
+        },
+        {
+          "first": "thumb-row",
+          "second": "thumb-column-2",
+          "overlap_mm3": 0.572809702852864
+        },
+        {
+          "first": "thumb-column-0",
+          "second": "thumb-column-2",
+          "overlap_mm3": 0.0
+        },
+        {
+          "first": "thumb-column-1",
+          "second": "thumb-column-2",
+          "overlap_mm3": 0.0
+        }
+      ],
+      "tool_zmin": -1.1,
+      "tool_zmax": 2.9000000999999997,
+      "switch_seat_guard_zmin": 3.0,
+      "switch_seat_tool_overlap_mm3": 0.0,
+      "marker_tool_overlaps": [
+        {
+          "key": 1,
+          "mm3": 0.0
+        },
+        {
+          "key": 2,
+          "mm3": 0.0
+        },
+        {
+          "key": 3,
+          "mm3": 0.0
+        },
+        {
+          "key": 4,
+          "mm3": 0.0
+        },
+        {
+          "key": 5,
+          "mm3": 0.0
+        },
+        {
+          "key": 6,
+          "mm3": 0.0
+        },
+        {
+          "key": 7,
+          "mm3": 0.0
+        },
+        {
+          "key": 8,
+          "mm3": 0.0
+        },
+        {
+          "key": 9,
+          "mm3": 0.0
+        },
+        {
+          "key": 10,
+          "mm3": 0.0
+        },
+        {
+          "key": 11,
+          "mm3": 0.0
+        },
+        {
+          "key": 12,
+          "mm3": 0.0
+        },
+        {
+          "key": 13,
+          "mm3": 0.0
+        },
+        {
+          "key": 14,
+          "mm3": 0.0
+        },
+        {
+          "key": 15,
+          "mm3": 0.0
+        },
+        {
+          "key": 16,
+          "mm3": 0.0
+        },
+        {
+          "key": 17,
+          "mm3": 0.0
+        },
+        {
+          "key": 18,
+          "mm3": 0.0
+        },
+        {
+          "key": 19,
+          "mm3": 0.0
+        },
+        {
+          "key": 20,
+          "mm3": 0.0
+        },
+        {
+          "key": 21,
+          "mm3": 0.0
+        }
+      ]
+    }
+  ]
+}

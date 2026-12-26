@@ -1,0 +1,79 @@
+{
+  "status": "native new M4-only roof truncation, not mesh repair or MX cutter alteration",
+  "params": {
+    "shaft_radius": 2,
+    "screw_length": 8,
+    "head_radius": 3.5,
+    "head_height": 4,
+    "head_access_radius": 4.25,
+    "pass_radius": 2.25,
+    "insert_outer_radius": 3.15,
+    "insert_length": 4,
+    "pilot_radius": 2.8,
+    "insert_start": 6.45,
+    "pilot_depth": 4.5,
+    "roof_tip_radius": 0.1,
+    "cover_bottom": -2,
+    "cover_top": 0,
+    "seat_z": 2.45,
+    "boss_top": 3.5,
+    "boss_radius": 5.25,
+    "boss_clearance": 0.25,
+    "tab_width": 22,
+    "tab_height": 3
+  },
+  "old_minus_new_tool_mm3": 0.0010471975511965866,
+  "new_minus_old_tool_mm3": 0.0,
+  "expected_cone_tip_mm3": 0.0010471975511965978,
+  "local_tool_difference_bbox": [
+    -0.1,
+    0.10000000000000009,
+    32.4,
+    32.6,
+    13.65,
+    13.75
+  ],
+  "local_added_volume_mm3": [
+    0.0010471975512583334,
+    0.0010471975512583334,
+    0.0010471975512583468,
+    0.0010471975512583338,
+    0.0010471975512583334
+  ],
+  "total_case_volume_before": 172655.02318185827,
+  "total_case_volume_after": 172655.02841571867,
+  "total_case_volume_delta": 0.005233860400039703,
+  "marker_volumes_mm3": [
+    0.0009817477042468096,
+    0.0009817477042468113,
+    0.0009817477042468135,
+    0.0009817477042468135,
+    0.0009817477042468072,
+    0.0009817477042468113,
+    0.0009817477042468072,
+    0.0009817477042468096,
+    0.000981747704246803,
+    0.0009817477042468074,
+    0.000981747704246803,
+    0.0009817477042468113,
+    0.0009817477042468048,
+    0.0009817477042468091,
+    0.0009817477042468048
+  ],
+  "part_overlap_mm3": {
+    "case_cover": 0.0,
+    "case_door": 0.0,
+    "cover_door": 0.0
+  },
+  "raw_mesh": {
+    "triangles": 644198,
+    "vertices": 321925,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 172669.8331823439,
+    "topology_pass": true
+  }
+}

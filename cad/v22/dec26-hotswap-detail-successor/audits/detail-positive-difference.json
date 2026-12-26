@@ -1,0 +1,89 @@
+{
+  "scope": "deliberate physical positive detail differences, both generated native, no change original or accepted cutter",
+  "parts": [
+    {
+      "part": "contact-leaf-0",
+      "old_volume_mm3": 0.31464000000000025,
+      "new_volume_mm3": 0.05374623102976142,
+      "removed_mm3": 0.2626344459658776,
+      "added_mm3": 0.0017406769955929866,
+      "old_valid": true,
+      "new_valid": true,
+      "difference_valid": true,
+      "old_faces": 6,
+      "new_faces": 10
+    },
+    {
+      "part": "contact-leaf-1",
+      "old_volume_mm3": 0.3146400000000002,
+      "new_volume_mm3": 0.05374623102976143,
+      "removed_mm3": 0.26263444596587754,
+      "added_mm3": 0.0017406769955929866,
+      "old_valid": true,
+      "new_valid": true,
+      "difference_valid": true,
+      "old_faces": 6,
+      "new_faces": 10
+    },
+    {
+      "part": "contact-leaf-2",
+      "old_volume_mm3": 0.3146400000000011,
+      "new_volume_mm3": 0.05374623102976151,
+      "removed_mm3": 0.26263444596587837,
+      "added_mm3": 0.0017406769955929913,
+      "old_valid": true,
+      "new_valid": true,
+      "difference_valid": true,
+      "old_faces": 6,
+      "new_faces": 10
+    },
+    {
+      "part": "contact-leaf-3",
+      "old_volume_mm3": 0.3146399999999995,
+      "new_volume_mm3": 0.053746231029761254,
+      "removed_mm3": 0.26263444596587704,
+      "added_mm3": 0.0017406769955929827,
+      "old_valid": true,
+      "new_valid": true,
+      "difference_valid": true,
+      "old_faces": 6,
+      "new_faces": 10
+    },
+    {
+      "part": "fork-terminal-0",
+      "old_volume_mm3": 1.1726083850396294,
+      "new_volume_mm3": 1.1688333115317586,
+      "removed_mm3": 0.003775073507828201,
+      "added_mm3": 0,
+      "old_valid": true,
+      "new_valid": true,
+      "difference_valid": true,
+      "old_faces": 21,
+      "new_faces": 36
+    },
+    {
+      "part": "fork-terminal-1",
+      "old_volume_mm3": 1.2156643850396303,
+      "new_volume_mm3": 1.2118893115317484,
+      "removed_mm3": 0.0037750735078316295,
+      "added_mm3": 0,
+      "old_valid": true,
+      "new_valid": true,
+      "difference_valid": true,
+      "old_faces": 21,
+      "new_faces": 36
+    },
+    {
+      "part": "molded-housing",
+      "old_volume_mm3": 81.52546354022131,
+      "new_volume_mm3": 81.63475465971699,
+      "removed_mm3": 0.6709683405583237,
+      "added_mm3": 0.780259461925375,
+      "old_valid": true,
+      "new_valid": true,
+      "difference_valid": true,
+      "old_faces": 60,
+      "new_faces": 129
+    }
+  ]
+}

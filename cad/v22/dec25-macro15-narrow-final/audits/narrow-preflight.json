@@ -1,0 +1,342 @@
+{
+  "status": "actual narrow source-native placement, no assembled product/physical wire fit",
+  "params": {
+    "depth": 14.4,
+    "body": 18,
+    "horizontal_width": 8,
+    "x0": -51.5,
+    "x1": 50,
+    "y": -30.4,
+    "end_radius": 5,
+    "col_x_offset": -6.9,
+    "col_width": 2.4,
+    "col_depth": 2.1,
+    "row_y_offset": 14,
+    "row_branch_x": 6.9,
+    "row_trace_radius": 1,
+    "row_trace_z": 0.9,
+    "row_branch_z": 0.8,
+    "row_side_x": -52.75,
+    "row_side_width": 4.5,
+    "row_side_depth": 14.4,
+    "row_turn_radius": 4,
+    "crossing_x_shift": 0.6,
+    "crossing_width": 3.2,
+    "crossing_depth": 2.3,
+    "wire_assumed_diameter": 0.8,
+    "stock_width": 116,
+    "shared_spur_x": -49,
+    "shared_spur_end_y": -45.5,
+    "bend_end_radius": 5,
+    "stock_left": -59,
+    "stock_right": 57,
+    "back_y": 57,
+    "front_y": -91,
+    "rear_screw_y": 49.5,
+    "front_screw_y": -83.5,
+    "rear_screw_x": 38,
+    "center_screw_x": 10,
+    "front_right_screw_x": 49
+  },
+  "stock_width_mm": 116,
+  "stock_depth_mm": 148,
+  "area_reduction_vs_134x141_percent": 9.135175187890333,
+  "row_keywell_wall_mm": 1.5,
+  "row_outer_wall_mm": 4.0,
+  "left_trunk_side_web_mm": 2.5,
+  "right_trunk_side_web_mm": 2.0,
+  "well_outside_stock_mm3": 0.0,
+  "trunk_outside_stock_mm3": 0.0,
+  "trunk_mx_overlap": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "trunk_marker_overlap": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "merge": {
+    "row_column_overlap_mm3": 240.74348249712986,
+    "spur_column_overlap_mm3": 245.0448601782422
+  },
+  "hardware_overlap": {
+    "battery_M4": 0.0,
+    "nRF": 424.1742701504311,
+    "power": 0.0,
+    "reset": 0.0,
+    "battery_cavity": 0.0,
+    "battery_rim": 0.0,
+    "battery_latch": 0.0
+  },
+  "post_overlap": [
+    0.0,
+    0.0
+  ],
+  "hardware_outside_stock": {
+    "battery_M4": 0.0,
+    "nRF": 0.0,
+    "power": 0.0,
+    "reset": 0.0,
+    "battery_cavity": 0.0,
+    "battery_rim": 0.0,
+    "battery_latch": 0.0
+  },
+  "M4_guard": [
+    {
+      "xy": [
+        -38,
+        49.5
+      ],
+      "outside_stock_mm3": 0.0,
+      "trunk_overlap": 0.0,
+      "well_overlap": 0.0,
+      "hardware": {
+        "battery_M4": 0.0,
+        "nRF": 0.0,
+        "power": 0.0,
+        "reset": 0.0,
+        "battery_cavity": 0.0,
+        "battery_rim": 0.0,
+        "battery_latch": 0.0
+      },
+      "service": [
+        0.0,
+        0.0
+      ],
+      "key_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "row_route_overlap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "column_route_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "xy": [
+        38,
+        49.5
+      ],
+      "outside_stock_mm3": 0.0,
+      "trunk_overlap": 0.0,
+      "well_overlap": 0.0,
+      "hardware": {
+        "battery_M4": 0.0,
+        "nRF": 0.0,
+        "power": 0.0,
+        "reset": 0.0,
+        "battery_cavity": 0.0,
+        "battery_rim": 0.0,
+        "battery_latch": 0.0
+      },
+      "service": [
+        0.0,
+        0.0
+      ],
+      "key_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "row_route_overlap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "column_route_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "xy": [
+        10,
+        -83.5
+      ],
+      "outside_stock_mm3": 0.0,
+      "trunk_overlap": 0.0,
+      "well_overlap": 0.0,
+      "hardware": {
+        "battery_M4": 0.0,
+        "nRF": 0.0,
+        "power": 0.0,
+        "reset": 0.0,
+        "battery_cavity": 0.0,
+        "battery_rim": 0.0,
+        "battery_latch": 0.0
+      },
+      "service": [
+        0.0,
+        0.0
+      ],
+      "key_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "row_route_overlap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "column_route_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "xy": [
+        49,
+        -83.5
+      ],
+      "outside_stock_mm3": 0.0,
+      "trunk_overlap": 0.0,
+      "well_overlap": 0.0,
+      "hardware": {
+        "battery_M4": 0.0,
+        "nRF": 0.0,
+        "power": 0.0,
+        "reset": 0.0,
+        "battery_cavity": 0.0,
+        "battery_rim": 0.0,
+        "battery_latch": 0.0
+      },
+      "service": [
+        0.0,
+        0.0
+      ],
+      "key_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "row_route_overlap": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "column_route_overlap": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "row_connections": [
+    8.639379797371953,
+    8.639379797371951,
+    6.950371461784912
+  ],
+  "rear_row_offset_mm": 12.0,
+  "service_hardware_overlap": [
+    {
+      "battery_M4": 0.0,
+      "nRF": 82.07999999999973,
+      "power": 0.0,
+      "reset": 25.463631578175093,
+      "battery_cavity": 0.0,
+      "battery_rim": 0.0,
+      "battery_latch": 0.0
+    },
+    {
+      "battery_M4": 0.0,
+      "nRF": 0.0,
+      "power": 5.021381517102341,
+      "reset": 0.0,
+      "battery_cavity": 0.0,
+      "battery_rim": 0.0,
+      "battery_latch": 0.0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "source": "Sketch47 fourth path/Sweep23/Transform56 z+.8; source original analytic faces64/66/68 independent evidence",
+  "logical_row_gpio": "P1.06",
+  "points_world": [
+    [
+      45.7469749279983,
+      -2.8352871887045357,
+      0.8
+    ],
+    [
+      39.16168174213613,
+      59.81959221949668,
+      0.8
+    ],
+    [
+      -39.16168174213613,
+      59.81959221949668,
+      0.8
+    ],
+    [
+      -45.7469749279983,
+      -2.8352871887045357,
+      0.8
+    ]
+  ],
+  "outer_row_joins": [
+    {
+      "side": "right",
+      "thumb_return_to_row_native_overlap_mm3": 1.8814841578531014
+    },
+    {
+      "side": "left",
+      "thumb_return_to_row_native_overlap_mm3": 1.8814345991999466
+    }
+  ],
+  "combined_native_row_union_valid": true,
+  "combined_native_row_union_solids": 1,
+  "source_R1_finish": "unresolved native sharp miter interim",
+  "electrical_isolation": "not verified"
+}

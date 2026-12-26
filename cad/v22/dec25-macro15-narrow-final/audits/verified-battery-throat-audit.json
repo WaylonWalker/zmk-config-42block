@@ -1,0 +1,50 @@
+{
+  "status": "optional native battery cable service throat; no pouch compression, actual measured pack, source cavity unchanged until integrated",
+  "entry_relief_params": {
+    "x": -11.7,
+    "y": -68.65,
+    "radius": 0.8,
+    "vertical_top": 1.05,
+    "roof_tip_radius": 0.02
+  },
+  "wire_pair_outside_void_mm3": 0.0,
+  "effective_throat_door_overlap_mm3": 0.0,
+  "throat_pack_overlap": 0.0,
+  "wire_pair_pack_overlap": 0.0,
+  "wire_pair_door_overlap": 0.0,
+  "wire_pair_positive_door_min_distance_mm": 0.4,
+  "wire_pair_pack_min_distance_mm": 0.3000000000000025,
+  "wire_pair_cover_overlap": 0.0,
+  "effective_throat_battery_latch_overlap": 0.0,
+  "effective_throat_battery_M4_overlap": 0.0,
+  "battery_door_M4_guard": {
+    "pack": 0.0,
+    "wire": 0.0,
+    "throat": 0.0,
+    "detached_plug_guard": 0.0
+  },
+  "cover_M4_guard": [
+    {
+      "wire": 0.0,
+      "throat": 0.0
+    },
+    {
+      "wire": 0.0,
+      "throat": 0.0
+    },
+    {
+      "wire": 0.0,
+      "throat": 0.0
+    },
+    {
+      "wire": 0.0,
+      "throat": 0.0
+    }
+  ],
+  "effective_throat_to_battery_cavity_mm3": 40.93131272707074,
+  "effective_throat_to_nrf_cavity_mm3": 40.10625000000006,
+  "entry_bell_added_cavity_mm3": 1.6704984134690708,
+  "wire_length_mm": 25.466370614359167,
+  "measured_lead_reach_including_plug_mm": 78.04,
+  "residual_before_actual_connector_mm": 52.57362938564084
+}

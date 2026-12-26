@@ -1,0 +1,43 @@
+{
+  "status": "actual independently generated measured EEMB positive pack/guard in source-defined battery cavity; terminal 8.58 and connector guard conservative uncertain",
+  "actual_pack_outside_source_cavity": 0.0,
+  "clearance_guard_outside_source_cavity": 0.0,
+  "uncertain_terminal_guard_outside_source_cavity": 0.9931099198417673,
+  "pack_door_overlap": 0.0,
+  "pack_cover_overlap": 0.0,
+  "clearance_door_overlap": 0.0,
+  "terminal_door_overlap": 0.0,
+  "plug_service_guard_outside_full_nrf_cavity": 0.0,
+  "plug_service_guard_door_overlap": 0.0,
+  "note": "Pack native corners with .4mm lateral and .6mm top proposed margin, floor .35; alternate uncertainty terminal thickness tested but not treated as fact. Plug guard detached service pose, NOT simultaneous board fit.",
+  "proposed_throat_overlap_hardware": {
+    "battery_M4": 0.0,
+    "nRF": 41.50125000000001,
+    "power": 0.0,
+    "reset": 0.0,
+    "battery_cavity": 39.92284731063911,
+    "battery_rim": 2.0102511994556247,
+    "battery_latch": 0.0
+  },
+  "throat_door_overlap": 1.3192450253447603,
+  "throat_pack_overlap": 0.0,
+  "throat_M4_guard_overlap": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "wire_path_length_mm": 25.466370614359167,
+  "lead_reach_mm": 78.04,
+  "lead_residual_mm": 52.57362938564084,
+  "wire_pair_envelope_outside_void_mm3": 0.06139478020346636,
+  "wire_pair_pouch_overlap_mm3": 0.0,
+  "wire_pair_door_overlap_mm3": 0.0,
+  "wire_pair_cover_overlap_mm3": 0.0,
+  "wire_pair_M4_guard_overlap": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

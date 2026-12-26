@@ -1,0 +1,105 @@
+{
+  "params": {
+    "body_length": 10.96,
+    "overall_tip_length": 14.22,
+    "body_y_span": 5.87,
+    "body_thickness": 1.57,
+    "total_height": 3.0,
+    "inlet_diameter": 2.89,
+    "contact_a": [
+      -3.81,
+      2.54
+    ],
+    "contact_b": [
+      2.54,
+      5.08
+    ],
+    "body_left": -6.0,
+    "body_min_y": 0.8,
+    "right_lobe_width": 3.85,
+    "transition_start_x": -2.1,
+    "transition_start_r": 1.45,
+    "transition_end_r": 1.2,
+    "transition_angle_deg": 45.0,
+    "left_lower_corner_r": 1.0,
+    "left_upper_corner_r": 1.05,
+    "right_upper_corner_r": 0.4,
+    "right_lower_corner_r": 0.4,
+    "inlet_top_fillet": 0.18,
+    "body_edge_break": 0.1,
+    "inlet_corner_r": 0.12,
+    "inlet_leadin": 0.12,
+    "parting_dimple_r": 0.45,
+    "parting_dimple_depth": 0.06,
+    "pocket_lip_depth": 0.18,
+    "fork_edge_break": 0.035,
+    "inlet_slot_w": 1.35,
+    "inlet_slot_h": 0.82,
+    "terminal_width": 1.8,
+    "terminal_sheet": 0.18,
+    "terminal_depth": 0.95,
+    "terminal_slot_width": 0.16,
+    "terminal_slot_length": 1.4,
+    "installed_z": 1.8
+  },
+  "genuine_native": true,
+  "scope": "owner photographed independent mechanical positive; unconfirmed dimensions and source actual fit separately audited",
+  "assets": [
+    {
+      "file": "socket-detail-material-socket.stl",
+      "material": "socket",
+      "rgb": [
+        65,
+        72,
+        80
+      ],
+      "solids": 1
+    },
+    {
+      "file": "socket-detail-material-metal.stl",
+      "material": "metal",
+      "rgb": [
+        193,
+        201,
+        205
+      ],
+      "solids": 2
+    },
+    {
+      "file": "socket-detail-material-gold.stl",
+      "material": "gold",
+      "rgb": [
+        211,
+        169,
+        79
+      ],
+      "solids": 4
+    }
+  ],
+  "body_bbox": [
+    -6.001573284982184,
+    4.961956104795197,
+    0.7984284585997038,
+    6.671956104795195,
+    -1.5719561047951962,
+    1.431474891027849
+  ],
+  "assembled_bbox": [
+    -7.630588304775763,
+    6.590588304775767,
+    0.7984284585997038,
+    6.671956104795195,
+    -1.5719561047951962,
+    1.431474891027849
+  ],
+  "derived": {
+    "positive_mold_body_x": 10.963529389777381,
+    "positive_mold_body_y": 5.873527646195492,
+    "positive_total_height": 3.003430995823045,
+    "positive_tip_span": 14.22117660955153,
+    "post_height": 1.43,
+    "nominal_tip_extension_each": 1.63,
+    "axes_distance": 6.83915930506082,
+    "ring_outer_diagonal_estimate": 9.72915930506082
+  }
+}
