@@ -1,0 +1,159 @@
+{
+  "active_fit_profiles": 10,
+  "actual_current_labeled_product_outputs": 0,
+  "canonical_catalog": "cad/v22/dec26-part-catalog-v1/catalog.json",
+  "complete": false,
+  "expected_active_parts": 149,
+  "files": {
+    ".github/workflows/native-catalog-render.yml": {
+      "bytes": 2460,
+      "sha256": "54dd1f41ceca8b936ba63a8cf2301da2fa64ce6d9c05b36bd0bfbce7c508d863"
+    },
+    "cad/v22/dec26-catalog-fit-delta/README.md": {
+      "bytes": 2238,
+      "sha256": "30f484b6cf5c46ab92aec018a1cac3b1bcd71ee336f1fa2428ed0436bfddaf14"
+    },
+    "cad/v22/dec26-catalog-fit-delta/SHA256SUMS": {
+      "bytes": 420,
+      "sha256": "befedf0149e6f68611abcea2203291ddec94b1ab0b21f49624c1e6cb454f52a9"
+    },
+    "cad/v22/dec26-catalog-fit-delta/add_signed_fit.py": {
+      "bytes": 3208,
+      "sha256": "9e638d8e8a9b390e87063c46b138e4c0d92737791828932863e54fa71bcbb3c0"
+    },
+    "cad/v22/dec26-catalog-fit-delta/runner-signed-fit.patch": {
+      "bytes": 1015,
+      "sha256": "1e00fbe935753869abe6111392bab7a7871107d981238e225cc39c58115adcec"
+    },
+    "cad/v22/dec26-catalog-fit-delta/signed_fit_gate.py": {
+      "bytes": 1324,
+      "sha256": "78561d5f788365bc808edc21ff4e6c6c084d4db6be106d5703063a1bfb6bc284"
+    },
+    "cad/v22/dec26-catalog-fit-delta/test_signed_fit.py": {
+      "bytes": 1730,
+      "sha256": "2f581dde5233b2a55b0c5ff4ddbad1e158d82a67c05432310dd3f035bbc00598"
+    },
+    "cad/v22/dec26-catalog-producer-adapter/README.md": {
+      "bytes": 4857,
+      "sha256": "07378faf3e1c6b4a2dac3acfd508948a910805496a7715ef7aab6b187a6bde29"
+    },
+    "cad/v22/dec26-catalog-producer-adapter/SHA256SUMS": {
+      "bytes": 430,
+      "sha256": "232548f74d344cb37181dfa76b1cd28374522e48831455424352a71e3aace43d"
+    },
+    "cad/v22/dec26-catalog-producer-adapter/fixture-proof-summary.json": {
+      "bytes": 2390,
+      "sha256": "b66c451636673389b665141f2eb997128c9d679ba5d74c1bc2cef0c024b78771"
+    },
+    "cad/v22/dec26-catalog-producer-adapter/producer_adapter.py": {
+      "bytes": 10871,
+      "sha256": "d6e83b7259440d2fd551c3e5bf81e05637756252449e8639210d2e2b842e2d01"
+    },
+    "cad/v22/dec26-catalog-producer-adapter/runner-producer-bind.patch": {
+      "bytes": 3999,
+      "sha256": "ebf891c2ae7809fd28f31878239774a02a31f3bfdb86eae9552d54da43202448"
+    },
+    "cad/v22/dec26-catalog-producer-adapter/test_adapter.py": {
+      "bytes": 1257,
+      "sha256": "a83b45db66170a86eeb3c4f6ee31e29e4e23d5855a172320cb23cacc244690c0"
+    },
+    "cad/v22/dec26-catalog-render-runner/README.md": {
+      "bytes": 4794,
+      "sha256": "3dbb2685dcd19f1ec626107c766ef1582592eb1205b5ef80b371bbef16b1eecc"
+    },
+    "cad/v22/dec26-catalog-render-runner/SHA256SUMS": {
+      "bytes": 605,
+      "sha256": "69ceef0e872391f1757cda0f53a3ccb72035367bb068273c605db521cc805a52"
+    },
+    "cad/v22/dec26-catalog-render-runner/native-catalog-render.workflow.yml": {
+      "bytes": 2460,
+      "sha256": "54dd1f41ceca8b936ba63a8cf2301da2fa64ce6d9c05b36bd0bfbce7c508d863"
+    },
+    "cad/v22/dec26-catalog-render-runner/proof-summary.json": {
+      "bytes": 1126,
+      "sha256": "e4dbe3d5b3c78cec876b6a633effce2f3c2502481099f2b8b0f353a2178cf159"
+    },
+    "cad/v22/dec26-catalog-render-runner/render_catalog.cpp": {
+      "bytes": 1537,
+      "sha256": "5de36c1631d19cb7e5914bbbd9405e0299d15e4fd2946958aaf5819c18663f34"
+    },
+    "cad/v22/dec26-catalog-render-runner/render_catalog.py": {
+      "bytes": 14145,
+      "sha256": "a66f028874e7200d12ebd4279cde4a10d6aa1f6aacbf40460c5b0ef40fd49a98"
+    },
+    "cad/v22/dec26-catalog-render-runner/signed_fit_gate.py": {
+      "bytes": 1324,
+      "sha256": "78561d5f788365bc808edc21ff4e6c6c084d4db6be106d5703063a1bfb6bc284"
+    },
+    "cad/v22/dec26-catalog-render-runner/test_render_catalog.py": {
+      "bytes": 1568,
+      "sha256": "b201b568dc711cd631b69c0499e0497c2f148fc771f3baefdc4e8727b903c8b7"
+    },
+    "cad/v22/dec26-part-catalog-v1/README.md": {
+      "bytes": 5994,
+      "sha256": "6b79c4ddf60a5a2632a16a82ff77122bb5b46e33a7239b83bf1b44c5baeb1413"
+    },
+    "cad/v22/dec26-part-catalog-v1/SHA256SUMS": {
+      "bytes": 574,
+      "sha256": "c9c5a4f6cf174007db6446bc3e0450fecbefd845c4f732faa4c1fc20e70a9a95"
+    },
+    "cad/v22/dec26-part-catalog-v1/build-completeness.json": {
+      "bytes": 3590,
+      "sha256": "df7fac6367df5faf5677849e4a3e3f943ed752eb8be977b37fd07ca26c3dfcef"
+    },
+    "cad/v22/dec26-part-catalog-v1/build_inventory.py": {
+      "bytes": 18381,
+      "sha256": "c1eb7c4320888d29f27daa5690dd2b40bbf5f4d627dc71c455177d5d45e1a249"
+    },
+    "cad/v22/dec26-part-catalog-v1/catalog.html": {
+      "bytes": 85800,
+      "sha256": "a7d94e414dea5763f1383771a47df5f298fb316578dda0ca224f0291ed20ed5b"
+    },
+    "cad/v22/dec26-part-catalog-v1/catalog.json": {
+      "bytes": 293836,
+      "sha256": "edd01a49ed586dd423878432e376801df55f85874f758d49f5d71e15aff768b2"
+    },
+    "cad/v22/dec26-part-catalog-v1/catalog_tools.py": {
+      "bytes": 7952,
+      "sha256": "d14057ce317fb0cdbcfab2c51125f26e0df15e6a75990f242f6ff5043c62ca76"
+    },
+    "cad/v22/dec26-part-catalog-v1/test_catalog.py": {
+      "bytes": 1440,
+      "sha256": "18c76499af71423e8311ddc460865482690f66d8575559050fc07a7ecc780a99"
+    }
+  },
+  "gallery_commit": "aee7c4626b2fb5426d5a80047b5ee264cae0cdaf",
+  "patch_order": [
+    "runner-signed-fit.patch",
+    "runner-producer-bind.patch"
+  ],
+  "prior_source_bundles": {
+    "initial_registry": {
+      "manifest_sha256": "28a20494af173ea3516627bb81e18269f358f2fa260a27da4d5cfe24ee6888dd",
+      "zip_sha256": "26d617d3dfb480d510b8912eac4d681cb7fa6dcaebe969b848e947ca0784c1ff"
+    },
+    "native_renderer": {
+      "manifest_sha256": "e3fcba7b052e37b7d8a107c7030f554e9159c3394bf546feb0575255e1a4d080",
+      "zip_sha256": "f6d0ba32ff544da4272f03cc5272dec98dadf52835069142c8080c05e1919b22"
+    },
+    "producer_adapter": {
+      "manifest_sha256": "cc812f2ec09ec8fede6f8d7a62bd5f88519d86090e211402920c02e8c41e29cf",
+      "zip_sha256": "0b315adda716450b6fc36c58f3c826d97b34805fe61e966da1fd34c251b72c7f"
+    },
+    "signed_fit": {
+      "manifest_sha256": "0b47d33fb7dd88280295bd11ecaab00e5a0d6239f91359cdb07d843253ed1655",
+      "zip_sha256": "f3fa1842acbe4d5d89aa6c4d2c8a0d4d0b735d04bb15929d813e2cdc6a38cb73"
+    }
+  },
+  "schema_version": 1,
+  "scope": "combined source-only catalog pipeline engineering checkpoint; no generated CAD/images/physical release",
+  "source_inventory_commit": "484d37e57f3d0302bd72400d0db6d11a02182f05",
+  "tests": {
+    "initial_catalog": 6,
+    "prior_actual_fixture_scope": "local fixture only, no active registry promotion",
+    "producer_adapter": 5,
+    "render_manifest": 4,
+    "signed_fit": 4,
+    "syntax": true
+  }
+}

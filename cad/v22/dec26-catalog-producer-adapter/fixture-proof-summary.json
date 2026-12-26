@@ -1,0 +1,72 @@
+{
+  "audit": {
+    "bytes": 11972,
+    "path": "parts/TMK-9090-R01/label-audit.json",
+    "sha256": "e97cd46ff37df56821f462aa9a95e8b0aa90080a64f78a8e8198e46928801cdc"
+  },
+  "audit_original_sha256": "e38ba1e698942ac85cb495cb7bfe01302a182441523d8129db503f95593af668",
+  "audit_sanitization": {
+    "native_hashes_preserved": true,
+    "scope": "only raw.input basename normalization plus canonical JSON serialization"
+  },
+  "ci_eligible": false,
+  "independent_raw": {
+    "bytes": 397,
+    "path": "parts/TMK-9090-R01/adapter-independent-raw.json",
+    "sha256": "7a60086cc24e4cba68dd96f2e36cc29c4ec0621b02ef594ecfe5e4210e508509"
+  },
+  "independent_raw_summary": {
+    "boundary": 0,
+    "components": 1,
+    "degenerate": 0,
+    "downward_over_45_mm2": 0.0,
+    "duplicate": 0,
+    "near_horizontal_roof_mm2": 0.0,
+    "nonmanifold": 0,
+    "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+    "signed_volume_mm3": 9135.517596621747,
+    "topology_pass": true,
+    "triangles": 8848,
+    "vertices": 4422,
+    "winding_conflicts": 0
+  },
+  "label_normal": [
+    0,
+    0,
+    1
+  ],
+  "label_up": [
+    0,
+    1,
+    0
+  ],
+  "local_source_file_hashes": {
+    "generic-label-spec.json": "230b9f66ca780bb22c9ef8987477d103e9ff216b53d1d646378522c6dcac38a2",
+    "generic_coupon.py": "38855126738f91350e126e47d74361805262d9e7fef245e7d8ad4f0f233585ac",
+    "part_label.py": "6dbaa7711037a32d9fc3aa80cc58f92fd4228949548be802391eea372310dcde"
+  },
+  "local_source_sha256": "38855126738f91350e126e47d74361805262d9e7fef245e7d8ad4f0f233585ac",
+  "metadata_glue_replay": {
+    "complete": false,
+    "expected_active_parts": 149,
+    "expected_fit_profiles": 10,
+    "signed_fit_patch_and_producer_bind_patch_applied": true,
+    "verified_fit_profiles": 0,
+    "verified_parts": 0
+  },
+  "native_input_manifest_present": false,
+  "part_number": "TMK-9090",
+  "revision": "R01",
+  "scope": "actual local native fixture outside active catalog; not producer manifest or release",
+  "source_git_commit": null,
+  "step": {
+    "bytes": 1009933,
+    "path": "parts/TMK-9090-R01/labeled-part.step",
+    "sha256": "7311803f9c67086ff2c5b5e5d6f421e2cdd46c6385bc6ac75271c50c2b98e192"
+  },
+  "stl": {
+    "bytes": 442484,
+    "path": "parts/TMK-9090-R01/labeled-part.stl",
+    "sha256": "0d80a8ef0088188af2d29b1f2f5d8b1c91bfe2e607c72c11150f414c22b004a3"
+  }
+}

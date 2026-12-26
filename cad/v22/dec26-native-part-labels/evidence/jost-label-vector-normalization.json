@@ -1,0 +1,25 @@
+{
+  "source_font_sha256": "91be837d35c480fed6cf2eeab95f78f5d868dbce9bdfcbfcc065bd053be47f1b",
+  "derived_font_sha256": "4684743274cf87df864732c78285895cc474402587a4123899adb3f6046a3384",
+  "glyph_names": [
+    "C",
+    "K",
+    "M",
+    "N",
+    "O",
+    "R",
+    "T",
+    "five",
+    "hyphen",
+    "nine",
+    "one",
+    "period",
+    "plus",
+    "space",
+    "three",
+    "two",
+    "zero"
+  ],
+  "source": "Jost",
+  "method": "fontTools removeOverlaps via Skia PathOps, exact original vector filled contour union, no raster tracing or font substitution"
+}

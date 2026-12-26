@@ -1,0 +1,31 @@
+--- a/cad/v22/dec26-catalog-render-runner/render_catalog.py
++++ b/cad/v22/dec26-catalog-render-runner/render_catalog.py
+@@ -88,6 +88,7 @@
+     renderer=a.repo/'cad/v22/native-gallery-ci/raster.cpp';rawpath=a.repo/'cad/v22/native-proof-ci/raw_audit.py'
+     raw=load_module('real_raw_audit',rawpath)
+     rev=subprocess.check_output(['git','-C',str(a.repo),'rev-parse','HEAD'],text=True).strip()
++    check(sup.get('producer_commit')==rev and sup.get('catalog_sha256')==digest(a.catalog) and sup.get('source_only') is True,'producer manifest does not bind same checkout and exact catalog snapshot')
+     with tempfile.TemporaryDirectory() as td:
+         binary=P(td)/'render';driver=P(__file__).with_name('render_catalog.cpp')
+         subprocess.run(['g++','-O3','-std=c++17','-I',str(renderer.parent),str(driver),'-o',str(binary)],check=True)
+@@ -96,7 +97,10 @@
+             if m is None:fail[k]='missing current labeled native source assets';continue
+             try:
+                 check(m.get('source')==row['source'],'input source does not match exact catalog record');source_gate(a.repo,row['source'])
+-                check(m.get('source_only') is True and isinstance(m.get('label_source'),dict),'missing source-only label builder provenance');source_gate(a.repo,m['label_source'])
++                check(m.get('source_only') is True and isinstance(m.get('label_source'),dict) and isinstance(m.get('build_source'),dict) and m.get('producer_commit')==rev,'missing source-only label builder/producer provenance');source_gate(a.repo,m['label_source']);source_gate(a.repo,m['build_source'])
++                for source in (m['source'],m['label_source'],m['build_source']):
++                    actual_object=subprocess.check_output(['git','-C',str(a.repo),'rev-parse',rev+':'+source['path']],text=True).strip()
++                    check(actual_object==source['object_sha'],'exact producer source no longer matches current checkout')
+                 step=require_file(a.artifact_root,m.get('step'),'.step');stl=require_file(a.artifact_root,m.get('stl'),'.stl');audit=require_file(a.artifact_root,m.get('audit'),'.json')
+                 report=read(audit);normal,up=label_gate(row,report,step,stl)
+                 from signed_fit_gate import require_signed_fit
+@@ -108,7 +112,7 @@
+                 images=display(binary,dest/'native',[(stl,[0,0,0],[0,0,0])],normal,up)
+                 check(digest(stl)==m['stl']['sha256'],'native STL changed during display')
+                 independent=dest/'independent-raw.json';write(independent,actual)
+-                approved[k]=dict(build_id=a.build_id,part_number=row['part_number'],revision=row['revision'],source=row['source'],label_source=m['label_source'],label_text=key(row),fit_text=row['label'].get('fit_text'),label_native_verified=True,raw_topology_pass=True,step=pin(dest/step.name,a.out),stl=pin(dest/stl.name,a.out),audit=pin(dest/audit.name,a.out),independent_raw=pin(independent,a.out),render=pin(images['iso'],a.out),renders={v:pin(x,a.out) for v,x in images.items()},render_input_sha256=m['stl']['sha256'],rendered_this_build=True)
++                approved[k]=dict(build_id=a.build_id,part_number=row['part_number'],revision=row['revision'],source=row['source'],label_source=m['label_source'],build_source=m['build_source'],producer_commit=m['producer_commit'],audit_original_sha256=m.get('audit_original_sha256'),label_text=key(row),fit_text=row['label'].get('fit_text'),label_native_verified=True,raw_topology_pass=True,step=pin(dest/step.name,a.out),stl=pin(dest/stl.name,a.out),audit=pin(dest/audit.name,a.out),independent_raw=pin(independent,a.out),render=pin(images['iso'],a.out),renders={v:pin(x,a.out) for v,x in images.items()},render_input_sha256=m['stl']['sha256'],rendered_this_build=True)
+             except Exception as e:fail[k]=str(e)
+         for k,p in fits.items():
+             m=sup.get('fit_profiles',{}).get(k);expected={key(r) for r in rows.values() if r['part_number'] in p['calibration_coupon_ids']}

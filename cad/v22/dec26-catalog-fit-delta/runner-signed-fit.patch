@@ -1,0 +1,11 @@
+--- a/cad/v22/dec26-catalog-render-runner/render_catalog.py
++++ b/cad/v22/dec26-catalog-render-runner/render_catalog.py
+@@ -99,6 +99,8 @@
+                 check(m.get('source_only') is True and isinstance(m.get('label_source'),dict),'missing source-only label builder provenance');source_gate(a.repo,m['label_source'])
+                 step=require_file(a.artifact_root,m.get('step'),'.step');stl=require_file(a.artifact_root,m.get('stl'),'.stl');audit=require_file(a.artifact_root,m.get('audit'),'.json')
+                 report=read(audit);normal,up=label_gate(row,report,step,stl)
++                from signed_fit_gate import require_signed_fit
++                require_signed_fit(row,report)
+                 actual=raw.audit(stl);check(actual.get('topology_pass') is True,'independent actual raw gate failed')
+                 stem=k.replace(' ','-');dest=a.out/'parts'/stem;dest.mkdir(parents=True)
+                 # Copy exact artifacts; output has self-contained relative paths for completeness validator.

@@ -1,0 +1,335 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Native config-driven keycap legends (v1)",
+  "type": "object",
+  "properties": {
+    "schema": {
+      "const": 1
+    },
+    "map": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "enum": [
+            "zmk",
+            "custom"
+          ]
+        },
+        "path": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "kind",
+        "path"
+      ],
+      "additionalProperties": false
+    },
+    "fonts": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[A-Za-z0-9_-]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "family": {
+            "type": "string",
+            "minLength": 1
+          },
+          "path": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "family",
+          "path"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "default_font": {
+      "type": "string",
+      "minLength": 1
+    },
+    "fallback_fonts": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "abbreviate_zmk_modifiers": {
+      "type": "boolean"
+    },
+    "caps": {
+      "type": "object",
+      "properties": {
+        "standard": {
+          "$ref": "#/$defs/cap"
+        },
+        "saddle": {
+          "$ref": "#/$defs/cap"
+        }
+      },
+      "required": [
+        "standard",
+        "saddle"
+      ],
+      "additionalProperties": false
+    },
+    "depth_mm": {
+      "type": "number",
+      "minimum": 0.18,
+      "maximum": 0.45
+    },
+    "floor_z_mm": {
+      "type": "number",
+      "minimum": -2,
+      "maximum": 8
+    },
+    "layers": {
+      "type": "object",
+      "properties": {
+        "0": {
+          "$ref": "#/$defs/layer"
+        },
+        "1": {
+          "$ref": "#/$defs/layer"
+        },
+        "2": {
+          "$ref": "#/$defs/layer"
+        }
+      },
+      "required": [
+        "0",
+        "1",
+        "2"
+      ],
+      "additionalProperties": false
+    },
+    "overrides": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^(0|[1-9][0-9]*)$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/keyOverride"
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "map",
+    "fonts",
+    "default_font",
+    "caps",
+    "depth_mm",
+    "floor_z_mm",
+    "layers"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "layer": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": "number",
+          "minimum": -9,
+          "maximum": 9
+        },
+        "y": {
+          "type": "number",
+          "minimum": -9,
+          "maximum": 9
+        },
+        "size": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 18
+        },
+        "max_width": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 18
+        },
+        "font": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fallback_fonts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "color": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9_-]*$"
+        },
+        "hex": {
+          "type": "string",
+          "pattern": "^#[0-9a-fA-F]{6}$"
+        },
+        "when_other_blank": {
+          "type": "object",
+          "properties": {
+            "x": {
+              "type": "number",
+              "minimum": -9,
+              "maximum": 9
+            },
+            "y": {
+              "type": "number",
+              "minimum": -9,
+              "maximum": 9
+            },
+            "size": {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 18
+            },
+            "max_width": {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 18
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "size",
+        "max_width",
+        "color",
+        "hex"
+      ],
+      "additionalProperties": false
+    },
+    "layerOverride": {
+      "type": "object",
+      "properties": {
+        "x": {
+          "type": "number",
+          "minimum": -9,
+          "maximum": 9
+        },
+        "y": {
+          "type": "number",
+          "minimum": -9,
+          "maximum": 9
+        },
+        "size": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 18
+        },
+        "max_width": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 18
+        },
+        "font": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fallback_fonts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "text": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "icon": {
+          "enum": [
+            "backspace",
+            "tab",
+            "option",
+            "escape",
+            "super",
+            "control",
+            "enter",
+            "shift"
+          ]
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "keyOverride": {
+      "type": "object",
+      "properties": {
+        "profile": {
+          "enum": [
+            "standard",
+            "saddle"
+          ]
+        },
+        "font": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fallback_fonts": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "layers": {
+          "type": "object",
+          "properties": {
+            "0": {
+              "$ref": "#/$defs/layerOverride"
+            },
+            "1": {
+              "$ref": "#/$defs/layerOverride"
+            },
+            "2": {
+              "$ref": "#/$defs/layerOverride"
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "cap": {
+      "type": "object",
+      "properties": {
+        "path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "provenance": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "path",
+        "provenance"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

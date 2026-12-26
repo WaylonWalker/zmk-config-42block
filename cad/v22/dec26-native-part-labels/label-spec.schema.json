@@ -1,0 +1,199 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Native part label placement config",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "part_number",
+    "revision",
+    "origin",
+    "normal",
+    "x_dir",
+    "print_transform",
+    "surface_description"
+  ],
+  "properties": {
+    "part_number": {
+      "type": "string",
+      "pattern": "^TMK-[0-9]{4}$"
+    },
+    "revision": {
+      "type": "string",
+      "pattern": "^R(0[1-9]|[1-9][0-9])$"
+    },
+    "origin": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "normal": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "x_dir": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "print_transform": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "type": "number"
+        },
+        "minItems": 4,
+        "maxItems": 4
+      },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "surface_description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "font_family": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "enum": [
+        "engraved",
+        "embossed"
+      ]
+    },
+    "size_mm": {
+      "type": "number",
+      "minimum": 3.2,
+      "maximum": 12
+    },
+    "depth_mm": {
+      "type": "number",
+      "minimum": 0.3,
+      "maximum": 0.9
+    },
+    "stroke_mm": {
+      "type": "number",
+      "minimum": 0.35,
+      "maximum": 1.2
+    },
+    "label_format": {
+      "enum": [
+        "full",
+        "compact",
+        "stacked"
+      ]
+    },
+    "root_embed_mm": {
+      "type": "number",
+      "minimum": 0.05,
+      "maximum": 0.3
+    },
+    "nozzle_mm": {
+      "type": "number",
+      "minimum": 0.2,
+      "maximum": 0.6
+    },
+    "tracking_mm": {
+      "type": "number",
+      "minimum": 0.35,
+      "maximum": 2
+    },
+    "edge_land_mm": {
+      "type": "number",
+      "minimum": 0.5,
+      "maximum": 3
+    },
+    "revision_offset_y_mm": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "fit_profile": {
+      "enum": [
+        "tight",
+        "standard",
+        "loose",
+        null
+      ]
+    },
+    "clearance_value": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "clearance_unit": {
+      "enum": [
+        "mm",
+        null
+      ]
+    },
+    "fit_dimension": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[A-Z][A-Z0-9]{0,11}$"
+    },
+    "print_calibration": {
+      "type": "boolean"
+    },
+    "calibration_size_mm": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "calibration_offset_y_mm": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "calibration_with_revision": {
+      "type": "boolean"
+    },
+    "side_mark": {
+      "enum": [
+        "L",
+        "R",
+        "C",
+        "S",
+        null
+      ]
+    },
+    "side_mark_with_revision": {
+      "type": "boolean"
+    },
+    "nominal_reference": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "signed_delta": {
+      "type": [
+        "number",
+        "null"
+      ]
+    },
+    "fit_display": {
+      "enum": [
+        "absolute_explicit",
+        "nominal_offset"
+      ]
+    }
+  }
+}

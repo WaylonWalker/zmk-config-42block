@@ -1,0 +1,42 @@
+{
+  "actual_label_audit_pass": true,
+  "empty_manifest": {
+    "complete": false,
+    "expected_active_parts": 149,
+    "expected_fit_profiles": 10,
+    "verified_fit_profiles": 0,
+    "verified_parts": 0
+  },
+  "images": {
+    "iso": {
+      "height": 950,
+      "sha256": "6eb49a25ef53830f0f56dd31c012eff12b9a3e10b87ad2930d1a18c84edf3bc9",
+      "width": 1600
+    },
+    "label": {
+      "height": 950,
+      "sha256": "9786f5eb5adcb86cd517dc10575f9fd89e8e7b90efc198ca2f13c8add6961381",
+      "width": 1600
+    },
+    "underside": {
+      "height": 950,
+      "sha256": "6a65d7f81f586bf8d5b17fd274dc4b371035444a26536fded9280c52f8871314",
+      "width": 1600
+    }
+  },
+  "label_normal": [
+    0,
+    0,
+    1
+  ],
+  "label_up": [
+    0,
+    1,
+    0
+  ],
+  "native_step_sha256": "7311803f9c67086ff2c5b5e5d6f421e2cdd46c6385bc6ac75271c50c2b98e192",
+  "native_stl_sha256": "0d80a8ef0088188af2d29b1f2f5d8b1c91bfe2e607c72c11150f414c22b004a3",
+  "scope": "bounded actual existing TMK-9090 fixture unmodified STL render driver proof, outside active registry; not a complete catalog build",
+  "triangles": 8848,
+  "unit_tests": 4
+}

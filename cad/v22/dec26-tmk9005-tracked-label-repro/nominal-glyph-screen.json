@@ -1,0 +1,438 @@
+[
+  {
+    "size": 6.4,
+    "printed_lines": [
+      "TMK-9005",
+      "R01 NOM .25 C"
+    ],
+    "width": 48.312501200000014,
+    "height": 12.2406252,
+    "screen": {
+      "pixel_mm": 0.02,
+      "components": [
+        {
+          "component": 0,
+          "projected_area_mm2": 8.6236,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.13725126397328,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 97.04995593487638,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 1,
+          "projected_area_mm2": 16.5368,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.4630158192637,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 98.06734071888152,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 2,
+          "projected_area_mm2": 12.2856,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 98.6455687959888,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 95.00227909096829,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 3,
+          "projected_area_mm2": 1.8216,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 97.27711901624946,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 90.68950373298199,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 4,
+          "projected_area_mm2": 11.3376,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.58368614168783,
+              "counter_inscribed_diameters_mm": [
+                1.245792920191795
+              ],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 96.5565904600621,
+              "counter_inscribed_diameters_mm": [
+                1.245792920191795
+              ],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 5,
+          "projected_area_mm2": 11.6032,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.94829012686155,
+              "counter_inscribed_diameters_mm": [
+                1.4000000000000001
+              ],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.91726420297849,
+              "counter_inscribed_diameters_mm": [
+                1.4000000000000001
+              ],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 6,
+          "projected_area_mm2": 11.6032,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.94829012686155,
+              "counter_inscribed_diameters_mm": [
+                1.4000000000000001
+              ],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.91726420297849,
+              "counter_inscribed_diameters_mm": [
+                1.4000000000000001
+              ],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 7,
+          "projected_area_mm2": 10.3312,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 98.9778534923339,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 96.7206132879046,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 8,
+          "projected_area_mm2": 12.9464,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.43150219366001,
+              "counter_inscribed_diameters_mm": [
+                1.1454256850621083
+              ],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 98.05660260767472,
+              "counter_inscribed_diameters_mm": [
+                1.1454256850621083
+              ],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 9,
+          "projected_area_mm2": 11.6032,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.94829012686155,
+              "counter_inscribed_diameters_mm": [
+                1.4000000000000001
+              ],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.91726420297849,
+              "counter_inscribed_diameters_mm": [
+                1.4000000000000001
+              ],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 10,
+          "projected_area_mm2": 8.1028,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 98.93370193019697,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 96.06062101989436,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 11,
+          "projected_area_mm2": 14.3404,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.41982092549719,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 98.0363169786059,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 12,
+          "projected_area_mm2": 13.358800000000002,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.88921160583286,
+              "counter_inscribed_diameters_mm": [
+                2.2800000000000002
+              ],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.8922058867563,
+              "counter_inscribed_diameters_mm": [
+                2.2800000000000002
+              ],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 13,
+          "projected_area_mm2": 16.5368,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.4630158192637,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 98.06734071888152,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 14,
+          "projected_area_mm2": 1.3908000000000003,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 96.43370721886684,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 87.80557952257693,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 15,
+          "projected_area_mm2": 9.5276,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.04278097317268,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 97.1115496032579,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 16,
+          "projected_area_mm2": 10.3312,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 98.9778534923339,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 96.7206132879046,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        },
+        {
+          "component": 17,
+          "projected_area_mm2": 9.522,
+          "gates": [
+            {
+              "diameter_mm": 0.4,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 99.06742281033397,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            },
+            {
+              "diameter_mm": 0.8,
+              "before_components": 1,
+              "after_components": 1,
+              "retained_percent": 97.38290275152279,
+              "counter_inscribed_diameters_mm": [],
+              "pass_screen": true
+            }
+          ]
+        }
+      ],
+      "scope": "projected disk-opening connectivity and >=65% area retention; not a minimum microscopic stroke or physical slicer certificate"
+    },
+    "pass": true
+  }
+]

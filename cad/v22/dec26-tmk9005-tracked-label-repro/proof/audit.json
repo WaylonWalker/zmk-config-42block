@@ -1,0 +1,669 @@
+{
+  "status": "native_label_material_pass",
+  "part_number": "TMK-9005",
+  "revision": "R01",
+  "canonical_text": "TMK-9005 R01",
+  "text": "TMK-9005\nR01",
+  "printed_lines": [
+    "TMK-9005",
+    "R01 NOM .25 C"
+  ],
+  "placement": {
+    "part_number": "TMK-9005",
+    "revision": "R01",
+    "origin": [
+      -49.0,
+      3.6999999999999993,
+      2.65
+    ],
+    "normal": [
+      0,
+      0,
+      1
+    ],
+    "x_dir": [
+      1,
+      0,
+      0
+    ],
+    "print_transform": [
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "font_family": "DejaVu Sans",
+    "mode": "engraved",
+    "size_mm": 6.4,
+    "depth_mm": 0.5,
+    "stroke_mm": 0.8,
+    "label_format": "stacked",
+    "root_embed_mm": 0.1,
+    "nozzle_mm": 0.4,
+    "surface_description": "integral coupon-only bed-supported outboard badge; positive-X baseline read from original Z-up top",
+    "tracking_mm": 0.8,
+    "edge_land_mm": 2.0,
+    "revision_offset_y_mm": -7.4,
+    "fit_profile": "standard",
+    "clearance_value": 0.25,
+    "clearance_unit": "mm",
+    "fit_dimension": "CLR",
+    "print_calibration": true,
+    "calibration_size_mm": null,
+    "calibration_offset_y_mm": null,
+    "calibration_with_revision": true,
+    "side_mark": "C",
+    "side_mark_with_revision": true,
+    "nominal_reference": 0.25,
+    "signed_delta": 0.0,
+    "fit_display": "nominal_offset"
+  },
+  "print_normal": [
+    0.0,
+    0.0,
+    1.0
+  ],
+  "print_baseline": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "font": {
+    "family": "DejaVu Sans",
+    "basename": "DejaVuSans-Bold.ttf",
+    "source_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+    "glyph_names": [
+      "T",
+      "M",
+      "K",
+      "hyphen",
+      "nine",
+      "zero",
+      "zero",
+      "five",
+      "space",
+      "R",
+      "zero",
+      "one",
+      "space",
+      "N",
+      "O",
+      "M",
+      "space",
+      "period",
+      "two",
+      "five",
+      "space",
+      "C"
+    ],
+    "method": "explicit OCP font file path, no automatic fallback"
+  },
+  "native_glyph_width_mm": 48.312501200000014,
+  "native_glyph_height_mm": 12.2406252,
+  "projected_stroke": {
+    "pixel_mm": 0.02,
+    "passed": true,
+    "components": [
+      {
+        "component": 0,
+        "projected_area_mm2": 8.6236,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.13725126397328,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 97.04995593487638,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 1,
+        "projected_area_mm2": 16.5368,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.4630158192637,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.06734071888152,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 2,
+        "projected_area_mm2": 12.2856,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.6455687959888,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 95.00227909096829,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 3,
+        "projected_area_mm2": 1.8216,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 97.27711901624946,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 90.68950373298199,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 4,
+        "projected_area_mm2": 11.3428,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.58387699686145,
+            "counter_inscribed_diameters_mm": [
+              1.245792920191795
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 96.55816905878619,
+            "counter_inscribed_diameters_mm": [
+              1.245792920191795
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 5,
+        "projected_area_mm2": 11.6004,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.94138133167822,
+            "counter_inscribed_diameters_mm": [
+              1.4000000000000001
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.91724423295749,
+            "counter_inscribed_diameters_mm": [
+              1.4000000000000001
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 6,
+        "projected_area_mm2": 11.6004,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.94138133167822,
+            "counter_inscribed_diameters_mm": [
+              1.4000000000000001
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.91724423295749,
+            "counter_inscribed_diameters_mm": [
+              1.4000000000000001
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 7,
+        "projected_area_mm2": 10.3344,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.99752283635237,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 96.73711100789596,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 8,
+        "projected_area_mm2": 12.945599999999999,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.43146706216784,
+            "counter_inscribed_diameters_mm": [
+              1.1454256850621083
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.06266221727846,
+            "counter_inscribed_diameters_mm": [
+              1.1454256850621083
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 9,
+        "projected_area_mm2": 11.6004,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.94138133167822,
+            "counter_inscribed_diameters_mm": [
+              1.4000000000000001
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.91724423295749,
+            "counter_inscribed_diameters_mm": [
+              1.4000000000000001
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 10,
+        "projected_area_mm2": 8.1028,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.93370193019697,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 96.06062101989436,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 11,
+        "projected_area_mm2": 14.3404,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.41982092549719,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.0363169786059,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 12,
+        "projected_area_mm2": 13.358,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.89219943105255,
+            "counter_inscribed_diameters_mm": [
+              2.2800000000000002
+            ],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.89519389130109,
+            "counter_inscribed_diameters_mm": [
+              2.2800000000000002
+            ],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 13,
+        "projected_area_mm2": 16.5368,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.4630158192637,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.06734071888152,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 14,
+        "projected_area_mm2": 1.3908000000000003,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 96.43370721886684,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 87.80557952257693,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 15,
+        "projected_area_mm2": 9.5276,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.02598765691255,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 97.10735127419287,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 16,
+        "projected_area_mm2": 10.3344,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.99752283635237,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 96.73711100789596,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      },
+      {
+        "component": 17,
+        "projected_area_mm2": 9.5216,
+        "gates": [
+          {
+            "diameter_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.10099143001176,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          },
+          {
+            "diameter_mm": 0.8,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 97.43740547807091,
+            "counter_inscribed_diameters_mm": [],
+            "pass_screen": true
+          }
+        ]
+      }
+    ],
+    "scope": "projected disk-opening connectivity and >=65% area retention, counter inscribed diameter; not exact minimum microscopic stroke or physical slicer certificate"
+  },
+  "footprint_area_mm2": 188.18478759765628,
+  "face_overlap_area_mm2": 188.18478759765628,
+  "edge_land_area_mm2": 849.5877252637505,
+  "edge_land_common_mm2": 849.5877252637505,
+  "ideal_contact_mm3": 94.09239379882814,
+  "actual_contact_mm3": 94.09239379608474,
+  "removed_mm3": 94.09239379608474,
+  "added_mm3": 0,
+  "directed_change_difference_mm3": [
+    0,
+    0
+  ],
+  "changed_outside_safe_region_mm3": 0,
+  "guards": {
+    "marker": {
+      "not_applicable_reason": "generic mechanical coupon has no source topology marker"
+    },
+    "seat": {
+      "changed_overlap_mm3": 0,
+      "directed_guard_material_difference_mm3": [
+        0,
+        0
+      ]
+    },
+    "mate": {
+      "changed_overlap_mm3": 0,
+      "directed_guard_material_difference_mm3": [
+        0,
+        0
+      ]
+    },
+    "fastener": {
+      "changed_overlap_mm3": 0,
+      "directed_guard_material_difference_mm3": [
+        0,
+        0
+      ]
+    },
+    "wire": {
+      "not_applicable_reason": "no wire in generic coupon"
+    },
+    "route": {
+      "not_applicable_reason": "no wire route; physical separation along +X preserves outboard negative-X badge"
+    }
+  },
+  "scope": "native label geometry and local guard witness audit; no physical print, full triangle crossing or unprovided functional guard certification",
+  "coupon_geometry": {
+    "scope": "TMK-9005 R01 candidate only, no physical print qualification. Earlier 4mm diagnostic failed font and remains unchanged.",
+    "source_sha256": {
+      "determinate.py": "aa8b5f788257a5f886b707742e41a767868a437604918532b2bc2935a0571d3d",
+      "verify_v3.py": "3eaf47540e4be5cff02b8dac56cd1a8f70614d4bcb2a5687d88735b80cfbdbea",
+      "datum_audit.py": "a9e2789b075245a7905dfc2e2d38b44251feaebd73fe9bfab40a0afbe00a2465"
+    },
+    "shared_helper_sha256": "eabc729f1f7c18db48dbc97e78539dc98b4768d85289938d414de847a0ec26d0",
+    "badge_width_mm": 53,
+    "badge_height_mm": 17,
+    "badge_thickness_mm": 2.65,
+    "remaining_land_mm": 2.15,
+    "complete_original_domain_directional_mm3": [
+      0,
+      0
+    ],
+    "original_material_removed_mm3": 0,
+    "original_bounds": [
+      -22.5,
+      0.05,
+      -9.0,
+      9.0,
+      0.0,
+      23.0
+    ],
+    "candidate_bounds": [
+      -75.5000001,
+      0.05,
+      -9.0,
+      9.0,
+      0.0,
+      23.0
+    ],
+    "added_badge_prelabel_guard_overlap_mm3": {
+      "source_mate": 0,
+      "screw_access": 0,
+      "shaft": 0,
+      "insert_pilot_roof": 0,
+      "insert_wall": 0,
+      "head_bearing": 0,
+      "screw": 0,
+      "driver": 0,
+      "heater": 0
+    },
+    "added_badge_postlabel_guard_overlap_mm3": {
+      "source_mate": 0,
+      "screw_access": 0,
+      "shaft": 0,
+      "insert_pilot_roof": 0,
+      "insert_wall": 0,
+      "head_bearing": 0,
+      "screw": 0,
+      "driver": 0,
+      "heater": 0
+    },
+    "clearance_basis": "native receiver expansion per side 0.25mm; assembled seam nominal 0.10mm separate",
+    "printed_face": "top of integral outboard badge, source +Z",
+    "catalog_release": false
+  },
+  "direct_raw": {
+    "triangles": 20328,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding": 0,
+    "components": 1,
+    "volume": 9217.074221681944,
+    "pass": true
+  },
+  "native_file_sha256": {
+    "TMK-9005-R01-tracked-candidate.step": "3ddd284ed0cf7ac83c889caeee5c427e3f1ef27bc94ba77e440e66eaa4d439de",
+    "TMK-9005-R01-tracked-candidate.stl": "411d8052777dfb2c7a7fa8a260a589a47efb5265197a71339d613bf88855a0ac"
+  }
+}

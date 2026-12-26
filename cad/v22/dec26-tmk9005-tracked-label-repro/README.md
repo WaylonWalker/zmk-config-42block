@@ -1,0 +1,16 @@
+# TMK-9005 R01 tracked nominal label candidate (separate from earlier review)
+Owner prefers nominal / tight / loose with signed offset relative to actual receiver clearance .25mm. Canonical label text for this existing V3 nominal center is native two-line **TMK-9005** / **R01 NOM .25 C**. Metadata is exact nominal_reference=.25mm, signed_delta=0mm, actual clearance=.25mm, fit_dimension=CLR, fit_profile=standard, C=center. It is NOT assembled seam gap, which remains .10mm nominal. Earlier 4.0mm typography diagnostic unchanged and failed glyph screen.
+ 
+Shared explicit native helper's 6.4mm nominal DejaVu Sans Bold with .8 tracking passes .4 and .8 projected morphological glyph screen on owner's exact desired text; actual nominal native glyph footprint 48.3125012×12.2406252mm, 18 glyph components, cap approx4.84mm. Initial alternate verbose +0.25mm text failed its .8 gate at 6.4 and 7.2/7.6 due to plus and m; avoided rather than squeeze. Signed tight/loose labels require distinct fit IDs and their own font gate; never infer gap.
+ 
+The shared helper is applied to an integral coupon-only outboard label badge at source Z-up, 2.65mm thick, .50mm engraved leaving 2.15mm. Badge size derived from exact measured native outline bbox plus 2mm edge land. Original functional V3 center material geometry must remain exact directional0/0, original mate and all hardware guard overlap0 before/after, one native solid, untouched raw mesh. Earlier proof only geometry, not DFM-qualified font. This new candidate is still not a released R01 until physical legibility/fit test, and should never substitute for production hardware qualification.
+ 
+Source recipe requires original immutable repository 484d37e, prior local source coupon_label_native.py, and the current shared native label helper part_label.py with audited nominal_offset format and exact empty-guard handling. Reproduce:
+  python -B tracked_candidate.py --repo /your/source-checkout --prior-source /your/prior-coupon-source --helper /your/shared-native-label-helper --out proof
+The native proof will fail closed rather than reduce font geometry, skip a guard, or repair a mesh. No public Git push, no private photo, no full family build.
+
+## Actual native candidate PASSED
+Final shared-helper nominal offset formatting, strict .4/.8 projected glyph screen, full 2mm native land at actual face and exact protected witnesses all pass. Actual integral badge 53×17×2.65, .50 engraved; remaining2.15mm. Complete original functional volume unchanged0/0; both pre/post badge additions versus mate, access, shaft, insert pilot/roof, insert wall, head bearing, screw, driver, heater all0. Direct raw STL20,328 triangles all topology/winding defects0 and one component. Source nominal6.4, .8 tracking, actual cap about4.84. This is the intended next physical test candidate; do not call it physically qualified before owner trial. Previous 4mm font-failed geometry remains separate review-only.
+Reproduce self-contained source from this bundle:
+  python -B tracked_candidate.py --repo source-repo --prior-source prior-source --helper helper --out fresh-proof
+Requires CadQuery 2.7/OCP, Python3.12, NumPy/SciPy/Pillow/fontTools and explicit pinned DejaVuSans-Bold.ttf installed at /usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf (hash in audit). No original donor geometry or external inputs.

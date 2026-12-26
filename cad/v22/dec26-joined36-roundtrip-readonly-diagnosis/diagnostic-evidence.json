@@ -1,0 +1,1717 @@
+{
+  "run": 51990844666,
+  "source_commit": "a3aa6aeae28826c1612ba841fed81b34b90f6c67",
+  "scope": "read-only audit of authentic GitHub Actions diagnostic reports; STEP/STL bytes absent, no geometry rerun or material-equivalence proof",
+  "variants": {
+    "joined36-narrow": {
+      "job": 160749022773,
+      "artifact": 17928384501,
+      "artifact_sha256": "97835434e9bf24dedd2e6bafa0d691403791a2795975d7d6597be0410d458d8d",
+      "source_digest": "a5d64e86353f83e4833617de9ca25546ed43529484464362ad66f0f3966cca28",
+      "summary": {
+        "completed_checks": 6,
+        "expected_checks": 6,
+        "facet_limit": 1000000,
+        "failed": [
+          "cad/right.step"
+        ],
+        "failed_checks": 1,
+        "passed": false,
+        "schema": 1,
+        "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+        "state": "failed",
+        "unverified": [],
+        "unverified_checks": 0,
+        "verified": [
+          "cad/center.step",
+          "cad/center.stl",
+          "cad/left.step",
+          "cad/left.stl",
+          "cad/right.stl"
+        ],
+        "verified_checks": 5
+      },
+      "brep_audit": {
+        "cad/center.step": {
+          "expected_count": 1,
+          "file": "cad/center.step",
+          "input_sha256": "e7e72b8282408c78d7942900ec2ee8c6d4fd1cbda2947dfd4831ac058bbacfb2",
+          "kind": "step",
+          "report": {
+            "check": "step",
+            "comparison": {
+              "abs_volume_delta_mm3": 1.1641532182693481e-10,
+              "max_bounds_delta_mm": 0.0,
+              "passed": true,
+              "solid_matches": [
+                {
+                  "abs_volume_delta_mm3": 1.1641532182693481e-10,
+                  "max_bounds_delta_mm": 0.0,
+                  "original": 1,
+                  "passed": true,
+                  "roundtrip": 1,
+                  "volume_delta_limit_mm3": 0.35704525098406364
+                }
+              ],
+              "volume_delta_limit_mm3": 0.35704525098406364
+            },
+            "input": "cad/center.step",
+            "ocp_version": "7.8.1.1.post1",
+            "original": {
+              "bounds_mm": [
+                -108.537827621878,
+                -48.00000010000172,
+                -1.000929903762499e-07,
+                108.537827621948,
+                77.0000001,
+                23.00000010000022
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    -108.537827621878,
+                    -48.00000010000172,
+                    -1.000929903762499e-07,
+                    108.537827621948,
+                    77.0000001,
+                    23.00000010000022
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 357045.25098406366
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 357045.25098406366
+            },
+            "passed": true,
+            "roundtrip": {
+              "bounds_mm": [
+                -108.537827621878,
+                -48.00000010000172,
+                -1.000929903762499e-07,
+                108.537827621948,
+                77.0000001,
+                23.00000010000022
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    -108.537827621878,
+                    -48.00000010000172,
+                    -1.000929903762499e-07,
+                    108.537827621948,
+                    77.0000001,
+                    23.00000010000022
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 357045.25098406355
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 357045.25098406355
+            },
+            "schema": 1,
+            "sha256": "e7e72b8282408c78d7942900ec2ee8c6d4fd1cbda2947dfd4831ac058bbacfb2",
+            "sha256_matches": true,
+            "tolerances": {
+              "bounds_mm": 0.0001,
+              "volume_abs_mm3": 0.001,
+              "volume_rel": 1e-06
+            }
+          },
+          "state": "verified",
+          "validator_exit": 0
+        },
+        "cad/left.step": {
+          "expected_count": 1,
+          "file": "cad/left.step",
+          "input_sha256": "455c7e506135435b0baeb3a75fae37655a2a2533d9b652ebdf440c2b3a2bc855",
+          "kind": "step",
+          "report": {
+            "check": "step",
+            "comparison": {
+              "abs_volume_delta_mm3": 0.01964098372263834,
+              "max_bounds_delta_mm": 0.0,
+              "passed": true,
+              "solid_matches": [
+                {
+                  "abs_volume_delta_mm3": 0.01964098372263834,
+                  "max_bounds_delta_mm": 0.0,
+                  "original": 1,
+                  "passed": true,
+                  "roundtrip": 1,
+                  "volume_delta_limit_mm3": 0.25835833618522297
+                }
+              ],
+              "volume_delta_limit_mm3": 0.25835833618522297
+            },
+            "input": "cad/left.step",
+            "ocp_version": "7.8.1.1.post1",
+            "original": {
+              "bounds_mm": [
+                -161.00000010000008,
+                -108.00000010000005,
+                -1.0003774869306028e-07,
+                -45.324288442418,
+                77.00000010000001,
+                23.000000100002023
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    -161.00000010000008,
+                    -108.00000010000005,
+                    -1.0003774869306028e-07,
+                    -45.324288442418,
+                    77.00000010000001,
+                    23.000000100002023
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 258358.33618522296
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 258358.33618522296
+            },
+            "passed": true,
+            "roundtrip": {
+              "bounds_mm": [
+                -161.00000010000008,
+                -108.00000010000005,
+                -1.0003774869306028e-07,
+                -45.324288442418,
+                77.00000010000001,
+                23.000000100002023
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    -161.00000010000008,
+                    -108.00000010000005,
+                    -1.0003774869306028e-07,
+                    -45.324288442418,
+                    77.00000010000001,
+                    23.000000100002023
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 258358.31654423923
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 258358.31654423923
+            },
+            "schema": 1,
+            "sha256": "455c7e506135435b0baeb3a75fae37655a2a2533d9b652ebdf440c2b3a2bc855",
+            "sha256_matches": true,
+            "tolerances": {
+              "bounds_mm": 0.0001,
+              "volume_abs_mm3": 0.001,
+              "volume_rel": 1e-06
+            }
+          },
+          "state": "verified",
+          "validator_exit": 0
+        },
+        "cad/right.step": {
+          "expected_count": 1,
+          "file": "cad/right.step",
+          "input_sha256": "3b4ef68c2480c56a3b9e8d36e316b0d9482ef0cdc3858d791e97b5f295787899",
+          "kind": "step",
+          "report": {
+            "check": "step",
+            "comparison": {
+              "abs_volume_delta_mm3": 0.26286976467235945,
+              "max_bounds_delta_mm": 0.0,
+              "passed": false,
+              "solid_matches": null,
+              "volume_delta_limit_mm3": 0.2584564991566449
+            },
+            "input": "cad/right.step",
+            "ocp_version": "7.8.1.1.post1",
+            "original": {
+              "bounds_mm": [
+                45.32428844048801,
+                -108.00000010000014,
+                -1.0000113842268945e-07,
+                161.0000001000001,
+                77.00000010000001,
+                23.00000010000076
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    45.32428844048801,
+                    -108.00000010000014,
+                    -1.0000113842268945e-07,
+                    161.0000001000001,
+                    77.00000010000001,
+                    23.00000010000076
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 258456.49915664495
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 258456.49915664495
+            },
+            "passed": false,
+            "roundtrip": {
+              "bounds_mm": [
+                45.32428844048801,
+                -108.00000010000014,
+                -1.0000113842268945e-07,
+                161.0000001000001,
+                77.00000010000001,
+                23.00000010000076
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    45.32428844048801,
+                    -108.00000010000014,
+                    -1.0000113842268945e-07,
+                    161.0000001000001,
+                    77.00000010000001,
+                    23.00000010000076
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 258456.76202640962
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 258456.76202640962
+            },
+            "schema": 1,
+            "sha256": "3b4ef68c2480c56a3b9e8d36e316b0d9482ef0cdc3858d791e97b5f295787899",
+            "sha256_matches": true,
+            "tolerances": {
+              "bounds_mm": 0.0001,
+              "volume_abs_mm3": 0.001,
+              "volume_rel": 1e-06
+            }
+          },
+          "state": "failed",
+          "validator_exit": 1
+        }
+      },
+      "raw_right": {
+        "independent": {
+          "expected_count": 1,
+          "facet_limit": 1000000,
+          "facets": 463744,
+          "file": "cad/right.stl",
+          "input_sha256": "c4075ffb4197e6dfa421bad274aff62bf964edfdcbae807814d23eaa0ea0d983",
+          "kind": "stl",
+          "report": {
+            "audited_faces": 463744,
+            "boundary_edges": 0,
+            "check": "stl",
+            "component_count_matches": true,
+            "disconnected_vertex_links": 0,
+            "duplicate_faces": 0,
+            "edge_face_components": 1,
+            "edges": 695616,
+            "expected_components": 1,
+            "faces": 463744,
+            "inconsistent_winding_edges": 0,
+            "input": "cad/right.stl",
+            "nonfinite_normal_faces": 0,
+            "nonmanifold_edges": 0,
+            "nonmanifold_vertices": 0,
+            "passed": true,
+            "repeated_vertex_faces": 0,
+            "schema": 1,
+            "sha256": "c4075ffb4197e6dfa421bad274aff62bf964edfdcbae807814d23eaa0ea0d983",
+            "sha256_matches": true,
+            "signed_volume_mm3": 258457.55365962113,
+            "vertex_link_examples": [],
+            "vertices": 231658,
+            "zero_area_faces": 0
+          },
+          "state": "verified",
+          "validator_exit": 0
+        },
+        "raw": {
+          "boundary": 0,
+          "components": 1,
+          "degenerate": 0,
+          "downward_over_45_mm2": 1824.2546051847992,
+          "duplicate": 0,
+          "input_sha256": "c4075ffb4197e6dfa421bad274aff62bf964edfdcbae807814d23eaa0ea0d983",
+          "near_horizontal_roof_mm2": 1232.4891062926777,
+          "nonmanifold": 0,
+          "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+          "signed_volume_mm3": 258457.55365962101,
+          "topology_pass": true,
+          "triangles": 463744,
+          "vertices": 231658,
+          "winding_conflicts": 0
+        }
+      },
+      "producer_right": {
+        "source_only": true,
+        "source_digest": "a5d64e86353f83e4833617de9ca25546ed43529484464362ad66f0f3966cca28",
+        "source_commit": "a3aa6aeae28826c1612ba841fed81b34b90f6c67",
+        "variant": "narrow36",
+        "part": "right",
+        "rows": [
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 1,
+            "removed_mm3": 1826.7984699688386,
+            "marker_before_mm3": 0.0004908738521233266,
+            "marker_after_mm3": 0.0004908738521233266,
+            "marker_expected_mm3": 0.0004908738521233266,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 2,
+            "removed_mm3": 1847.1916370108956,
+            "marker_before_mm3": 0.0004908738521233266,
+            "marker_after_mm3": 0.0004908738521233266,
+            "marker_expected_mm3": 0.0004908738521233266,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 3,
+            "removed_mm3": 1836.3028696610127,
+            "marker_before_mm3": 0.0004908738521233265,
+            "marker_after_mm3": 0.0004908738521233267,
+            "marker_expected_mm3": 0.0004908738521233265,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 4,
+            "removed_mm3": 1825.6990189433564,
+            "marker_before_mm3": 0.0004908738521233265,
+            "marker_after_mm3": 0.0004908738521233266,
+            "marker_expected_mm3": 0.0004908738521233265,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 5,
+            "removed_mm3": 1847.161662297207,
+            "marker_before_mm3": 0.0004908738521233377,
+            "marker_after_mm3": 0.0004908738521233377,
+            "marker_expected_mm3": 0.0004908738521233377,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 6,
+            "removed_mm3": 1787.4732602970907,
+            "marker_before_mm3": 0.0004908738521233266,
+            "marker_after_mm3": 0.0004908738521233267,
+            "marker_expected_mm3": 0.0004908738521233266,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 7,
+            "removed_mm3": 1787.4713481523795,
+            "marker_before_mm3": 0.0004908738521233266,
+            "marker_after_mm3": 0.0004908738521233266,
+            "marker_expected_mm3": 0.0004908738521233266,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 8,
+            "removed_mm3": 1787.4720684816712,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233319,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 9,
+            "removed_mm3": 1786.6778350123204,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233318,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 10,
+            "removed_mm3": 1787.4686919119558,
+            "marker_before_mm3": 0.000490873852123343,
+            "marker_after_mm3": 0.000490873852123343,
+            "marker_expected_mm3": 0.000490873852123343,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 11,
+            "removed_mm3": 1787.470294171886,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233318,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 12,
+            "removed_mm3": 1787.4695670282235,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233319,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 13,
+            "removed_mm3": 1787.4703449910157,
+            "marker_before_mm3": 0.0004908738521233275,
+            "marker_after_mm3": 0.0004908738521233275,
+            "marker_expected_mm3": 0.0004908738521233275,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 14,
+            "removed_mm3": 1787.14331164927,
+            "marker_before_mm3": 0.0004908738521233275,
+            "marker_after_mm3": 0.0004908738521233275,
+            "marker_expected_mm3": 0.0004908738521233275,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 15,
+            "removed_mm3": 1787.4684031926445,
+            "marker_before_mm3": 0.0004908738521233386,
+            "marker_after_mm3": 0.0004908738521233386,
+            "marker_expected_mm3": 0.0004908738521233386,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 16,
+            "removed_mm3": 1847.15883033711,
+            "marker_before_mm3": 0.0004908738521233551,
+            "marker_after_mm3": 0.0004908738521233552,
+            "marker_expected_mm3": 0.0004908738521233551,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 17,
+            "removed_mm3": 1819.086450825911,
+            "marker_before_mm3": 0.00049087385212333,
+            "marker_after_mm3": 0.00049087385212333,
+            "marker_expected_mm3": 0.00049087385212333,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 18,
+            "removed_mm3": 1751.105265445687,
+            "marker_before_mm3": 0.0004908738521234196,
+            "marker_after_mm3": 0.0004908738521234195,
+            "marker_expected_mm3": 0.0004908738521234196,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native rim",
+            "removed_mm3": 129.44081109346007,
+            "valid": true,
+            "solids": 1,
+            "marker_change_mm3": 0,
+            "tool_z_mm": [
+              21.9999999,
+              23.0000001
+            ],
+            "marker_z_mm": [
+              2.35,
+              2.6
+            ],
+            "proof": "strictly disjoint actual native Z ranges"
+          }
+        ],
+        "status": "native engineering proof exact raw topology pass",
+        "scope": "all key pockets and native crossover; variant-specific hardware and wiring not integrated",
+        "final_volume_mm3": 258456.49915535728,
+        "source_prepare_manifest_sha256": "e8eccf175c5a368b4a7bb85ec6a6569df9f41df53cf2784da5af589bc7975e0b",
+        "mesh_sha256": "c4075ffb4197e6dfa421bad274aff62bf964edfdcbae807814d23eaa0ea0d983",
+        "step_sha256": "3b4ef68c2480c56a3b9e8d36e316b0d9482ef0cdc3858d791e97b5f295787899"
+      },
+      "producer_left": {
+        "source_only": true,
+        "source_digest": "a5d64e86353f83e4833617de9ca25546ed43529484464362ad66f0f3966cca28",
+        "source_commit": "a3aa6aeae28826c1612ba841fed81b34b90f6c67",
+        "variant": "narrow36",
+        "part": "left",
+        "rows": [
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 1,
+            "removed_mm3": 1841.9101819114876,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 2,
+            "removed_mm3": 1847.2443846616661,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 3,
+            "removed_mm3": 1841.5959765335429,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 4,
+            "removed_mm3": 1836.3052836420247,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 5,
+            "removed_mm3": 1847.1675339465728,
+            "marker_before_mm3": 0.0004908738521233405,
+            "marker_after_mm3": 0.0004908738521233406,
+            "marker_expected_mm3": 0.0004908738521233405,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 6,
+            "removed_mm3": 1787.4731228040182,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 7,
+            "removed_mm3": 1787.4711453363998,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 8,
+            "removed_mm3": 1787.4673178093508,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 9,
+            "removed_mm3": 1787.4677697872394,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233319,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 10,
+            "removed_mm3": 1787.4662570682121,
+            "marker_before_mm3": 0.000490873852123343,
+            "marker_after_mm3": 0.000490873852123343,
+            "marker_expected_mm3": 0.000490873852123343,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 11,
+            "removed_mm3": 1787.4656954763923,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233319,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 12,
+            "removed_mm3": 1787.4657080395846,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233318,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 13,
+            "removed_mm3": 1787.4640132978675,
+            "marker_before_mm3": 0.0004908738521233275,
+            "marker_after_mm3": 0.0004908738521233275,
+            "marker_expected_mm3": 0.0004908738521233275,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 14,
+            "removed_mm3": 1787.4647328180145,
+            "marker_before_mm3": 0.0004908738521233275,
+            "marker_after_mm3": 0.0004908738521233275,
+            "marker_expected_mm3": 0.0004908738521233275,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 15,
+            "removed_mm3": 1787.46420621773,
+            "marker_before_mm3": 0.0004908738521233386,
+            "marker_after_mm3": 0.0004908738521233386,
+            "marker_expected_mm3": 0.0004908738521233386,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 16,
+            "removed_mm3": 1827.3562296686869,
+            "marker_before_mm3": 0.0004908738521233551,
+            "marker_after_mm3": 0.0004908738521233552,
+            "marker_expected_mm3": 0.0004908738521233551,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 17,
+            "removed_mm3": 1815.6255462597474,
+            "marker_before_mm3": 0.00049087385212333,
+            "marker_after_mm3": 0.00049087385212333,
+            "marker_expected_mm3": 0.00049087385212333,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 18,
+            "removed_mm3": 1841.5581038334349,
+            "marker_before_mm3": 0.0004908738521234196,
+            "marker_after_mm3": 0.0004908738521234196,
+            "marker_expected_mm3": 0.0004908738521234196,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native rim",
+            "removed_mm3": 129.44274618281634,
+            "valid": true,
+            "solids": 1,
+            "marker_change_mm3": 0,
+            "tool_z_mm": [
+              21.9999999,
+              23.0000001
+            ],
+            "marker_z_mm": [
+              2.35,
+              2.6
+            ],
+            "proof": "strictly disjoint actual native Z ranges"
+          }
+        ],
+        "status": "native engineering proof exact raw topology pass",
+        "scope": "all key pockets and native crossover; variant-specific hardware and wiring not integrated",
+        "final_volume_mm3": 258358.33618060837,
+        "source_prepare_manifest_sha256": "e8eccf175c5a368b4a7bb85ec6a6569df9f41df53cf2784da5af589bc7975e0b",
+        "mesh_sha256": "b7646b74a6ebc4e82f56d922c5b02af5dfabc408b76d870fd217816c45869ec5",
+        "step_sha256": "455c7e506135435b0baeb3a75fae37655a2a2533d9b652ebdf440c2b3a2bc855"
+      }
+    },
+    "joined36-compact": {
+      "job": 160749022810,
+      "artifact": 17929412769,
+      "artifact_sha256": "1b93e7f0a192328c73370a5a10ea82880dbeb2bc76f5d69126b67c0e0c3581ef",
+      "source_digest": "e14c814ae75c3850cd55b218d6e3cf09d10cf071b342d140a7b89e956e6e16d9",
+      "summary": {
+        "completed_checks": 6,
+        "expected_checks": 6,
+        "facet_limit": 1000000,
+        "failed": [
+          "cad/right.step"
+        ],
+        "failed_checks": 1,
+        "passed": false,
+        "schema": 1,
+        "scope": "Independent STEP roundtrip (count/bounds/volume) and untouched raw binary STL (including vertex links); no global triangle-intersection, exact material/STEP-STL equivalence, physical or print certification.",
+        "state": "failed",
+        "unverified": [],
+        "unverified_checks": 0,
+        "verified": [
+          "cad/center.step",
+          "cad/center.stl",
+          "cad/left.step",
+          "cad/left.stl",
+          "cad/right.stl"
+        ],
+        "verified_checks": 5
+      },
+      "brep_audit": {
+        "cad/center.step": {
+          "expected_count": 1,
+          "file": "cad/center.step",
+          "input_sha256": "4f707da4a9c973ea8ae0869c60a0279bdc53ed2a0e3e7398f34d4c86e21eb0ee",
+          "kind": "step",
+          "report": {
+            "check": "step",
+            "comparison": {
+              "abs_volume_delta_mm3": 1.2656091712415218e-06,
+              "max_bounds_delta_mm": 0.0,
+              "passed": true,
+              "solid_matches": [
+                {
+                  "abs_volume_delta_mm3": 1.2656091712415218e-06,
+                  "max_bounds_delta_mm": 0.0,
+                  "original": 1,
+                  "passed": true,
+                  "roundtrip": 1,
+                  "volume_delta_limit_mm3": 0.23895563326680153
+                }
+              ],
+              "volume_delta_limit_mm3": 0.23895563326680153
+            },
+            "input": "cad/center.step",
+            "ocp_version": "7.8.1.1.post1",
+            "original": {
+              "bounds_mm": [
+                -92.037827621948,
+                -48.00000010000114,
+                -1.0009298401024843e-07,
+                92.037827621948,
+                77.0000001,
+                23.00000010000001
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    -92.037827621948,
+                    -48.00000010000114,
+                    -1.0009298401024843e-07,
+                    92.037827621948,
+                    77.0000001,
+                    23.00000010000001
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 238955.63326680154
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 238955.63326680154
+            },
+            "passed": true,
+            "roundtrip": {
+              "bounds_mm": [
+                -92.037827621948,
+                -48.00000010000114,
+                -1.0009298401024843e-07,
+                92.037827621948,
+                77.0000001,
+                23.00000010000001
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    -92.037827621948,
+                    -48.00000010000114,
+                    -1.0009298401024843e-07,
+                    92.037827621948,
+                    77.0000001,
+                    23.00000010000001
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 238955.63326553593
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 238955.63326553593
+            },
+            "schema": 1,
+            "sha256": "4f707da4a9c973ea8ae0869c60a0279bdc53ed2a0e3e7398f34d4c86e21eb0ee",
+            "sha256_matches": true,
+            "tolerances": {
+              "bounds_mm": 0.0001,
+              "volume_abs_mm3": 0.001,
+              "volume_rel": 1e-06
+            }
+          },
+          "state": "verified",
+          "validator_exit": 0
+        },
+        "cad/left.step": {
+          "expected_count": 1,
+          "file": "cad/left.step",
+          "input_sha256": "a5dd8a68de7cdb6ec48f25ea0b0d5042607d1b5da33bc89be3bb45d98a726e8f",
+          "kind": "step",
+          "report": {
+            "check": "step",
+            "comparison": {
+              "abs_volume_delta_mm3": 0.019568900403100997,
+              "max_bounds_delta_mm": 0.0,
+              "passed": true,
+              "solid_matches": [
+                {
+                  "abs_volume_delta_mm3": 0.019568900403100997,
+                  "max_bounds_delta_mm": 0.0,
+                  "original": 1,
+                  "passed": true,
+                  "roundtrip": 1,
+                  "volume_delta_limit_mm3": 0.2581603513535701
+                }
+              ],
+              "volume_delta_limit_mm3": 0.2581603513535701
+            },
+            "input": "cad/left.step",
+            "ocp_version": "7.8.1.1.post1",
+            "original": {
+              "bounds_mm": [
+                -144.50000010000008,
+                -108.00000010000018,
+                -1.0004023648081386e-07,
+                -28.824288442418,
+                77.00000010000001,
+                23.00000010000058
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    -144.50000010000008,
+                    -108.00000010000018,
+                    -1.0004023648081386e-07,
+                    -28.824288442418,
+                    77.00000010000001,
+                    23.00000010000058
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 258160.35135357012
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 258160.35135357012
+            },
+            "passed": true,
+            "roundtrip": {
+              "bounds_mm": [
+                -144.50000010000008,
+                -108.00000010000018,
+                -1.0004023648081386e-07,
+                -28.824288442418,
+                77.00000010000001,
+                23.00000010000058
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    -144.50000010000008,
+                    -108.00000010000018,
+                    -1.0004023648081386e-07,
+                    -28.824288442418,
+                    77.00000010000001,
+                    23.00000010000058
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 258160.33178466972
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 258160.33178466972
+            },
+            "schema": 1,
+            "sha256": "a5dd8a68de7cdb6ec48f25ea0b0d5042607d1b5da33bc89be3bb45d98a726e8f",
+            "sha256_matches": true,
+            "tolerances": {
+              "bounds_mm": 0.0001,
+              "volume_abs_mm3": 0.001,
+              "volume_rel": 1e-06
+            }
+          },
+          "state": "verified",
+          "validator_exit": 0
+        },
+        "cad/right.step": {
+          "expected_count": 1,
+          "file": "cad/right.step",
+          "input_sha256": "d4d9639c5fe62da8a410e26d4027d31f3b867d59525a990861809f06946b4c52",
+          "kind": "step",
+          "report": {
+            "check": "step",
+            "comparison": {
+              "abs_volume_delta_mm3": 0.263503924041288,
+              "max_bounds_delta_mm": 0.0,
+              "passed": false,
+              "solid_matches": null,
+              "volume_delta_limit_mm3": 0.2582513946003026
+            },
+            "input": "cad/right.step",
+            "ocp_version": "7.8.1.1.post1",
+            "original": {
+              "bounds_mm": [
+                28.824288440488008,
+                -108.00000010000004,
+                -1.0000113842268945e-07,
+                144.50000010000008,
+                77.00000010000001,
+                23.000000100006712
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    28.824288440488008,
+                    -108.00000010000004,
+                    -1.0000113842268945e-07,
+                    144.50000010000008,
+                    77.00000010000001,
+                    23.000000100006712
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 258251.39460030262
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 258251.39460030262
+            },
+            "passed": false,
+            "roundtrip": {
+              "bounds_mm": [
+                28.824288440488008,
+                -108.00000010000004,
+                -1.0000113842268945e-07,
+                144.50000010000008,
+                77.00000010000001,
+                23.000000100006712
+              ],
+              "brep_valid": true,
+              "issues": [],
+              "other_leaf_types": [],
+              "passed": true,
+              "solid_count": 1,
+              "solids": [
+                {
+                  "bounds_mm": [
+                    28.824288440488008,
+                    -108.00000010000004,
+                    -1.0000113842268945e-07,
+                    144.50000010000008,
+                    77.00000010000001,
+                    23.000000100006712
+                  ],
+                  "nonclosed_shells": 0,
+                  "shells": 1,
+                  "volume_mm3": 258251.65810422666
+                }
+              ],
+              "transfer_roots": 1,
+              "volume_mm3": 258251.65810422666
+            },
+            "schema": 1,
+            "sha256": "d4d9639c5fe62da8a410e26d4027d31f3b867d59525a990861809f06946b4c52",
+            "sha256_matches": true,
+            "tolerances": {
+              "bounds_mm": 0.0001,
+              "volume_abs_mm3": 0.001,
+              "volume_rel": 1e-06
+            }
+          },
+          "state": "failed",
+          "validator_exit": 1
+        }
+      },
+      "raw_right": {
+        "independent": {
+          "expected_count": 1,
+          "facet_limit": 1000000,
+          "facets": 466290,
+          "file": "cad/right.stl",
+          "input_sha256": "bf33c77e0a4950d3ee3fffc72229a842de4c0820fa9afe9dba9399af8178dbf9",
+          "kind": "stl",
+          "report": {
+            "audited_faces": 466290,
+            "boundary_edges": 0,
+            "check": "stl",
+            "component_count_matches": true,
+            "disconnected_vertex_links": 0,
+            "duplicate_faces": 0,
+            "edge_face_components": 1,
+            "edges": 699435,
+            "expected_components": 1,
+            "faces": 466290,
+            "inconsistent_winding_edges": 0,
+            "input": "cad/right.stl",
+            "nonfinite_normal_faces": 0,
+            "nonmanifold_edges": 0,
+            "nonmanifold_vertices": 0,
+            "passed": true,
+            "repeated_vertex_faces": 0,
+            "schema": 1,
+            "sha256": "bf33c77e0a4950d3ee3fffc72229a842de4c0820fa9afe9dba9399af8178dbf9",
+            "sha256_matches": true,
+            "signed_volume_mm3": 258252.49925807197,
+            "vertex_link_examples": [],
+            "vertices": 232931,
+            "zero_area_faces": 0
+          },
+          "state": "verified",
+          "validator_exit": 0
+        },
+        "raw": {
+          "boundary": 0,
+          "components": 1,
+          "degenerate": 0,
+          "downward_over_45_mm2": 1923.6617991412618,
+          "duplicate": 0,
+          "input_sha256": "bf33c77e0a4950d3ee3fffc72229a842de4c0820fa9afe9dba9399af8178dbf9",
+          "near_horizontal_roof_mm2": 1233.8737358395078,
+          "nonmanifold": 0,
+          "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+          "signed_volume_mm3": 258252.49925807197,
+          "topology_pass": true,
+          "triangles": 466290,
+          "vertices": 232931,
+          "winding_conflicts": 0
+        }
+      },
+      "producer_right": {
+        "source_only": true,
+        "source_digest": "e14c814ae75c3850cd55b218d6e3cf09d10cf071b342d140a7b89e956e6e16d9",
+        "source_commit": "a3aa6aeae28826c1612ba841fed81b34b90f6c67",
+        "variant": "joined36-compact289",
+        "part": "right",
+        "rows": [
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 1,
+            "removed_mm3": 1826.7984698713408,
+            "marker_before_mm3": 0.0004908738521233266,
+            "marker_after_mm3": 0.0004908738521233266,
+            "marker_expected_mm3": 0.0004908738521233266,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 2,
+            "removed_mm3": 1847.1916369847022,
+            "marker_before_mm3": 0.0004908738521233266,
+            "marker_after_mm3": 0.0004908738521233266,
+            "marker_expected_mm3": 0.0004908738521233266,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 3,
+            "removed_mm3": 1836.3028883778607,
+            "marker_before_mm3": 0.0004908738521233265,
+            "marker_after_mm3": 0.0004908738521233266,
+            "marker_expected_mm3": 0.0004908738521233265,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 4,
+            "removed_mm3": 1825.6990167338517,
+            "marker_before_mm3": 0.0004908738521234277,
+            "marker_after_mm3": 0.0004908738521234277,
+            "marker_expected_mm3": 0.0004908738521234277,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 5,
+            "removed_mm3": 1847.1616627949406,
+            "marker_before_mm3": 0.0004908738521233266,
+            "marker_after_mm3": 0.0004908738521233267,
+            "marker_expected_mm3": 0.0004908738521233266,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 6,
+            "removed_mm3": 1787.4732608367922,
+            "marker_before_mm3": 0.0004908738521233266,
+            "marker_after_mm3": 0.0004908738521233267,
+            "marker_expected_mm3": 0.0004908738521233266,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 7,
+            "removed_mm3": 1787.471349127125,
+            "marker_before_mm3": 0.0004908738521233266,
+            "marker_after_mm3": 0.0004908738521233266,
+            "marker_expected_mm3": 0.0004908738521233266,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 8,
+            "removed_mm3": 1787.4720697653247,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233319,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 9,
+            "removed_mm3": 1786.6778360601165,
+            "marker_before_mm3": 0.000490873852123433,
+            "marker_after_mm3": 0.000490873852123433,
+            "marker_expected_mm3": 0.000490873852123433,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 10,
+            "removed_mm3": 1787.4686937671504,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233319,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 11,
+            "removed_mm3": 1787.4702958174166,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233318,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 12,
+            "removed_mm3": 1787.4695687637432,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233319,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 13,
+            "removed_mm3": 1787.4703468107036,
+            "marker_before_mm3": 0.0004908738521233275,
+            "marker_after_mm3": 0.0004908738521233275,
+            "marker_expected_mm3": 0.0004908738521233275,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 14,
+            "removed_mm3": 1787.143313252076,
+            "marker_before_mm3": 0.0004908738521234286,
+            "marker_after_mm3": 0.0004908738521234286,
+            "marker_expected_mm3": 0.0004908738521234286,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 15,
+            "removed_mm3": 1787.468405263091,
+            "marker_before_mm3": 0.0004908738521233386,
+            "marker_after_mm3": 0.0004908738521233386,
+            "marker_expected_mm3": 0.0004908738521233386,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 16,
+            "removed_mm3": 1847.1588328395737,
+            "marker_before_mm3": 0.0004908738521233551,
+            "marker_after_mm3": 0.0004908738521233552,
+            "marker_expected_mm3": 0.0004908738521233551,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 17,
+            "removed_mm3": 1819.086446763802,
+            "marker_before_mm3": 0.0004908738521234311,
+            "marker_after_mm3": 0.000490873852123431,
+            "marker_expected_mm3": 0.0004908738521234311,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "right",
+            "key": 18,
+            "removed_mm3": 1751.1052679386048,
+            "marker_before_mm3": 0.0004908738521234196,
+            "marker_after_mm3": 0.0004908738521234195,
+            "marker_expected_mm3": 0.0004908738521234196,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native rim",
+            "removed_mm3": 129.44081119584735,
+            "valid": true,
+            "solids": 1,
+            "marker_change_mm3": 0,
+            "tool_z_mm": [
+              21.9999999,
+              23.0000001
+            ],
+            "marker_z_mm": [
+              2.35,
+              2.6
+            ],
+            "proof": "strictly disjoint actual native Z ranges"
+          },
+          {
+            "stage": "shared route",
+            "removed_mm3": 205.10445344948675,
+            "valid": true,
+            "solids": 1,
+            "marker_change_mm3": 0,
+            "tool_z_mm": [
+              -1.5000001,
+              2.0000001
+            ],
+            "marker_z_mm": [
+              2.35,
+              2.6
+            ],
+            "proof": "strictly disjoint actual native Z ranges"
+          }
+        ],
+        "status": "native engineering proof exact raw topology pass",
+        "final_volume_mm3": 258251.39466919794,
+        "source_prepare_manifest_sha256": "df0dc09fcc985a1d9c3c0d22a5e724a1d7736e85cad7a7a243ef87222c8168cf",
+        "mesh_sha256": "bf33c77e0a4950d3ee3fffc72229a842de4c0820fa9afe9dba9399af8178dbf9",
+        "step_sha256": "d4d9639c5fe62da8a410e26d4027d31f3b867d59525a990861809f06946b4c52"
+      },
+      "producer_left": {
+        "source_only": true,
+        "source_digest": "e14c814ae75c3850cd55b218d6e3cf09d10cf071b342d140a7b89e956e6e16d9",
+        "source_commit": "a3aa6aeae28826c1612ba841fed81b34b90f6c67",
+        "variant": "joined36-compact289",
+        "part": "left",
+        "rows": [
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 1,
+            "removed_mm3": 1841.910177996091,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 2,
+            "removed_mm3": 1847.2443837219034,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 3,
+            "removed_mm3": 1841.5959760474507,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 4,
+            "removed_mm3": 1836.305282039335,
+            "marker_before_mm3": 0.0004908738521234305,
+            "marker_after_mm3": 0.0004908738521234305,
+            "marker_expected_mm3": 0.0004908738521234305,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 5,
+            "removed_mm3": 1847.1675338848727,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 6,
+            "removed_mm3": 1787.4731227023294,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 7,
+            "removed_mm3": 1787.4711452485062,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 8,
+            "removed_mm3": 1787.4673176708748,
+            "marker_before_mm3": 0.0004908738521233294,
+            "marker_after_mm3": 0.0004908738521233294,
+            "marker_expected_mm3": 0.0004908738521233294,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 9,
+            "removed_mm3": 1787.4677696642466,
+            "marker_before_mm3": 0.000490873852123433,
+            "marker_after_mm3": 0.000490873852123433,
+            "marker_expected_mm3": 0.000490873852123433,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 10,
+            "removed_mm3": 1787.4662569643115,
+            "marker_before_mm3": 0.0004908738521233428,
+            "marker_after_mm3": 0.0004908738521233429,
+            "marker_expected_mm3": 0.0004908738521233428,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 11,
+            "removed_mm3": 1787.4656953576487,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233319,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 12,
+            "removed_mm3": 1787.4657079305616,
+            "marker_before_mm3": 0.0004908738521233318,
+            "marker_after_mm3": 0.0004908738521233318,
+            "marker_expected_mm3": 0.0004908738521233318,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 13,
+            "removed_mm3": 1787.4640131607302,
+            "marker_before_mm3": 0.0004908738521233275,
+            "marker_after_mm3": 0.0004908738521233275,
+            "marker_expected_mm3": 0.0004908738521233275,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 14,
+            "removed_mm3": 1787.4647326898994,
+            "marker_before_mm3": 0.0004908738521234286,
+            "marker_after_mm3": 0.0004908738521234286,
+            "marker_expected_mm3": 0.0004908738521234286,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 15,
+            "removed_mm3": 1787.464206106437,
+            "marker_before_mm3": 0.0004908738521233386,
+            "marker_after_mm3": 0.0004908738521233386,
+            "marker_expected_mm3": 0.0004908738521233386,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 16,
+            "removed_mm3": 1827.3562294895237,
+            "marker_before_mm3": 0.0004908738521233551,
+            "marker_after_mm3": 0.0004908738521233552,
+            "marker_expected_mm3": 0.0004908738521233551,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 17,
+            "removed_mm3": 1815.6255424547999,
+            "marker_before_mm3": 0.000490873852123431,
+            "marker_after_mm3": 0.000490873852123431,
+            "marker_expected_mm3": 0.000490873852123431,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native key cut",
+            "hand": "left",
+            "key": 18,
+            "removed_mm3": 1841.558103920077,
+            "marker_before_mm3": 0.0004908738521234196,
+            "marker_after_mm3": 0.0004908738521234195,
+            "marker_expected_mm3": 0.0004908738521234196,
+            "valid": true,
+            "solids": 1
+          },
+          {
+            "stage": "native rim",
+            "removed_mm3": 129.44274619926,
+            "valid": true,
+            "solids": 1,
+            "marker_change_mm3": 0,
+            "tool_z_mm": [
+              21.9999999,
+              23.0000001
+            ],
+            "marker_z_mm": [
+              2.35,
+              2.6
+            ],
+            "proof": "strictly disjoint actual native Z ranges"
+          },
+          {
+            "stage": "shared route",
+            "removed_mm3": 197.9848462586815,
+            "valid": true,
+            "solids": 1,
+            "marker_change_mm3": 0,
+            "tool_z_mm": [
+              -1.5000001,
+              2.0000001
+            ],
+            "marker_z_mm": [
+              2.35,
+              2.6
+            ],
+            "proof": "strictly disjoint actual native Z ranges"
+          }
+        ],
+        "status": "native engineering proof exact raw topology pass",
+        "final_volume_mm3": 258160.35134991692,
+        "source_prepare_manifest_sha256": "df0dc09fcc985a1d9c3c0d22a5e724a1d7736e85cad7a7a243ef87222c8168cf",
+        "mesh_sha256": "c8b521192bfaea00d57abea917f7d508d009f47e55ea1ace236f9e3be0b5f1eb",
+        "step_sha256": "a5dd8a68de7cdb6ec48f25ea0b0d5042607d1b5da33bc89be3bb45d98a726e8f"
+      }
+    }
+  }
+}

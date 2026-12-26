@@ -1,0 +1,36 @@
+{
+  "schema":1,
+  "map":{"kind":"zmk","path":"assets/legends-map.json"},
+  "fonts":{
+    "jost":{"family":"Jost","path":"assets/Jost_700Bold.ttf"},
+    "symbols":{"family":"DejaVu Sans","path":"assets/DejaVuSans.ttf"}
+  },
+  "default_font":"jost",
+  "fallback_fonts":["symbols"],
+  "abbreviate_zmk_modifiers":true,
+  "caps":{
+    "standard":{"path":"assets/standard-v22-transverse-direct.step","provenance":"Native standard transverse source checkpoint"},
+    "saddle":{"path":"assets/native-saddle-transverse.step","provenance":"Native saddle R6/R1 source checkpoint"}
+  },
+  "depth_mm":0.32,
+  "floor_z_mm":3.0,
+  "layers":{
+    "0":{"color":"ivory","hex":"#E9E1C7","x":0,"y":2.8,"size":5.0,"max_width":12},
+    "1":{"color":"teal","hex":"#1FC2AD","x":-2.8,"y":-3.2,"size":3.7,"max_width":5.8,"when_other_blank":{"x":-1.96,"max_width":7.5}},
+    "2":{"color":"amber","hex":"#F7AB3B","x":2.8,"y":-3.2,"size":3.7,"max_width":5.8,"when_other_blank":{"x":1.96,"max_width":7.5}}
+  },
+  "overrides":{
+    "0":{"layers":{"0":{"icon":"tab"}}},
+    "11":{"layers":{"0":{"icon":"backspace"}}},
+    "12":{"layers":{"0":{"icon":"escape"}}},
+    "17":{"layers":{"1":{"icon":"escape"}}},
+    "18":{"layers":{"1":{"icon":"tab"}}},
+    "19":{"layers":{"1":{"icon":"backspace"}}},
+    "24":{"layers":{"0":{"icon":"shift"}}},
+    "36":{"layers":{"0":{"icon":"super"},"1":{"icon":"backspace"}}},
+    "37":{"layers":{"0":{"icon":"option"},"1":{"icon":"tab"}}},
+    "38":{"layers":{"0":{"icon":"control"}}},
+    "39":{"layers":{"0":{"icon":"enter"}}},
+    "41":{"layers":{"0":{"icon":"shift"}}}
+  }
+}
