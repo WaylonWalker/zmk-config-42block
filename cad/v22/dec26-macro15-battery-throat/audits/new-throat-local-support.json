@@ -1,0 +1,46 @@
+{
+  "status": "actual primary vs optional native raw STL geometric raster; newly introduced risk only, no slicer/physical proof",
+  "sampled_z_to_mm": 4.5,
+  "pixel_mm": 0.15,
+  "directions": 16,
+  "new_max_shortest_span_mm": 4.5,
+  "new_max_unbounded_area_mm2": 0.0,
+  "rows": [
+    {
+      "z_mm": 2.3001300000000002,
+      "new_risk_area_mm2": 2.0025,
+      "max_new_shortest_span_mm": 4.5,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -18.825000000000387,
+        -11.475000000000456,
+        -72.72499999999927,
+        -69.27499999999914
+      ]
+    },
+    {
+      "z_mm": 2.9001300000000003,
+      "new_risk_area_mm2": 1.9124999999999999,
+      "max_new_shortest_span_mm": 2.9999999999999996,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -18.825000000000387,
+        -12.07500000000045,
+        -72.12499999999925,
+        -69.87499999999916
+      ]
+    },
+    {
+      "z_mm": 3.5001300000000004,
+      "new_risk_area_mm2": 1.8674999999999997,
+      "max_new_shortest_span_mm": 1.8,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -18.825000000000387,
+        -12.525000000000446,
+        -71.52499999999922,
+        -70.47499999999918
+      ]
+    }
+  ]
+}

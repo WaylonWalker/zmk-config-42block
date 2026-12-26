@@ -1,0 +1,237 @@
+{
+  "params": {
+    "caliper_zero_offset": 5.0,
+    "flange_width_raw": 20.65,
+    "lower_x_raw": 18.87,
+    "lower_y_raw": 18.74,
+    "base_outer_high_raw": 19.84,
+    "center_diameter_raw": 8.85,
+    "locator_diameter_raw": 6.43,
+    "stem_box_width_raw": 10.57,
+    "stem_guide_width_raw": 12.13,
+    "upper_roof_width_raw": 15.06,
+    "overall_height_raw": 23.07,
+    "roof_to_peg_raw": 19.65,
+    "switch_bottom": 3.35,
+    "flange_bottom": 8.35,
+    "flange_thickness": 0.9,
+    "center_peg_length": 3.35,
+    "locator_length": 2.9,
+    "center_pitch": 5.08,
+    "body_corner_radius": 0.42,
+    "wall": 0.75,
+    "floor": 0.75,
+    "tower_height": 3.0,
+    "top_wall": 0.8,
+    "upper_roof_corner": 0.75,
+    "guide_offset": 0.2,
+    "cross_span": 4.0,
+    "cross_width": 1.12,
+    "shroud_wall": 0.55,
+    "shroud_end_return": 0.48,
+    "broad_clip_width": 5.8,
+    "broad_clip_opening": 3.85,
+    "broad_clip_outer": 14.84,
+    "clear_clip_width": 3.4,
+    "clear_rib_width": 0.55,
+    "total_travel": 3.3,
+    "stem_z_travel": 0.0,
+    "led_cut_width": 5.2,
+    "led_cut_depth": 2.8,
+    "pin_a": [
+      -3.81,
+      2.54
+    ],
+    "pin_b": [
+      2.54,
+      5.08
+    ]
+  },
+  "scope": "Akko V3 Creamy Yellow PRO actual manufacturer+owner-photo mechanical representation; provisional +5mm caliper zero candidate; hidden parts inferred, non-OEM, no physical fit claim",
+  "official_source": "https://en.akkogear.com/product/akko-v3-cream-yellow-pro-switch-45pcs/",
+  "official_total_travel_mm": 3.3,
+  "parts": [
+    {
+      "name": "yellow-bottom-molding",
+      "material": "yellow",
+      "volume_mm3": 355.0838581209142,
+      "bbox": [
+        -7.42,
+        7.42,
+        -6.87,
+        6.869999999999999,
+        0.0,
+        8.77
+      ],
+      "valid": true
+    },
+    {
+      "name": "clear-amber-shell",
+      "material": "amber_clear",
+      "volume_mm3": 289.1390939297608,
+      "bbox": [
+        -7.8250001,
+        7.8250001,
+        -7.8250001,
+        7.8250001,
+        4.8,
+        14.65
+      ],
+      "valid": true
+    },
+    {
+      "name": "box-cross-stem",
+      "material": "stem",
+      "volume_mm3": 173.72471129890226,
+      "bbox": [
+        -2.7850000000000006,
+        2.7850000000000006,
+        -2.785,
+        2.785,
+        7.6,
+        18.105
+      ],
+      "valid": true
+    },
+    {
+      "name": "contact-pin-0",
+      "material": "metal",
+      "volume_mm3": 1.2069985249484507,
+      "bbox": [
+        -4.3350001,
+        -3.2849999000000003,
+        2.3799999,
+        2.7000001,
+        0.1499998999999999,
+        4.0
+      ],
+      "valid": true
+    },
+    {
+      "name": "contact-pin-1",
+      "material": "metal",
+      "volume_mm3": 1.0245387680040068,
+      "bbox": [
+        2.1649999,
+        2.9150001,
+        4.889999899999999,
+        5.270000100000001,
+        0.1499998999999999,
+        4.0
+      ],
+      "valid": true
+    },
+    {
+      "name": "contact-leaf-estimate-0",
+      "material": "copper",
+      "volume_mm3": 0.8073594296503229,
+      "bbox": [
+        -4.61,
+        -3.01,
+        2.43,
+        2.65,
+        4.219999999999999,
+        6.550000000000001
+      ],
+      "valid": true
+    },
+    {
+      "name": "contact-leaf-estimate-1",
+      "material": "copper",
+      "volume_mm3": 0.8073594296503238,
+      "bbox": [
+        1.7399999999999998,
+        3.3400000000000003,
+        4.97,
+        5.19,
+        4.219999999999999,
+        6.550000000000001
+      ],
+      "valid": true
+    },
+    {
+      "name": "spring-estimate",
+      "material": "metal",
+      "volume_mm3": 4.093112389589867,
+      "bbox": [
+        -1.7800099358966228,
+        1.780009935924099,
+        -1.7800099358966128,
+        1.7800099359240882,
+        4.3399999000000005,
+        9.4100001
+      ],
+      "valid": true
+    }
+  ],
+  "assets": [
+    {
+      "file": "mx-measured-material-yellow.stl",
+      "material": "yellow",
+      "rgb": [
+        226,
+        209,
+        131
+      ],
+      "solids": 1
+    },
+    {
+      "file": "mx-measured-material-amber_clear.stl",
+      "material": "amber_clear",
+      "rgb": [
+        218,
+        211,
+        159
+      ],
+      "solids": 1
+    },
+    {
+      "file": "mx-measured-material-stem.stl",
+      "material": "stem",
+      "rgb": [
+        246,
+        232,
+        151
+      ],
+      "solids": 1
+    },
+    {
+      "file": "mx-measured-material-metal.stl",
+      "material": "metal",
+      "rgb": [
+        190,
+        198,
+        206
+      ],
+      "solids": 3
+    },
+    {
+      "file": "mx-measured-material-copper.stl",
+      "material": "copper",
+      "rgb": [
+        178,
+        116,
+        53
+      ],
+      "solids": 2
+    }
+  ],
+  "overall_bbox_mm": [
+    16.306696858200617,
+    15.85803074221613,
+    18.110151680681668
+  ],
+  "derived": {
+    "flange_width_mm": 15.649999999999999,
+    "lower_body_mm": [
+      13.870000000000001,
+      13.739999999999998
+    ],
+    "center_pin_diam_mm": 3.8499999999999996,
+    "side_peg_diam_mm": 1.4299999999999997,
+    "stem_shroud_mm": 5.57,
+    "stem_guide_mm": 7.130000000000001,
+    "roof_mm": 10.06,
+    "overall_height_mm": 18.07
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "triangles": 384,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 4,
+    "mesh_signed_volume_mm3": 0.2148829676884076,
+    "topology_pass": false,
+    "file": "socket-detail-v2-material-gold.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 1668,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 2,
+    "mesh_signed_volume_mm3": 2.3804273985058577,
+    "topology_pass": false,
+    "file": "socket-detail-v2-material-metal.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 31714,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 81.1615814062801,
+    "topology_pass": true,
+    "file": "socket-detail-v2-material-socket.stl",
+    "raw_closed_topology_no_faults": true
+  }
+]

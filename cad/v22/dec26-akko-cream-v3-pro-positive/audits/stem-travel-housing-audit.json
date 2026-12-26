@@ -1,0 +1,68 @@
+{
+  "scope": "manufacturer 3.3mm stroke sampled every .4125mm in rigid housing; hidden spring and contact deflection not certified, physical fit unresolved",
+  "rows": [
+    {
+      "travel_mm": 0,
+      "hard_housing_overlap_mm3": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    {
+      "travel_mm": 0.4125,
+      "hard_housing_overlap_mm3": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    {
+      "travel_mm": 0.825,
+      "hard_housing_overlap_mm3": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    {
+      "travel_mm": 1.2375,
+      "hard_housing_overlap_mm3": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    {
+      "travel_mm": 1.65,
+      "hard_housing_overlap_mm3": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    {
+      "travel_mm": 2.0625,
+      "hard_housing_overlap_mm3": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    {
+      "travel_mm": 2.475,
+      "hard_housing_overlap_mm3": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    {
+      "travel_mm": 2.8875,
+      "hard_housing_overlap_mm3": {
+        "lower": 0,
+        "upper": 0
+      }
+    },
+    {
+      "travel_mm": 3.3,
+      "hard_housing_overlap_mm3": {
+        "lower": 0,
+        "upper": 0
+      }
+    }
+  ]
+}

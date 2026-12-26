@@ -1,0 +1,7 @@
+# Common M4×8 socket-head cap screw native positive
+
+Source `m4_shcs.py` builds one real CAD solid with a revolved steel head/shank, nominal Ø7mm × 4mm cap head, native chamfers, real 3mm across-flats hex recess × 2mm depth, Ø4mm × 8mm major shank, and lead-in chamfer. `positive(M4(), detailed=True)` adds a true CAD helical illustrative groove with 0.7mm pitch and nominal 3.25mm root diameter. The groove is visual, not a certified ISO thread class; the detailed model is not used to design threaded mating tolerance. Keep actual assembly collision guards based on conservative full max cylinders, not recessed/chamfered/threaded positive.
+
+Bearing origin z=0, shank +Z, cap socket opens at z=-4. `pose(shape, seat, axis)` places the same common part at any fastening station. Example: `pose(positive(detailed=True), (x,y,z), (0,0,1))`.
+
+Run `python m4_shcs.py` with CadQuery installed to regenerate both STEP/STL variants. Reports from exact BRep validity/volume and raw binary STL topology are included. Both one valid solid, raw major-envelope 2,036 facets topology pass; illustrative thread 10,740 facets topology pass. `raw_mesh_audit.py` independently validates raw STL without welding or repairs. These are modeled hardware dimensions for visual/guard consistency; real purchased hardware dimensions and physical fit still need measurement. Original case reference geometry is not used. No generated STEP/STL binaries included in this source-only batch.

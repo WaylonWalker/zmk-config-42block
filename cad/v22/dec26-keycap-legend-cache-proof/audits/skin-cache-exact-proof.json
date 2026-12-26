@@ -1,0 +1,64 @@
+[
+  {
+    "profile": "standard",
+    "skin_valid": true,
+    "glyphs": [
+      {
+        "text": "U",
+        "valid": true,
+        "expected": 1,
+        "solids": 1,
+        "old_minus_new": 0,
+        "new_minus_old": 0,
+        "differences_valid": true,
+        "seconds": 2.86316669200005
+      },
+      {
+        "text": "&",
+        "valid": true,
+        "expected": 1,
+        "solids": 1,
+        "old_minus_new": 0,
+        "new_minus_old": 0,
+        "differences_valid": true,
+        "seconds": 5.067185895999501
+      },
+      {
+        "text": "7",
+        "valid": true,
+        "expected": 1,
+        "solids": 1,
+        "old_minus_new": 0,
+        "new_minus_old": 0,
+        "differences_valid": true,
+        "seconds": 0.9944651269997848
+      }
+    ]
+  },
+  {
+    "profile": "saddle",
+    "skin_valid": true,
+    "glyphs": [
+      {
+        "text": "LAlt",
+        "valid": true,
+        "expected": 4,
+        "solids": 4,
+        "old_minus_new": 0,
+        "new_minus_old": 0,
+        "differences_valid": true,
+        "seconds": 2.2812173109996365
+      },
+      {
+        "text": "Tab",
+        "valid": true,
+        "expected": 3,
+        "solids": 3,
+        "old_minus_new": 0,
+        "new_minus_old": 0,
+        "differences_valid": true,
+        "seconds": 6.697425395999744
+      }
+    ]
+  }
+]

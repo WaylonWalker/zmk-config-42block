@@ -3,8 +3,8 @@
 The canonical joined 42 is regenerated from committed native source only.
 No user original STEP/STL or artifacts are downloaded. The matrix independently
 builds the two full 21-key side bodies (rounded, true seam, exact 0.05 topology
-marker, V9a lower cuts and 1 mm top keywell chamfer), and a partial center
-with source-native battery/reset/front insert/power pockets and separate real
+marker, V9a lower cuts and 1 mm top keywell chamfer), and a native center with all seam-crossing switch negatives, exact native inner
+rim equivalence, source-native battery/reset/front insert/power pockets and separate real
 native printed power holder/grip. The installed switch body itself is not
 asserted to be a known purchased electrical component.
  
@@ -12,12 +12,12 @@ asserted to be a known purchased electrical component.
   sections, and combined overview. Direct CPU depth raster of untouched
   source-generated STL triangles. No imported original geometry, AI, or repair.
 - Mesh gate: exact binary STL coordinates, duplicates, degeneracy, boundaries,
-  edge incidence/winding, one component and positive signed volume. This is
+  edge incidence/winding, one component and positive signed volume. Center independently requires zero directed BRep material difference from the native crossover predecessor. This is
   not a complete triangle intersection, slicer, physical fit or manufacturing
   certificate. Source-native marker and lower/cap stage guards also run.
 - Pushes on the recovery branch rebuild the **full** canonical standard proof.
   Manual `smoke` only cuts one complete lower key per hand, but still regenerates
-  all upper seats, actual rim and partial center. It is clearly labeled.
+  all upper seats, actual rim and seam-crossing center. It is clearly labeled.
 - GitHub Actions creates downloadable STEP/STL/JSON source proof logs plus PNG
   render artifacts; no generated files committed, 14-day retention. Concurrent
   superseded runs may be cancelled so the newest checkpoint can finish.

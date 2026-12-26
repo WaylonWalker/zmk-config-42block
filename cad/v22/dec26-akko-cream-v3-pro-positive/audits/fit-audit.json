@@ -1,0 +1,69 @@
+{
+  "scope": "provisional +5mm caliper zero, actual source datum, native positive vs unchanged actual original and V9a cutter; no physical fit claim",
+  "rows": [
+    {
+      "part": "box-cross-stem",
+      "stock_overlap_mm3": 173.72471129890306,
+      "uncut_stock_mm3": {
+        "original": 0,
+        "native": 0
+      }
+    },
+    {
+      "part": "clear-amber-shell",
+      "stock_overlap_mm3": 289.1391021049334,
+      "uncut_stock_mm3": {
+        "original": 0,
+        "native": 0
+      }
+    },
+    {
+      "part": "contact-leaf-estimate-0",
+      "stock_overlap_mm3": 0.8073594296503255,
+      "uncut_stock_mm3": {
+        "original": 0,
+        "native": 0
+      }
+    },
+    {
+      "part": "contact-leaf-estimate-1",
+      "stock_overlap_mm3": 0.8073594296503271,
+      "uncut_stock_mm3": {
+        "original": 0,
+        "native": 0
+      }
+    },
+    {
+      "part": "contact-pin-0",
+      "stock_overlap_mm3": 1.2069985249302793,
+      "uncut_stock_mm3": {
+        "original": 0.652598525173175,
+        "native": 0.6525985251731665
+      }
+    },
+    {
+      "part": "contact-pin-1",
+      "stock_overlap_mm3": 1.0245387679858131,
+      "uncut_stock_mm3": {
+        "original": 0.5542887682287047,
+        "native": 0.5542887682287083
+      }
+    },
+    {
+      "part": "spring-estimate",
+      "stock_overlap_mm3": 4.093112389590277,
+      "uncut_stock_mm3": {
+        "original": 0,
+        "native": 0
+      }
+    },
+    {
+      "part": "yellow-bottom-molding",
+      "stock_overlap_mm3": 355.08385812091626,
+      "uncut_stock_mm3": {
+        "original": 30.22982536694252,
+        "native": 30.228466383629772
+      }
+    }
+  ]
+}

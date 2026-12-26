@@ -23,7 +23,7 @@ def main():
    banner=Image.new('RGB',(im.width,im.height+126),'#101b27')
    d=ImageDraw.Draw(banner);f=lambda n,b=False:ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans'+('-Bold' if b else '')+'.ttf',n)
    d.text((32,14),f'PORTA JOHN · {title} · NATIVE SOURCE PROOF',font=f(28,True),fill='#8de7d1')
-   d.text((32,54),f'{42} upper seats / {2*n} full lower cuts / partial center · {scope.upper()} · {commit[:12]}',font=f(23),fill='#edf6fa')
+   d.text((32,54),f'{42} upper seats / {2*n} full lower cuts / native crossover center · {scope.upper()} · {commit[:12]}',font=f(23),fill='#edf6fa')
    d.text((32,88),'Actual unmodified STL · no manufacturing certification · not all hardware/wires integrated',font=f(21),fill='#b9cdd9')
    banner.paste(im,(0,126));banner.save(out/f'{view}.png',optimize=True);views.append(banner)
   # True diagnostic section through right key one, not an exported CAD cut.

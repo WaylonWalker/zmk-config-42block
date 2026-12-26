@@ -1,0 +1,44 @@
+{
+  "dims": {
+    "length": 8.0,
+    "major_d": 4.0,
+    "head_d": 7.0,
+    "head_h": 4.0,
+    "socket_af": 3.0,
+    "socket_depth": 2.0,
+    "head_outer_chamfer": 0.25,
+    "head_seat_chamfer": 0.12,
+    "tip_chamfer": 0.28,
+    "pitch": 0.7,
+    "thread_root_d": 3.25
+  },
+  "bearing_z_mm": 0,
+  "head_face_z_mm": -4,
+  "thread_fit": "smooth major-diameter envelope; detailed optional illustrative groove",
+  "socket-head-major-envelope": {
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 237.5835463816066,
+    "bounds_mm": [
+      -3.5041954908861377,
+      3.5041954908861377,
+      -3.5031076278889954,
+      3.5031076278889945,
+      -4.004195490886137,
+      8.002312226532805
+    ]
+  },
+  "socket-head-illustrative-thread": {
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 228.5956001951668,
+    "bounds_mm": [
+      -3.5041954908861377,
+      3.5041954908861377,
+      -3.5031076278889954,
+      3.5031076278889945,
+      -4.004195490886137,
+      8.002475084614849
+    ]
+  }
+}

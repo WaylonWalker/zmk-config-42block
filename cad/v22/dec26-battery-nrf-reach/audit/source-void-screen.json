@@ -1,0 +1,450 @@
+{
+  "scope": "native actual source stock interior z=.25013..10.25013, latest center+right source rows and controller, actual door/service plates/holder/pack clearance positives, no final M4 body merge; optimistic all source voids including matrix traces, not an electrically valid route",
+  "rightmode": "diagnostic raw right minus actual native controller tool raster (independent actual BRep cut already valid, direct mesh pending)",
+  "voxel_mm": 0.5,
+  "shape": [
+    21,
+    372,
+    430
+  ],
+  "wire_observation": "1mm assumed nominal insulation diameter; radius .5 and .65 screens are sampled not exact; 26-neighbor radius0 is optimistic contact",
+  "partial_seed_points": [
+    [
+      7.0,
+      8.2,
+      3.4949999999999997
+    ],
+    [
+      7.0,
+      8.2,
+      4.705
+    ]
+  ],
+  "target_proxies": {
+    "power-switch-pin-proxy": [
+      [
+        -2.54,
+        -37.4,
+        6.0
+      ],
+      [
+        0,
+        -37.4,
+        6.0
+      ],
+      [
+        2.54,
+        -37.4,
+        6.0
+      ]
+    ],
+    "nrf-representative-battery-pad-proxy": [
+      [
+        175.95,
+        -65.3,
+        2.57
+      ],
+      [
+        175.95,
+        -54.7,
+        2.57
+      ]
+    ]
+  },
+  "samples": [
+    {
+      "requested_distance_threshold_mm": 0,
+      "connectivity": 26,
+      "components": 24,
+      "seed_free_components": [
+        {
+          "point": [
+            7.0,
+            8.2,
+            3.4949999999999997
+          ],
+          "candidate_voxels": 236,
+          "labels": [
+            16
+          ]
+        },
+        {
+          "point": [
+            7.0,
+            8.2,
+            4.705
+          ],
+          "candidate_voxels": 248,
+          "labels": [
+            16
+          ]
+        }
+      ],
+      "results": {
+        "power-switch-pin-proxy": {
+          "target_candidates": [
+            {
+              "point": [
+                -2.54,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 790,
+              "labels": [
+                18
+              ]
+            },
+            {
+              "point": [
+                0,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 860,
+              "labels": [
+                18
+              ]
+            },
+            {
+              "point": [
+                2.54,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 790,
+              "labels": [
+                18
+              ]
+            }
+          ],
+          "same_component_labels": [],
+          "connected": false
+        },
+        "nrf-representative-battery-pad-proxy": {
+          "target_candidates": [
+            {
+              "point": [
+                175.95,
+                -65.3,
+                2.57
+              ],
+              "candidate_voxels": 596,
+              "labels": [
+                1
+              ]
+            },
+            {
+              "point": [
+                175.95,
+                -54.7,
+                2.57
+              ],
+              "candidate_voxels": 596,
+              "labels": [
+                1
+              ]
+            }
+          ],
+          "same_component_labels": [],
+          "connected": false
+        }
+      }
+    },
+    {
+      "requested_distance_threshold_mm": 0.9330127018922193,
+      "connectivity": 6,
+      "components": 180,
+      "seed_free_components": [
+        {
+          "point": [
+            7.0,
+            8.2,
+            3.4949999999999997
+          ],
+          "candidate_voxels": 180,
+          "labels": [
+            15
+          ]
+        },
+        {
+          "point": [
+            7.0,
+            8.2,
+            4.705
+          ],
+          "candidate_voxels": 212,
+          "labels": [
+            15
+          ]
+        }
+      ],
+      "results": {
+        "power-switch-pin-proxy": {
+          "target_candidates": [
+            {
+              "point": [
+                -2.54,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 582,
+              "labels": [
+                172
+              ]
+            },
+            {
+              "point": [
+                0,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 712,
+              "labels": [
+                172
+              ]
+            },
+            {
+              "point": [
+                2.54,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 582,
+              "labels": [
+                172
+              ]
+            }
+          ],
+          "same_component_labels": [],
+          "connected": false
+        },
+        "nrf-representative-battery-pad-proxy": {
+          "target_candidates": [
+            {
+              "point": [
+                175.95,
+                -65.3,
+                2.57
+              ],
+              "candidate_voxels": 300,
+              "labels": [
+                1,
+                176
+              ]
+            },
+            {
+              "point": [
+                175.95,
+                -54.7,
+                2.57
+              ],
+              "candidate_voxels": 300,
+              "labels": [
+                1,
+                176
+              ]
+            }
+          ],
+          "same_component_labels": [],
+          "connected": false
+        }
+      }
+    },
+    {
+      "requested_distance_threshold_mm": 1.0830127018922193,
+      "connectivity": 6,
+      "components": 219,
+      "seed_free_components": [
+        {
+          "point": [
+            7.0,
+            8.2,
+            3.4949999999999997
+          ],
+          "candidate_voxels": 112,
+          "labels": [
+            24
+          ]
+        },
+        {
+          "point": [
+            7.0,
+            8.2,
+            4.705
+          ],
+          "candidate_voxels": 163,
+          "labels": [
+            24
+          ]
+        }
+      ],
+      "results": {
+        "power-switch-pin-proxy": {
+          "target_candidates": [
+            {
+              "point": [
+                -2.54,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 414,
+              "labels": [
+                201
+              ]
+            },
+            {
+              "point": [
+                0,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 560,
+              "labels": [
+                201
+              ]
+            },
+            {
+              "point": [
+                2.54,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 414,
+              "labels": [
+                201
+              ]
+            }
+          ],
+          "same_component_labels": [],
+          "connected": false
+        },
+        "nrf-representative-battery-pad-proxy": {
+          "target_candidates": [
+            {
+              "point": [
+                175.95,
+                -65.3,
+                2.57
+              ],
+              "candidate_voxels": 185,
+              "labels": [
+                3
+              ]
+            },
+            {
+              "point": [
+                175.95,
+                -54.7,
+                2.57
+              ],
+              "candidate_voxels": 185,
+              "labels": [
+                3
+              ]
+            }
+          ],
+          "same_component_labels": [],
+          "connected": false
+        }
+      }
+    },
+    {
+      "requested_distance_threshold_mm": 1.6330127018922194,
+      "connectivity": 6,
+      "components": 37,
+      "seed_free_components": [
+        {
+          "point": [
+            7.0,
+            8.2,
+            3.4949999999999997
+          ],
+          "candidate_voxels": 41,
+          "labels": [
+            13
+          ]
+        },
+        {
+          "point": [
+            7.0,
+            8.2,
+            4.705
+          ],
+          "candidate_voxels": 75,
+          "labels": [
+            13
+          ]
+        }
+      ],
+      "results": {
+        "power-switch-pin-proxy": {
+          "target_candidates": [
+            {
+              "point": [
+                -2.54,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 216,
+              "labels": [
+                14
+              ]
+            },
+            {
+              "point": [
+                0,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 340,
+              "labels": [
+                14
+              ]
+            },
+            {
+              "point": [
+                2.54,
+                -37.4,
+                6.0
+              ],
+              "candidate_voxels": 216,
+              "labels": [
+                14
+              ]
+            }
+          ],
+          "same_component_labels": [],
+          "connected": false
+        },
+        "nrf-representative-battery-pad-proxy": {
+          "target_candidates": [
+            {
+              "point": [
+                175.95,
+                -65.3,
+                2.57
+              ],
+              "candidate_voxels": 76,
+              "labels": [
+                2
+              ]
+            },
+            {
+              "point": [
+                175.95,
+                -54.7,
+                2.57
+              ],
+              "candidate_voxels": 76,
+              "labels": [
+                2
+              ]
+            }
+          ],
+          "same_component_labels": [],
+          "connected": false
+        }
+      }
+    }
+  ]
+}

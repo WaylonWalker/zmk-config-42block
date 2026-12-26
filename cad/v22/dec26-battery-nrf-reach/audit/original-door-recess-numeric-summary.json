@@ -1,0 +1,37 @@
+{
+  "original_owner_readonly": {
+    "local_exterior_z_mm": -2,
+    "entry_opening_diameter_mm": 8.3,
+    "entry_chamfer_axial_mm": 0.4,
+    "cylindrical_head_recess_diameter_mm": 7.5,
+    "cylindrical_local_z_range_mm": [
+      -1.6,
+      1.6
+    ],
+    "upper_through_bore_reference_radius_mm": 2.25,
+    "method": "Original owner battery-tool export two authored roots; smaller original positive door independently read-only BRep analytic faces, no reference used as CAD operand"
+  },
+  "current_native_macro15": {
+    "head_access_diameter_mm": 8.5,
+    "shaft_pass_diameter_mm": 4.5,
+    "nominal_M4_head_diameter_mm": 7,
+    "head_height_mm": 4,
+    "head_bottom_inset_mm": 0.45
+  },
+  "current_native_flush_portajohn": {
+    "head_access_diameter_mm": 8.5,
+    "head_access_local_z_range_mm": [
+      -4,
+      2.55
+    ],
+    "shaft_pass_diameter_mm": 4.5,
+    "shaft_local_z_range_mm": [
+      2.55,
+      3.5
+    ],
+    "nominal_M4_head_bottom_inset_mm": 2.45,
+    "nominal_M4_length_mm": 8,
+    "visible_panel_thickness_mm": 2
+  },
+  "limitations": "Original is benchmark only; no original positive geometry exported; new M4 nominal screw envelope, physical fit not tested."
+}

@@ -70,9 +70,27 @@ def main():
             copy_file(p/'ci-out/center-with-power.step',t/'prior-native-center.step')
             copy_file(p/'ci-out/power-tool-positioned.step',t/'power-tool-positioned.step')
             run(t,['rebuild_center_transverse.py'],log)
-            copy_file(t/'out/center-transverse.step',out/'center.step')
-            copy_file(t/'out/center-transverse-RAW-CLEAN-REVIEW.stl',out/'center.stl')
-            copy_file(t/'out/transverse-audit.json',out/'center-cut-proof.json')
+            # Source-equivalent original rim + center crossover successor.
+            # Recreate the sibling native dependency tree, without original or downloaded CAD.
+            geom=work/'porta-geometry'; shutil.copytree(case,geom)
+            copy_file(RIM/'cap_rim_chamfer.py',geom/'cap_rim_chamfer.py')
+            run(geom/'lower-v9a',['assemble_negative_v9.py','generated-native-negative.step'],log)
+            run(geom,['cap_well_round.py'],log)
+            cc=work/'center-equivalent'; shutil.copytree(ROOT/'dec26-center-equivalent',cc)
+            run(cc,['center_propagation.py'],log)
+            run(cc,['direct_equivalent_rim.py'],log)
+            # The direct chamfer script can stop with a diagnostic; require actual outputs
+            # and exact local native material, then independently audit final raw export below.
+            proof=jread(cc/'out/direct-equivalent-audit.json')
+            assert max(abs(g['missing'])+abs(g['extra']) for g in proof['local_exact_difference'])<1e-5
+            assert proof['raw']['topology_pass']
+            run(cc,['final_equiv_gates.py'],log)
+            eq=jread(cc/'out/final-native-equivalence.json')
+            assert eq['both_differences_valid'] and max(abs(eq['old_minus_new_mm3']),abs(eq['new_minus_old_mm3']))<1e-5
+            copy_file(cc/'out/center-native-equivalent-rim-review.step',out/'center.step')
+            copy_file(cc/'out/center-native-equivalent-rim-RAW-REVIEW.stl',out/'center.stl')
+            copy_file(cc/'out/direct-equivalent-audit.json',out/'center-cut-proof.json')
+            copy_file(cc/'out/final-native-equivalence.json',out/'center-equivalence.json')
             # Separate native holder/grip print candidates, not OEM switch model.
             power=work/'power-holder';shutil.copytree(RIM/'power-holder',power)
             run(power,['power_holder.py'],log)

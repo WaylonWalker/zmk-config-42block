@@ -1,0 +1,131 @@
+{
+  "status": "additional actual directional bridge-anchor screen; geometric sampling only, not slicer",
+  "mesh": "narrow-merged/final-candidate/case-RAW-REVIEW.stl",
+  "pixel_mm": 0.15,
+  "layer_mm": 0.2,
+  "directions": 16,
+  "selected_layers": [
+    1.7,
+    10.1,
+    8.1,
+    12.5,
+    14.1,
+    10.5,
+    10.7,
+    10.9,
+    11.1
+  ],
+  "layers_with_risk": 9,
+  "worst_shortest_tested_span_mm": 32.55,
+  "max_unbounded_area_mm2": 0.0,
+  "results": [
+    {
+      "z_mm": 1.7001300000000001,
+      "risk_pixels": 4169,
+      "worst_shortest_tested_span_mm": 5.4,
+      "unbounded_directional_pixels": 0,
+      "unbounded_area_mm2": 0.0,
+      "max_nearest_previous_material_mm": 0.8077747210701756,
+      "worst_span_xy_mm": [
+        -9.675000000000473,
+        -82.77499999999965
+      ]
+    },
+    {
+      "z_mm": 8.10013,
+      "risk_pixels": 14723,
+      "worst_shortest_tested_span_mm": 32.55,
+      "unbounded_directional_pixels": 0,
+      "unbounded_area_mm2": 0.0,
+      "max_nearest_previous_material_mm": 10.2,
+      "worst_span_xy_mm": [
+        -39.37500000000019,
+        -53.374999999998536
+      ]
+    },
+    {
+      "z_mm": 10.10013,
+      "risk_pixels": 54708,
+      "worst_shortest_tested_span_mm": 30.0,
+      "unbounded_directional_pixels": 0,
+      "unbounded_area_mm2": 0.0,
+      "max_nearest_previous_material_mm": 15.0,
+      "worst_span_xy_mm": [
+        12.224999999999326,
+        -67.77499999999908
+      ]
+    },
+    {
+      "z_mm": 10.50013,
+      "risk_pixels": 72,
+      "worst_shortest_tested_span_mm": 5.7,
+      "unbounded_directional_pixels": 0,
+      "unbounded_area_mm2": 0.0,
+      "max_nearest_previous_material_mm": 0.44999999999999996,
+      "worst_span_xy_mm": [
+        24.074999999999207,
+        -89.82499999999992
+      ]
+    },
+    {
+      "z_mm": 10.700130000000001,
+      "risk_pixels": 1757,
+      "worst_shortest_tested_span_mm": 13.95,
+      "unbounded_directional_pixels": 0,
+      "unbounded_area_mm2": 0.0,
+      "max_nearest_previous_material_mm": 2.25,
+      "worst_span_xy_mm": [
+        23.474999999999213,
+        -90.87499999999996
+      ]
+    },
+    {
+      "z_mm": 10.90013,
+      "risk_pixels": 19,
+      "worst_shortest_tested_span_mm": 5.3999999999999995,
+      "unbounded_directional_pixels": 0,
+      "unbounded_area_mm2": 0.0,
+      "max_nearest_previous_material_mm": 0.3,
+      "worst_span_xy_mm": [
+        23.77499999999921,
+        -90.87499999999996
+      ]
+    },
+    {
+      "z_mm": 11.10013,
+      "risk_pixels": 940,
+      "worst_shortest_tested_span_mm": 12.450000000000001,
+      "unbounded_directional_pixels": 0,
+      "unbounded_area_mm2": 0.0,
+      "max_nearest_previous_material_mm": 0.8999999999999999,
+      "worst_span_xy_mm": [
+        24.824999999999207,
+        -90.87499999999996
+      ]
+    },
+    {
+      "z_mm": 12.50013,
+      "risk_pixels": 1277,
+      "worst_shortest_tested_span_mm": 9.299999999999999,
+      "unbounded_directional_pixels": 0,
+      "unbounded_area_mm2": 0.0,
+      "max_nearest_previous_material_mm": 0.4242640687119285,
+      "worst_span_xy_mm": [
+        -36.07500000000022,
+        -28.474999999997593
+      ]
+    },
+    {
+      "z_mm": 14.10013,
+      "risk_pixels": 49909,
+      "worst_shortest_tested_span_mm": 26.25,
+      "unbounded_directional_pixels": 0,
+      "unbounded_area_mm2": 0.0,
+      "max_nearest_previous_material_mm": 13.049999999999999,
+      "worst_span_xy_mm": [
+        -36.07500000000022,
+        -81.5749999999996
+      ]
+    }
+  ]
+}

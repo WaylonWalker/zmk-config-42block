@@ -1,0 +1,935 @@
+{
+  "status": "exact static proposed source wire and previously proved rail guard volume overlap against actual native assembled plate BRePs; exact positive plate z>=0 components only for guards nominally above floor, full body otherwise; no terminal/bend/install/electrical proof",
+  "plates": [
+    "plate-0-M4-service.step",
+    "plate-1-M4-service.step"
+  ],
+  "guards": [
+    {
+      "guard": "right-thumb-row-height-guard",
+      "guard_volume_mm3": 110.19088915675067,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-thumb-column-0-height-guard",
+      "guard_volume_mm3": 40.239448456171175,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-thumb-column-1-height-guard",
+      "guard_volume_mm3": 35.551797832753735,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-thumb-column-2-height-guard",
+      "guard_volume_mm3": 42.00422323833135,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-column-1-proven-rail-guard",
+      "guard_volume_mm3": 133.7061833367713,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-column-2-proven-rail-guard",
+      "guard_volume_mm3": 133.70618333678127,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-column-3-proven-rail-guard",
+      "guard_volume_mm3": 133.70618333678127,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-column-4-proven-rail-guard",
+      "guard_volume_mm3": 133.70618333678144,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-column-5-proven-rail-guard",
+      "guard_volume_mm3": 133.70618333676944,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-column-6-proven-rail-guard",
+      "guard_volume_mm3": 133.70618333677947,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-2-height-trunk-guard",
+      "guard_volume_mm3": 194.47935073484086,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-2-branch-4-height-guard",
+      "guard_volume_mm3": 9.291260272991813,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-2-branch-3-height-guard",
+      "guard_volume_mm3": 9.291260272991815,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-2-branch-1-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-2-branch-2-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-2-branch-6-height-guard",
+      "guard_volume_mm3": 9.291260272991815,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-2-branch-5-height-guard",
+      "guard_volume_mm3": 9.291260272991813,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-1-height-trunk-guard",
+      "guard_volume_mm3": 188.8641016812773,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-1-branch-10-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-1-branch-9-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-1-branch-7-height-guard",
+      "guard_volume_mm3": 9.291260272991815,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-1-branch-8-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-1-branch-12-height-guard",
+      "guard_volume_mm3": 9.291260272991815,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-1-branch-11-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-0-height-trunk-guard",
+      "guard_volume_mm3": 185.8252054520732,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-0-branch-16-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-0-branch-15-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-0-branch-13-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-0-branch-14-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-0-branch-18-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "right-regular-row-0-branch-17-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-thumb-row-height-guard",
+      "guard_volume_mm3": 110.19088917161062,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-thumb-column-0-height-guard",
+      "guard_volume_mm3": 39.034804821756545,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-thumb-column-1-height-guard",
+      "guard_volume_mm3": 34.668189273765044,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-thumb-column-2-height-guard",
+      "guard_volume_mm3": 38.50189330477567,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-column-1-proven-rail-guard",
+      "guard_volume_mm3": 133.70618333678152,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-column-2-proven-rail-guard",
+      "guard_volume_mm3": 133.70618333678152,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-column-3-proven-rail-guard",
+      "guard_volume_mm3": 133.70618333678152,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-column-4-proven-rail-guard",
+      "guard_volume_mm3": 133.70618333678146,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-column-5-proven-rail-guard",
+      "guard_volume_mm3": 133.70618333676546,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-column-6-proven-rail-guard",
+      "guard_volume_mm3": 133.70618333678146,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-2-height-trunk-guard",
+      "guard_volume_mm3": 164.60277578438843,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-2-branch-4-height-guard",
+      "guard_volume_mm3": 9.291260272991815,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-2-branch-3-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-2-branch-1-height-guard",
+      "guard_volume_mm3": 9.291260272991815,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-2-branch-2-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-2-branch-6-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-2-branch-5-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-1-height-trunk-guard",
+      "guard_volume_mm3": 164.602775784371,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-1-branch-10-height-guard",
+      "guard_volume_mm3": 9.291260272991815,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-1-branch-9-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-1-branch-7-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-1-branch-8-height-guard",
+      "guard_volume_mm3": 9.291260272991813,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-1-branch-12-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-1-branch-11-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-0-height-trunk-guard",
+      "guard_volume_mm3": 164.60277578447236,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-0-branch-16-height-guard",
+      "guard_volume_mm3": 9.291260272991813,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-0-branch-15-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-0-branch-13-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-0-branch-14-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-0-branch-18-height-guard",
+      "guard_volume_mm3": 9.291260272991819,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "left-regular-row-0-branch-17-height-guard",
+      "guard_volume_mm3": 9.291260272991817,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "center-regular-row-0-height-guard",
+      "guard_volume_mm3": 259.52692742967696,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "center-regular-row-1-height-guard",
+      "guard_volume_mm3": 217.59210467345417,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "center-regular-row-2-height-guard",
+      "guard_volume_mm3": 175.65728191790802,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "guard": "center-thumb-row-height-guard",
+      "guard_volume_mm3": 271.2030785520937,
+      "plate_overlap_mm3": [
+        {
+          "plate": 0,
+          "volume_mm3": 0.0
+        },
+        {
+          "plate": 1,
+          "volume_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "guard_count": 66,
+  "colliding_guards": 0
+}

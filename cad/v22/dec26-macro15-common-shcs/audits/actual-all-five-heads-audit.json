@@ -1,0 +1,116 @@
+{
+  "status": "actual five native common M4x8 socket-head positives; static geometry not OEM thread/insert actual fit",
+  "common": {
+    "length": 8.0,
+    "major_d": 4.0,
+    "head_d": 7.0,
+    "head_h": 4.0,
+    "socket_af": 3.0,
+    "socket_depth": 2.0,
+    "head_outer_chamfer": 0.25,
+    "head_seat_chamfer": 0.12,
+    "tip_chamfer": 0.28,
+    "pitch": 0.7,
+    "thread_root_d": 3.25
+  },
+  "stations": [
+    {
+      "xy_mm": [
+        -38,
+        49.5
+      ],
+      "station": "cover",
+      "head_full_envelope_part_overlap": 0.0,
+      "head_access_void_overlap": 0.0,
+      "pass_clear_overlap": 0.0,
+      "actual_positive_part_overlap": 0.0,
+      "driver_part_overlap": 0.0,
+      "driver_positive_overlap": 0.0,
+      "actual_bearing_annulus_mm2": 19.98649830287299,
+      "nominal_bearing_annulus_mm2": 19.9864983028729,
+      "boss_ligament_radial_mm": 1.0,
+      "seat_thickness_mm": 1.0499999999999998,
+      "exterior_head_recess_mm": 0.4500000000000002,
+      "nominal_insert_engagement_mm": 3.999999999999999
+    },
+    {
+      "xy_mm": [
+        38,
+        49.5
+      ],
+      "station": "cover",
+      "head_full_envelope_part_overlap": 0.0,
+      "head_access_void_overlap": 0.0,
+      "pass_clear_overlap": 0.0,
+      "actual_positive_part_overlap": 0.0,
+      "driver_part_overlap": 0.0,
+      "driver_positive_overlap": 0.0,
+      "actual_bearing_annulus_mm2": 19.98649830287299,
+      "nominal_bearing_annulus_mm2": 19.9864983028729,
+      "boss_ligament_radial_mm": 1.0,
+      "seat_thickness_mm": 1.0499999999999998,
+      "exterior_head_recess_mm": 0.4500000000000002,
+      "nominal_insert_engagement_mm": 3.999999999999999
+    },
+    {
+      "xy_mm": [
+        10,
+        -83.5
+      ],
+      "station": "cover",
+      "head_full_envelope_part_overlap": 0.0,
+      "head_access_void_overlap": 0.0,
+      "pass_clear_overlap": 0.0,
+      "actual_positive_part_overlap": 0.0,
+      "driver_part_overlap": 0.0,
+      "driver_positive_overlap": 0.0,
+      "actual_bearing_annulus_mm2": 19.986498302872985,
+      "nominal_bearing_annulus_mm2": 19.9864983028729,
+      "boss_ligament_radial_mm": 1.0,
+      "seat_thickness_mm": 1.0499999999999998,
+      "exterior_head_recess_mm": 0.4500000000000002,
+      "nominal_insert_engagement_mm": 3.999999999999999
+    },
+    {
+      "xy_mm": [
+        49,
+        -83.5
+      ],
+      "station": "cover",
+      "head_full_envelope_part_overlap": 0.0,
+      "head_access_void_overlap": 0.0,
+      "pass_clear_overlap": 0.0,
+      "actual_positive_part_overlap": 0.0,
+      "driver_part_overlap": 0.0,
+      "driver_positive_overlap": 0.0,
+      "actual_bearing_annulus_mm2": 19.986498302872977,
+      "nominal_bearing_annulus_mm2": 19.9864983028729,
+      "boss_ligament_radial_mm": 1.0,
+      "seat_thickness_mm": 1.0499999999999998,
+      "exterior_head_recess_mm": 0.4500000000000002,
+      "nominal_insert_engagement_mm": 3.999999999999999
+    },
+    {
+      "xy_mm": [
+        44.5,
+        -53.5
+      ],
+      "station": "battery door",
+      "head_full_envelope_part_overlap": 0.0,
+      "head_access_void_overlap": 0.0,
+      "pass_clear_overlap": 0.0,
+      "actual_positive_part_overlap": 0.0,
+      "driver_part_overlap": 0.0,
+      "driver_positive_overlap": 0.0,
+      "actual_bearing_annulus_mm2": 19.98649830287252,
+      "nominal_bearing_annulus_mm2": 19.9864983028729,
+      "boss_ligament_radial_mm": 1.0,
+      "seat_thickness_mm": 1.0499999999999998,
+      "exterior_head_recess_mm": 0.4500000000000002,
+      "nominal_insert_engagement_mm": 3.999999999999999
+    }
+  ],
+  "all_screws_case_overlap": 0.0,
+  "all_screws_cover_overlap": 0.0,
+  "all_screws_door_overlap": 0.0
+}

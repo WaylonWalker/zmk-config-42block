@@ -1,0 +1,47 @@
+{
+  "status": "optional native cable throat successor; no actual simultaneous connector/controller/physical fit proof",
+  "removed_mm3": 101.40658016758971,
+  "case_added_mm3": 0.0,
+  "marker_volumes": [
+    0.000981747704246803,
+    0.000981747704246803,
+    0.0009817477042468048,
+    0.0009817477042468048,
+    0.0009817477042468072,
+    0.0009817477042468072,
+    0.0009817477042468074,
+    0.0009817477042468091,
+    0.0009817477042468096,
+    0.0009817477042468096,
+    0.0009817477042468113,
+    0.0009817477042468113,
+    0.0009817477042468113,
+    0.0009817477042468135,
+    0.0009817477042468135
+  ],
+  "measured_pack_case": 0.0,
+  "wire_case": 0.0,
+  "wire_cover": 0.0,
+  "wire_door": 0.0,
+  "case_cover": 0.0,
+  "case_door": 0.0,
+  "cover_door": 0.0,
+  "M4_guard_throat_overlap": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "raw": {
+    "triangles": 644162,
+    "vertices": 321907,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 172568.40906509082,
+    "topology_pass": true
+  }
+}

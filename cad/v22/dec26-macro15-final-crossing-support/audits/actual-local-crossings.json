@@ -1,0 +1,129 @@
+{
+  "status": "actual final all ten local crossings; straight 3mm nominal D.8 insulated envelopes only; no full-length/bend/retention/electrical assignment proof",
+  "rear_row_y": 42,
+  "column_guide_end_y": 36,
+  "crossings": [
+    {
+      "x": -38,
+      "y": -8,
+      "crossing_xy": [
+        -44.9,
+        6
+      ],
+      "wire_overlap": 0.0,
+      "surface_gap_mm": 0.09999999999999998,
+      "row_wire_outside_local_void": 0.0,
+      "col_wire_outside_local_void": 0.0
+    },
+    {
+      "x": -19,
+      "y": -8,
+      "crossing_xy": [
+        -25.9,
+        6
+      ],
+      "wire_overlap": 0.0,
+      "surface_gap_mm": 0.09999999999999998,
+      "row_wire_outside_local_void": 0.0,
+      "col_wire_outside_local_void": 0.0
+    },
+    {
+      "x": 0,
+      "y": -8,
+      "crossing_xy": [
+        -6.9,
+        6
+      ],
+      "wire_overlap": 0.0,
+      "surface_gap_mm": 0.09999999999999998,
+      "row_wire_outside_local_void": 0.0,
+      "col_wire_outside_local_void": 0.0
+    },
+    {
+      "x": 19,
+      "y": -8,
+      "crossing_xy": [
+        12.1,
+        6
+      ],
+      "wire_overlap": 0.0,
+      "surface_gap_mm": 0.09999999999999998,
+      "row_wire_outside_local_void": 0.0,
+      "col_wire_outside_local_void": 0.0
+    },
+    {
+      "x": 38,
+      "y": -8,
+      "crossing_xy": [
+        31.1,
+        6
+      ],
+      "wire_overlap": 0.0,
+      "surface_gap_mm": 0.09999999999999998,
+      "row_wire_outside_local_void": 0.0,
+      "col_wire_outside_local_void": 0.0
+    },
+    {
+      "x": -38,
+      "y": 11,
+      "crossing_xy": [
+        -44.9,
+        25
+      ],
+      "wire_overlap": 0.0,
+      "surface_gap_mm": 0.09999999999999998,
+      "row_wire_outside_local_void": 0.0,
+      "col_wire_outside_local_void": 0.0
+    },
+    {
+      "x": -19,
+      "y": 11,
+      "crossing_xy": [
+        -25.9,
+        25
+      ],
+      "wire_overlap": 0.0,
+      "surface_gap_mm": 0.09999999999999998,
+      "row_wire_outside_local_void": 0.0,
+      "col_wire_outside_local_void": 0.0
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "crossing_xy": [
+        -6.9,
+        25
+      ],
+      "wire_overlap": 0.0,
+      "surface_gap_mm": 0.09999999999999998,
+      "row_wire_outside_local_void": 0.0,
+      "col_wire_outside_local_void": 0.0
+    },
+    {
+      "x": 19,
+      "y": 11,
+      "crossing_xy": [
+        12.1,
+        25
+      ],
+      "wire_overlap": 0.0,
+      "surface_gap_mm": 0.09999999999999998,
+      "row_wire_outside_local_void": 0.0,
+      "col_wire_outside_local_void": 0.0
+    },
+    {
+      "x": 38,
+      "y": 11,
+      "crossing_xy": [
+        31.1,
+        25
+      ],
+      "wire_overlap": 0.0,
+      "surface_gap_mm": 0.09999999999999998,
+      "row_wire_outside_local_void": 0.0,
+      "col_wire_outside_local_void": 0.0
+    }
+  ],
+  "all_local_wires_case_overlap": 0.0,
+  "all_local_wires_cover_overlap": 0.0
+}
