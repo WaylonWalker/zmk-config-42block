@@ -3,8 +3,8 @@
   "variant": "split36",
   "title": "Standalone split 36",
   "size": "128.84 \u00d7 173.78 mm each",
-  "source_sha": "4f4f410666f8e71b59c860d66d90efd67fbb4dca",
-  "run_id": "51897242406",
+  "source_sha": "7943b6cb7523f977fca008e6e2e74c3a9dc71219",
+  "run_id": "51899193631",
   "artifact_name": "gallery-split36",
   "scope": "representative",
   "key_count": 36,
@@ -22,7 +22,7 @@
       },
       "step": {
         "name": "left-representative.step",
-        "sha256": "bfa8a96d04fe2e68ff69a740691d64ed3b666fabf05e28b9eec7c7259fa9ba91",
+        "sha256": "32f7001c89dbd47f72d3c113b9384af7c461d165d6041bd69ee806704ec6b7ad",
         "bytes": 3806486
       },
       "audit": {
@@ -40,7 +40,7 @@
       },
       "step": {
         "name": "right-representative.step",
-        "sha256": "df63478ced93e7df816a69082d99e899568e7db36f1c5600413736d49cdfd10c",
+        "sha256": "e32cf4253875452be663688a86a94fb47ccb413f3a528ee6599912350a1e5b30",
         "bytes": 3815104
       },
       "audit": {
@@ -66,23 +66,23 @@
   "images": {
     "top": {
       "name": "top.png",
-      "sha256": "930c8a7e652643ffef4480a8128f99c9c49728d1702e5cc3908e67a145a9c6f1",
-      "bytes": 144701
+      "sha256": "ba8d13838556d8a179e92eec40284bc276c2dd8ce521086a1a2d6d10fb9ce600",
+      "bytes": 145633
     },
     "bottom": {
       "name": "bottom.png",
-      "sha256": "b044539f50ca563d3479c9b3060417481cbc92de0961783bacb1289f3bfdaa8e",
-      "bytes": 39122
+      "sha256": "5a2862fa88e965408ca21bf4183010f0192fb157aad4ea55baeea2a233c4e827",
+      "bytes": 40031
     },
     "iso": {
       "name": "iso.png",
-      "sha256": "9f188a96018520cb7c3deec88d46514db1c35f32950e48b2888d51ad81b33b79",
-      "bytes": 134684
+      "sha256": "111cd36f5cfb03643f6227861f615bfd1f45fb1e1c57bd4e4c774e2418f9a3d2",
+      "bytes": 135679
     }
   },
   "archive": {
-    "name": "portajohn-split36-representative-4f4f410666f8-engineering-proof.zip",
-    "sha256": "bcb3033406f20915c606dd128650b5e7292b0b8a60d0d175a1379abd73535d52",
-    "bytes": 5557057
+    "name": "portajohn-split36-representative-7943b6cb7523-engineering-proof.zip",
+    "sha256": "0443569e77cbcb5127b802981c9031aa1b44c03bfd191f220b3f6e5e1a565ab1",
+    "bytes": 5557059
   }
 }
