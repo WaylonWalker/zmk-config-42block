@@ -1,0 +1,31 @@
+{
+  "triangles": 77332,
+  "vertices_exact_float32": 38668,
+  "zero_area_triangles": 0,
+  "duplicate_triangles": 0,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "inconsistent_winding_edges": 0,
+  "components": 1,
+  "signed_volume_mm3": 334008.81485901115,
+  "directed_strict_intersections": 0,
+  "groups_0_through_7": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0
+  },
+  "group_8": {
+    "bucket": 8,
+    "target_triangles": 3067,
+    "directed_strict_intersections": 0,
+    "directed_aabb_candidate_pairs": 94165,
+    "limitations": "Excludes shared vertices and coplanar overlaps, same numerical criterion as check_stl.py"
+  },
+  "method": "groups 0\u20137 from original independent cKDTree AABB broadphase log; group8 independently repeated with exact vectorized AABB broadphase and same edge/triangle criterion",
+  "limitations": "Excludes shared-vertex pairs and coplanar overlaps; not exhaustive certificate"
+}

@@ -1,0 +1,64 @@
+{
+  "status": "NATIVE EXACT MATERIAL REPARAMETERIZATION; review center, not print-certified complete hardware",
+  "battery_equivalence": {
+    "old_volume_mm3": 27256.005190504413,
+    "new_volume_mm3": 27256.005188315143,
+    "old_minus_new_mm3": 0.0,
+    "new_minus_old_mm3": 0.0,
+    "valid": true
+  },
+  "battery_raw_mesh": {
+    "triangles": 25272,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 27254.002601340206,
+    "topology_pass": true
+  },
+  "center_cuts": [
+    {
+      "feature": "battery-transverse",
+      "removed": 19898.72058739903,
+      "remaining": 337431.9140347765,
+      "valid": true
+    },
+    {
+      "feature": "reset-unblended",
+      "removed": 1062.215184014407,
+      "remaining": 336369.6988507621,
+      "valid": true
+    },
+    {
+      "feature": "original-front-insert",
+      "removed": 730.114241005911,
+      "remaining": 335639.5846097562,
+      "valid": true
+    },
+    {
+      "feature": "power-v2",
+      "removed": 1633.3255634420784,
+      "remaining": 334006.2590463141,
+      "valid": true
+    }
+  ],
+  "center_volume_mm3": 334006.25964977953,
+  "prior_center_volume_mm3": 334006.25946739543,
+  "center_delta_mm3": 0.0001823841012082994,
+  "raw_mesh_trials": [
+    {
+      "deflection": 0.025,
+      "angle": 0.1,
+      "triangles": 77332,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 334008.8148590102,
+      "topology_pass": true
+    }
+  ],
+  "limitations": "physical model unchanged; reset/lower battery discrepancy remain; full seam/cover/wire integration unresolved; exhaustive crossing and support tests separate"
+}

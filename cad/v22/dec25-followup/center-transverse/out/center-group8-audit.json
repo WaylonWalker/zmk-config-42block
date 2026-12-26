@@ -1,0 +1,7 @@
+{
+  "bucket": 8,
+  "target_triangles": 3067,
+  "directed_strict_intersections": 0,
+  "directed_aabb_candidate_pairs": 94165,
+  "limitations": "Excludes shared vertices and coplanar overlaps, same numerical criterion as check_stl.py"
+}

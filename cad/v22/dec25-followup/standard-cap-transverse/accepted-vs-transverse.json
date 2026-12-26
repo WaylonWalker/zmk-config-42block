@@ -1,0 +1,91 @@
+{
+  "reference": {
+    "valid_brep": true,
+    "solids": 1,
+    "bbox_mm": [
+      -8.96314582057005,
+      -8.963145820836932,
+      -2.0000001000002667,
+      8.963145820836944,
+      8.963145820836875,
+      5.652885465972031
+    ],
+    "default_volume_mm3": 1089.0747182346636,
+    "adaptive_volume_mm3": 1089.036918951132,
+    "triangulated_signed_volume_mm3": 1087.953807774041,
+    "triangle_count": 71812,
+    "boundary_or_nonmanifold_edges": 0,
+    "zero_area_triangles": 2
+  },
+  "candidate": {
+    "valid_brep": true,
+    "solids": 1,
+    "bbox_mm": [
+      -8.96314582057005,
+      -8.963145820836932,
+      -2.0000001000002667,
+      8.963145820836944,
+      8.963145820836875,
+      5.6528854659718055
+    ],
+    "default_volume_mm3": 1088.9758025897418,
+    "adaptive_volume_mm3": 1089.036724855071,
+    "triangulated_signed_volume_mm3": 1088.4887613437872,
+    "triangle_count": 70534,
+    "boundary_or_nonmanifold_edges": 0,
+    "zero_area_triangles": 0
+  },
+  "reference_to_candidate": {
+    "p95_mm": 0.009693497180100525,
+    "max_sample_mm": 0.029655171783099944,
+    "mean_mm": 0.0013126331968517416,
+    "worst_point_mm": [
+      6.510328402347616,
+      8.234623424923118,
+      0.39507711692197967
+    ],
+    "nearest_point_mm": [
+      6.525887851994283,
+      8.257909786793844,
+      0.4048279164278457
+    ],
+    "samples": 100000
+  },
+  "candidate_to_reference": {
+    "p95_mm": 0.009572155503526521,
+    "max_sample_mm": 0.027008556897430473,
+    "mean_mm": 0.001299403809722562,
+    "worst_point_mm": [
+      -8.033615896229616,
+      6.1987207163224465,
+      1.2906293123069068
+    ],
+    "nearest_point_mm": [
+      -8.056146967826704,
+      6.210763825154989,
+      1.299391531661395
+    ],
+    "samples": 100000
+  },
+  "adaptive_volume_delta_pct": -1.7822725528748862e-05,
+  "mesh_volume_delta_pct": 0.049170614223115194,
+  "max_bbox_delta_mm": 2.255973186038318e-13,
+  "occupancy": [
+    {
+      "spacing_mm": 0.1,
+      "reference_mm3": 1089.4970000000003,
+      "candidate_mm3": 1090.1550000000002,
+      "missing_mm3": 0.5560000000000002,
+      "extra_mm3": 1.2140000000000002,
+      "symmetric_difference_mm3": 1.7700000000000005
+    },
+    {
+      "spacing_mm": 0.05,
+      "reference_mm3": 1088.7367500000003,
+      "candidate_mm3": 1089.2525000000003,
+      "missing_mm3": 0.5592500000000001,
+      "extra_mm3": 1.0750000000000002,
+      "symmetric_difference_mm3": 1.6342500000000004
+    }
+  ]
+}

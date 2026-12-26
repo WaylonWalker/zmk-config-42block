@@ -1,0 +1,19 @@
+--- standard_shell_v22.py	2026-12-25 19:27:59.750960333 -0600
++++ standard_shell_v22_transverse.py	2026-12-25 19:32:09.915348578 -0600
+@@ -18,7 +18,9 @@
+ def loft(rows):
+     return cq.Solid.makeLoft([rounded(*row) for row in rows])
+ def sphere(r):
+-    return cq.Solid.makeSphere(r,(0,0,34.8),angleDegrees1=-90,angleDegrees2=90)
++    # Geometrically identical sphere, with native surface parameter poles
++    # moved outside the trimmed cap. No mesh modification.
++    return cq.Solid.makeSphere(r,(0,0,34.8),dir=(0,1,0),angleDegrees1=-90,angleDegrees2=90)
+ def check(a,name):
+     assert a.isValid() and len(a.Solids())==1,name
+     print(name,'valid',flush=True)
+@@ -57,4 +59,4 @@
+     return a
+ if __name__=='__main__':
+     out=Path(sys.argv[1]); p=Params(roof_blend=float(sys.argv[2]) if len(sys.argv)>2 else 1.,bottom_blend=float(sys.argv[3]) if len(sys.argv)>3 else .9,stem_width=float(sys.argv[4]) if len(sys.argv)>4 else 1.42)
+-    start=time.monotonic();a=cap(p);cq.exporters.export(a,str(out));print('exported',out,'seconds',time.monotonic()-start,flush=True)
++    start=time.monotonic();a=cap(p);cq.exporters.export(a,str(out));print('exported',out,'seconds',time.monotonic()-start,flush=True);a.exportStl(str(out.with_suffix('.stl')),.015,.1,relative=False)
