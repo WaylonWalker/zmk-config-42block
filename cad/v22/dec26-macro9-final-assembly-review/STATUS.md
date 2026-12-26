@@ -1,0 +1,3 @@
+# Later geometry checkpoint
+
+The independent DFM review was taken while the final row was still unavailable. The later actual third-row proof is now in `../dec26-macro9-upper-third-row/`: all nine local stock cavity guards and retained markers pass; direct raw mesh is one valid component with 315,318 triangles and zero faults. The review's historical six-key status is intentionally retained. Controller bay, upper-to-lower mating, mounting, support, wiring and physical qualification are still outstanding. The nine station insert-length issue remains unresolved; do not install measured 6 mm inserts in the current service stations. No complete or print-ready assembly is claimed.

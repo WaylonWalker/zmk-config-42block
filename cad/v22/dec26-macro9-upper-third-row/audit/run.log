@@ -1,0 +1,26 @@
+prior hashes and both raw strict PASS
+actual current STEP reload and six marker PASS
+pre-cut overlap (-10, 19) 1787.4730237284912
+pre-cut overlap (9, 19) 1787.4730237284912
+pre-cut overlap (28, 19) 1787.4730237284916
+NATIVE NINE CUT CHECKPOINT {'sha256': '924839abf056e446236886acac15f00c20e86fd527732b1796d3866daea073ea', 'volume_mm3': 94072.42349354851, 'valid': True, 'solid_count': 1}
+DIRECT RAW {'triangles': 315318, 'vertices': 157559, 'degenerate': 0, 'boundary_edges': 0, 'nonmanifold_edges': 0, 'winding_conflict_edges': 0, 'connected_components': 1, 'mesh_signed_volume_mm3': 94077.83148830103, 'topology_pass': True, 'sha256': '26b93f10ed527c404978cafd8beb441db2222e5f0bcaf8ac5608ef116358d151'}
+marker (-10, -19) 0.0009817477042468085
+marker (9, -19) 0.0009817477042468085
+marker (28, -19) 0.0009817477042468048
+marker (-10, 0) 0.000981747704246809
+marker (9, 0) 0.000981747704246809
+marker (28, 0) 0.0009817477042468052
+marker (-10, 19) 0.0009817477042468202
+marker (9, 19) 0.0009817477042468202
+marker (28, 19) 0.0009817477042468107
+cutter residual (-10, -19) 0.0
+cutter residual (9, -19) 0.0
+cutter residual (28, -19) 0.0
+cutter residual (-10, 0) 0.0
+cutter residual (9, 0) 0.0
+cutter residual (28, 0) 0.0
+cutter residual (-10, 19) 0.0
+cutter residual (9, 19) 0.0
+cutter residual (28, 19) 0.0
+NINE SOURCE KEY GATES PASS

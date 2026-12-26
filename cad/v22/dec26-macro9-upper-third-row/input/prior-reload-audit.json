@@ -1,0 +1,74 @@
+{
+  "scope": "third exact native row only; 9 of 9 source cavities, local Z0..18; no mounting, assembly, electrical or print release",
+  "source_ref": "88043f6b2a4048cebbdfbab2e7b7a0cf70fe7db2",
+  "print_release": false,
+  "source_hashes": {
+    "socket_profile.py": "64f04e67a594aa22f77c21620941656722931c69bf5204775c2a1f1541860114",
+    "seat_upper.py": "1e872eb571da27152dab84a53798d91d1400c6c6c496d3bf2a725e2ada90ebd5",
+    "socket_junctions_v5.py": "eb09adb8eab7ef9ba1d4bd499752ad7ed3c239e5d6b8c0e6834f005715811a35",
+    "wire_exit.py": "29bfee0eb23d979b173c6021d50d95770df52b3ba8b97b35c8cee3e058c87c69",
+    "assemble_negative_v9.py": "f196f6a30ad958c89efb6eb2572e8f83e56f44e5a6694e3cddd9534a76d4a882",
+    "socket_base.py": "edd15316cc51334e17983e11b69ab4976ee1a17b3ab25cfafac633c56d14a211",
+    "serial_ops.py": "ca666ec170d5e9cf5f619aa5e8c80ae183258ae00ed352fb914afe6955327a79",
+    "pin_tools.py": "02c3f9acf1062cbfd3f31dd0232925b880adb2cc8e00852dda313a4c050852e7",
+    "rail_web_v9.py": "707dd978cc3c3353bd0e1f8b32e9ecdb136b993b05617d4cd14856bcbbe8c9e9"
+  },
+  "prior_checkpoint": {
+    "step_sha256": "821dbe3d8ca9c333da6087c6cd4b6a2465aae489239ec8342a72322827c6977d",
+    "stl_sha256": "36390d4db035717560419c608921a83d16a2f76028d427ff56e612dfaec36a2a",
+    "direct_raw": {
+      "triangles": 214316,
+      "vertices": 107094,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 99438.64276431953,
+      "topology_pass": true
+    }
+  },
+  "native_cutter": {
+    "sha256": "e831de56b74287bd972920415a01c3029bfac42a610eae381ce4b158ed915319",
+    "volume_mm3": 9998.614784730413,
+    "source_nominal_mm3": 9998.614783565328,
+    "volume_tolerance_mm3": 1e-05
+  },
+  "reload": {
+    "one_valid_solid": true,
+    "volume_mm3": 99434.84191418432,
+    "prior_native_volume_mm3": 99434.84191386745,
+    "absolute_delta_mm3": 3.168679540976882e-07,
+    "marker_expected_mm3": 0.0009817477042468104,
+    "retained_markers_mm3": [
+      0.0009817477042468085,
+      0.0009817477042468085,
+      0.0009817477042468048,
+      0.000981747704246809,
+      0.000981747704246809,
+      0.0009817477042468052
+    ],
+    "prior_source_cutter_residual_mm3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "raw": {
+      "triangles": 214314,
+      "vertices": 107093,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 99438.64267986461,
+      "topology_pass": true,
+      "sha256": "857869c5e6e5412a12cba06542ab33d0a6939f3b7a7ee43b44c54a7b0e8df72d"
+    }
+  },
+  "row3": {},
+  "raw": {}
+}

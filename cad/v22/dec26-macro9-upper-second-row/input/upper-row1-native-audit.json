@@ -1,0 +1,75 @@
+{
+  "scope": "first native compact upper row ONLY local assembly datum z0..18, no other six keys, no upper body mounts or closure",
+  "source_ref": "88043f6b2a4048cebbdfbab2e7b7a0cf70fe7db2",
+  "print_release": false,
+  "source_hashes": {
+    "assemble_negative_v9.py": "f196f6a30ad958c89efb6eb2572e8f83e56f44e5a6694e3cddd9534a76d4a882",
+    "pin_tools.py": "02c3f9acf1062cbfd3f31dd0232925b880adb2cc8e00852dda313a4c050852e7",
+    "rail_web_v9.py": "707dd978cc3c3353bd0e1f8b32e9ecdb136b993b05617d4cd14856bcbbe8c9e9",
+    "seat_upper.py": "1e872eb571da27152dab84a53798d91d1400c6c6c496d3bf2a725e2ada90ebd5",
+    "serial_ops.py": "ca666ec170d5e9cf5f619aa5e8c80ae183258ae00ed352fb914afe6955327a79",
+    "socket_base.py": "edd15316cc51334e17983e11b69ab4976ee1a17b3ab25cfafac633c56d14a211",
+    "socket_junctions_v5.py": "eb09adb8eab7ef9ba1d4bd499752ad7ed3c239e5d6b8c0e6834f005715811a35",
+    "socket_profile.py": "64f04e67a594aa22f77c21620941656722931c69bf5204775c2a1f1541860114",
+    "wire_exit.py": "29bfee0eb23d979b173c6021d50d95770df52b3ba8b97b35c8cee3e058c87c69"
+  },
+  "raw": {
+    "triangles": 113984,
+    "vertices": 56964,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 104799.44928421121,
+    "topology_pass": true,
+    "sha256": "c6573b0f4282d937154aa829103ee26aee9ad97fde4d59e9bdd5f8f91ea3c9e0"
+  },
+  "native_cutter": {
+    "sha256": "e831de56b74287bd972920415a01c3029bfac42a610eae381ce4b158ed915319",
+    "volume_mm3": 9998.614784730413,
+    "expected_nominal_volume": 9998.614783565328
+  },
+  "stock": {
+    "sha256": "8ddc6ba9e8241cc38a5ee670de257ee222eaba52110d2cdff1784291d0502acf",
+    "volume_mm3": 110338.74945644516
+  },
+  "source_row": {
+    "key_xy": [
+      [
+        -10,
+        -19
+      ],
+      [
+        9,
+        -19
+      ],
+      [
+        28,
+        -19
+      ]
+    ],
+    "pre_cut_intersections_mm3": [
+      1847.1632843416785,
+      1847.1632843416794,
+      1847.1632843416785
+    ],
+    "post_cut_intersections_mm3": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "marker_expected_mm3": 0.0009817477042468104,
+    "marker_retained_mm3": [
+      0.0009817477042468104,
+      0.0009817477042468104,
+      0.0009817477042468011
+    ]
+  },
+  "partial_body": {
+    "sha256": "fd4c1c28eadbc3c1bd238da49ff12eb4dace87db7e03d8883e54a4af371b5c4a",
+    "volume_mm3": 104797.26033351282,
+    "valid": true,
+    "solid_count": 1
+  }
+}
