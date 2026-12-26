@@ -1,0 +1,23 @@
+{
+  "entire": {
+    "volume_ref_mm3": 9999.815602634297,
+    "volume_candidate_mm3": 9994.141368429759,
+    "extra_mm3": 9994.141662642403,
+    "missing_mm3": 9999.776034400036,
+    "symmetric_difference_pct": 199.94286386416317
+  },
+  "lower": {
+    "volume_ref_mm3": 1059.2568282887296,
+    "volume_candidate_mm3": 1052.9774683053786,
+    "extra_mm3": 5.122621044378104,
+    "missing_mm3": 1059.2422361565054,
+    "symmetric_difference_pct": 100.48222761239181
+  },
+  "rail_and_core_region": {
+    "volume_ref_mm3": 306.48368784055805,
+    "volume_candidate_mm3": 299.39748231298347,
+    "extra_mm3": 2.9340037186100005,
+    "missing_mm3": 306.4781619912404,
+    "symmetric_difference_pct": 100.95550855901209
+  }
+}

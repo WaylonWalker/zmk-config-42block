@@ -1,0 +1,94 @@
+{
+  "status": "PROOF_ONLY",
+  "keys": 21,
+  "valid": true,
+  "solids": 1,
+  "case_blank": "simple rectangular native solid",
+  "lower_socket_and_wiring": "not implemented",
+  "cuts": [
+    {
+      "index": 1,
+      "removed_mm3": 1514.395002884281
+    },
+    {
+      "index": 2,
+      "removed_mm3": 1514.3950028841791
+    },
+    {
+      "index": 3,
+      "removed_mm3": 1514.3950028842519
+    },
+    {
+      "index": 4,
+      "removed_mm3": 1514.395002884281
+    },
+    {
+      "index": 5,
+      "removed_mm3": 1514.3950028841646
+    },
+    {
+      "index": 6,
+      "removed_mm3": 1514.3950028842082
+    },
+    {
+      "index": 7,
+      "removed_mm3": 1514.395002884412
+    },
+    {
+      "index": 8,
+      "removed_mm3": 1514.3950028841791
+    },
+    {
+      "index": 9,
+      "removed_mm3": 1514.3950028841937
+    },
+    {
+      "index": 10,
+      "removed_mm3": 1514.3950028842955
+    },
+    {
+      "index": 11,
+      "removed_mm3": 1514.3950028842519
+    },
+    {
+      "index": 12,
+      "removed_mm3": 1514.3950028842082
+    },
+    {
+      "index": 13,
+      "removed_mm3": 1514.3950028841355
+    },
+    {
+      "index": 14,
+      "removed_mm3": 1514.3950028844702
+    },
+    {
+      "index": 15,
+      "removed_mm3": 1514.395002884019
+    },
+    {
+      "index": 16,
+      "removed_mm3": 1514.3950028843537
+    },
+    {
+      "index": 17,
+      "removed_mm3": 1514.3950028842373
+    },
+    {
+      "index": 18,
+      "removed_mm3": 1514.3950028843246
+    },
+    {
+      "index": 19,
+      "removed_mm3": 1514.3950028840773
+    },
+    {
+      "index": 20,
+      "removed_mm3": 1514.3950028843828
+    },
+    {
+      "index": 21,
+      "removed_mm3": 1514.3950028842737
+    }
+  ]
+}

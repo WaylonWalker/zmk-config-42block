@@ -1,0 +1,62 @@
+[
+  {
+    "tolerance": 0.02,
+    "angle": 0.15,
+    "triangles": 38320,
+    "degenerate": 2,
+    "boundary": 2,
+    "nonmanifold": 2,
+    "inconsistent_winding": 0,
+    "file": "tess-0.02-0.15.stl"
+  },
+  {
+    "tolerance": 0.04,
+    "angle": 0.2,
+    "triangles": 21432,
+    "degenerate": 2,
+    "boundary": 2,
+    "nonmanifold": 2,
+    "inconsistent_winding": 0,
+    "file": "tess-0.04-0.2.stl"
+  },
+  {
+    "tolerance": 0.01,
+    "angle": 0.08,
+    "triangles": 119726,
+    "degenerate": 2,
+    "boundary": 2,
+    "nonmanifold": 2,
+    "inconsistent_winding": 0,
+    "file": "tess-0.01-0.08.stl"
+  },
+  {
+    "tolerance": 0.025,
+    "angle": 0.12,
+    "triangles": 53292,
+    "degenerate": 2,
+    "boundary": 2,
+    "nonmanifold": 2,
+    "inconsistent_winding": 0,
+    "file": "tess-0.025-0.12.stl"
+  },
+  {
+    "tolerance": 0.05,
+    "angle": 0.25,
+    "triangles": 14780,
+    "degenerate": 2,
+    "boundary": 2,
+    "nonmanifold": 2,
+    "inconsistent_winding": 0,
+    "file": "tess-0.05-0.25.stl"
+  },
+  {
+    "tolerance": 0.008,
+    "angle": 0.1,
+    "triangles": 90274,
+    "degenerate": 2,
+    "boundary": 2,
+    "nonmanifold": 2,
+    "inconsistent_winding": 0,
+    "file": "tess-0.008-0.1.stl"
+  }
+]

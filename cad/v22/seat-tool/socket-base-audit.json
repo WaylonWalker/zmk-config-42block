@@ -1,0 +1,7 @@
+{
+  "scope": "Z -6.65..-3.15, Y <= -2, X \u00b112; no socket core, pin, rail or wire geometry",
+  "original_mm3": 362.9923415742586,
+  "candidate_mm3": 363.03159620829865,
+  "missing_mm3": 0.0,
+  "extra_mm3": 0.0
+}

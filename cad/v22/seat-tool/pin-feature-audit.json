@@ -1,0 +1,22 @@
+{
+  "center_annulus": {
+    "volume_mm3": 38.40632371879725,
+    "outside_original_negative_mm3": 6.02699718250453
+  },
+  "contact_a": {
+    "volume_mm3": 5.654866776461629,
+    "outside_original_negative_mm3": 0.0
+  },
+  "contact_b": {
+    "volume_mm3": 5.654866776461629,
+    "outside_original_negative_mm3": 0.0
+  },
+  "peg_left": {
+    "volume_mm3": 19.072291568186923,
+    "outside_original_negative_mm3": 0.0
+  },
+  "peg_right": {
+    "volume_mm3": 19.072291568186927,
+    "outside_original_negative_mm3": 0.0
+  }
+}

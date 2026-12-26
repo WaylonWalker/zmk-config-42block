@@ -1,0 +1,14 @@
+{
+  "generated_volume_mm3": 89.35815287293444,
+  "analytic_volume_mm3": 89.35815287293288,
+  "outside_original_tool_mm3": 13.016605953623888,
+  "exposed_region": "Y >=8.6, X \u00b12.5, Z -6.8..2.2; no base or side rail in this scope",
+  "exposed_generated_missing_mm3": 0.0,
+  "exposed_generated_extra_mm3": 0.0,
+  "parametric_radius_change": {
+    "baseline": 1.5,
+    "variant": 1.6,
+    "variant_volume_mm3": 101.66972060209427
+  },
+  "physical_routing_status": "NOT_ROUTED"
+}

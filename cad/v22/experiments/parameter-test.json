@@ -1,0 +1,12 @@
+{
+  "baseline": {
+    "nominal_width_mm": 1.42,
+    "measured_width_mm": 1.4199998936455813,
+    "valid": true
+  },
+  "variant": {
+    "nominal_width_mm": 1.52,
+    "measured_width_mm": 1.519999897728849,
+    "valid": true
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "reference_valid": true,
+  "scope": "Z 3.35..6, central \u00b17.30 mm XY; Z 6..28.35 full \u00b112mm XY; lower socket, rail/web excluded explicitly",
+  "reference_scoped_volume_mm3": 8814.395002884248,
+  "candidate_volume_mm3": 8814.395002884245,
+  "extra_mm3": 0.0,
+  "missing_mm3": 0.0,
+  "relative_symmetric_difference_pct": 0.0,
+  "baseline_widths_mm": {
+    "switch": 14.500000140043994,
+    "clip": 14.000000151510903
+  },
+  "variant_widths_mm": {
+    "switch": 14.700000140455813,
+    "clip": 14.200000151879067
+  },
+  "geometry": "no imports inside generator; exact original reference used for audit only"
+}

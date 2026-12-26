@@ -1,0 +1,28 @@
+{
+  "sharp_edge_angle_deg": 20,
+  "exclusion_distance_mm": 0.05,
+  "reference_to_candidate": {
+    "all": {
+      "count": 60000,
+      "p95_deg": 6.098434861537989,
+      "max_deg": 15.33361208850962
+    },
+    "away_from_sharp_edges": {
+      "count": 59920,
+      "p95_deg": 6.100183395924269,
+      "max_deg": 15.33361208850962
+    }
+  },
+  "candidate_to_reference": {
+    "all": {
+      "count": 60000,
+      "p95_deg": 6.078480895608651,
+      "max_deg": 93.07346821149801
+    },
+    "away_from_sharp_edges": {
+      "count": 59917,
+      "p95_deg": 6.078480895608651,
+      "max_deg": 14.39178501683347
+    }
+  }
+}
