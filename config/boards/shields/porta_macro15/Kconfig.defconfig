@@ -1,0 +1,9 @@
+if SHIELD_PORTA_MACRO15
+
+config ZMK_KEYBOARD_NAME
+    default "Porta Macro15"
+
+config USB_DEVICE_MANUFACTURER
+    default "Waylon Walker"
+
+endif

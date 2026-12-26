@@ -1,0 +1,104 @@
+{
+  "path": "25-center.stl",
+  "xy_resolution": 0.05,
+  "layer_height": 0.2,
+  "origin": [
+    0.025,
+    0.025,
+    0.1
+  ],
+  "printed_z_extent": 23.0,
+  "risk_layers": 5,
+  "worst_area_layers": [
+    {
+      "z_mm": 5.5,
+      "original_z_mm": 5.5,
+      "risk_area_mm2": 20.220000000000002,
+      "max_growth_mm": 1.2539936203984454,
+      "largest_regions": [
+        {
+          "area_mm2": 20.220000000000002,
+          "max_growth_mm": 1.2539936203984454,
+          "xy_mm": [
+            8.325000000000001,
+            9.675
+          ],
+          "region_span_xy_mm": [
+            7.1000000000000005,
+            7.1000000000000005
+          ]
+        }
+      ]
+    },
+    {
+      "z_mm": 21.300000000000004,
+      "original_z_mm": 21.300000000000004,
+      "risk_area_mm2": 0.7050000000000002,
+      "max_growth_mm": 0.25,
+      "largest_regions": [
+        {
+          "area_mm2": 0.7050000000000002,
+          "max_growth_mm": 0.25,
+          "xy_mm": [
+            12.425,
+            4.9750000000000005
+          ],
+          "region_span_xy_mm": [
+            0.05,
+            14.100000000000001
+          ]
+        }
+      ]
+    },
+    {
+      "z_mm": 18.3,
+      "original_z_mm": 18.3,
+      "risk_area_mm2": 0.6400000000000001,
+      "max_growth_mm": 0.25,
+      "largest_regions": [
+        {
+          "area_mm2": 0.6400000000000001,
+          "max_growth_mm": 0.25,
+          "xy_mm": [
+            9.375,
+            5.625000000000001
+          ],
+          "region_span_xy_mm": [
+            0.05,
+            12.8
+          ]
+        }
+      ]
+    },
+    {
+      "z_mm": 15.3,
+      "original_z_mm": 15.3,
+      "risk_area_mm2": 0.5800000000000001,
+      "max_growth_mm": 0.25,
+      "largest_regions": [
+        {
+          "area_mm2": 0.5800000000000001,
+          "max_growth_mm": 0.25,
+          "xy_mm": [
+            6.325000000000001,
+            6.275
+          ],
+          "region_span_xy_mm": [
+            0.05,
+            11.600000000000001
+          ]
+        }
+      ]
+    },
+    {
+      "z_mm": 0.30000000000000004,
+      "original_z_mm": 0.30000000000000004,
+      "risk_area_mm2": 0.3350000000000001,
+      "max_growth_mm": 0.21213203435596428,
+      "largest_regions": []
+    }
+  ],
+  "max_growth": 1.2539936203984454,
+  "downward_beyond_45_deg_area_mm2": 195.5121307373047,
+  "downward_horizontal_area_mm2": 24.533523559570312
+}

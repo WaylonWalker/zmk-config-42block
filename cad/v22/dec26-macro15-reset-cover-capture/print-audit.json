@@ -1,0 +1,24 @@
+{
+  "reset-cover-positive-capture": {
+    "triangles": 9930,
+    "vertices": 4955,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 30208.334655138755,
+    "topology_pass": true
+  },
+  "reset-indexing-ear-screwless-holder": {
+    "triangles": 11384,
+    "vertices": 5692,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 435.77608277406927,
+    "topology_pass": true
+  }
+}

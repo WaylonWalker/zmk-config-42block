@@ -1,0 +1,25 @@
+{
+  "scope": "actual latest native full M4-detachable-sled case, mechanical power/reset wire and nominal bare contact guard replay",
+  "source": "full-mount-successor/case.step",
+  "crop_bounds": [
+    -51.00000024786039,
+    41.0000001,
+    -91.0000001,
+    -54.99999989999999,
+    -1.000000004440892e-07,
+    13.000000100000003
+  ],
+  "wire_guards": {
+    "battery-positive-feed": 0.0,
+    "switch-positive-return": 0.0,
+    "battery-negative-direct": 0.0,
+    "reset-RST": 0.0,
+    "reset-GND": 0.0
+  },
+  "bare_contacts": {
+    "B+": 0.0,
+    "B-": 0.0,
+    "RST": 0.0,
+    "GND": 0.0
+  }
+}

@@ -25,11 +25,13 @@ Standalone splits come in 36, 42 and 54 keys. They share the same thumb geometry
 - **3 × 5 (15 keys):** full-height MX, native switch pockets, concealed M4 fasteners and a battery/controller compartment. Latest wiring and removable-support proofs are in development; CI gallery and downloads will follow the combined source verification.
 - **3 × 3 (9 keys):** new compact 92 × 84 mm footprint with actual nine native switch cuts. [USB-only layout](cad/v22/dec26-macro9-near-square-layout/README.md) (18 mm body) and [wireless modular](cad/v22/dec26-macro9-compact-wireless-modular/README.md) (29 mm body, separate insulated battery compartment). Final fastening, removable controller and wiring are in progress. The older [tapered prototype](cad/v22/dec26-macro9-tapered/README.md) is retained as historical design evidence.
 
-Optional detachable flat, 15° and 30° desk stands are in development for the macropads.
+Optional smooth silhouette-matching wedge stands are in development for the macropads; fit-tested initial cradles are an engineering baseline.
 
 The main gallery shows only fully populated native CAD; representative engineering previews are listed separately. Even full-population CAD needs final fastening, wiring and physical fit tests.
 
 A wire-by-wire assembly guide is in development: rows, columns, controller pins, reset, battery and power switch, with native routed-wire diagrams and continuity checks.
+
+The [Macro15 calibration firmware](config/boards/shields/porta_macro15/README.md) is an isolated 15-key matrix test for the documented controller pin map. Its CI build and physical test are pending. The [two-key wiring fit coupon](cad/v22/dec26-macro15-two-key-diode-coupon/README.md) tests the native switch seat, 1N4148 diode and copper trace geometry; the exact solder pose needs physical confirmation.
 
 The new removable controller sled is being designed around two round-pin male header strips on the controller and two matching female socket strips on the sled. The wiring stays with the keyboard when the controller is removed.
 

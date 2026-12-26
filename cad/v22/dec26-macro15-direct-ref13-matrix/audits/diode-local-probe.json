@@ -1,0 +1,218 @@
+[
+  {
+    "parameters": {
+      "label": "nominal-DO35-reference",
+      "body_diameter_mm": 1.65,
+      "body_length_mm": 3.4,
+      "center_z_mm": 0.9,
+      "body_start_y_mm": 6.35,
+      "body_x_mm": 6.9,
+      "radial_clearance_mm": 0.05,
+      "lead_diameter_mm": 0.55,
+      "lead_guard_diameter_mm": 0.65
+    },
+    "source_reference": "https://www.vishay.com/docs/81857/1n4148.pdf#page=3",
+    "leads": {
+      "anode_terminal_proxy": [
+        6.59,
+        5.08,
+        0.725
+      ],
+      "glass_start": [
+        6.9,
+        6.35,
+        0.9
+      ],
+      "glass_end": [
+        6.9,
+        9.75,
+        0.9
+      ],
+      "cathode_to_row": [
+        6.9,
+        14.15,
+        0.45
+      ],
+      "anode_trimmed_centerline_mm": 1.3189484447847077,
+      "cathode_trimmed_centerline_mm": 4.434922612292045,
+      "cathode_bend_radii_mm": [
+        0.6,
+        0.6
+      ]
+    },
+    "actual_middle_key_clearance": {
+      "glass": {
+        "actual_case_mm3": 0.0,
+        "actual_cover_mm3": 0.0
+      },
+      "stripe": {
+        "actual_case_mm3": 0.0,
+        "actual_cover_mm3": 0.0
+      },
+      "bodyguard": {
+        "actual_case_mm3": 0.0,
+        "actual_cover_mm3": 0.0
+      },
+      "anode": {
+        "actual_case_mm3": 0.22700069495991376,
+        "actual_cover_mm3": 0.0
+      },
+      "anodeguard": {
+        "actual_case_mm3": 0.3170505575198751,
+        "actual_cover_mm3": 0.0
+      },
+      "cathode": {
+        "actual_case_mm3": 0.0,
+        "actual_cover_mm3": 0.0
+      },
+      "cathodeguard": {
+        "actual_case_mm3": 0.0,
+        "actual_cover_mm3": 0.0
+      }
+    }
+  },
+  {
+    "parameters": {
+      "label": "max-Vishay-body",
+      "body_diameter_mm": 1.75,
+      "body_length_mm": 3.4,
+      "center_z_mm": 0.925,
+      "body_start_y_mm": 6.35,
+      "body_x_mm": 6.9,
+      "radial_clearance_mm": 0.05,
+      "lead_diameter_mm": 0.55,
+      "lead_guard_diameter_mm": 0.65
+    },
+    "source_reference": "https://www.vishay.com/docs/81857/1n4148.pdf#page=3",
+    "leads": {
+      "anode_terminal_proxy": [
+        6.59,
+        5.08,
+        0.725
+      ],
+      "glass_start": [
+        6.9,
+        6.35,
+        0.925
+      ],
+      "glass_end": [
+        6.9,
+        9.75,
+        0.925
+      ],
+      "cathode_to_row": [
+        6.9,
+        14.15,
+        0.45
+      ],
+      "anode_trimmed_centerline_mm": 1.3224976370489285,
+      "cathode_trimmed_centerline_mm": 4.4388605420734795,
+      "cathode_bend_radii_mm": [
+        0.6,
+        0.6
+      ]
+    },
+    "actual_middle_key_clearance": {
+      "glass": {
+        "actual_case_mm3": 0.0,
+        "actual_cover_mm3": 0.0
+      },
+      "stripe": {
+        "actual_case_mm3": 0.002266483627441374,
+        "actual_cover_mm3": 0.0
+      },
+      "bodyguard": {
+        "actual_case_mm3": 0.17560531439734334,
+        "actual_cover_mm3": 0.0
+      },
+      "anode": {
+        "actual_case_mm3": 0.22761153704870646,
+        "actual_cover_mm3": 0.0
+      },
+      "anodeguard": {
+        "actual_case_mm3": 0.31790371705011367,
+        "actual_cover_mm3": 0.0
+      },
+      "cathode": {
+        "actual_case_mm3": 0.0,
+        "actual_cover_mm3": 0.0
+      },
+      "cathodeguard": {
+        "actual_case_mm3": 0.0,
+        "actual_cover_mm3": 0.0
+      }
+    }
+  },
+  {
+    "parameters": {
+      "label": "unknown-maker-3.9-upper-length",
+      "body_diameter_mm": 1.75,
+      "body_length_mm": 3.9,
+      "center_z_mm": 0.925,
+      "body_start_y_mm": 5.85,
+      "body_x_mm": 6.9,
+      "radial_clearance_mm": 0.05,
+      "lead_diameter_mm": 0.55,
+      "lead_guard_diameter_mm": 0.65
+    },
+    "source_reference": "https://www.vishay.com/docs/81857/1n4148.pdf#page=3",
+    "leads": {
+      "anode_terminal_proxy": [
+        6.59,
+        5.08,
+        0.725
+      ],
+      "glass_start": [
+        6.9,
+        5.85,
+        0.925
+      ],
+      "glass_end": [
+        6.9,
+        9.75,
+        0.925
+      ],
+      "cathode_to_row": [
+        6.9,
+        14.15,
+        0.45
+      ],
+      "anode_trimmed_centerline_mm": 0.8538149682454622,
+      "cathode_trimmed_centerline_mm": 4.4388605420734795,
+      "cathode_bend_radii_mm": [
+        0.6,
+        0.6
+      ]
+    },
+    "actual_middle_key_clearance": {
+      "glass": {
+        "actual_case_mm3": 0.36079228131069935,
+        "actual_cover_mm3": 0.0
+      },
+      "stripe": {
+        "actual_case_mm3": 0.002266483627441374,
+        "actual_cover_mm3": 0.0
+      },
+      "bodyguard": {
+        "actual_case_mm3": 0.7307708886825564,
+        "actual_cover_mm3": 0.0
+      },
+      "anode": {
+        "actual_case_mm3": 0.2028518741522243,
+        "actual_cover_mm3": 0.0
+      },
+      "anodeguard": {
+        "actual_case_mm3": 0.28332203910517323,
+        "actual_cover_mm3": 0.0
+      },
+      "cathode": {
+        "actual_case_mm3": 0.0,
+        "actual_cover_mm3": 0.0
+      },
+      "cathodeguard": {
+        "actual_case_mm3": 0.0,
+        "actual_cover_mm3": 0.0
+      }
+    }
+  }
+]

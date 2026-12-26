@@ -1,0 +1,141 @@
+{
+  "positive_lip_downward_at_point2_mm3": 5.218389851971285,
+  "paths": [
+    [
+      {
+        "dy": 0.25,
+        "dz": 6,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.25,
+        "dz": 5,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.25,
+        "dz": 4,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.25,
+        "dz": 3,
+        "main": 0.015391999999996839,
+        "female": 0
+      },
+      {
+        "dy": 0.25,
+        "dz": 2,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.25,
+        "dz": 1,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.25,
+        "dz": 0,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.1875,
+        "dz": 0,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.125,
+        "dz": 0,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.0625,
+        "dz": 0,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0,
+        "dz": 0,
+        "main": 0,
+        "female": 0
+      }
+    ],
+    [
+      {
+        "dy": 0.5,
+        "dz": 6,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.5,
+        "dz": 5,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.5,
+        "dz": 4,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.5,
+        "dz": 3,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.5,
+        "dz": 2,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.5,
+        "dz": 1,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.5,
+        "dz": 0,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.375,
+        "dz": 0,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.25,
+        "dz": 0,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0.125,
+        "dz": 0,
+        "main": 0,
+        "female": 0
+      },
+      {
+        "dy": 0,
+        "dz": 0,
+        "main": 0,
+        "female": 0
+      }
+    ]
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "cap_loss": 0.0,
+  "wire_wall": [
+    [
+      "right-thumb-all-stacked-miter-tool.step",
+      1.2018748003019581
+    ],
+    [
+      "thumb-native-center-tool.step",
+      1.2021533768881032
+    ]
+  ],
+  "fit": {
+    "screw": [
+      0.0,
+      0.0
+    ],
+    "driver": 0.0,
+    "heater": 0.0,
+    "mating": 0.0
+  },
+  "extraction": [
+    [
+      0.05,
+      0.0
+    ],
+    [
+      0.25,
+      0.0
+    ],
+    [
+      0.5,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      2.0,
+      0.0
+    ],
+    [
+      4.0,
+      0.0
+    ],
+    [
+      8.0,
+      0.0
+    ],
+    [
+      12.0,
+      0.0
+    ]
+  ],
+  "guard_missing": [
+    0.0,
+    0.0
+  ],
+  "independent_source_witness": {
+    "actual_source_loss": 144.0504210844047,
+    "cap_loss": 0.0,
+    "wire_wall": [
+      [
+        "right-thumb-all-stacked-miter-tool.step",
+        1.2018748003019581
+      ],
+      [
+        "thumb-native-center-tool.step",
+        1.2021533768881032
+      ]
+    ]
+  },
+  "source_native_solid_counts": [
+    1,
+    1
+  ],
+  "status": "corrected actual local native fit and guard; source lower key guard, full native raw and physical tolerance/support remain separate"
+}

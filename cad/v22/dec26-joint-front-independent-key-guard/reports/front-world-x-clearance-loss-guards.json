@@ -1,0 +1,1771 @@
+{
+  "actual_net_loss_volume_mm3": 144.05042142885839,
+  "net_valid": true,
+  "rows": [
+    {
+      "key": 1,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 4,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 5,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 6,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 7,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 8,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 9,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 10,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 11,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 12,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 13,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 14,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 15,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 16,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 17,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 18,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 19,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 20,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 21,
+      "side": "left",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 2,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 4,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 5,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 6,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 7,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 8,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 9,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 10,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 11,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 12,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 13,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 14,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 15,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 16,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 17,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 18,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 19,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 20,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "key": 21,
+      "side": "right",
+      "guards": [
+        {
+          "guard": "exact_source_marker",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_installed_switch_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_lower_switch_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_transition_shoulder_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_clip_capture_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_housing_wall_ring",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "nominal_cap_air_box",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "source_nominal_cap_wall_ring_22_minus_20",
+          "positive_net_loss_overlap_mm3": 0.0
+        },
+        {
+          "guard": "protected_actual_thumb_upper_slab",
+          "positive_net_loss_overlap_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "guard_scope": "exact source positive material-loss witness intersection; 1mm conservative source seat profile ring outside exact native fit features, nominal22 minus20 cap; protected seat slab z3..3.15"
+}

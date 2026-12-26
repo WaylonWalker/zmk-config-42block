@@ -1,0 +1,167 @@
+{
+  "scope": "Actual native CAD section and conductor meshes; path lengths measured in CAD, provisional physical fit and terminals",
+  "source_sha": null,
+  "case": {
+    "name": "case-RAW-REVIEW.stl",
+    "sha256": "abce88de41a6bb7f0df7108245865800a36542a87975273b8819b49862ac8f45",
+    "bytes": 31943484
+  },
+  "route_report": {
+    "name": "matrix-native-witness.json",
+    "sha256": "c1822efe1d19f5feec8e39a6e1c6711c9a4f227f9edb51934a32191b66dc9695",
+    "bytes": 13448
+  },
+  "section_z_mm": 0.55013,
+  "fit_report": null,
+  "actual_clearance_gate": false,
+  "hardware": [
+    {
+      "name": "ref13-macro-pcb.stl",
+      "sha256": "cf620ad769bd6d9bfd68881f7092767befb52367ee800ec7ee7f589daface9fe",
+      "bytes": 789084
+    },
+    {
+      "name": "actual-measured-pack.stl",
+      "sha256": "f28b7908ec164948599c4eb10fc2ec6a2308413410cd597464c94dae02555d0b",
+      "bytes": 387084
+    }
+  ],
+  "wires": [
+    {
+      "name": "row-1",
+      "caption": "Row 1 \u2192 D16 reference pad",
+      "centerline_mm": 237.48242641770554,
+      "minimum_arc_radius_mm": 1.5999999999999999,
+      "wire": {
+        "name": "row-1-wire.stl",
+        "sha256": "93eb4e43b799553ccd4c592960cea9aad145e338c88f47811acd1650834811da",
+        "bytes": 2683284
+      },
+      "image": {
+        "name": "row-1.png",
+        "sha256": "4e36ffe4145ff6dc7e7d76cae2cef0de0d8315a9f9937dbac646c5d7d6389df4",
+        "bytes": 177698
+      },
+      "cut_length": "Measure physical endpoints and service loop; CAD path excludes arbitrary trim allowance."
+    },
+    {
+      "name": "row-2",
+      "caption": "Row 2 \u2192 D10 reference pad",
+      "centerline_mm": 253.41383286466444,
+      "minimum_arc_radius_mm": 1.5999999999999999,
+      "wire": {
+        "name": "row-2-wire.stl",
+        "sha256": "1861081550aea4bd069042f8d4a26bba591d096bdb35906d2ef1307ba06ead47",
+        "bytes": 2670684
+      },
+      "image": {
+        "name": "row-2.png",
+        "sha256": "737ec76b3226dff736aee7c799d0a6b5655d21cc71834460fd3b96a4f9b5eb73",
+        "bytes": 167605
+      },
+      "cut_length": "Measure physical endpoints and service loop; CAD path excludes arbitrary trim allowance."
+    },
+    {
+      "name": "row-3",
+      "caption": "Row 3 \u2192 D8 reference pad",
+      "centerline_mm": 245.14298671942882,
+      "minimum_arc_radius_mm": 1.5999999999999999,
+      "wire": {
+        "name": "row-3-wire.stl",
+        "sha256": "eb6577cc09c9f670f3aebe84a30be23feaccf41778b96e63fc0e35cd434668e5",
+        "bytes": 2721084
+      },
+      "image": {
+        "name": "row-3.png",
+        "sha256": "418095b1c32a8740e53a79dc26cbdc701279d9bc49e8d92c2bbe31a86f7cd3a2",
+        "bytes": 158564
+      },
+      "cut_length": "Measure physical endpoints and service loop; CAD path excludes arbitrary trim allowance."
+    },
+    {
+      "name": "column-1",
+      "caption": "Column 1 \u2192 D2 reference pad",
+      "centerline_mm": 120.89549128808055,
+      "minimum_arc_radius_mm": 1.5299999999999996,
+      "wire": {
+        "name": "column-1-wire.stl",
+        "sha256": "49152e428ce1ef0f023a760b71a3b2364ff9a12d89829b8fad834340213e2405",
+        "bytes": 1675684
+      },
+      "image": {
+        "name": "column-1.png",
+        "sha256": "6460c5f14e9fec85d036e1b9714447c34f0cf222d9183aa641ed4db003713614",
+        "bytes": 142761
+      },
+      "cut_length": "Measure physical endpoints and service loop; CAD path excludes arbitrary trim allowance."
+    },
+    {
+      "name": "column-2",
+      "caption": "Column 2 \u2192 D3 reference pad",
+      "centerline_mm": 135.94596030748002,
+      "minimum_arc_radius_mm": 1.5299999999999996,
+      "wire": {
+        "name": "column-2-wire.stl",
+        "sha256": "09871cc5bc6e53375069fdd3457142221a9b6028318dcf7fb309bd97e880ed57",
+        "bytes": 1889884
+      },
+      "image": {
+        "name": "column-2.png",
+        "sha256": "7687e840e7690bff4862467b08a86b6f169877b7a37155c528dfe260d0211392",
+        "bytes": 150931
+      },
+      "cut_length": "Measure physical endpoints and service loop; CAD path excludes arbitrary trim allowance."
+    },
+    {
+      "name": "column-3",
+      "caption": "Column 3 \u2192 D4 reference pad",
+      "centerline_mm": 151.3071673792278,
+      "minimum_arc_radius_mm": 1.5299999999999996,
+      "wire": {
+        "name": "column-3-wire.stl",
+        "sha256": "5ea418532376639dfb9c31aa7b76d3397ca874d3836cfed4b8e1a30534c2de72",
+        "bytes": 2041084
+      },
+      "image": {
+        "name": "column-3.png",
+        "sha256": "c52b2149e8b2ae323ef7b15794e22f7a947c7b805456a4744f6f9f14d4553e46",
+        "bytes": 153203
+      },
+      "cut_length": "Measure physical endpoints and service loop; CAD path excludes arbitrary trim allowance."
+    },
+    {
+      "name": "column-4",
+      "caption": "Column 4 \u2192 D5 reference pad",
+      "centerline_mm": 166.90945998572744,
+      "minimum_arc_radius_mm": 1.5299999999999996,
+      "wire": {
+        "name": "column-4-wire.stl",
+        "sha256": "7721627642f59b4a65664f562a3341d4fb5bbcedf8faacec5a647ada0795e248",
+        "bytes": 2154484
+      },
+      "image": {
+        "name": "column-4.png",
+        "sha256": "3a1a8c6c4a8807298a45ab3e0ba80393f22f340fb98e0816ed72072d0f48c533",
+        "bytes": 155597
+      },
+      "cut_length": "Measure physical endpoints and service loop; CAD path excludes arbitrary trim allowance."
+    },
+    {
+      "name": "column-5",
+      "caption": "Column 5 \u2192 D6 reference pad",
+      "centerline_mm": 182.72908618138143,
+      "minimum_arc_radius_mm": 1.5299999999999996,
+      "wire": {
+        "name": "column-5-wire.stl",
+        "sha256": "551da3f95c1cc7dac7b0c11dbca649247bff5e9e6f2072b6d4b8d41e2bcdfbc6",
+        "bytes": 2217484
+      },
+      "image": {
+        "name": "column-5.png",
+        "sha256": "4357389c4b00eaae574aaa69f158aa62586e541081711433005d281812cba383",
+        "bytes": 156879
+      },
+      "cut_length": "Measure physical endpoints and service loop; CAD path excludes arbitrary trim allowance."
+    }
+  ]
+}

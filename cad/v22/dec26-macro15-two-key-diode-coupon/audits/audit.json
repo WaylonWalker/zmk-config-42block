@@ -1,0 +1,132 @@
+{
+  "scope": "Two-key source V9a/direct matrix local calibration coupon; physical socket/diode/fit and support not verified",
+  "dimensions_mm": [
+    26,
+    53,
+    10.1
+  ],
+  "cover_thickness_mm": 2,
+  "keys": [
+    [
+      0.0,
+      -8.0
+    ],
+    [
+      0.0,
+      11.0
+    ]
+  ],
+  "stock_orientation": "base Z0 on build plate; source original same upright print intent",
+  "steps": [
+    {
+      "name": "native full V9a key",
+      "removed_mm3": 1842.7024184545498,
+      "valid": true
+    },
+    {
+      "name": "native full V9a key",
+      "removed_mm3": 1787.4731079959693,
+      "valid": true
+    },
+    {
+      "name": "source current column guide",
+      "removed_mm3": 180.86273019100008,
+      "valid": true
+    },
+    {
+      "name": "source current row trace",
+      "removed_mm3": 74.08898736510127,
+      "valid": true
+    },
+    {
+      "name": "source current branch",
+      "removed_mm3": 19.752868281027986,
+      "valid": true
+    },
+    {
+      "name": "source lower-only row mouth",
+      "removed_mm3": 2.0839855487611203,
+      "valid": true
+    },
+    {
+      "name": "source lower-only branch mouth",
+      "removed_mm3": 0.24258593366539571,
+      "valid": true
+    },
+    {
+      "name": "source current row trace",
+      "removed_mm3": 74.08898513611712,
+      "valid": true
+    },
+    {
+      "name": "source current branch",
+      "removed_mm3": 19.752989790034917,
+      "valid": true
+    },
+    {
+      "name": "source lower-only row mouth",
+      "removed_mm3": 2.0840250986966566,
+      "valid": true
+    },
+    {
+      "name": "source lower-only branch mouth",
+      "removed_mm3": 0.24258343491783307,
+      "valid": true
+    }
+  ],
+  "marker_volumes_mm3": [
+    0.0009817477042468109,
+    0.0009817477042468091
+  ],
+  "expected_marker_mm3": 0.0009817477042468104,
+  "actual_wire_guard_overlaps_mm3": {
+    "col": 0.0,
+    "rows": [
+      0.0,
+      0.0
+    ],
+    "branches": [
+      0.0,
+      0.0
+    ],
+    "row_col": [
+      0.0,
+      0.0
+    ]
+  },
+  "actual_case_local_compare": {
+    "bounds_mm": [
+      -9.2,
+      9.2,
+      -17.2,
+      20.0,
+      0.0,
+      10.1
+    ],
+    "actual_missing_mm3": 3232.6722655738286,
+    "actual_added_mm3": 3244.836759545521
+  },
+  "source_case_sha256": "6f386a56f125acc14b145634fa3fe896c77dbf69873c8b99f75ff25dc74703c0",
+  "two-key-matrix-diode-fit-coupon_raw": {
+    "triangles": 74762,
+    "vertices": 37359,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 9915.855791565979,
+    "topology_pass": true
+  },
+  "two-key-flat-cover-clearance-gauge_raw": {
+    "triangles": 12,
+    "vertices": 8,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 2756.0,
+    "topology_pass": true
+  }
+}

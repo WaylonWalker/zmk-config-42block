@@ -1,0 +1,19 @@
+{
+  "status": "GEOMETRIC SCREEN ONLY \u2013 NO SLICER OR PHYSICAL PRINT",
+  "mesh": "physical-fit/4pin-C-rail-END-DOWN-PRINT-REVIEW.stl",
+  "sampling": {
+    "layer_mm": 0.2,
+    "pixel_mm": 0.1,
+    "45deg_guard_mm": 0.25
+  },
+  "layers": 55,
+  "layers_with_steeper_overhang": 0,
+  "max_bounded_bridge_span_mm": 0,
+  "max_unbounded_patch_mm2": 0,
+  "layers_detail": [],
+  "limitations": [
+    "Only X and Y straight bridge spans; no flow, material or actual slicer toolpaths",
+    "45 degree rule compares raster cross-sections, half-pixel tolerance; tiny false positives possible",
+    "Native lower tool geometrically experimental; preserve original support-free intent but physical validation pending"
+  ]
+}

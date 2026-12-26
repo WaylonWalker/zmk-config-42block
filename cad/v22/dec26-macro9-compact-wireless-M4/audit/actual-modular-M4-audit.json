@@ -1,0 +1,146 @@
+{
+  "scope": "actual native module-to-module joining geometry, nominal M4\u00d78 vertical from bottom; heat-set supplier and actual print/service plate unverified",
+  "stations": [
+    {
+      "xy": [
+        -38,
+        34
+      ],
+      "base_stock_guard_missing_mm3": 0.0,
+      "upper_stock_guard_missing_mm3": 0.0,
+      "hardware_guard": {
+        "noncompression": 0.0,
+        "terminal": 0.0,
+        "shield": 0.0
+      },
+      "source_tool_actual_removed": {
+        "base": 374.8197543083689,
+        "top": 133.82333856282165
+      },
+      "actual_screw_base_mm3": 0.0,
+      "actual_screw_top_mm3": 0.0,
+      "actual_driver_base_mm3": 0.0
+    },
+    {
+      "xy": [
+        38,
+        34
+      ],
+      "base_stock_guard_missing_mm3": 0.0,
+      "upper_stock_guard_missing_mm3": 0.0,
+      "hardware_guard": {
+        "noncompression": 0.0,
+        "terminal": 0.0,
+        "shield": 0.0
+      },
+      "source_tool_actual_removed": {
+        "base": 374.8197543083689,
+        "top": 133.82333856282165
+      },
+      "actual_screw_base_mm3": 0.0,
+      "actual_screw_top_mm3": 0.0,
+      "actual_driver_base_mm3": 0.0
+    },
+    {
+      "xy": [
+        -10,
+        -35
+      ],
+      "base_stock_guard_missing_mm3": 0.0,
+      "upper_stock_guard_missing_mm3": 0.0,
+      "hardware_guard": {
+        "noncompression": 0.0,
+        "terminal": 0.0,
+        "shield": 0.0
+      },
+      "source_tool_actual_removed": {
+        "base": 374.81975430836894,
+        "top": 133.8233385628217
+      },
+      "actual_screw_base_mm3": 0.0,
+      "actual_screw_top_mm3": 0.0,
+      "actual_driver_base_mm3": 0.0
+    },
+    {
+      "xy": [
+        38,
+        -34
+      ],
+      "base_stock_guard_missing_mm3": 0.0,
+      "upper_stock_guard_missing_mm3": 0.0,
+      "hardware_guard": {
+        "noncompression": 0.0,
+        "terminal": 0.0,
+        "shield": 0.0
+      },
+      "source_tool_actual_removed": {
+        "base": 374.8197543083689,
+        "top": 133.82333856282165
+      },
+      "actual_screw_base_mm3": 0.0,
+      "actual_screw_top_mm3": 0.0,
+      "actual_driver_base_mm3": 0.0
+    }
+  ],
+  "seat_z": 7.0,
+  "head_bottom_z": 3.0,
+  "screw_tip_z": 15.0,
+  "insert_start_z": 11.0,
+  "nominal_insert_engagement_mm": 4.0,
+  "tool_pilot_radius_mm": 2.8,
+  "insert_outer_radius_mm": 3.15,
+  "pilot_flat_tip_diameter_mm": 0.1,
+  "actual_mating": {
+    "top_base": 0.0,
+    "pack_top": 0.0,
+    "pack_base": 0.0,
+    "shield_top": 0.0,
+    "shield_base": 0.0
+  },
+  "marker_volumes": [
+    0.0009817477042468087,
+    0.0009817477042468087,
+    0.0009817477042468048,
+    0.0009817477042468091,
+    0.0009817477042468156,
+    0.0009817477042468091,
+    0.0009817477042468052,
+    0.0009817477042468156,
+    0.000981747704246812
+  ],
+  "raw": {
+    "upper-key-module-M4": {
+      "triangles": 320136,
+      "vertices": 159968,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 90972.2448309473,
+      "topology_pass": true
+    },
+    "lower-electronics-base-M4": {
+      "triangles": 6080,
+      "vertices": 3032,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 55641.52063003435,
+      "topology_pass": true
+    },
+    "four-common-SHCS": {
+      "triangles": 4016,
+      "vertices": 2016,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 4,
+      "mesh_signed_volume_mm3": 1017.4541591033703,
+      "topology_pass": false
+    }
+  }
+}

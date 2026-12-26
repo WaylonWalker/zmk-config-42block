@@ -1,0 +1,30 @@
+protected cap guard / integral insert 0.0 0.0
+world X clearance differential cut 3149.5359999999987 2829.4759999999997 320.06000000000006 adaptive error 1.0231815394945443e-12 default 2.8421709430404007e-13 remaining 0.0 solids 1 valid True
+preserve full source cap clearance material cut 320.06000000000006 65.42165740168204 254.63834259831916 adaptive error 1.1368683772161603e-12 default 1.1368683772161603e-12 remaining 0.0 solids 1 valid True
+preserve wider lower source wire guard cut 254.63834259831916 46.46902091038402 208.16932168793502 adaptive error -1.1368683772161603e-13 default 2.842170943040401e-14 remaining 0.0 solids 1 valid True
+mask valid True 1 True 1
+world X slit protect key-21 cut 42.7348762075573 22.431917591871105 20.302958606321354 adaptive error -9.364839570480399e-09 default -2.6698789099555142e-06 remaining 0.0 solids 2 valid True
+world X slit protect right-thumb-all-stacked-miter-tool.step cut 20.302958606321354 0.35334287044219453 19.94961573334098 adaptive error -2.538179444400157e-09 default -3.5623569267784205e-06 remaining 0.0 solids 3 valid True
+preserve original high exterior seam cut 19.94961573334098 8.468288518811546 11.481327217244603 adaptive error 2.7151685344506404e-09 default -8.464684597697669e-07 remaining 0.0 solids 3 valid True
+world X source center mating clearance cut 6994.240093985383 1325.4489014035526 5668.791213592882 adaptive error 2.1011051103414502e-05 default 0.00012887464799860027 remaining 0.0 solids 1 valid True
+world X side integral insert boss union 927.8151109778366 216.42431790580105 0.0 1144.2394289191136 adaptive error 3.547597771103028e-08 default 3.6504877698462224e-06 solids 2 valid True
+world X original source ownership transfer 0 union 1144.2394289191136 1181.3984781189565 216.42431790580105 2109.2135911387845 adaptive error 2.006515842367662e-06 default -6.818253950768849e-06 solids 2 valid True
+world X original slit bridge 0 union 2109.2135911387845 11.083210490619704 5.541535826393607 2114.75526511424 adaptive error -6.887707968417089e-07 default -4.673414014177979e-05 solids 1 valid True
+world X original slit bridge 1 union 2114.75526511424 0.3978352780595244 0.1990311366366778 2114.9540696737768 adaptive error 4.1811381379375234e-07 default 1.3670669886778342e-05 solids 1 valid True
+world X original slit bridge 2 union 2114.9540696737768 0.00028143196854303403 0.0002781733863098938 2114.954072936189 adaptive error 3.829882189165801e-09 default -1.0059457508759806e-05 solids 1 valid True
+WORLD X NATIVE PREDRILL 1 1 0.0 0.0 0.0
+cap loss 0.0
+wire wall right-thumb-all-stacked-miter-tool.step 1.2018748003019581
+wire wall thumb-native-center-tool.step 1.2021533768881032
+world X center head cut 5668.791213592882 244.93453303653106 5423.856680729156 adaptive error 1.728058123262599e-07 default 2.0492461771937087e-07 remaining 0.0 solids 1 valid True
+world X center shaft cut 5423.856680729156 73.63107781851079 5350.2256031445695 adaptive error 2.339238562854007e-07 default 5.438905645860359e-07 remaining 0.0 solids 1 valid True
+world X side pilot cut 2114.954072936189 131.36032992241948 1983.5937430222586 adaptive error 8.489223546348512e-09 default 4.999587872589473e-07 remaining 0.0 solids 1 valid True
+WORLD X FIT {'screw': [0.0, 0.0], 'driver': 0.0, 'heater': 0.0, 'mating': 0.0}
+WORLD X extraction 0.05 0.0
+WORLD X extraction 0.25 0.0
+WORLD X extraction 0.5 0.0
+WORLD X extraction 1 0.0
+WORLD X extraction 2 0.0
+WORLD X extraction 4 0.0
+WORLD X extraction 8 0.0
+WORLD X extraction 12 0.0

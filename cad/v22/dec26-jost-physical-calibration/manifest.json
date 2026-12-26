@@ -1,0 +1,117 @@
+{
+  "scope": "Native exact source cap and separate native inlays, no mesh repair; raw STL triangle float32 coordinates unchanged in 3MF; display colors only, no slicer preset or physical claim",
+  "caps": [
+    {
+      "cap": "Tab icon",
+      "source": "00-left-05",
+      "triangles": 51222,
+      "translation_mm": [
+        15,
+        15,
+        2.0
+      ],
+      "sources": [
+        {
+          "source_file": "cap-with-inlay-recess.stl",
+          "sha256": "c5ca97272f9c8eb3a09fe27457ef5f5fd03d6e9799d8bce0335ec6596b073dd2",
+          "triangles": 49918,
+          "expected_separate_shells": 1,
+          "material": "dark cap"
+        },
+        {
+          "source_file": "ivory-legend-0.stl",
+          "sha256": "1be5bc593466b3563f1c8892500cb71e89147c9606a745d6d67a8a1b4c53901a",
+          "triangles": 1304,
+          "expected_separate_shells": 2,
+          "material": "ivory base legend"
+        }
+      ],
+      "actual_exact_native_material_difference_mm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "cap": "J / Backspace icon / 4",
+      "source": "19-right-09",
+      "triangles": 52314,
+      "translation_mm": [
+        40,
+        15,
+        2.0
+      ],
+      "sources": [
+        {
+          "source_file": "cap-with-inlay-recess.stl",
+          "sha256": "1eeb47b9a8b25362c1f7930c0a40b883750d93e8b9577c9cb760f72eb16a85e5",
+          "triangles": 50458,
+          "expected_separate_shells": 1,
+          "material": "dark cap"
+        },
+        {
+          "source_file": "amber-legend-2.stl",
+          "sha256": "095803d0c8534ad9fa9fc3cc6faca6cca10fe04776e8eef98b6446d80d3092e0",
+          "triangles": 160,
+          "expected_separate_shells": 1,
+          "material": "amber layer 2"
+        },
+        {
+          "source_file": "ivory-legend-0.stl",
+          "sha256": "58aa5bdd870a172df4bc3f25b5691b3e03624b80a43a8e9ad8001b9b0e351d45",
+          "triangles": 540,
+          "expected_separate_shells": 1,
+          "material": "ivory base legend"
+        },
+        {
+          "source_file": "teal-legend-1.stl",
+          "sha256": "29e09ff4066ddbb3bb9de09c6e6594e0b1e4a135c908a76c0d329abb8a6f2cb2",
+          "triangles": 1156,
+          "expected_separate_shells": 2,
+          "material": "teal layer 1"
+        }
+      ],
+      "actual_exact_native_material_difference_mm3": [
+        0,
+        0
+      ]
+    },
+    {
+      "cap": "Alt / Tab saddle",
+      "source": "37-left-20",
+      "triangles": 39788,
+      "translation_mm": [
+        65,
+        15,
+        2.000005006790161
+      ],
+      "sources": [
+        {
+          "source_file": "cap-with-inlay-recess.stl",
+          "sha256": "9f83ae3de40f28eabc18435f83dbbd565375168067c7cd06217542dea6174e14",
+          "triangles": 37160,
+          "expected_separate_shells": 1,
+          "material": "dark cap"
+        },
+        {
+          "source_file": "ivory-legend-0.stl",
+          "sha256": "8544d12506e43096b5b8f88845d4d7ca3bd10d64fe058da1cc9fd1a949215770",
+          "triangles": 1124,
+          "expected_separate_shells": 2,
+          "material": "ivory base legend"
+        },
+        {
+          "source_file": "teal-legend-1.stl",
+          "sha256": "6e08ce3f8a52db645758f070ee81bfbbda82746664d423c093b974a6cb0f186f",
+          "triangles": 1504,
+          "expected_separate_shells": 2,
+          "material": "teal layer 1"
+        }
+      ],
+      "actual_exact_native_material_difference_mm3": [
+        0,
+        0
+      ]
+    }
+  ],
+  "3mf_sha256": "cc7aad9212c62ab9b02cfd5cfc120110718156da99fac76e435ffde99f047004"
+}

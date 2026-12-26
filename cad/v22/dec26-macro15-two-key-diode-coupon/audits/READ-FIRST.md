@@ -1,0 +1,9 @@
+# Two-key matrix / 1N4148 physical fit calibration
+Print the body upright with the original Z=0 underside on the build plate; use the same material/line width/layer as the intended keyboard. The 2mm flat gauge is separately oriented on its own underside. Do not add support until assessing the source support-free features.
+1. Fit both MX switches and actual Durock hotswap sockets. Do not remove or enlarge the Ø0.05 mathematical topology marker in CAD.
+2. Fit actual 1N4148 axial diode on each socket, stripe/cathode toward row. Check glass body and folded lead/terminal clearance; the exact installed terminal pose remains physically unresolved. Do not carve the prototype before photographing/recording any blockage.
+3. Seat 24 GA bare round copper in the native column trace, and independently in both row traces. Keep row/column crossings physically separate. Check continuity only through closed switch plus diode; verify no unintended net short.
+4. Place the 2mm flat gauge against the underside; verify no solder, diode or wire protrusion compresses the cover. Report glass diameter/length and close side-on actual terminal position if interference remains.
+Engineering calibration only, not released print kit.
+
+Native QA: source exact raw topology zero defects, 74,762 body triangles, exact both key Ø0.05 markers, entire Ø0.8 column and both row/crossover guards clear. Independent actual source-native central material section raster (0.1mm XY/0.2mm Z) found 0.024mm³ missing and 0.028mm³ added out of ~3144mm³; outer neighboring-cell strip omitted intentionally. Exact complex BRep difference was contradictory, so this is a sampled local comparison, not an exact material-equivalence claim. Photo-calibrated diode terminal pose is unresolved in CAD; the purpose of this physical coupon is to determine actual fit without altering the approved negative.

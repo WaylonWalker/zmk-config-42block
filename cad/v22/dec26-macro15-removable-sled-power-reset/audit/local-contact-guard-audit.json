@@ -1,0 +1,70 @@
+{
+  "scope": "actual V2 mechanical contacts localized to intended female tail only; electrical continuity not verified",
+  "contacts": {
+    "B+": {
+      "actual_female_contact_mm3": 0.013918814498125487,
+      "contact_outside_intended_tail_solder_region_mm3": 0.0,
+      "contact_bounds": [
+        -28.3800001,
+        -28.099999899999997,
+        -87.26750010000002,
+        -87.01249990000001,
+        11.872499900000001,
+        12.127500100003122
+      ]
+    },
+    "B-": {
+      "actual_female_contact_mm3": 0.013918805274927486,
+      "contact_outside_intended_tail_solder_region_mm3": 0.0,
+      "contact_bounds": [
+        -43.9000001,
+        -43.619999899999996,
+        -87.26750010000002,
+        -87.01249990000001,
+        11.872499900000001,
+        12.127500099999999
+      ]
+    },
+    "RST": {
+      "actual_female_contact_mm3": 0.013918814498125487,
+      "contact_outside_intended_tail_solder_region_mm3": 0.0,
+      "contact_bounds": [
+        -28.3800001,
+        -28.099999899999997,
+        -79.64750009999999,
+        -79.3924999,
+        11.872499900000001,
+        12.127500100003122
+      ]
+    },
+    "GND": {
+      "actual_female_contact_mm3": 0.013918814498125494,
+      "contact_outside_intended_tail_solder_region_mm3": 0.0,
+      "contact_bounds": [
+        -28.3800001,
+        -28.099999899999997,
+        -82.1875001,
+        -81.93249990000001,
+        11.872499900000001,
+        12.127500100003122
+      ]
+    }
+  },
+  "battery-positive-feed": {
+    "actual_pouch_positive_wire_guard_overlap_mm3": 0.0,
+    "measured_noncompression_envelope_guard_overlap_mm3": 0.07589563028540672,
+    "localized_overlap_bbox": [
+      -10.1500001,
+      -10.0499999,
+      -67.816776536283,
+      -65.4999999,
+      0.9354247688935394,
+      1.4645752311064604
+    ]
+  },
+  "battery-negative-direct": {
+    "actual_pouch_positive_wire_guard_overlap_mm3": 0.0,
+    "measured_noncompression_envelope_guard_overlap_mm3": 0.0,
+    "localized_overlap_bbox": null
+  }
+}

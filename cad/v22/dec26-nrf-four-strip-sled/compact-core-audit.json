@@ -1,0 +1,75 @@
+{
+  "scope": "compact provisional core and keeper, no mount lock or actual PCB bay fit claimed",
+  "details": {
+    "rail_bottom": 6.830000000000001,
+    "rail_top": 11.23,
+    "rail_span": 33.94,
+    "core_width": 20.04,
+    "front": -39.93,
+    "end": -5.99,
+    "stop_y": -6.24,
+    "mounts": false
+  },
+  "header": {
+    "pitch": 2.54,
+    "positions": 13,
+    "row_spacing": 15.24,
+    "width": 2.6,
+    "male_height": 2.5,
+    "female_height": 3.0,
+    "male_pin_d": 0.56,
+    "shoulder_d": 1.4,
+    "male_tail": 2.8,
+    "male_mating": 2.7,
+    "female_tail": 2.8,
+    "female_bore_d": 0.62,
+    "shoulder_clearance": 0.03,
+    "mating_face_gap": 0.75,
+    "board_top": 4.2,
+    "board_pad_standoff": 0.08,
+    "first_y": -38.14,
+    "center_x": -33
+  },
+  "main-core": {
+    "bbox": [
+      -43.019999999999996,
+      -22.98,
+      -39.93,
+      -5.990000000000002,
+      6.830000000000002,
+      11.23
+    ],
+    "mesh": {
+      "triangles": 1164,
+      "vertices": 584,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 688.4164523215146,
+      "topology_pass": true
+    }
+  },
+  "keeper-core": {
+    "bbox": [
+      -43.019999999999996,
+      -22.98,
+      -6.240000000000002,
+      -4.890000000000001,
+      7.2,
+      8.0
+    ],
+    "mesh": {
+      "triangles": 580,
+      "vertices": 292,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 15.28915038366592,
+      "topology_pass": true
+    }
+  }
+}

@@ -1,0 +1,16 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+        default_layer {
+            label = "Calibration";
+            bindings = <
+                &kp N1 &kp N2 &kp N3 &kp N4 &kp N5
+                &kp Q  &kp W  &kp E  &kp R  &kp T
+                &kp A  &kp S  &kp D  &kp F  &kp G
+            >;
+        };
+    };
+};

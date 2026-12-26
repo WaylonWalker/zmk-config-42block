@@ -1,0 +1,201 @@
+{
+  "scope": "Source-native split material guide: confirmed actual wire types, silicone OD assumed, measured CAD centerline not physical cut length",
+  "bare_material": "Craftwire USA 24 GA round 99.9% pure dead-soft copper",
+  "bare_nominal_diameter_mm": 0.5105592270625724,
+  "flex_material": "BNTECHGO super flexible silicone 30 AWG",
+  "flex_core_nominal_diameter_mm": 0.2546390029766585,
+  "flex_assumed_od_mm": 0.7,
+  "splice_guard_assumed_od_mm": 0.9,
+  "wires": {
+    "row-1": {
+      "pad": "D16",
+      "actual_bare_centerline_mm": 102.10484201765263,
+      "actual_flexible_centerline_mm": 94.62758440005291,
+      "splice_point_mm": [
+        -52.75,
+        1.5507697343582478,
+        0.8346534149557503
+      ],
+      "splice_guard_bounds_mm": [
+        -53.2,
+        -52.3,
+        0.8023346205604902,
+        2.2992048481560055,
+        0.1025969953705032,
+        1.5667098345409975
+      ],
+      "total_centerline_mm": 196.73242641770554,
+      "diode_lead_note": "Separate glass diode + formed leads connect each row (not a direct copper branch)"
+    },
+    "row-2": {
+      "pad": "D10",
+      "actual_bare_centerline_mm": 102.15088038414082,
+      "actual_flexible_centerline_mm": 110.51295248052352,
+      "splice_point_mm": [
+        -52.75,
+        20.53327560720977,
+        0.9079733104254122
+      ],
+      "splice_guard_bounds_mm": [
+        -53.2,
+        -52.3,
+        19.78984299854725,
+        21.27670821587229,
+        0.1665481705531609,
+        1.6493984502976635
+      ],
+      "total_centerline_mm": 212.66383286466444,
+      "diode_lead_note": "Separate glass diode + formed leads connect each row (not a direct copper branch)"
+    },
+    "row-3": {
+      "pad": "D8",
+      "actual_bare_centerline_mm": 102.19006470251934,
+      "actual_flexible_centerline_mm": 112.20292201690947,
+      "splice_point_mm": [
+        -52.75,
+        37.52355656004283,
+        0.9770655554526209
+      ],
+      "splice_guard_bounds_mm": [
+        -53.2,
+        -52.3,
+        36.78738103197741,
+        38.259732088108244,
+        0.23020259444346886,
+        1.723928516461773
+      ],
+      "total_centerline_mm": 214.39298671942882,
+      "diode_lead_note": "Separate glass diode + formed leads connect each row (not a direct copper branch)"
+    },
+    "column-1": {
+      "pad": "D2",
+      "actual_bare_centerline_mm": 62.255156630765214,
+      "actual_flexible_centerline_mm": 58.64033465731531,
+      "splice_point_mm": [
+        -44.9,
+        -27.246320169357535,
+        1.382106723119178
+      ],
+      "splice_guard_bounds_mm": [
+        -45.35,
+        -44.449999999999996,
+        -27.95783264289542,
+        -26.53480769581965,
+        0.7654625793863453,
+        1.9987508668520104
+      ],
+      "total_centerline_mm": 120.89549128808055,
+      "diode_lead_note": "Direct bare copper terminal taps, physical solder pose unverified"
+    },
+    "column-2": {
+      "pad": "D3",
+      "actual_bare_centerline_mm": 62.45636314530492,
+      "actual_flexible_centerline_mm": 73.48959716217507,
+      "splice_point_mm": [
+        -25.9,
+        -27.403079293589176,
+        1.568719529059451
+      ],
+      "splice_guard_bounds_mm": [
+        -26.349999999999998,
+        -25.45,
+        -28.15192455849323,
+        -26.654234028685117,
+        0.8614767788722844,
+        2.275962279246617
+      ],
+      "total_centerline_mm": 135.94596030748002,
+      "diode_lead_note": "Direct bare copper terminal taps, physical solder pose unverified"
+    },
+    "column-3": {
+      "pad": "D4",
+      "actual_bare_centerline_mm": 62.593895361638964,
+      "actual_flexible_centerline_mm": 88.71327201758882,
+      "splice_point_mm": [
+        -6.9,
+        -27.468629150101524,
+        1.7686291501015243
+      ],
+      "splice_guard_bounds_mm": [
+        -7.3500000000000005,
+        -6.45,
+        -28.2110912703474,
+        -26.72616702985565,
+        1.0261670298556496,
+        2.5110912703473995
+      ],
+      "total_centerline_mm": 151.3071673792278,
+      "diode_lead_note": "Direct bare copper terminal taps, physical solder pose unverified"
+    },
+    "column-4": {
+      "pad": "D5",
+      "actual_bare_centerline_mm": 62.68367234880258,
+      "actual_flexible_centerline_mm": 104.22578763692485,
+      "splice_point_mm": [
+        12.1,
+        -27.48,
+        1.94
+      ],
+      "splice_guard_bounds_mm": [
+        11.65,
+        12.549999999999999,
+        -28.2,
+        -26.759999999999998,
+        1.19,
+        2.69
+      ],
+      "total_centerline_mm": 166.90945998572744,
+      "diode_lead_note": "Direct bare copper terminal taps, physical solder pose unverified"
+    },
+    "column-5": {
+      "pad": "D6",
+      "actual_bare_centerline_mm": 62.7426983160884,
+      "actual_flexible_centerline_mm": 119.986387865293,
+      "splice_point_mm": [
+        31.1,
+        -27.466084074789574,
+        2.076806791315958
+      ],
+      "splice_guard_bounds_mm": [
+        30.650000000000002,
+        31.55,
+        -28.160653344616733,
+        -26.77151480496241,
+        1.3307879459460445,
+        2.822825636685872
+      ],
+      "total_centerline_mm": 182.72908618138143,
+      "diode_lead_note": "Direct bare copper terminal taps, physical solder pose unverified"
+    }
+  },
+  "splice_pairwise": {
+    "row-1 / row-2": 0.0,
+    "row-1 / row-3": 0.0,
+    "row-1 / column-1": 0.0,
+    "row-1 / column-2": 0.0,
+    "row-1 / column-3": 0.0,
+    "row-1 / column-4": 0.0,
+    "row-1 / column-5": 0.0,
+    "row-2 / row-3": 0.0,
+    "row-2 / column-1": 0.0,
+    "row-2 / column-2": 0.0,
+    "row-2 / column-3": 0.0,
+    "row-2 / column-4": 0.0,
+    "row-2 / column-5": 0.0,
+    "row-3 / column-1": 0.0,
+    "row-3 / column-2": 0.0,
+    "row-3 / column-3": 0.0,
+    "row-3 / column-4": 0.0,
+    "row-3 / column-5": 0.0,
+    "column-1 / column-2": 0.0,
+    "column-1 / column-3": 0.0,
+    "column-1 / column-4": 0.0,
+    "column-1 / column-5": 0.0,
+    "column-2 / column-3": 0.0,
+    "column-2 / column-4": 0.0,
+    "column-2 / column-5": 0.0,
+    "column-3 / column-4": 0.0,
+    "column-3 / column-5": 0.0,
+    "column-4 / column-5": 0.0
+  }
+}

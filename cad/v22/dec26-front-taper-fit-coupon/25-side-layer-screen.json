@@ -1,0 +1,114 @@
+{
+  "path": "25-side.stl",
+  "xy_resolution": 0.05,
+  "layer_height": 0.2,
+  "origin": [
+    0.025,
+    0.025,
+    0.1
+  ],
+  "printed_z_extent": 23.0,
+  "risk_layers": 13,
+  "worst_area_layers": [
+    {
+      "z_mm": 9.5,
+      "original_z_mm": 9.5,
+      "risk_area_mm2": 50.11000000000001,
+      "max_growth_mm": 4.354595273960601,
+      "largest_regions": [
+        {
+          "area_mm2": 50.11000000000001,
+          "max_growth_mm": 4.354595273960601,
+          "xy_mm": [
+            0.025,
+            11.975000000000001
+          ],
+          "region_span_xy_mm": [
+            9.0,
+            8.700000000000001
+          ]
+        }
+      ]
+    },
+    {
+      "z_mm": 14.1,
+      "original_z_mm": 14.1,
+      "risk_area_mm2": 0.21000000000000005,
+      "max_growth_mm": 0.21213203435596428,
+      "largest_regions": []
+    },
+    {
+      "z_mm": 14.3,
+      "original_z_mm": 14.3,
+      "risk_area_mm2": 0.20500000000000004,
+      "max_growth_mm": 0.21213203435596428,
+      "largest_regions": []
+    },
+    {
+      "z_mm": 14.5,
+      "original_z_mm": 14.5,
+      "risk_area_mm2": 0.18750000000000003,
+      "max_growth_mm": 0.21213203435596428,
+      "largest_regions": []
+    },
+    {
+      "z_mm": 14.9,
+      "original_z_mm": 14.9,
+      "risk_area_mm2": 0.17000000000000004,
+      "max_growth_mm": 0.21213203435596428,
+      "largest_regions": []
+    },
+    {
+      "z_mm": 14.700000000000001,
+      "original_z_mm": 14.700000000000001,
+      "risk_area_mm2": 0.13750000000000004,
+      "max_growth_mm": 0.21213203435596428,
+      "largest_regions": []
+    },
+    {
+      "z_mm": 15.1,
+      "original_z_mm": 15.1,
+      "risk_area_mm2": 0.10750000000000003,
+      "max_growth_mm": 0.21213203435596428,
+      "largest_regions": []
+    },
+    {
+      "z_mm": 15.5,
+      "original_z_mm": 15.5,
+      "risk_area_mm2": 0.10750000000000003,
+      "max_growth_mm": 0.21213203435596428,
+      "largest_regions": []
+    },
+    {
+      "z_mm": 15.3,
+      "original_z_mm": 15.3,
+      "risk_area_mm2": 0.10250000000000002,
+      "max_growth_mm": 0.21213203435596428,
+      "largest_regions": []
+    },
+    {
+      "z_mm": 16.1,
+      "original_z_mm": 16.1,
+      "risk_area_mm2": 0.07,
+      "max_growth_mm": 0.21213203435596428,
+      "largest_regions": []
+    },
+    {
+      "z_mm": 15.9,
+      "original_z_mm": 15.9,
+      "risk_area_mm2": 0.05000000000000001,
+      "max_growth_mm": 0.21213203435596428,
+      "largest_regions": []
+    },
+    {
+      "z_mm": 15.700000000000001,
+      "original_z_mm": 15.700000000000001,
+      "risk_area_mm2": 0.04000000000000001,
+      "max_growth_mm": 0.20615528128088306,
+      "largest_regions": []
+    }
+  ],
+  "max_growth": 4.354595273960601,
+  "downward_beyond_45_deg_area_mm2": 59.64372253417969,
+  "downward_horizontal_area_mm2": 55.42797088623047
+}

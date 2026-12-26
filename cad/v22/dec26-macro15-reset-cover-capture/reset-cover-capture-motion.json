@@ -1,0 +1,186 @@
+{
+  "scope": "actual current reset-harness case native source locator and new captured cover. No independent screw, no flex assumed. Source switch envelope representative, actual reset probe test required.",
+  "vertical_play_samples": [
+    {
+      "dz_mm": -0.2,
+      "case_overlap_mm3": 0,
+      "cover_overlap_mm3": 26.543629608636806
+    },
+    {
+      "dz_mm": -0.1,
+      "case_overlap_mm3": 0,
+      "cover_overlap_mm3": 13.271814804318401
+    },
+    {
+      "dz_mm": 0,
+      "case_overlap_mm3": 0,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dz_mm": 0.1,
+      "case_overlap_mm3": 0.8575630034938664,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dz_mm": 0.2,
+      "case_overlap_mm3": 2.152686031687468,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dz_mm": 0.3,
+      "case_overlap_mm3": 3.837731912401553,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dz_mm": 0.4,
+      "case_overlap_mm3": 7.007024836544664,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dz_mm": 0.5,
+      "case_overlap_mm3": 11.09783327317128,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dz_mm": 0.6,
+      "case_overlap_mm3": 16.665008684375895,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dz_mm": 0.75,
+      "case_overlap_mm3": 25.116863238606808,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dz_mm": 1,
+      "case_overlap_mm3": 39.57693403176492,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dz_mm": 1.5,
+      "case_overlap_mm3": 65.74637043699742,
+      "cover_overlap_mm3": 0
+    }
+  ],
+  "lateral_play_samples": [
+    {
+      "dx": 0.1,
+      "dy": 0,
+      "case_overlap_mm3": 0,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dx": 0.2,
+      "dy": 0,
+      "case_overlap_mm3": 2.855591392875287,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dx": 0.3,
+      "dy": 0,
+      "case_overlap_mm3": 8.668813493578632,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dx": -0.1,
+      "dy": 0,
+      "case_overlap_mm3": 0,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dx": -0.2,
+      "dy": 0,
+      "case_overlap_mm3": 0.8620712144993695,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dx": -0.3,
+      "dy": 0,
+      "case_overlap_mm3": 3.740877877231654,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dx": 0,
+      "dy": 0.1,
+      "case_overlap_mm3": 0,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dx": 0,
+      "dy": 0.2,
+      "case_overlap_mm3": 2.547324066803892,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dx": 0,
+      "dy": 0.3,
+      "case_overlap_mm3": 7.703249525689603,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dx": 0,
+      "dy": -0.1,
+      "case_overlap_mm3": 0,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dx": 0,
+      "dy": -0.2,
+      "case_overlap_mm3": 3.1635629729294874,
+      "cover_overlap_mm3": 0
+    },
+    {
+      "dx": 0,
+      "dy": -0.3,
+      "case_overlap_mm3": 9.591398914556663,
+      "cover_overlap_mm3": 0
+    }
+  ],
+  "yaw_samples": [
+    {
+      "degrees": -3,
+      "case_overlap_mm3": 0.2210478409265769
+    },
+    {
+      "degrees": -2,
+      "case_overlap_mm3": 0.08024172929563773
+    },
+    {
+      "degrees": -1,
+      "case_overlap_mm3": 0
+    },
+    {
+      "degrees": 1,
+      "case_overlap_mm3": 0.008020085473329703
+    },
+    {
+      "degrees": 2,
+      "case_overlap_mm3": 0.6161921418280999
+    },
+    {
+      "degrees": 3,
+      "case_overlap_mm3": 1.3924616642896952
+    }
+  ],
+  "approximate_flat_capture_contact_area_mm2": 132.71814804318433,
+  "tool_approach": [
+    {
+      "probe_d_mm": 2.0,
+      "cover_overlap_mm3": 0,
+      "holder_overlap_mm3": 0,
+      "at_stem_contact_mm3": 1.0995574287564258
+    },
+    {
+      "probe_d_mm": 3.0,
+      "cover_overlap_mm3": 0,
+      "holder_overlap_mm3": 0,
+      "at_stem_contact_mm3": 2.474004214701961
+    },
+    {
+      "probe_d_mm": 4.0,
+      "cover_overlap_mm3": 0,
+      "holder_overlap_mm3": 0,
+      "at_stem_contact_mm3": 3.5625660691708205
+    }
+  ]
+}

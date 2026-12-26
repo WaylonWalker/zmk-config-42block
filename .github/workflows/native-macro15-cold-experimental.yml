@@ -1,0 +1,49 @@
+name: Experimental latest Macro15 cold native proof
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/portajohn-v22-native]
+    paths:
+      - 'cad/v22/dec26-macro15-latest-cold-source/**'
+      - '.github/workflows/native-macro15-cold-experimental.yml'
+permissions:
+  contents: read
+concurrency:
+  group: native-macro15-cold-experimental-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  cold-native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: cad/v22/native-proof-ci/requirements.txt
+      - run: python -m pip install -r cad/v22/native-proof-ci/requirements.txt
+      - shell: bash
+        run: |
+          set -euo pipefail
+          python -u cad/v22/dec26-macro15-latest-cold-source/latest_cold.py --output macro15-proof | tee macro15-cold.log
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: experimental-macro15-latest-direct
+          path: macro15-proof/
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: experimental-macro15-cold-diagnostic
+          path: |
+            macro15-cold.log
+            macro15-proof/proof.json
+            macro15-proof/cold-base-native-audit.json
+          if-no-files-found: warn
+          retention-days: 5

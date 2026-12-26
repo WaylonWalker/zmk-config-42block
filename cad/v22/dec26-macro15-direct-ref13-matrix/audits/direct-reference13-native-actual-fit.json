@@ -1,0 +1,1103 @@
+{
+  "scope": "Native source-axis bus and provisional nRF staging only; no board or switch pin termination; physical fit unverified; exact actual body/positive clearance and intended reference pad gold contact only, physical prototype not verified",
+  "wire_od_mm": 0.7,
+  "guard_od_mm": 0.8,
+  "paths": {
+    "row-1": {
+      "control_points": [
+        [
+          45.5,
+          6,
+          0.45
+        ],
+        [
+          -52.75,
+          6,
+          0.45
+        ],
+        [
+          -52.75,
+          2,
+          0.45
+        ],
+        [
+          -52.75,
+          -6,
+          7.3
+        ],
+        [
+          -52.75,
+          -32,
+          7.3
+        ],
+        [
+          -25.1,
+          -32,
+          7.3
+        ],
+        [
+          -25.1,
+          -37.5,
+          7.3
+        ],
+        [
+          -25.1,
+          -41,
+          0.5
+        ],
+        [
+          -25.1,
+          -56.7,
+          0.5
+        ],
+        [
+          -28.38,
+          -59.2,
+          0.5
+        ]
+      ],
+      "length_mm": 237.48242641770554,
+      "main_length_mm": 196.73242641770554,
+      "branch_lengths_mm": [
+        8.15,
+        8.15,
+        8.15,
+        8.15,
+        8.15
+      ],
+      "branch_join_mm3": [
+        0.17155879702941104,
+        0.1715587970275499,
+        0.1715587970252261,
+        0.17155879702294458,
+        0.17155879702194995
+      ],
+      "minimum_arc_radius_mm": 1.5999999999999999,
+      "actual_arc_radii_mm": [
+        1.6,
+        1.5999999999999999,
+        1.5999999999999999,
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        1.6
+      ],
+      "actual_branch_points": [
+        [
+          [
+            -31.1,
+            -2,
+            0.45
+          ],
+          [
+            -31.1,
+            6.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            -12.1,
+            -2,
+            0.45
+          ],
+          [
+            -12.1,
+            6.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            6.9,
+            -2,
+            0.45
+          ],
+          [
+            6.9,
+            6.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            25.9,
+            -2,
+            0.45
+          ],
+          [
+            25.9,
+            6.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            44.9,
+            -2,
+            0.45
+          ],
+          [
+            44.9,
+            6.15,
+            0.45
+          ]
+        ]
+      ],
+      "source_staging_z_mm": 0.5,
+      "joint_proxy": {
+        "pad": "D16",
+        "center_xy_mm": [
+          -28.38,
+          -59.2
+        ],
+        "wire_core_od_mm": 0.4,
+        "solder_cone_base_od_mm": 0.7,
+        "solder_cone_top_od_mm": 1.5,
+        "length_mm": 3.6,
+        "scope": "source-reference terminal proxy; physical board and solder geometry unverified"
+      }
+    },
+    "row-2": {
+      "control_points": [
+        [
+          45.5,
+          25,
+          0.45
+        ],
+        [
+          -52.75,
+          25,
+          0.45
+        ],
+        [
+          -52.75,
+          21,
+          0.45
+        ],
+        [
+          -52.75,
+          13,
+          8.3
+        ],
+        [
+          -52.75,
+          -32,
+          8.3
+        ],
+        [
+          -26.3,
+          -32,
+          8.3
+        ],
+        [
+          -26.3,
+          -37.5,
+          8.3
+        ],
+        [
+          -26.3,
+          -41,
+          0.5
+        ],
+        [
+          -26.3,
+          -54.16,
+          0.5
+        ],
+        [
+          -28.38,
+          -56.66,
+          0.5
+        ]
+      ],
+      "length_mm": 253.41383286466444,
+      "main_length_mm": 212.66383286466444,
+      "branch_lengths_mm": [
+        8.149999999999999,
+        8.149999999999999,
+        8.149999999999999,
+        8.149999999999999,
+        8.149999999999999
+      ],
+      "branch_join_mm3": [
+        0.17155879702903376,
+        0.17155879702717222,
+        0.17155879702485,
+        0.17155879702256843,
+        0.17155879702157342
+      ],
+      "minimum_arc_radius_mm": 1.5999999999999999,
+      "actual_arc_radii_mm": [
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        1.5999999999999999
+      ],
+      "actual_branch_points": [
+        [
+          [
+            -31.1,
+            17,
+            0.45
+          ],
+          [
+            -31.1,
+            25.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            -12.1,
+            17,
+            0.45
+          ],
+          [
+            -12.1,
+            25.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            6.9,
+            17,
+            0.45
+          ],
+          [
+            6.9,
+            25.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            25.9,
+            17,
+            0.45
+          ],
+          [
+            25.9,
+            25.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            44.9,
+            17,
+            0.45
+          ],
+          [
+            44.9,
+            25.15,
+            0.45
+          ]
+        ]
+      ],
+      "source_staging_z_mm": 0.5,
+      "joint_proxy": {
+        "pad": "D10",
+        "center_xy_mm": [
+          -28.38,
+          -56.66
+        ],
+        "wire_core_od_mm": 0.4,
+        "solder_cone_base_od_mm": 0.7,
+        "solder_cone_top_od_mm": 1.5,
+        "length_mm": 3.6,
+        "scope": "source-reference terminal proxy; physical board and solder geometry unverified"
+      }
+    },
+    "row-3": {
+      "control_points": [
+        [
+          45.5,
+          42,
+          0.45
+        ],
+        [
+          -52.75,
+          42,
+          0.45
+        ],
+        [
+          -52.75,
+          38,
+          0.45
+        ],
+        [
+          -52.75,
+          30,
+          9.3
+        ],
+        [
+          -52.75,
+          -32,
+          9.3
+        ],
+        [
+          -45.6,
+          -32,
+          9.3
+        ],
+        [
+          -45.6,
+          -37.5,
+          9.3
+        ],
+        [
+          -45.6,
+          -41,
+          0.5
+        ],
+        [
+          -45.6,
+          -56.7,
+          0.5
+        ],
+        [
+          -43.62,
+          -59.2,
+          0.5
+        ]
+      ],
+      "length_mm": 245.14298671942882,
+      "main_length_mm": 214.39298671942882,
+      "branch_lengths_mm": [
+        6.149999999999999,
+        6.149999999999999,
+        6.149999999999999,
+        6.149999999999999,
+        6.149999999999999
+      ],
+      "branch_join_mm3": [
+        0.17155879702887455,
+        0.17155879702701315,
+        0.17155879702469104,
+        0.17155879702240961,
+        0.17155879702141488
+      ],
+      "minimum_arc_radius_mm": 1.5999999999999999,
+      "actual_arc_radii_mm": [
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        1.6,
+        1.5999999999999999,
+        1.5999999999999999,
+        1.6
+      ],
+      "actual_branch_points": [
+        [
+          [
+            -31.1,
+            36,
+            0.45
+          ],
+          [
+            -31.1,
+            42.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            -12.1,
+            36,
+            0.45
+          ],
+          [
+            -12.1,
+            42.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            6.9,
+            36,
+            0.45
+          ],
+          [
+            6.9,
+            42.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            25.9,
+            36,
+            0.45
+          ],
+          [
+            25.9,
+            42.15,
+            0.45
+          ]
+        ],
+        [
+          [
+            44.9,
+            36,
+            0.45
+          ],
+          [
+            44.9,
+            42.15,
+            0.45
+          ]
+        ]
+      ],
+      "source_staging_z_mm": 0.5,
+      "joint_proxy": {
+        "pad": "D8",
+        "center_xy_mm": [
+          -43.62,
+          -59.2
+        ],
+        "wire_core_od_mm": 0.4,
+        "solder_cone_base_od_mm": 0.7,
+        "solder_cone_top_od_mm": 1.5,
+        "length_mm": 3.6,
+        "scope": "source-reference terminal proxy; physical board and solder geometry unverified"
+      }
+    },
+    "column-1": {
+      "control_points": [
+        [
+          -44.9,
+          35,
+          1.3
+        ],
+        [
+          -44.9,
+          -27,
+          1.3
+        ],
+        [
+          -44.9,
+          -30,
+          2.3
+        ],
+        [
+          -44.9,
+          -33.4,
+          2.3
+        ],
+        [
+          -51.6,
+          -33.4,
+          2.3
+        ],
+        [
+          -51.6,
+          -37.5,
+          2.3
+        ],
+        [
+          -51.6,
+          -41,
+          0.5
+        ],
+        [
+          -51.6,
+          -71.94,
+          0.5
+        ],
+        [
+          -43.62,
+          -74.44,
+          0.5
+        ]
+      ],
+      "length_mm": 120.89549128808055,
+      "main_length_mm": 120.89549128808055,
+      "branch_lengths_mm": [],
+      "branch_join_mm3": [],
+      "minimum_arc_radius_mm": 1.5299999999999996,
+      "actual_arc_radii_mm": [
+        1.6,
+        1.6,
+        1.5299999999999996,
+        1.6,
+        1.6,
+        1.6,
+        1.5999999999999999
+      ],
+      "actual_branch_points": [],
+      "source_staging_z_mm": 0.5,
+      "joint_proxy": {
+        "pad": "D2",
+        "center_xy_mm": [
+          -43.62,
+          -74.44
+        ],
+        "wire_core_od_mm": 0.4,
+        "solder_cone_base_od_mm": 0.7,
+        "solder_cone_top_od_mm": 1.5,
+        "length_mm": 3.6,
+        "scope": "source-reference terminal proxy; physical board and solder geometry unverified"
+      }
+    },
+    "column-2": {
+      "control_points": [
+        [
+          -25.9,
+          35,
+          1.3
+        ],
+        [
+          -25.9,
+          -27,
+          1.3
+        ],
+        [
+          -25.9,
+          -30,
+          3.3
+        ],
+        [
+          -25.9,
+          -33.4,
+          3.3
+        ],
+        [
+          -50.4,
+          -33.4,
+          3.3
+        ],
+        [
+          -50.4,
+          -37.5,
+          3.3
+        ],
+        [
+          -50.4,
+          -41,
+          0.5
+        ],
+        [
+          -50.4,
+          -69.4,
+          0.5
+        ],
+        [
+          -43.62,
+          -71.9,
+          0.5
+        ]
+      ],
+      "length_mm": 135.94596030748002,
+      "main_length_mm": 135.94596030748002,
+      "branch_lengths_mm": [],
+      "branch_join_mm3": [],
+      "minimum_arc_radius_mm": 1.5299999999999996,
+      "actual_arc_radii_mm": [
+        1.6,
+        1.6,
+        1.5299999999999996,
+        1.6,
+        1.6,
+        1.6,
+        1.5999999999999999
+      ],
+      "actual_branch_points": [],
+      "source_staging_z_mm": 0.5,
+      "joint_proxy": {
+        "pad": "D3",
+        "center_xy_mm": [
+          -43.62,
+          -71.9
+        ],
+        "wire_core_od_mm": 0.4,
+        "solder_cone_base_od_mm": 0.7,
+        "solder_cone_top_od_mm": 1.5,
+        "length_mm": 3.6,
+        "scope": "source-reference terminal proxy; physical board and solder geometry unverified"
+      }
+    },
+    "column-3": {
+      "control_points": [
+        [
+          -6.9,
+          35,
+          1.3
+        ],
+        [
+          -6.9,
+          -27,
+          1.3
+        ],
+        [
+          -6.9,
+          -30,
+          4.3
+        ],
+        [
+          -6.9,
+          -33.4,
+          4.3
+        ],
+        [
+          -49.2,
+          -33.4,
+          4.3
+        ],
+        [
+          -49.2,
+          -37.5,
+          4.3
+        ],
+        [
+          -49.2,
+          -41,
+          0.5
+        ],
+        [
+          -49.2,
+          -66.86,
+          0.5
+        ],
+        [
+          -43.62,
+          -69.36,
+          0.5
+        ]
+      ],
+      "length_mm": 151.3071673792278,
+      "main_length_mm": 151.3071673792278,
+      "branch_lengths_mm": [],
+      "branch_join_mm3": [],
+      "minimum_arc_radius_mm": 1.5299999999999996,
+      "actual_arc_radii_mm": [
+        1.6,
+        1.6,
+        1.5299999999999996,
+        1.6,
+        1.6,
+        1.6,
+        1.6
+      ],
+      "actual_branch_points": [],
+      "source_staging_z_mm": 0.5,
+      "joint_proxy": {
+        "pad": "D4",
+        "center_xy_mm": [
+          -43.62,
+          -69.36
+        ],
+        "wire_core_od_mm": 0.4,
+        "solder_cone_base_od_mm": 0.7,
+        "solder_cone_top_od_mm": 1.5,
+        "length_mm": 3.6,
+        "scope": "source-reference terminal proxy; physical board and solder geometry unverified"
+      }
+    },
+    "column-4": {
+      "control_points": [
+        [
+          12.1,
+          35,
+          1.3
+        ],
+        [
+          12.1,
+          -27,
+          1.3
+        ],
+        [
+          12.1,
+          -30,
+          5.3
+        ],
+        [
+          12.1,
+          -33.4,
+          5.3
+        ],
+        [
+          -48.0,
+          -33.4,
+          5.3
+        ],
+        [
+          -48.0,
+          -37.5,
+          5.3
+        ],
+        [
+          -48.0,
+          -41,
+          0.5
+        ],
+        [
+          -48.0,
+          -64.32,
+          0.5
+        ],
+        [
+          -43.62,
+          -66.82,
+          0.5
+        ]
+      ],
+      "length_mm": 166.90945998572744,
+      "main_length_mm": 166.90945998572744,
+      "branch_lengths_mm": [],
+      "branch_join_mm3": [],
+      "minimum_arc_radius_mm": 1.5299999999999996,
+      "actual_arc_radii_mm": [
+        1.6,
+        1.6,
+        1.5299999999999996,
+        1.6,
+        1.6,
+        1.6,
+        1.6
+      ],
+      "actual_branch_points": [],
+      "source_staging_z_mm": 0.5,
+      "joint_proxy": {
+        "pad": "D5",
+        "center_xy_mm": [
+          -43.62,
+          -66.82
+        ],
+        "wire_core_od_mm": 0.4,
+        "solder_cone_base_od_mm": 0.7,
+        "solder_cone_top_od_mm": 1.5,
+        "length_mm": 3.6,
+        "scope": "source-reference terminal proxy; physical board and solder geometry unverified"
+      }
+    },
+    "column-5": {
+      "control_points": [
+        [
+          31.1,
+          35,
+          1.3
+        ],
+        [
+          31.1,
+          -27,
+          1.3
+        ],
+        [
+          31.1,
+          -30,
+          6.3
+        ],
+        [
+          31.1,
+          -33.4,
+          6.3
+        ],
+        [
+          -46.8,
+          -33.4,
+          6.3
+        ],
+        [
+          -46.8,
+          -37.5,
+          6.3
+        ],
+        [
+          -46.8,
+          -41,
+          0.5
+        ],
+        [
+          -46.8,
+          -61.78,
+          0.5
+        ],
+        [
+          -43.62,
+          -64.28,
+          0.5
+        ]
+      ],
+      "length_mm": 182.72908618138143,
+      "main_length_mm": 182.72908618138143,
+      "branch_lengths_mm": [],
+      "branch_join_mm3": [],
+      "minimum_arc_radius_mm": 1.5299999999999996,
+      "actual_arc_radii_mm": [
+        1.6,
+        1.6,
+        1.5299999999999996,
+        1.6,
+        1.6,
+        1.6,
+        1.6
+      ],
+      "actual_branch_points": [],
+      "source_staging_z_mm": 0.5,
+      "joint_proxy": {
+        "pad": "D6",
+        "center_xy_mm": [
+          -43.62,
+          -64.28
+        ],
+        "wire_core_od_mm": 0.4,
+        "solder_cone_base_od_mm": 0.7,
+        "solder_cone_top_od_mm": 1.5,
+        "length_mm": 3.6,
+        "scope": "source-reference terminal proxy; physical board and solder geometry unverified"
+      }
+    }
+  },
+  "pairwise_guard_overlaps": {
+    "row-1 / row-2": 0.0,
+    "row-1 / row-3": 0.0,
+    "row-1 / column-1": 0.0,
+    "row-1 / column-2": 0.0,
+    "row-1 / column-3": 0.0,
+    "row-1 / column-4": 0.0,
+    "row-1 / column-5": 0.0,
+    "row-2 / row-3": 0.0,
+    "row-2 / column-1": 0.0,
+    "row-2 / column-2": 0.0,
+    "row-2 / column-3": 0.0,
+    "row-2 / column-4": 0.0,
+    "row-2 / column-5": 0.0,
+    "row-3 / column-1": 0.0,
+    "row-3 / column-2": 0.0,
+    "row-3 / column-3": 0.0,
+    "row-3 / column-4": 0.0,
+    "row-3 / column-5": 0.0,
+    "column-1 / column-2": 0.0,
+    "column-1 / column-3": 0.0,
+    "column-1 / column-4": 0.0,
+    "column-1 / column-5": 0.0,
+    "column-2 / column-3": 0.0,
+    "column-2 / column-4": 0.0,
+    "column-2 / column-5": 0.0,
+    "column-3 / column-4": 0.0,
+    "column-3 / column-5": 0.0,
+    "column-4 / column-5": 0.0
+  },
+  "fit_proof_complete": true,
+  "actual_native_input_sha256": {
+    "case": "93bb80b0c886cbe642edc04b4f291087beb1bfec0f5c88efd2c8f8e6ffa95ddb",
+    "bottom-cover": "83c0e917f4d23e1eeb9b16f444892bda8c3d91a3449e10f3dcdc8efd38338ca3",
+    "battery-door": "666fdfcd2f4b4307036bda72856a9e5edbd0e3f77a362c79b5551944de4c217b",
+    "all-five-common-SHCS": "7959c01372deb2e44dbd6bdb7fc10820f50e44c79ed3c422ca3640b6140dbde8",
+    "measured-pack-REVIEW": "a0f2bcc368b1e11b6ee13b1224238d96f31fde4db60214bd7d54e1df6ebf4daf",
+    "macro-nrf-holder": "e289dbd69fff801a98a48b862aba9198e94fd838df3dc7f49a204d47f9b2306f",
+    "ref13-macro-pcb": "f4cf846147db036de4f151f95ba34748052882019c0d3d54d3f6046f643d3668",
+    "ref13-macro-metal": "f12f63b54a4017ec1a1071441cadd2b924b828a2434e786ed22cb3a1202efc1f",
+    "ref13-macro-chip": "26bba3b520cea4fde679276039602e72118ad9b63e0af68b66c317beb7c4044d",
+    "ref13-macro-cream": "78eed659e6e4bca6826c0ef0383acf33250df7a42da48b642129362b4ca9b1a6",
+    "battery-positive-feed-guard": "b7bd0c37d4c5096dad201a9285b697201ae5358218e73f3ba4d5233cacb8426d",
+    "switch-positive-return-guard": "f1d6132da8e043b83fe74702bbbfd46b6c526570b157d3022d9903873dfb0195",
+    "battery-negative-direct-guard": "deb90bf02e93010b70f535d6285d5384fa32cd677ba711bceb9a88fe943a3478",
+    "ref13-macro-gold": "8a7cb7ae4a51c20f2807b6b43c5fa915acd9ae1a4c1ec825ec15fe811d62421e"
+  },
+  "actual_batches": {
+    "case": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "bottom-cover": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "battery-door": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "all-five-common-SHCS": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "measured-pack-REVIEW": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "macro-nrf-holder": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "ref13-macro-pcb": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "ref13-macro-metal": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "ref13-macro-chip": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "ref13-macro-cream": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "battery-positive-feed-guard": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "switch-positive-return-guard": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "battery-negative-direct-guard": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.0
+    },
+    "target-gold": {
+      "insulated_guard_overlap_mm3": 0.0,
+      "joint_proxy_overlap_mm3": 0.15253466068133678,
+      "target_contacts": {
+        "row-1": {
+          "pad": "D16",
+          "total_gold_mm3": 0.01906683258516955,
+          "intended_local_target_gold_mm3": 0.01906683258516955,
+          "other_gold_mm3": 0
+        },
+        "row-2": {
+          "pad": "D10",
+          "total_gold_mm3": 0.01906683258516955,
+          "intended_local_target_gold_mm3": 0.01906683258516955,
+          "other_gold_mm3": 0
+        },
+        "row-3": {
+          "pad": "D8",
+          "total_gold_mm3": 0.01906683258516628,
+          "intended_local_target_gold_mm3": 0.01906683258516628,
+          "other_gold_mm3": 0
+        },
+        "column-1": {
+          "pad": "D2",
+          "total_gold_mm3": 0.01906683258516629,
+          "intended_local_target_gold_mm3": 0.01906683258516629,
+          "other_gold_mm3": 0
+        },
+        "column-2": {
+          "pad": "D3",
+          "total_gold_mm3": 0.019066832585166296,
+          "intended_local_target_gold_mm3": 0.019066832585166296,
+          "other_gold_mm3": 0
+        },
+        "column-3": {
+          "pad": "D4",
+          "total_gold_mm3": 0.01906683258516629,
+          "intended_local_target_gold_mm3": 0.01906683258516629,
+          "other_gold_mm3": 0
+        },
+        "column-4": {
+          "pad": "D5",
+          "total_gold_mm3": 0.019066832585166296,
+          "intended_local_target_gold_mm3": 0.019066832585166296,
+          "other_gold_mm3": 0
+        },
+        "column-5": {
+          "pad": "D6",
+          "total_gold_mm3": 0.019066832585166282,
+          "intended_local_target_gold_mm3": 0.019066832585166282,
+          "other_gold_mm3": 0
+        }
+      }
+    }
+  },
+  "joint_cross_net_overlaps": {
+    "row-1 / row-2": 0.0,
+    "row-1 / row-3": 0.0,
+    "row-1 / column-1": 0.0,
+    "row-1 / column-2": 0.0,
+    "row-1 / column-3": 0.0,
+    "row-1 / column-4": 0.0,
+    "row-1 / column-5": 0.0,
+    "row-2 / row-1": 0.0,
+    "row-2 / row-3": 0.0,
+    "row-2 / column-1": 0.0,
+    "row-2 / column-2": 0.0,
+    "row-2 / column-3": 0.0,
+    "row-2 / column-4": 0.0,
+    "row-2 / column-5": 0.0,
+    "row-3 / row-1": 0.0,
+    "row-3 / row-2": 0.0,
+    "row-3 / column-1": 0.0,
+    "row-3 / column-2": 0.0,
+    "row-3 / column-3": 0.0,
+    "row-3 / column-4": 0.0,
+    "row-3 / column-5": 0.0,
+    "column-1 / row-1": 0.0,
+    "column-1 / row-2": 0.0,
+    "column-1 / row-3": 0.0,
+    "column-1 / column-2": 0.0,
+    "column-1 / column-3": 0.0,
+    "column-1 / column-4": 0.0,
+    "column-1 / column-5": 0.0,
+    "column-2 / row-1": 0.0,
+    "column-2 / row-2": 0.0,
+    "column-2 / row-3": 0.0,
+    "column-2 / column-1": 0.0,
+    "column-2 / column-3": 0.0,
+    "column-2 / column-4": 0.0,
+    "column-2 / column-5": 0.0,
+    "column-3 / row-1": 0.0,
+    "column-3 / row-2": 0.0,
+    "column-3 / row-3": 0.0,
+    "column-3 / column-1": 0.0,
+    "column-3 / column-2": 0.0,
+    "column-3 / column-4": 0.0,
+    "column-3 / column-5": 0.0,
+    "column-4 / row-1": 0.0,
+    "column-4 / row-2": 0.0,
+    "column-4 / row-3": 0.0,
+    "column-4 / column-1": 0.0,
+    "column-4 / column-2": 0.0,
+    "column-4 / column-3": 0.0,
+    "column-4 / column-5": 0.0,
+    "column-5 / row-1": 0.0,
+    "column-5 / row-2": 0.0,
+    "column-5 / row-3": 0.0,
+    "column-5 / column-1": 0.0,
+    "column-5 / column-2": 0.0,
+    "column-5 / column-3": 0.0,
+    "column-5 / column-4": 0.0
+  },
+  "joint_pairwise_overlaps": {
+    "row-1 / row-2": 0.0,
+    "row-1 / row-3": 0.0,
+    "row-1 / column-1": 0.0,
+    "row-1 / column-2": 0.0,
+    "row-1 / column-3": 0.0,
+    "row-1 / column-4": 0.0,
+    "row-1 / column-5": 0.0,
+    "row-2 / row-3": 0.0,
+    "row-2 / column-1": 0.0,
+    "row-2 / column-2": 0.0,
+    "row-2 / column-3": 0.0,
+    "row-2 / column-4": 0.0,
+    "row-2 / column-5": 0.0,
+    "row-3 / column-1": 0.0,
+    "row-3 / column-2": 0.0,
+    "row-3 / column-3": 0.0,
+    "row-3 / column-4": 0.0,
+    "row-3 / column-5": 0.0,
+    "column-1 / column-2": 0.0,
+    "column-1 / column-3": 0.0,
+    "column-1 / column-4": 0.0,
+    "column-1 / column-5": 0.0,
+    "column-2 / column-3": 0.0,
+    "column-2 / column-4": 0.0,
+    "column-2 / column-5": 0.0,
+    "column-3 / column-4": 0.0,
+    "column-3 / column-5": 0.0,
+    "column-4 / column-5": 0.0
+  }
+}

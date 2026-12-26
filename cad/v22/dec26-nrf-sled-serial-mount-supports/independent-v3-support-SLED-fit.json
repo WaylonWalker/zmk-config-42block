@@ -1,0 +1,18 @@
+{
+  "scope": "actual latest native sled mount case BRep. Exact local body crop contains entire support XY and its extraction envelopes with >1mm margin. No source changes. Actual fit, not physical print.",
+  "battery": {
+    "actual_sled_mount_case_overlap_mm3": 0,
+    "exact_minimum_distance_mm": 0.1999999999999993,
+    "full_downward_extraction_sweep_overlap_mm3": 0,
+    "contact_plus_0p3_mm3": 43.70346457922895,
+    "crop_xy_margin_mm": 3.0
+  },
+  "nrf": {
+    "actual_sled_mount_case_overlap_mm3": 0,
+    "exact_minimum_distance_mm": 0.1999999999999993,
+    "full_downward_extraction_sweep_overlap_mm3": 0,
+    "contact_plus_0p3_mm3": 41.043228550296334,
+    "crop_xy_margin_mm": 3.0
+  },
+  "actual_native_combined_support_overlap_mm3": 0
+}

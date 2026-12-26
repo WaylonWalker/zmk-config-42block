@@ -1,0 +1,94 @@
+{
+  "scope": "native round machine pin housing and metal representation, uncertain photo dimensions; no physical contact/solder/purchased stack guarantee",
+  "params": {
+    "pitch": 2.54,
+    "positions": 13,
+    "row_spacing": 15.24,
+    "width": 2.6,
+    "male_height": 2.5,
+    "female_height": 3.0,
+    "male_pin_d": 0.56,
+    "shoulder_d": 1.4,
+    "male_tail": 2.8,
+    "male_mating": 2.7,
+    "female_tail": 2.8,
+    "female_bore_d": 0.62,
+    "shoulder_clearance": 0.03,
+    "mating_face_gap": 0.75,
+    "board_top": 4.2,
+    "board_pad_standoff": 0.08,
+    "first_y": -87.14,
+    "center_x": -36.0
+  },
+  "stack_mm": {
+    "pcb_top": 4.2,
+    "male_face": 6.78,
+    "female_base": 7.53,
+    "female_top": 10.530000000000001,
+    "tail_tip": 13.330000000000002,
+    "nominal_mating_engagement": 1.9500000000000002
+  },
+  "groups": {
+    "male-housing": {
+      "native_solids": 2,
+      "raw": {
+        "triangles": 14832,
+        "vertices": 7368,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 2,
+        "mesh_signed_volume_mm3": 323.2889657076212,
+        "topology_pass": false
+      }
+    },
+    "female-housing": {
+      "native_solids": 2,
+      "raw": {
+        "triangles": 14832,
+        "vertices": 7368,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 2,
+        "mesh_signed_volume_mm3": 387.9466971866659,
+        "topology_pass": false
+      }
+    },
+    "male-metal": {
+      "native_solids": 26,
+      "raw": {
+        "triangles": 124384,
+        "vertices": 62244,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 26,
+        "mesh_signed_volume_mm3": 124.61842056994858,
+        "topology_pass": false
+      }
+    },
+    "female-metal": {
+      "native_solids": 26,
+      "raw": {
+        "triangles": 124384,
+        "vertices": 62244,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 26,
+        "mesh_signed_volume_mm3": 106.0426429544983,
+        "topology_pass": false
+      }
+    }
+  },
+  "male_metal_housing_overlap": 0,
+  "female_metal_housing_overlap": 0,
+  "mated_male_female_metal_overlap": 0,
+  "mated_plastics_overlap": 0,
+  "male_pin_female_housing_overlap": 0
+}

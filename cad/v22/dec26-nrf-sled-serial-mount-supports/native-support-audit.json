@@ -1,0 +1,29 @@
+{
+  "roof_print_z": 11.289999999999928,
+  "gap": 0.2,
+  "supports": [
+    {
+      "support_case_overlap": 0,
+      "exact_gap_mm": 0.2000000000000055,
+      "sweep_outward_overlap_mm3": 0,
+      "volume_mm3": 203.87855999999854
+    },
+    {
+      "support_case_overlap": 0,
+      "exact_gap_mm": 0.2000000000000055,
+      "sweep_outward_overlap_mm3": 0,
+      "volume_mm3": 203.87855999999857
+    }
+  ],
+  "raw": {
+    "triangles": 5672,
+    "vertices": 2834,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 3,
+    "mesh_signed_volume_mm3": 1726.9794088517913,
+    "topology_pass": false
+  }
+}

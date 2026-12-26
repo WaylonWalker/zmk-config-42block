@@ -1,0 +1,326 @@
+[
+  {
+    "clearance": 0.15,
+    "fit": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "guard": [
+      0.0,
+      0.0
+    ],
+    "pose": [
+      [
+        0,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.15,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.3,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        1,
+        -0.15,
+        0.0,
+        1.7327892738273758
+      ],
+      [
+        2,
+        -0.15,
+        0.0,
+        16.595708161690112
+      ],
+      [
+        0,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.15,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.3,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        1,
+        0.15,
+        0.0,
+        1.7327892738272086
+      ],
+      [
+        2,
+        0.15,
+        0.0,
+        16.595708161690276
+      ]
+    ],
+    "center_raw": {
+      "triangles": 1462,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 6045.28257600847,
+      "topology_pass": true
+    },
+    "side_raw": {
+      "triangles": 1552,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 8733.888832572447,
+      "topology_pass": true
+    }
+  },
+  {
+    "clearance": 0.25,
+    "fit": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "guard": [
+      0.0,
+      0.0
+    ],
+    "pose": [
+      [
+        0,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.15,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.3,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        1,
+        -0.15,
+        0.0,
+        1.7327892738273758
+      ],
+      [
+        2,
+        -0.15,
+        0.0,
+        16.595708161690112
+      ],
+      [
+        0,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.15,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.3,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        1,
+        0.15,
+        0.0,
+        1.7327892738272086
+      ],
+      [
+        2,
+        0.15,
+        0.0,
+        16.595708161690276
+      ]
+    ],
+    "center_raw": {
+      "triangles": 1470,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 5976.348440622215,
+      "topology_pass": true
+    },
+    "side_raw": {
+      "triangles": 1552,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 8733.888832572447,
+      "topology_pass": true
+    }
+  },
+  {
+    "clearance": 0.35,
+    "fit": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "guard": [
+      0.0,
+      0.0
+    ],
+    "pose": [
+      [
+        0,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.15,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.3,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        -0.15,
+        0.0,
+        0.0
+      ],
+      [
+        1,
+        -0.15,
+        0.0,
+        1.7327892738273758
+      ],
+      [
+        2,
+        -0.15,
+        0.0,
+        16.595708161690112
+      ],
+      [
+        0,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.15,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.3,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        0.5,
+        0.15,
+        0.0,
+        0.0
+      ],
+      [
+        1,
+        0.15,
+        0.0,
+        1.7327892738272086
+      ],
+      [
+        2,
+        0.15,
+        0.0,
+        16.595708161690276
+      ]
+    ],
+    "center_raw": {
+      "triangles": 1542,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 5905.76128507848,
+      "topology_pass": true
+    },
+    "side_raw": {
+      "triangles": 1552,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 8733.888832572447,
+      "topology_pass": true
+    }
+  }
+]

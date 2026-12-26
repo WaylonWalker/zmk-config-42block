@@ -1,0 +1,164 @@
+{
+  "scope": "actual native USB-only compact body and M4 candidate; purchased strip header/holder and external reset not fitted, actual plug insertion pending",
+  "body_external_mm": [
+    92,
+    84,
+    18
+  ],
+  "assembled_with_bottom_cover_mm": [
+    92,
+    84,
+    20
+  ],
+  "actual_reference_positive_body_overlap_mm3": {
+    "pcb": 0.0,
+    "gold": 0.0,
+    "metal": 0.0,
+    "chip": 0.0,
+    "cream": 0.0
+  },
+  "mounts": [
+    {
+      "xy": [
+        -38,
+        34
+      ],
+      "stock_guard_missing_mm3": 0.0
+    },
+    {
+      "xy": [
+        35,
+        36
+      ],
+      "stock_guard_missing_mm3": 0.0
+    },
+    {
+      "xy": [
+        -10,
+        -36
+      ],
+      "stock_guard_missing_mm3": 0.0
+    },
+    {
+      "xy": [
+        35,
+        -36
+      ],
+      "stock_guard_missing_mm3": 0.0
+    },
+    {
+      "xy": [
+        -8,
+        -36
+      ],
+      "stock_guard_missing_mm3": 0.0
+    },
+    {
+      "xy": [
+        10,
+        -36
+      ],
+      "stock_guard_missing_mm3": 0.0
+    },
+    {
+      "xy": [
+        28,
+        -36
+      ],
+      "stock_guard_missing_mm3": 0.0
+    },
+    {
+      "xy": [
+        -35,
+        29
+      ],
+      "stock_guard_missing_mm3": 0.0
+    },
+    {
+      "xy": [
+        37,
+        36
+      ],
+      "stock_guard_missing_mm3": 0.0
+    }
+  ],
+  "selected_mounts": [
+    [
+      -38,
+      34
+    ],
+    [
+      35,
+      36
+    ],
+    [
+      -10,
+      -36
+    ],
+    [
+      35,
+      -36
+    ]
+  ],
+  "mating": {
+    "body_cover": 0.0,
+    "body_screws": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "cover_screws": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "marker_volumes": [
+    0.0009817477042468085,
+    0.0009817477042468085,
+    0.0009817477042468048,
+    0.000981747704246809,
+    0.0009817477042468156,
+    0.000981747704246809,
+    0.0009817477042468052,
+    0.0009817477042468156,
+    0.000981747704246812
+  ],
+  "raw": {
+    "case": {
+      "triangles": 323684,
+      "vertices": 161742,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 80231.76524064917,
+      "topology_pass": true
+    },
+    "bottom-cover": {
+      "triangles": 8100,
+      "vertices": 4044,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 15764.179641019056,
+      "topology_pass": true
+    },
+    "M4-screws": {
+      "triangles": 4016,
+      "vertices": 2016,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 4,
+      "mesh_signed_volume_mm3": 1017.4541234420758,
+      "topology_pass": false
+    }
+  }
+}
