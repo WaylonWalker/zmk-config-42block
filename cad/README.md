@@ -122,3 +122,7 @@ The review assembly is partial. It contains the left keywell, center returns, ri
 The artifact includes assembled and exploded partial-scene STLs, a 42-position cap-layout STL, a cap-family STL with one copy of each cap, separate standard and saddle cap STLs, both plate STLs, and component STLs. These review scenes do not represent the complete keyboard. STEP comparisons need local reference files and do not appear in GitHub artifacts.
 
 See [CAD quality contract](QUALITY.md) for the distinction between strict evaluation, printable topology, smooth feature-based CAD and verified physical fit.
+
+## Open hardware license
+
+Original TickleMyKeys hardware designs are licensed under [CERN-OHL-S-2.0](../LICENSES/CERN-OHL-S-2.0.txt). Read the [license scope and third-party exclusions](LICENSE.md) before distributing designs or products. Commercial use is allowed under the license terms; engineering candidates remain non-production until qualified.
