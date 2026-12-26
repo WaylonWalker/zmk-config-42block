@@ -1,0 +1,2070 @@
+{
+  "params": {
+    "key_depth": 1.8,
+    "key_base_half": 3.7,
+    "key_land_half": 1.2,
+    "shaft_float": 0.4,
+    "head_float": 0.5,
+    "key_clear": 0.25,
+    "float_extra": 0.8,
+    "broad_relief": 0.4,
+    "elephant_relief": 0.3,
+    "elephant_height": 0.8,
+    "primary_loc_y": -19.5,
+    "float_loc_y": 19.5,
+    "screw_y": [
+      -10,
+      10
+    ],
+    "body_w": 26,
+    "material_z": 21,
+    "xhalf": 19,
+    "slope": 0.84,
+    "z_cross": 9
+  },
+  "screw": {
+    "slope": 0.84,
+    "seam_gap": 0,
+    "z_cross": 9,
+    "grip": 2.6,
+    "screw_length": 8,
+    "head_h": 4,
+    "head_r": 3.5,
+    "shank_r": 2,
+    "shaft_r": 2.5,
+    "access_r": 4.1,
+    "pilot_r": 2.8,
+    "pilot_length": 6.0,
+    "insert_od": 6.3,
+    "insert_len": 4,
+    "wall": 1.0,
+    "body_x": 19,
+    "body_y": 26,
+    "body_z": 21,
+    "peak_x_shift": 3.2
+  },
+  "guard_missing": [
+    0.0,
+    0.0
+  ],
+  "nominal_fit": {
+    "mated": 0.0,
+    "screw": [
+      0.0,
+      0.0
+    ],
+    "driver": [
+      0.0,
+      0.0
+    ],
+    "heater": [
+      0.0,
+      0.0
+    ]
+  },
+  "shaft_radial_clearance": 0.5,
+  "head_radial_clearance": 0.5999999999999996,
+  "head_bottom_nominal": 2.0749652028427574,
+  "float_shaft_y_clearance": 0.9,
+  "float_head_y_clearance": 1.1,
+  "min_float_head_bearing_ligament": 0.6,
+  "first_layer_relief_per_part": 0.3,
+  "analytic_tolerance_screen": {
+    "grid_mm": 0.05,
+    "translation_window_grid": 0.025,
+    "nominal": {
+      "dy": 0,
+      "dz": 0,
+      "receiver_pitch_error": 0,
+      "dim_x": 0,
+      "required_seat_dx": 0.0,
+      "axis_mismatch_mm": [
+        0.0,
+        0.0
+      ],
+      "shaft_clearance_pass": true,
+      "head_clearance_pass": true
+    },
+    "free_y_range_mm": [
+      -0.24999999999999933,
+      0.2500000000000011
+    ],
+    "free_z_range_mm": [
+      4.440892098500626e-16,
+      4.440892098500626e-16
+    ],
+    "pitch_seated_variants": [
+      {
+        "dy": 0.20000000000000073,
+        "dz": 0,
+        "receiver_pitch_error": -0.8,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.20000000000000073,
+          0.1999999999999993
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.10000000000000064,
+        "dz": 0,
+        "receiver_pitch_error": -0.6,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.10000000000000064,
+          0.09999999999999931
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 5.551115123125783e-16,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          5.551115123125783e-16,
+          0.0
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 5.551115123125783e-16,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          5.551115123125783e-16,
+          0.0
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 5.551115123125783e-16,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          5.551115123125783e-16,
+          5.551115123125783e-16
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.09999999999999953,
+        "dz": 0,
+        "receiver_pitch_error": 0.6,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.09999999999999953,
+          0.10000000000000042
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.19999999999999962,
+        "dz": 0,
+        "receiver_pitch_error": 0.8,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.19999999999999962,
+          0.2000000000000004
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      }
+    ],
+    "perturbations": [
+      {
+        "dy": -0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.0959999999999864,
+        "axis_mismatch_mm": [
+          0.31361275579985076,
+          0.3136127557998507
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.1959999999999864,
+        "axis_mismatch_mm": [
+          0.30121931075336483,
+          0.3012193107533648
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999864,
+        "axis_mismatch_mm": [
+          0.30230300518161907,
+          0.302303005181619
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.07200000000001464,
+        "axis_mismatch_mm": [
+          0.3035532908324919,
+          0.30355329083249183
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.02799999999998537,
+        "axis_mismatch_mm": [
+          0.3005400767136873,
+          0.30054007671368727
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.12799999999998538,
+        "axis_mismatch_mm": [
+          0.3110916203430321,
+          0.31109162034303206
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.09599999999998574,
+        "axis_mismatch_mm": [
+          0.36902113811437764,
+          0.3690211381143776
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.19599999999998574,
+        "axis_mismatch_mm": [
+          0.4098247646385761,
+          0.4098247646385761
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999857,
+        "axis_mismatch_mm": [
+          0.45608112901944153,
+          0.4560811290194415
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000103,
+        "axis_mismatch_mm": [
+          0.18565886932718773,
+          0.18565886932718773
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000104,
+        "axis_mismatch_mm": [
+          0.15662895771215546,
+          0.1566289577121555
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.268000000000001,
+        "axis_mismatch_mm": [
+          0.1512281925729891,
+          0.15122819257298914
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.1632083349598765
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.15,
+          0.15000000000000002
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.1632083349598765
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000037,
+        "axis_mismatch_mm": [
+          0.24750951618144976,
+          0.24750951618144978
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000037,
+        "axis_mismatch_mm": [
+          0.3012042496380158,
+          0.3012042496380158
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.26800000000000035,
+        "axis_mismatch_mm": [
+          0.35841450947244785,
+          0.35841450947244785
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000103,
+        "axis_mismatch_mm": [
+          0.10940391108113898,
+          0.10940391108113898
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000104,
+        "axis_mismatch_mm": [
+          0.045084702438811644,
+          0.045084702438811644
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.268000000000001,
+        "axis_mismatch_mm": [
+          0.01923450620351566,
+          0.01923450620351566
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.1,
+        "axis_mismatch_mm": [
+          0.06431920864232733,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.0,
+          0.0
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.1,
+        "axis_mismatch_mm": [
+          0.06431920864232733,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000037,
+        "axis_mismatch_mm": [
+          0.19687803483470506,
+          0.19687803483470506
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000037,
+        "axis_mismatch_mm": [
+          0.2611972434770324,
+          0.2611972434770324
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.26800000000000035,
+        "axis_mismatch_mm": [
+          0.3255164521193597,
+          0.3255164521193597
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000103,
+        "axis_mismatch_mm": [
+          0.18565886932718773,
+          0.10940391108113898
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000104,
+        "axis_mismatch_mm": [
+          0.15662895771215546,
+          0.045084702438811644
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.268000000000001,
+        "axis_mismatch_mm": [
+          0.1512281925729891,
+          0.01923450620351566
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.15,
+          0.0
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000037,
+        "axis_mismatch_mm": [
+          0.24750951618144976,
+          0.19687803483470506
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000037,
+        "axis_mismatch_mm": [
+          0.3012042496380158,
+          0.2611972434770324
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.26800000000000035,
+        "axis_mismatch_mm": [
+          0.35841450947244785,
+          0.3255164521193597
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.0959999999999673,
+        "axis_mismatch_mm": [
+          0.31361275579985437,
+          0.09139453266130902
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.1959999999999673,
+        "axis_mismatch_mm": [
+          0.30121931075336594,
+          0.02707532401898169
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999673,
+        "axis_mismatch_mm": [
+          0.3023030051816175,
+          0.03724388462334563
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.07200000000003373,
+        "axis_mismatch_mm": [
+          0.3035532908324937,
+          0.04630983022249737
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.027999999999966274,
+        "axis_mismatch_mm": [
+          0.3005400767136866,
+          0.01800937841982996
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.12799999999996628,
+        "axis_mismatch_mm": [
+          0.31109162034302884,
+          0.08232858706215729
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.09599999999996664,
+        "axis_mismatch_mm": [
+          0.3690211381143705,
+          0.214887413254535
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.19599999999996665,
+        "axis_mismatch_mm": [
+          0.40982476463856776,
+          0.27920662189686235
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": -0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999666,
+        "axis_mismatch_mm": [
+          0.4560811290194323,
+          0.34352583053918967
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.0959999999999864,
+        "axis_mismatch_mm": [
+          0.31361275579985076,
+          0.09139453266129674
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.1959999999999864,
+        "axis_mismatch_mm": [
+          0.30121931075336483,
+          0.027075324018969393
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999864,
+        "axis_mismatch_mm": [
+          0.30230300518161907,
+          0.037243884623357926
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.07200000000001464,
+        "axis_mismatch_mm": [
+          0.3035532908324919,
+          0.04630983022248509
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.02799999999998537,
+        "axis_mismatch_mm": [
+          0.3005400767136873,
+          0.018009378419842244
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.12799999999998538,
+        "axis_mismatch_mm": [
+          0.3110916203430321,
+          0.08232858706216957
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.09599999999998574,
+        "axis_mismatch_mm": [
+          0.36902113811437764,
+          0.2148874132545473
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.19599999999998574,
+        "axis_mismatch_mm": [
+          0.4098247646385761,
+          0.2792066218968746
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999857,
+        "axis_mismatch_mm": [
+          0.45608112901944153,
+          0.34352583053920194
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000103,
+        "axis_mismatch_mm": [
+          0.18565886932718773,
+          0.10940391108113898
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000104,
+        "axis_mismatch_mm": [
+          0.15662895771215546,
+          0.045084702438811644
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.268000000000001,
+        "axis_mismatch_mm": [
+          0.1512281925729891,
+          0.01923450620351566
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.15,
+          0.0
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000037,
+        "axis_mismatch_mm": [
+          0.24750951618144976,
+          0.19687803483470506
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000037,
+        "axis_mismatch_mm": [
+          0.3012042496380158,
+          0.2611972434770324
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.26800000000000035,
+        "axis_mismatch_mm": [
+          0.35841450947244785,
+          0.3255164521193597
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000103,
+        "axis_mismatch_mm": [
+          0.10940391108113898,
+          0.10940391108113898
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000104,
+        "axis_mismatch_mm": [
+          0.045084702438811644,
+          0.045084702438811644
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.268000000000001,
+        "axis_mismatch_mm": [
+          0.01923450620351566,
+          0.01923450620351566
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.1,
+        "axis_mismatch_mm": [
+          0.06431920864232733,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.0,
+          0.0
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.1,
+        "axis_mismatch_mm": [
+          0.06431920864232733,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000037,
+        "axis_mismatch_mm": [
+          0.19687803483470506,
+          0.19687803483470506
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000037,
+        "axis_mismatch_mm": [
+          0.2611972434770324,
+          0.2611972434770324
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.26800000000000035,
+        "axis_mismatch_mm": [
+          0.3255164521193597,
+          0.3255164521193597
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000103,
+        "axis_mismatch_mm": [
+          0.18565886932718773,
+          0.10940391108113898
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000104,
+        "axis_mismatch_mm": [
+          0.15662895771215546,
+          0.045084702438811644
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.268000000000001,
+        "axis_mismatch_mm": [
+          0.1512281925729891,
+          0.01923450620351566
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.15,
+          0.0
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000037,
+        "axis_mismatch_mm": [
+          0.24750951618144976,
+          0.19687803483470506
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000037,
+        "axis_mismatch_mm": [
+          0.3012042496380158,
+          0.2611972434770324
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.26800000000000035,
+        "axis_mismatch_mm": [
+          0.35841450947244785,
+          0.3255164521193597
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.0959999999999673,
+        "axis_mismatch_mm": [
+          0.31361275579985437,
+          0.09139453266130902
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.1959999999999673,
+        "axis_mismatch_mm": [
+          0.30121931075336594,
+          0.02707532401898169
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999673,
+        "axis_mismatch_mm": [
+          0.3023030051816175,
+          0.03724388462334563
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.07200000000003373,
+        "axis_mismatch_mm": [
+          0.3035532908324937,
+          0.04630983022249737
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.027999999999966274,
+        "axis_mismatch_mm": [
+          0.3005400767136866,
+          0.01800937841982996
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.12799999999996628,
+        "axis_mismatch_mm": [
+          0.31109162034302884,
+          0.08232858706215729
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.09599999999996664,
+        "axis_mismatch_mm": [
+          0.3690211381143705,
+          0.214887413254535
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0,
+        "required_seat_dx": 0.19599999999996665,
+        "axis_mismatch_mm": [
+          0.40982476463856776,
+          0.27920662189686235
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999666,
+        "axis_mismatch_mm": [
+          0.4560811290194323,
+          0.34352583053918967
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.0959999999999864,
+        "axis_mismatch_mm": [
+          0.31361275579985076,
+          0.09139453266129674
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.1959999999999864,
+        "axis_mismatch_mm": [
+          0.30121931075336483,
+          0.027075324018969393
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999864,
+        "axis_mismatch_mm": [
+          0.30230300518161907,
+          0.037243884623357926
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.07200000000001464,
+        "axis_mismatch_mm": [
+          0.3035532908324919,
+          0.04630983022248509
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.02799999999998537,
+        "axis_mismatch_mm": [
+          0.3005400767136873,
+          0.018009378419842244
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.12799999999998538,
+        "axis_mismatch_mm": [
+          0.3110916203430321,
+          0.08232858706216957
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.09599999999998574,
+        "axis_mismatch_mm": [
+          0.36902113811437764,
+          0.2148874132545473
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.19599999999998574,
+        "axis_mismatch_mm": [
+          0.4098247646385761,
+          0.2792066218968746
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999857,
+        "axis_mismatch_mm": [
+          0.45608112901944153,
+          0.34352583053920194
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000103,
+        "axis_mismatch_mm": [
+          0.18565886932718773,
+          0.10940391108113898
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000104,
+        "axis_mismatch_mm": [
+          0.15662895771215546,
+          0.045084702438811644
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.268000000000001,
+        "axis_mismatch_mm": [
+          0.1512281925729891,
+          0.01923450620351566
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.15,
+          0.0
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000037,
+        "axis_mismatch_mm": [
+          0.24750951618144976,
+          0.19687803483470506
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000037,
+        "axis_mismatch_mm": [
+          0.3012042496380158,
+          0.2611972434770324
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": -0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.26800000000000035,
+        "axis_mismatch_mm": [
+          0.35841450947244785,
+          0.3255164521193597
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000103,
+        "axis_mismatch_mm": [
+          0.10940391108113898,
+          0.10940391108113898
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000104,
+        "axis_mismatch_mm": [
+          0.045084702438811644,
+          0.045084702438811644
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.268000000000001,
+        "axis_mismatch_mm": [
+          0.01923450620351566,
+          0.01923450620351566
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.1,
+        "axis_mismatch_mm": [
+          0.06431920864232733,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.0,
+          0.0
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.1,
+        "axis_mismatch_mm": [
+          0.06431920864232733,
+          0.06431920864232733
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000037,
+        "axis_mismatch_mm": [
+          0.19687803483470506,
+          0.19687803483470506
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000037,
+        "axis_mismatch_mm": [
+          0.2611972434770324,
+          0.2611972434770324
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.26800000000000035,
+        "axis_mismatch_mm": [
+          0.3255164521193597,
+          0.3255164521193597
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000103,
+        "axis_mismatch_mm": [
+          0.18565886932718773,
+          0.18565886932718773
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000104,
+        "axis_mismatch_mm": [
+          0.15662895771215546,
+          0.1566289577121555
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.268000000000001,
+        "axis_mismatch_mm": [
+          0.1512281925729891,
+          0.15122819257298914
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.1632083349598765
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.0,
+        "axis_mismatch_mm": [
+          0.15,
+          0.15000000000000002
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.1,
+        "axis_mismatch_mm": [
+          0.16320833495987647,
+          0.1632083349598765
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.06800000000000037,
+        "axis_mismatch_mm": [
+          0.24750951618144976,
+          0.24750951618144978
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.16800000000000037,
+        "axis_mismatch_mm": [
+          0.3012042496380158,
+          0.3012042496380158
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.15,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.26800000000000035,
+        "axis_mismatch_mm": [
+          0.35841450947244785,
+          0.35841450947244785
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.0959999999999673,
+        "axis_mismatch_mm": [
+          0.31361275579985437,
+          0.3136127557998543
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.1959999999999673,
+        "axis_mismatch_mm": [
+          0.30121931075336594,
+          0.3012193107533659
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": -0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999673,
+        "axis_mismatch_mm": [
+          0.3023030051816175,
+          0.30230300518161746
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": -0.07200000000003373,
+        "axis_mismatch_mm": [
+          0.3035532908324937,
+          0.30355329083249366
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.027999999999966274,
+        "axis_mismatch_mm": [
+          0.3005400767136866,
+          0.30054007671368654
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.12799999999996628,
+        "axis_mismatch_mm": [
+          0.31109162034302884,
+          0.3110916203430288
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": -0.1,
+        "required_seat_dx": 0.09599999999996664,
+        "axis_mismatch_mm": [
+          0.3690211381143705,
+          0.36902113811437043
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0,
+        "required_seat_dx": 0.19599999999996665,
+        "axis_mismatch_mm": [
+          0.40982476463856776,
+          0.4098247646385677
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      },
+      {
+        "dy": 0.3,
+        "dz": 0.2,
+        "receiver_pitch_error": 0.4,
+        "dim_x": 0.1,
+        "required_seat_dx": 0.2959999999999666,
+        "axis_mismatch_mm": [
+          0.4560811290194323,
+          0.45608112901943226
+        ],
+        "shaft_clearance_pass": true,
+        "head_clearance_pass": true
+      }
+    ],
+    "total": 135,
+    "shaft_pass": 135,
+    "head_pass": 135
+  },
+  "exact_brep_perturbations": [
+    {
+      "pitch_error": 0,
+      "dy": 0.15,
+      "dz": 0,
+      "dx": 0,
+      "mating_overlap": 0.0,
+      "screw_to_side_overlap": [
+        0.0,
+        0.0
+      ],
+      "pass_digital": true
+    },
+    {
+      "pitch_error": 0,
+      "dy": 0.25,
+      "dz": 0,
+      "dx": 0,
+      "mating_overlap": 0.0,
+      "screw_to_side_overlap": [
+        0.0,
+        0.0
+      ],
+      "pass_digital": true
+    },
+    {
+      "pitch_error": 0,
+      "dy": 0.4,
+      "dz": 0,
+      "dx": 0.15,
+      "mating_overlap": 0.0,
+      "screw_to_side_overlap": [
+        2.1129907114087843,
+        1.5979429132608958
+      ],
+      "pass_digital": false
+    },
+    {
+      "pitch_error": 0,
+      "dy": 0,
+      "dz": 0.2,
+      "dx": 0.17,
+      "mating_overlap": 0.0,
+      "screw_to_side_overlap": [
+        0.028173209485454997,
+        0.02130590551015092
+      ],
+      "pass_digital": false
+    },
+    {
+      "pitch_error": 0.4,
+      "dy": -0.2,
+      "dz": 0,
+      "dx": 0,
+      "mating_overlap": 0.0,
+      "screw_to_side_overlap": [
+        0.0,
+        0.0
+      ],
+      "pass_digital": true
+    },
+    {
+      "pitch_error": 0.6,
+      "dy": -0.25,
+      "dz": 0,
+      "dx": 0,
+      "mating_overlap": 0.0,
+      "screw_to_side_overlap": [
+        0.0,
+        0.0
+      ],
+      "pass_digital": true
+    },
+    {
+      "pitch_error": 0.8,
+      "dy": -0.25,
+      "dz": 0,
+      "dx": 0,
+      "mating_overlap": 0.0,
+      "screw_to_side_overlap": [
+        0.0,
+        0.0
+      ],
+      "pass_digital": true
+    },
+    {
+      "pitch_error": -0.8,
+      "dy": 0.25,
+      "dz": 0,
+      "dx": 0,
+      "mating_overlap": 0.0,
+      "screw_to_side_overlap": [
+        0.0,
+        0.0
+      ],
+      "pass_digital": true
+    }
+  ],
+  "center_mesh": {
+    "triangles": 1316,
+    "boundary_or_nonmanifold_edges": 0,
+    "components": 1,
+    "degenerate_triangles": 0,
+    "signed_volume_mm3": 21683.474609375,
+    "raw_degenerate_triangles": 0,
+    "max_nonflat_downward_mesh_angle_deg": 40.050017368338864,
+    "flat_tip_triangle_count": 0,
+    "max_flat_roof_y_span_mm": 0
+  },
+  "side_mesh": {
+    "triangles": 1388,
+    "boundary_or_nonmanifold_edges": 0,
+    "components": 1,
+    "degenerate_triangles": 0,
+    "signed_volume_mm3": 17302.9921875,
+    "raw_degenerate_triangles": 0,
+    "max_nonflat_downward_mesh_angle_deg": 40.03050922139202,
+    "flat_tip_triangle_count": 0,
+    "max_flat_roof_y_span_mm": 0
+  }
+}

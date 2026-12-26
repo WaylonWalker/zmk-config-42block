@@ -1,0 +1,18 @@
+{
+  "scope": "Verification against independently source-generated rounded right proof, not original CAD or full exact certificate",
+  "source_volume_mm3": 299356.09344805573,
+  "web_volume_mm3": 299356.10240928154,
+  "delta_mm3": 0.008961225801613182,
+  "web_to_agent": {
+    "vertices": 17006,
+    "p95_mm": 0.0,
+    "max_mm": 0.02052062063535642,
+    "mean_mm": 5.1499567969495196e-05
+  },
+  "agent_to_web": {
+    "vertices": 17091,
+    "p95_mm": 0.0,
+    "max_mm": 0.016230945272622206,
+    "mean_mm": 6.717496523407857e-05
+  }
+}

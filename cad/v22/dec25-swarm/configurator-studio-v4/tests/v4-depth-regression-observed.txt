@@ -1,0 +1,24 @@
+Actual independent software raster results (viewer.js geometry and camera API; no GPU/browser screenshot):
+right21 triangles 1692 unique cap IDs 21
+old repro 0 0.8 visible 21 reverse-order pixel differences 0 missing IDs []
+old repro 1.57 0.8 visible 21 reverse-order pixel differences 0 missing IDs []
+all poses clip-safe; max order diff 0 visibility pitch>=.8 21 / 21 top min 21
+both42 triangles 3372 unique cap IDs 42
+old repro 0 0.8 visible 42 reverse-order pixel differences 0 missing IDs []
+old repro 1.57 0.8 visible 42 reverse-order pixel differences 0 missing IDs []
+all poses clip-safe; max order diff 0 visibility pitch>=.8 42 / 42 top min 42
+six triangles 492 unique cap IDs 6
+old repro 0 0.8 visible 6 reverse-order pixel differences 0 missing IDs []
+old repro 1.57 0.8 visible 6 reverse-order pixel differences 0 missing IDs []
+all poses clip-safe; max order diff 0 visibility pitch>=.8 6 / 6 top min 6
+
+Separate genuine isolated loopback CAD test:
+GET index 200 9468
+GET /viewer.js 200 12370
+GET /app.js 200 18521
+GET /style.css 200 13723
+POST actual CAD status 202 job issued
+job outcome ready None valid True solids 1 keys 1
+GET real artifact plate.step 200 114178
+GET real artifact plate.stl 200 83684
+GET real artifact result.json 200 760

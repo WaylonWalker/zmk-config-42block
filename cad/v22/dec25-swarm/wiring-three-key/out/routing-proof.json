@@ -1,0 +1,308 @@
+{
+  "status": "EXPERIMENTAL THREE-KEY TRACE PROOF, NOT ELECTRICAL ROUTING OR EXACT SOURCE REPLICA",
+  "source": {
+    "trace_diameter": "FeatureScript trace_diameter=2mm and Sketch43/44 Sweep16 source",
+    "path": "FS original pitch/stagger constraints + audited original cylinder axes z=.9 row, z=.8 branch; exact end and bend details new trial geometry",
+    "geometry": "V6 exact .05 marker is intentionally nonprinting management connection"
+  },
+  "params": {
+    "diameter": 2.0,
+    "trunk_z": 0.9,
+    "branch_z": 0.8,
+    "behind_key": 14.0,
+    "branch_x": 6.9,
+    "branch_start_y": 6.0,
+    "branch_end_overlap": 0.6,
+    "transition_from_col1": 8.2,
+    "bend_radius": 2.5,
+    "guard_wall": 0.4,
+    "preferred_wall": 0.8,
+    "assumed_wire_diameter": 1.0,
+    "crop_left": 57.0,
+    "crop_right": 121.0,
+    "crop_front": 25.0,
+    "crop_back": 66.0,
+    "host_height": 23.0
+  },
+  "layout": {
+    "pitch": 19,
+    "shoulder_gap": 140,
+    "middle_stagger": 8,
+    "ring_stagger": 4,
+    "pinky_stagger": -10,
+    "thumb_offset": 5,
+    "cluster_yaw": 6,
+    "inner_thumb_yaw": -8,
+    "outer_thumb_yaw": 8,
+    "cap_clearance": 20
+  },
+  "keys": [
+    {
+      "key": 4,
+      "pose": {
+        "x": 65.6444510716083,
+        "y": 45.10882445273013,
+        "rotation": 6,
+        "mirror_x": false
+      },
+      "terminals": [
+        {
+          "id": "A",
+          "center_mm": [
+            61.589820353555325,
+            47.236656621915785,
+            2.95
+          ],
+          "diameter_mm": 3.0,
+          "z": [
+            2.55,
+            3.35
+          ],
+          "electrical_role": null
+        },
+        {
+          "id": "B",
+          "center_mm": [
+            67.63953209244404,
+            50.426497977900794,
+            2.95
+          ],
+          "diameter_mm": 3.0,
+          "z": [
+            2.55,
+            3.35
+          ],
+          "electrical_role": null
+        }
+      ]
+    },
+    {
+      "key": 3,
+      "pose": {
+        "x": 84.5403670836055,
+        "y": 47.094865254815545,
+        "rotation": 6,
+        "mirror_x": false
+      },
+      "terminals": [
+        {
+          "id": "A",
+          "center_mm": [
+            80.48573636555253,
+            49.2226974240012,
+            2.95
+          ],
+          "diameter_mm": 3.0,
+          "z": [
+            2.55,
+            3.35
+          ],
+          "electrical_role": null
+        },
+        {
+          "id": "B",
+          "center_mm": [
+            86.53544810444123,
+            52.41253877998621,
+            2.95
+          ],
+          "diameter_mm": 3.0,
+          "z": [
+            2.55,
+            3.35
+          ],
+          "electrical_role": null
+        }
+      ]
+    },
+    {
+      "key": 1,
+      "pose": {
+        "x": 102.60005538946146,
+        "y": 57.037081219847146,
+        "rotation": 6,
+        "mirror_x": false
+      },
+      "terminals": [
+        {
+          "id": "A",
+          "center_mm": [
+            98.54542467140847,
+            59.16491338903279,
+            2.95
+          ],
+          "diameter_mm": 3.0,
+          "z": [
+            2.55,
+            3.35
+          ],
+          "electrical_role": null
+        },
+        {
+          "id": "B",
+          "center_mm": [
+            104.59513641029719,
+            62.3547547450178,
+            2.95
+          ],
+          "diameter_mm": 3.0,
+          "z": [
+            2.55,
+            3.35
+          ],
+          "electrical_role": null
+        }
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "key": 4,
+      "removed_mm3": 6977.755152128149,
+      "remaining_mm3": 53374.24484787185
+    },
+    {
+      "key": 3,
+      "removed_mm3": 6719.755035509872,
+      "remaining_mm3": 46654.48981236198
+    },
+    {
+      "key": 1,
+      "removed_mm3": 6852.548625638883,
+      "remaining_mm3": 39801.941186723096
+    }
+  ],
+  "trunk_points_local_mm": [
+    [
+      56.5,
+      52.0,
+      0.9
+    ],
+    [
+      97.2,
+      51.99999999999999,
+      0.9
+    ],
+    [
+      97.2,
+      59.99999999999999,
+      0.9
+    ],
+    [
+      121.5,
+      59.99999999999999,
+      0.9
+    ]
+  ],
+  "branch_points_local_mm": [
+    [
+      [
+        76.9,
+        44.0,
+        0.8
+      ],
+      [
+        76.9,
+        52.6,
+        0.8
+      ]
+    ],
+    [
+      [
+        95.9,
+        43.99999999999999,
+        0.8
+      ],
+      [
+        95.9,
+        52.599999999999994,
+        0.8
+      ]
+    ],
+    [
+      [
+        114.89999999999999,
+        51.99999999999999,
+        0.8
+      ],
+      [
+        114.89999999999999,
+        60.599999999999994,
+        0.8
+      ]
+    ]
+  ],
+  "trunk_length_mm": 70.85398163397448,
+  "relations": [
+    {
+      "key": 4,
+      "expected_socket_overlap_mm3": 1.5707963267948957,
+      "trunk_overlap_mm3": 4.4330445211792,
+      "foreign_socket_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "foreign_socket_min_distance_mm": 1.8302574965011886
+    },
+    {
+      "key": 3,
+      "expected_socket_overlap_mm3": 1.5707963267948954,
+      "trunk_overlap_mm3": 3.640424910056165,
+      "foreign_socket_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "foreign_socket_min_distance_mm": 1.59999999999998
+    },
+    {
+      "key": 1,
+      "expected_socket_overlap_mm3": 1.5707963267948954,
+      "trunk_overlap_mm3": 4.433044513791394,
+      "foreign_socket_overlap_mm3": [
+        0.0,
+        0.0
+      ],
+      "foreign_socket_min_distance_mm": 17.4189397007747
+    }
+  ],
+  "guards": [
+    {
+      "wall_mm": 0.4,
+      "guard_host_volume_mm3": 356.4293628132101,
+      "guard_outside_pre_route_material_mm3": 0.0,
+      "trunk_distance_to_each_socket_mm": [
+        1.4532260162033148,
+        1.453226016203326,
+        0.8838337791432761
+      ],
+      "guard_overlap_each_socket_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "wall_mm": 0.8,
+      "guard_host_volume_mm3": 539.2651694849179,
+      "guard_outside_pre_route_material_mm3": 0.0,
+      "trunk_distance_to_each_socket_mm": [
+        1.4532260162033148,
+        1.453226016203326,
+        0.8838337791432761
+      ],
+      "guard_overlap_each_socket_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "trunk_open_mouth_mm": 0.8717797887081346,
+  "branch_open_mouth_mm": 1.1999999999999997,
+  "assumed_wire_diameter_mm": 1.0,
+  "route_removed_mm3": 275.3966322224078,
+  "volume_mm3": 39526.54455450066,
+  "valid": true,
+  "solids": 1,
+  "logical_roles": "Provisional only; original whole keyboard 42 keys, 84 contact reliefs, 4 rows and 12 columns; not verified all paths."
+}

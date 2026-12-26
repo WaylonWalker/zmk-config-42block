@@ -1,0 +1,13 @@
+{
+  "status": "RIGHT PALM, NOT A CENTER POCKET; EXACT DATUM UNRESOLVED",
+  "authored_source": "Pasted text (2)(10).txt, Feature Name microcontroller, initialGuess point on Top plane",
+  "source_point_mm": [180,-63,0],
+  "archived_v19_proof": "history/v19/reports/controller-pocket-proof.json",
+  "old_proof_translation_mm": [180,-60,0],
+  "old_proof_rotation_z_deg": 0,
+  "old_proof_envelope_mm": [[110,-82,0],[180,-39,16]],
+  "old_proof_status": "LOCAL_ENVELOPE_PROOF_ONLY",
+  "archived_actual_intermediate": "current/models/right-controller.step",
+  "reference_holder_local_bounds_mm": [[-62.1,-17.1,-3],[0,17.1,14]],
+  "unresolved": "3mm source point versus previous provisional placement; full holder native reconstruction assigned to palm/right workflow, not invented into center."
+}

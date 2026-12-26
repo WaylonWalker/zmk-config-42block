@@ -1,0 +1,146 @@
+{
+  "pivot_yz": [
+    -27,
+    1.5
+  ],
+  "direct_vertical": [
+    {
+      "angle": -10,
+      "dy": 0,
+      "dz": -6,
+      "overlap_mm3": 0.0
+    },
+    {
+      "angle": -10,
+      "dy": 0,
+      "dz": -5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "angle": -10,
+      "dy": 0,
+      "dz": -4,
+      "overlap_mm3": 2.8610371911270542
+    },
+    {
+      "angle": -10,
+      "dy": 0,
+      "dz": -3,
+      "overlap_mm3": 12.930676105867617
+    },
+    {
+      "angle": -10,
+      "dy": 0,
+      "dz": -2,
+      "overlap_mm3": 13.117559145269261
+    },
+    {
+      "angle": -10,
+      "dy": 0,
+      "dz": -1,
+      "overlap_mm3": 7.269862666762912
+    },
+    {
+      "angle": -10,
+      "dy": 0,
+      "dz": -0.5,
+      "overlap_mm3": 0.5061483065397088
+    },
+    {
+      "angle": -10,
+      "dy": 0,
+      "dz": 0,
+      "overlap_mm3": 0.0
+    }
+  ],
+  "offset_trials": [
+    [
+      {
+        "angle": -10,
+        "dy": 1,
+        "dz": -4,
+        "overlap_mm3": 0.0
+      },
+      {
+        "angle": -10,
+        "dy": 1,
+        "dz": -3,
+        "overlap_mm3": 0.0
+      },
+      {
+        "angle": -10,
+        "dy": 1,
+        "dz": -2,
+        "overlap_mm3": 0.0
+      },
+      {
+        "angle": -10,
+        "dy": 1,
+        "dz": -1,
+        "overlap_mm3": 0.0
+      },
+      {
+        "angle": -10,
+        "dy": 1,
+        "dz": 0,
+        "overlap_mm3": 0.0
+      },
+      {
+        "angle": -10,
+        "dy": 0.75,
+        "dz": 0,
+        "overlap_mm3": 0.0
+      },
+      {
+        "angle": -10,
+        "dy": 0.5,
+        "dz": 0,
+        "overlap_mm3": 0.0
+      },
+      {
+        "angle": -10,
+        "dy": 0.25,
+        "dz": 0,
+        "overlap_mm3": 0.0
+      },
+      {
+        "angle": -10,
+        "dy": 0,
+        "dz": 0,
+        "overlap_mm3": 0.0
+      }
+    ]
+  ],
+  "closing_rotation": [
+    {
+      "angle": -10,
+      "dy": 0,
+      "dz": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "angle": -7.5,
+      "dy": 0,
+      "dz": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "angle": -5,
+      "dy": 0,
+      "dz": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "angle": -2.5,
+      "dy": 0,
+      "dz": 0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "angle": 0,
+      "dy": 0,
+      "dz": 0,
+      "overlap_mm3": 0.0
+    }
+  ]
+}

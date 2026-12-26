@@ -1,0 +1,67 @@
+{
+  "stage": "native partial center + power; center still missing full hardware integration",
+  "power_tool_volume_mm3": 1633.3258452989082,
+  "power_removed_mm3": 1633.3256686980603,
+  "final_center_volume_mm3": 334006.2587684766,
+  "valid": true,
+  "solids": 1,
+  "center_mesh_trials": [
+    {
+      "deflection": 0.025,
+      "angle": 0.1,
+      "triangles": 80077,
+      "degenerate": 13,
+      "boundary_edges": 13,
+      "nonmanifold_edges": 13,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 334008.7874391778,
+      "topology_pass": false
+    },
+    {
+      "deflection": 0.04,
+      "angle": 0.15,
+      "triangles": 44583,
+      "degenerate": 13,
+      "boundary_edges": 13,
+      "nonmanifold_edges": 13,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 334011.9957617775,
+      "topology_pass": false
+    },
+    {
+      "deflection": 0.015,
+      "angle": 0.08,
+      "triangles": 157805,
+      "degenerate": 13,
+      "boundary_edges": 13,
+      "nonmanifold_edges": 13,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 334007.9174550439,
+      "topology_pass": false
+    }
+  ],
+  "front_crop_dimensions_mm": [
+    36,
+    20,
+    23
+  ],
+  "front_coupon_volume_mm3": 14582.344034476824,
+  "front_coupon_mesh_trials": [
+    {
+      "deflection": 0.025,
+      "angle": 0.1,
+      "triangles": 38776,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 14582.423248514939,
+      "topology_pass": true
+    }
+  ],
+  "source": "generated center-battery native center-stage STEP and power.py generated native cutter, no original imports"
+}

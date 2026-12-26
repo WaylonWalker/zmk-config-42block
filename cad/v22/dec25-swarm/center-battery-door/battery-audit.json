@@ -1,0 +1,37 @@
+{
+  "whole": {
+    "reference": 27267.020237311935,
+    "candidate": 26840.016283584224,
+    "missing_mm3": 432.4286509310606,
+    "extra_mm3": 5.4105538074535175,
+    "valid": true
+  },
+  "main_upper_core": {
+    "reference": 11716.597063756692,
+    "candidate": 11716.597063751722,
+    "missing_mm3": 0.0,
+    "extra_mm3": 0.0,
+    "valid": true
+  },
+  "extension_upper": {
+    "reference": 887.3950279401867,
+    "candidate": 887.395027940187,
+    "missing_mm3": 0.0,
+    "extra_mm3": 0.0,
+    "valid": true
+  },
+  "rim": {
+    "reference": 8727.234423730062,
+    "candidate": 8727.234423729597,
+    "missing_mm3": 0.0,
+    "extra_mm3": 0.0,
+    "valid": true
+  },
+  "original_insert": {
+    "reference": 718.0215010726318,
+    "candidate": 718.0215010797504,
+    "missing_mm3": 0.0,
+    "extra_mm3": 0.0,
+    "valid": true
+  }
+}

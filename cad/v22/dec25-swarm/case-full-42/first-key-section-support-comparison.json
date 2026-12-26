@@ -1,0 +1,181 @@
+{
+  "method": "common-grid parity cross-sections, source original includes adjacent lower/wiring details omitted in first-key proof; bridge axes X/Y only; screen not print",
+  "results": {
+    "original_reference": {
+      "worst_layers": [
+        {
+          "z_mm": 2.70013,
+          "risk_area_mm2": 131.28000000000003,
+          "max_growth_mm": 4.148493702538309,
+          "bounded_bridge_area_mm2": 131.28000000000003,
+          "unbounded_area_mm2": 0.0,
+          "max_xy_bridge_span_mm": 18.7
+        },
+        {
+          "z_mm": 1.90013,
+          "risk_area_mm2": 32.690000000000005,
+          "max_growth_mm": 0.8,
+          "bounded_bridge_area_mm2": 32.620000000000005,
+          "unbounded_area_mm2": 0.07,
+          "max_xy_bridge_span_mm": 12.8
+        },
+        {
+          "z_mm": 6.10013,
+          "risk_area_mm2": 9.860000000000001,
+          "max_growth_mm": 0.5,
+          "bounded_bridge_area_mm2": 9.680000000000001,
+          "unbounded_area_mm2": 0.18000000000000005,
+          "max_xy_bridge_span_mm": 0.6000000000000001
+        },
+        {
+          "z_mm": 1.7001300000000001,
+          "risk_area_mm2": 3.4900000000000007,
+          "max_growth_mm": 1.7262676501632068,
+          "bounded_bridge_area_mm2": 2.7700000000000005,
+          "unbounded_area_mm2": 0.7200000000000002,
+          "max_xy_bridge_span_mm": 12.3
+        },
+        {
+          "z_mm": 2.9001300000000003,
+          "risk_area_mm2": 2.7400000000000007,
+          "max_growth_mm": 0.4,
+          "bounded_bridge_area_mm2": 2.7400000000000007,
+          "unbounded_area_mm2": 0.0,
+          "max_xy_bridge_span_mm": 0.8
+        },
+        {
+          "z_mm": 2.5001300000000004,
+          "risk_area_mm2": 1.0700000000000003,
+          "max_growth_mm": 0.5,
+          "bounded_bridge_area_mm2": 1.0700000000000003,
+          "unbounded_area_mm2": 0.0,
+          "max_xy_bridge_span_mm": 2.2
+        },
+        {
+          "z_mm": 2.3001300000000002,
+          "risk_area_mm2": 0.25000000000000006,
+          "max_growth_mm": 0.4,
+          "bounded_bridge_area_mm2": 0.25000000000000006,
+          "unbounded_area_mm2": 0.0,
+          "max_xy_bridge_span_mm": 1.8
+        },
+        {
+          "z_mm": 5.900130000000001,
+          "risk_area_mm2": 0.19000000000000003,
+          "max_growth_mm": 0.5385164807134504,
+          "bounded_bridge_area_mm2": 0.12000000000000002,
+          "unbounded_area_mm2": 0.07,
+          "max_xy_bridge_span_mm": 1.0
+        },
+        {
+          "z_mm": 5.30013,
+          "risk_area_mm2": 0.15000000000000002,
+          "max_growth_mm": 1.1,
+          "bounded_bridge_area_mm2": 0.0,
+          "unbounded_area_mm2": 0.15000000000000002,
+          "max_xy_bridge_span_mm": 0
+        },
+        {
+          "z_mm": 5.50013,
+          "risk_area_mm2": 0.08000000000000002,
+          "max_growth_mm": 0.5099019513592785,
+          "bounded_bridge_area_mm2": 0.0,
+          "unbounded_area_mm2": 0.08000000000000002,
+          "max_xy_bridge_span_mm": 0
+        }
+      ],
+      "max_growth_mm": 4.148493702538309,
+      "xy_mm": 0.1,
+      "layer_mm": 0.2,
+      "scope": "local key XY x\u00b111,y\u221217.5..12, z0..8; raster x\u00b115,y\u221218..16; previous-layer support only, x/y bridge axes"
+    },
+    "native_first_key": {
+      "worst_layers": [
+        {
+          "z_mm": 2.70013,
+          "risk_area_mm2": 64.9,
+          "max_growth_mm": 3.3000000000000003,
+          "bounded_bridge_area_mm2": 64.9,
+          "unbounded_area_mm2": 0.0,
+          "max_xy_bridge_span_mm": 8.4
+        },
+        {
+          "z_mm": 6.10013,
+          "risk_area_mm2": 5.230000000000001,
+          "max_growth_mm": 0.4,
+          "bounded_bridge_area_mm2": 5.120000000000001,
+          "unbounded_area_mm2": 0.11000000000000001,
+          "max_xy_bridge_span_mm": 0.6000000000000001
+        },
+        {
+          "z_mm": 2.9001300000000003,
+          "risk_area_mm2": 1.4000000000000004,
+          "max_growth_mm": 0.4,
+          "bounded_bridge_area_mm2": 1.4000000000000004,
+          "unbounded_area_mm2": 0.0,
+          "max_xy_bridge_span_mm": 0.8
+        },
+        {
+          "z_mm": 2.5001300000000004,
+          "risk_area_mm2": 0.5800000000000001,
+          "max_growth_mm": 0.447213595499958,
+          "bounded_bridge_area_mm2": 0.5800000000000001,
+          "unbounded_area_mm2": 0.0,
+          "max_xy_bridge_span_mm": 2.2
+        },
+        {
+          "z_mm": 4.700130000000001,
+          "risk_area_mm2": 0.07,
+          "max_growth_mm": 0.9055385138137417,
+          "bounded_bridge_area_mm2": 0.0,
+          "unbounded_area_mm2": 0.07,
+          "max_xy_bridge_span_mm": 0
+        },
+        {
+          "z_mm": 5.10013,
+          "risk_area_mm2": 0.07,
+          "max_growth_mm": 0.9055385138137417,
+          "bounded_bridge_area_mm2": 0.0,
+          "unbounded_area_mm2": 0.07,
+          "max_xy_bridge_span_mm": 0
+        },
+        {
+          "z_mm": 2.3001300000000002,
+          "risk_area_mm2": 0.05000000000000001,
+          "max_growth_mm": 0.5099019513592785,
+          "bounded_bridge_area_mm2": 0.05000000000000001,
+          "unbounded_area_mm2": 0.0,
+          "max_xy_bridge_span_mm": 1.8
+        },
+        {
+          "z_mm": 5.700130000000001,
+          "risk_area_mm2": 0.05000000000000001,
+          "max_growth_mm": 0.5385164807134504,
+          "bounded_bridge_area_mm2": 0.0,
+          "unbounded_area_mm2": 0.05000000000000001,
+          "max_xy_bridge_span_mm": 0
+        },
+        {
+          "z_mm": 5.900130000000001,
+          "risk_area_mm2": 0.030000000000000006,
+          "max_growth_mm": 0.447213595499958,
+          "bounded_bridge_area_mm2": 0.0,
+          "unbounded_area_mm2": 0.030000000000000006,
+          "max_xy_bridge_span_mm": 0
+        },
+        {
+          "z_mm": 2.10013,
+          "risk_area_mm2": 0.010000000000000002,
+          "max_growth_mm": 0.30000000000000004,
+          "bounded_bridge_area_mm2": 0.010000000000000002,
+          "unbounded_area_mm2": 0.0,
+          "max_xy_bridge_span_mm": 2.0
+        }
+      ],
+      "max_growth_mm": 3.3000000000000003,
+      "xy_mm": 0.1,
+      "layer_mm": 0.2,
+      "scope": "local key XY x\u00b111,y\u221217.5..12, z0..8; raster x\u00b115,y\u221218..16; previous-layer support only, x/y bridge axes"
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "status": "NATIVE_THREE_PIECE_UNCUT_STOCK",
+  "mode": "seam",
+  "valid": true,
+  "solids": 3,
+  "keys": 0,
+  "volume_mm3": 1222582.123298469,
+  "scope": "Three source-native seam-split stock pieces, UNCUT. No keys, covers, M4 holes, controller, wiring, or physical fit/support-free certification. Combined STEP/STL are assembly inspection only; individual part outputs remain in actual assembled coordinates.",
+  "seam_gap_mm": 0.1,
+  "seam_path_length_mm": 213.8463713771224,
+  "seam_sketch_entities": 16,
+  "maximum_join_gap_mm": 3.552713678800501e-14,
+  "unsplit_volume_mm3": 1223421.2307166744,
+  "removed_gap_mm3": 839.2883794733789,
+  "outer_parameters": {
+    "half_width": 180.0,
+    "back_y": 77,
+    "front_y": -48,
+    "wrist_depth": 60,
+    "palm_tip_width": 70,
+    "palm_root_width": 85,
+    "height": 23,
+    "wrist_start_radius": 40,
+    "wrist_tangent_radius": 80,
+    "wrist_revolve_radius": 60.0,
+    "wrist_rim_radius": 140,
+    "wrist_center_x": 135,
+    "wrist_center_y": -40,
+    "wrist_lift": 1,
+    "blend_radius": 20,
+    "outside_corner_radius": 15,
+    "chamfer": 4,
+    "chamfer_fillet": 2
+  },
+  "outer_features": [
+    {
+      "feature": "dimensioned extrude",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1248900.0,
+      "faces": 10
+    },
+    {
+      "feature": "revolved wrist subtract and mirror",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1234173.9958066372,
+      "faces": 14
+    },
+    {
+      "feature": "R20 wrist transition fillets",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1234143.3968861045,
+      "faces": 16
+    },
+    {
+      "feature": "R15 outside corner fillets",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1231467.0602835352,
+      "faces": 22
+    },
+    {
+      "feature": "4mm continuous top perimeter chamfer",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1223607.5940078804,
+      "faces": 46
+    },
+    {
+      "feature": "R2 both chamfer boundaries",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1223421.2307166744,
+      "faces": 110
+    }
+  ],
+  "mesh_audit_passed": true,
+  "parts": [
+    {
+      "label": "left",
+      "valid": true,
+      "volume_mm3": 432625.6141631939,
+      "step_reload_valid": true,
+      "mesh_audit_passed": true,
+      "mesh": {
+        "triangles": 5688,
+        "vertices_exact_float32": 2846,
+        "zero_area_triangles": 0,
+        "duplicate_triangles": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "components": 1,
+        "signed_volume_mm3": 432556.0109693096,
+        "directed_strict_intersections": 0,
+        "directed_aabb_candidate_pairs": 29039,
+        "limitations": "Excludes shared-vertex pairs and coplanar overlaps; not a comprehensive strict certificate."
+      },
+      "print_orientation": {
+        "orientation": "Z+ up, STL base at minimum Z",
+        "bed_z_mm": 0.0,
+        "downward_faces_away_from_bed": {
+          "triangles": 8,
+          "area_mm2": 40.27004685814285,
+          "z_range_mm": [
+            0.0,
+            9.843759536743164
+          ]
+        },
+        "downward_steeper_than_45deg_from_vertical": {
+          "triangles": 0,
+          "area_mm2": 0.0,
+          "z_range_mm": null
+        },
+        "near_horizontal_downward_faces": {
+          "triangles": 0,
+          "area_mm2": 0.0,
+          "z_range_mm": null
+        },
+        "status": "REQUIRES_SLICER_BRIDGE_AND_PHYSICAL_PROOF",
+        "limits": "Counts potentially unsupported downward surface area only. Some are designed bridges; no bridge span or support eligibility established. Empty risk count is not certification."
+      }
+    },
+    {
+      "label": "center",
+      "valid": true,
+      "volume_mm3": 357330.63462219964,
+      "step_reload_valid": true,
+      "mesh_audit_passed": true,
+      "mesh": {
+        "triangles": 1556,
+        "vertices_exact_float32": 780,
+        "zero_area_triangles": 0,
+        "duplicate_triangles": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "components": 1,
+        "signed_volume_mm3": 357330.8505053001,
+        "directed_strict_intersections": 0,
+        "directed_aabb_candidate_pairs": 42036,
+        "limitations": "Excludes shared-vertex pairs and coplanar overlaps; not a comprehensive strict certificate."
+      },
+      "print_orientation": {
+        "orientation": "Z+ up, STL base at minimum Z",
+        "bed_z_mm": 0.0,
+        "downward_faces_away_from_bed": {
+          "triangles": 0,
+          "area_mm2": 0.0,
+          "z_range_mm": null
+        },
+        "downward_steeper_than_45deg_from_vertical": {
+          "triangles": 0,
+          "area_mm2": 0.0,
+          "z_range_mm": null
+        },
+        "near_horizontal_downward_faces": {
+          "triangles": 0,
+          "area_mm2": 0.0,
+          "z_range_mm": null
+        },
+        "status": "REQUIRES_SLICER_BRIDGE_AND_PHYSICAL_PROOF",
+        "limits": "Counts potentially unsupported downward surface area only. Some are designed bridges; no bridge span or support eligibility established. Empty risk count is not certification."
+      }
+    },
+    {
+      "label": "right",
+      "valid": true,
+      "volume_mm3": 432625.8745130755,
+      "step_reload_valid": true,
+      "mesh_audit_passed": true,
+      "mesh": {
+        "triangles": 5612,
+        "vertices_exact_float32": 2808,
+        "zero_area_triangles": 0,
+        "duplicate_triangles": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_winding_edges": 0,
+        "components": 1,
+        "signed_volume_mm3": 432556.0025196504,
+        "directed_strict_intersections": 0,
+        "directed_aabb_candidate_pairs": 28306,
+        "limitations": "Excludes shared-vertex pairs and coplanar overlaps; not a comprehensive strict certificate."
+      },
+      "print_orientation": {
+        "orientation": "Z+ up, STL base at minimum Z",
+        "bed_z_mm": 0.0,
+        "downward_faces_away_from_bed": {
+          "triangles": 6,
+          "area_mm2": 30.434404453111544,
+          "z_range_mm": [
+            0.0,
+            9.48137378692627
+          ]
+        },
+        "downward_steeper_than_45deg_from_vertical": {
+          "triangles": 0,
+          "area_mm2": 0.0,
+          "z_range_mm": null
+        },
+        "near_horizontal_downward_faces": {
+          "triangles": 0,
+          "area_mm2": 0.0,
+          "z_range_mm": null
+        },
+        "status": "REQUIRES_SLICER_BRIDGE_AND_PHYSICAL_PROOF",
+        "limits": "Counts potentially unsupported downward surface area only. Some are designed bridges; no bridge span or support eligibility established. Empty risk count is not certification."
+      }
+    }
+  ]
+}

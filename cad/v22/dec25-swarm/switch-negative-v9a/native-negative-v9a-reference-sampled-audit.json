@@ -1,0 +1,108 @@
+{
+  "reference": {
+    "valid_brep": true,
+    "solids": 1,
+    "bbox_mm": [
+      -10.0000001,
+      -17.710000100000002,
+      -6.750000100000001,
+      10.000000000000007,
+      11.780000099999999,
+      28.35
+    ],
+    "default_volume_mm3": 9999.815602634297,
+    "adaptive_volume_mm3": 9999.595059722717,
+    "triangulated_signed_volume_mm3": 9998.659037419724,
+    "triangle_count": 40576,
+    "boundary_or_nonmanifold_edges": 0,
+    "zero_area_triangles": 0
+  },
+  "candidate": {
+    "valid_brep": true,
+    "solids": 1,
+    "bbox_mm": [
+      -10.0000001,
+      -17.710000100000002,
+      -6.75,
+      10.0,
+      11.78,
+      28.35
+    ],
+    "default_volume_mm3": 9998.614784730413,
+    "adaptive_volume_mm3": 9998.778762730448,
+    "triangulated_signed_volume_mm3": 9997.61477958402,
+    "triangle_count": 40560,
+    "boundary_or_nonmanifold_edges": 0,
+    "zero_area_triangles": 0
+  },
+  "reference_to_candidate": {
+    "p95_mm": 0.0006659394960742529,
+    "max_sample_mm": 0.22934631540281875,
+    "mean_mm": 0.0004598782421111443,
+    "worst_point_mm": [
+      -6.966526539300722,
+      0.5421057980537268,
+      2.5434480652712157
+    ],
+    "nearest_point_mm": [
+      -7.120231951757755,
+      0.5435292062315636,
+      2.373235396884218
+    ],
+    "samples": 100000
+  },
+  "candidate_to_reference": {
+    "p95_mm": 0.0006918586705691013,
+    "max_sample_mm": 0.1663905421463354,
+    "mean_mm": 0.00048465028906780245,
+    "worst_point_mm": [
+      -8.339475620071523,
+      0.5771285530763878,
+      1.0950914960172662
+    ],
+    "nearest_point_mm": [
+      -8.28830247628984,
+      0.4596065380947984,
+      0.9889986222418914
+    ],
+    "samples": 100000
+  },
+  "sampled_voxels": [
+    {
+      "region": "entire",
+      "spacing_mm": 0.1,
+      "ref_mm3": 10011.107000000002,
+      "candidate_mm3": 10012.431000000002,
+      "missing_mm3": 1.4010000000000002,
+      "extra_mm3": 2.7250000000000005,
+      "symmetric_difference_pct": 0.04121422336211171
+    },
+    {
+      "region": "lower",
+      "spacing_mm": 0.1,
+      "ref_mm3": 1057.0120000000002,
+      "candidate_mm3": 1058.2570000000003,
+      "missing_mm3": 1.3450000000000004,
+      "extra_mm3": 2.5900000000000007,
+      "symmetric_difference_pct": 0.3722758114382808
+    },
+    {
+      "region": "entire",
+      "spacing_mm": 0.05,
+      "ref_mm3": 9998.694875000003,
+      "candidate_mm3": 9997.501500000002,
+      "missing_mm3": 1.6748750000000003,
+      "extra_mm3": 0.4815000000000001,
+      "symmetric_difference_pct": 0.021566564706276225
+    },
+    {
+      "region": "lower",
+      "spacing_mm": 0.05,
+      "ref_mm3": 1058.7650000000003,
+      "candidate_mm3": 1057.5496250000003,
+      "missing_mm3": 1.5137500000000004,
+      "extra_mm3": 0.29837500000000006,
+      "symmetric_difference_pct": 0.1711545999348297
+    }
+  ]
+}

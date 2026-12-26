@@ -1,0 +1,153 @@
+{
+  "side": "right",
+  "solid_count": 21,
+  "rows": [
+    {
+      "key": 1,
+      "expected_mm3": 0.0004908738521233266,
+      "retained_mm3": 0.0004908738521233433,
+      "fraction": 1.000000000000034,
+      "guard_solids": 1
+    },
+    {
+      "key": 2,
+      "expected_mm3": 0.0004908738521233266,
+      "retained_mm3": 0.0004908738521233433,
+      "fraction": 1.000000000000034,
+      "guard_solids": 1
+    },
+    {
+      "key": 3,
+      "expected_mm3": 0.0004908738521233265,
+      "retained_mm3": 0.0004908738521233432,
+      "fraction": 1.000000000000034,
+      "guard_solids": 1
+    },
+    {
+      "key": 4,
+      "expected_mm3": 0.0004908738521233265,
+      "retained_mm3": 0.0004908738521233433,
+      "fraction": 1.0000000000000342,
+      "guard_solids": 1
+    },
+    {
+      "key": 5,
+      "expected_mm3": 0.0004908738521233377,
+      "retained_mm3": 0.0004908738521233153,
+      "fraction": 0.9999999999999545,
+      "guard_solids": 1
+    },
+    {
+      "key": 6,
+      "expected_mm3": 0.0004908738521233377,
+      "retained_mm3": 0.0004908738521233153,
+      "fraction": 0.9999999999999545,
+      "guard_solids": 1
+    },
+    {
+      "key": 7,
+      "expected_mm3": 0.0004908738521233266,
+      "retained_mm3": 0.0004908738521233433,
+      "fraction": 1.000000000000034,
+      "guard_solids": 1
+    },
+    {
+      "key": 8,
+      "expected_mm3": 0.0004908738521233266,
+      "retained_mm3": 0.0004908738521233433,
+      "fraction": 1.000000000000034,
+      "guard_solids": 1
+    },
+    {
+      "key": 9,
+      "expected_mm3": 0.0004908738521233318,
+      "retained_mm3": 0.00049087385212335,
+      "fraction": 1.000000000000037,
+      "guard_solids": 1
+    },
+    {
+      "key": 10,
+      "expected_mm3": 0.0004908738521233318,
+      "retained_mm3": 0.00049087385212335,
+      "fraction": 1.000000000000037,
+      "guard_solids": 1
+    },
+    {
+      "key": 11,
+      "expected_mm3": 0.000490873852123343,
+      "retained_mm3": 0.0004908738521233221,
+      "fraction": 0.9999999999999574,
+      "guard_solids": 1
+    },
+    {
+      "key": 12,
+      "expected_mm3": 0.000490873852123343,
+      "retained_mm3": 0.0004908738521233221,
+      "fraction": 0.9999999999999574,
+      "guard_solids": 1
+    },
+    {
+      "key": 13,
+      "expected_mm3": 0.0004908738521233318,
+      "retained_mm3": 0.00049087385212335,
+      "fraction": 1.000000000000037,
+      "guard_solids": 1
+    },
+    {
+      "key": 14,
+      "expected_mm3": 0.0004908738521233318,
+      "retained_mm3": 0.00049087385212335,
+      "fraction": 1.000000000000037,
+      "guard_solids": 1
+    },
+    {
+      "key": 15,
+      "expected_mm3": 0.0004908738521233275,
+      "retained_mm3": 0.0004908738521233499,
+      "fraction": 1.0000000000000457,
+      "guard_solids": 1
+    },
+    {
+      "key": 16,
+      "expected_mm3": 0.0004908738521233275,
+      "retained_mm3": 0.0004908738521233499,
+      "fraction": 1.0000000000000457,
+      "guard_solids": 1
+    },
+    {
+      "key": 17,
+      "expected_mm3": 0.0004908738521233386,
+      "retained_mm3": 0.000490873852123322,
+      "fraction": 0.999999999999966,
+      "guard_solids": 1
+    },
+    {
+      "key": 18,
+      "expected_mm3": 0.0004908738521233386,
+      "retained_mm3": 0.000490873852123322,
+      "fraction": 0.999999999999966,
+      "guard_solids": 1
+    },
+    {
+      "key": 19,
+      "expected_mm3": 0.0004908738521233551,
+      "retained_mm3": 0.0004908738521233484,
+      "fraction": 0.9999999999999863,
+      "guard_solids": 1
+    },
+    {
+      "key": 20,
+      "expected_mm3": 0.00049087385212333,
+      "retained_mm3": 0.0004908738521233507,
+      "fraction": 1.0000000000000422,
+      "guard_solids": 1
+    },
+    {
+      "key": 21,
+      "expected_mm3": 0.0004908738521234196,
+      "retained_mm3": 0.000490873852123437,
+      "fraction": 1.0000000000000353,
+      "guard_solids": 1
+    }
+  ]
+}

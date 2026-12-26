@@ -1,0 +1,149 @@
+{
+  "status": "EXPERIMENTAL FULL NATIVE CUT INTO SOLID STOCK; PHYSICAL FIT NOT VERIFIED",
+  "parameters": {
+    "columns": 2,
+    "rows": 1,
+    "pitch": 19.05,
+    "side_margin": 16,
+    "front_margin": 22,
+    "rear_margin": 18,
+    "height": 23,
+    "bottom_z": 0,
+    "corner_radius": 4,
+    "top_chamfer": 3,
+    "allowance": 0.15,
+    "wire_groove_width": 3.2,
+    "wire_groove_depth": 1.9,
+    "wire_y": 10.28,
+    "route": true
+  },
+  "dimensions": {
+    "width": 51.05,
+    "depth": 40.0,
+    "height": 23,
+    "xmin": -25.525,
+    "ymin": -22.0
+  },
+  "stock_volume_mm3": 45889.83309487412,
+  "after_key_cuts_volume_mm3": 32070.024177184612,
+  "final_volume_mm3": 31957.93125826471,
+  "remaining_stock_percent": 69.64054803205288,
+  "keys": [
+    {
+      "key": 1,
+      "x": -9.525,
+      "y": 0.0,
+      "z": 0,
+      "rotation": 0,
+      "mirror_x": false,
+      "removed_mm3": 7032.4544794628455,
+      "remaining_mm3": 38857.378615411275
+    },
+    {
+      "key": 2,
+      "x": 9.525,
+      "y": 0.0,
+      "z": 0,
+      "rotation": 0,
+      "mirror_x": false,
+      "removed_mm3": 6787.354438226663,
+      "remaining_mm3": 32070.024177184612
+    }
+  ],
+  "routes": [
+    {
+      "row": 1,
+      "x_start": -11.125,
+      "x_end": 26.025,
+      "y": 10.28,
+      "zmin": 0,
+      "zmax": 1.9,
+      "removed_mm3": 112.09291891990142,
+      "nominal_section_width": 3.2,
+      "nominal_depth": 1.9,
+      "roof_slope_degrees_from_horizontal": 45
+    }
+  ],
+  "native_tool_volume_mm3": 10023.475633376678,
+  "native_tool": "v22 v2 lower socket provisional, exact scoped upper",
+  "valid": true,
+  "solids": 1,
+  "mesh": {
+    "triangles": 68104,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 31959.313019302237,
+    "topology_pass": true
+  },
+  "mesh_tessellation": {
+    "linear": 0.025,
+    "angular": 0.1
+  },
+  "mesh_volume_relative_error": 4.323687369998215e-05,
+  "step_roundtrip_delta_mm3": 9.17061697691679e-08,
+  "sections": [
+    {
+      "z": 0.25,
+      "stock_area_mm2": 2028.2654824574377,
+      "after_keys_area_mm2": 1942.506063804671,
+      "after_grooves_area_mm2": 1840.2668355148683
+    },
+    {
+      "z": 1.0,
+      "stock_area_mm2": 2028.2654824574151,
+      "after_keys_area_mm2": 1942.1260139358817,
+      "after_grooves_area_mm2": 1885.1988669163613
+    },
+    {
+      "z": 2.75,
+      "stock_area_mm2": 2028.2654824573924,
+      "after_keys_area_mm2": 0.0,
+      "after_grooves_area_mm2": 0.0
+    },
+    {
+      "z": 4.0,
+      "stock_area_mm2": 2028.2654824573924,
+      "after_keys_area_mm2": 1486.188989457615,
+      "after_grooves_area_mm2": 1486.188989457615
+    },
+    {
+      "z": 7.6,
+      "stock_area_mm2": 2028.2654824573924,
+      "after_keys_area_mm2": 1614.3867085669474,
+      "after_grooves_area_mm2": 1614.3867085669474
+    },
+    {
+      "z": 8.1,
+      "stock_area_mm2": 2028.2654824573924,
+      "after_keys_area_mm2": 1628.3881043152148,
+      "after_grooves_area_mm2": 1628.3881043152148
+    },
+    {
+      "z": 9.0,
+      "stock_area_mm2": 2028.2654824573924,
+      "after_keys_area_mm2": 1474.3881043152176,
+      "after_grooves_area_mm2": 1474.3881043152173
+    },
+    {
+      "z": 10.2,
+      "stock_area_mm2": 2028.2654824573929,
+      "after_keys_area_mm2": 1247.2654824574101,
+      "after_grooves_area_mm2": 1247.2654824574101
+    },
+    {
+      "z": 15.0,
+      "stock_area_mm2": 2028.2654824573924,
+      "after_keys_area_mm2": 1247.2654824574101,
+      "after_grooves_area_mm2": 1247.2654824574101
+    },
+    {
+      "z": 22.0,
+      "stock_area_mm2": 1690.3663967945597,
+      "after_keys_area_mm2": 909.3663967944382,
+      "after_grooves_area_mm2": 909.3663967944382
+    }
+  ]
+}

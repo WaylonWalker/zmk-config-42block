@@ -1,0 +1,22 @@
+{
+  "change": "main chamber width 12.5\u219212.7 mm",
+  "base_volume_mm3": 1633.3258452989082,
+  "edited_volume_mm3": 1647.839567122256,
+  "delta_mm3": 14.51372182334785,
+  "valid": true,
+  "solid_count": 1,
+  "rounds": {
+    "successful_round_stations_mm": [
+      0.7,
+      1.2,
+      3.275,
+      4.625,
+      15.25,
+      15.5,
+      17,
+      18
+    ],
+    "failed_round_stations": [],
+    "transition_type": "native ruled loft then native R0.2 fillets; differs at complex corner transitions if not exact"
+  }
+}

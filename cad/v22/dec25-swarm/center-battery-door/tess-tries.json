@@ -1,0 +1,122 @@
+[
+  {
+    "tol": 0.03,
+    "ang": 0.15,
+    "triangles": 18415,
+    "degenerate": 5,
+    "boundary_edges": 5,
+    "nonmanifold_edges": 5,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 336061.2380840244,
+    "topology_pass": false
+  },
+  {
+    "tol": 0.04,
+    "ang": 0.2,
+    "triangles": 11565,
+    "degenerate": 5,
+    "boundary_edges": 5,
+    "nonmanifold_edges": 5,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 336064.8250272802,
+    "topology_pass": false
+  },
+  {
+    "tol": 0.08,
+    "ang": 0.25,
+    "triangles": 9031,
+    "degenerate": 5,
+    "boundary_edges": 5,
+    "nonmanifold_edges": 5,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 336070.27398127824,
+    "topology_pass": false
+  },
+  {
+    "tol": 0.1,
+    "ang": 0.3,
+    "triangles": 6975,
+    "degenerate": 5,
+    "boundary_edges": 5,
+    "nonmanifold_edges": 5,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 336075.841625263,
+    "topology_pass": false
+  },
+  {
+    "tol": 0.12,
+    "ang": 0.35,
+    "triangles": 5753,
+    "degenerate": 5,
+    "boundary_edges": 5,
+    "nonmanifold_edges": 5,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 336084.8753572266,
+    "topology_pass": false
+  },
+  {
+    "tol": 0.016,
+    "ang": 0.14,
+    "triangles": 20307,
+    "degenerate": 5,
+    "boundary_edges": 5,
+    "nonmanifold_edges": 5,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 336060.3313378595,
+    "topology_pass": false
+  },
+  {
+    "tol": 0.025,
+    "ang": 0.17,
+    "triangles": 14629,
+    "degenerate": 5,
+    "boundary_edges": 5,
+    "nonmanifold_edges": 5,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 336062.5979011195,
+    "topology_pass": false
+  },
+  {
+    "tol": 0.05,
+    "ang": 0.22,
+    "triangles": 10407,
+    "degenerate": 5,
+    "boundary_edges": 5,
+    "nonmanifold_edges": 5,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 336066.5600584874,
+    "topology_pass": false
+  },
+  {
+    "tol": 0.05,
+    "ang": 0.125,
+    "triangles": 23139,
+    "degenerate": 5,
+    "boundary_edges": 5,
+    "nonmanifold_edges": 5,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 336059.35845160065,
+    "topology_pass": false
+  },
+  {
+    "tol": 0.023,
+    "ang": 0.095,
+    "triangles": 34655,
+    "degenerate": 5,
+    "boundary_edges": 5,
+    "nonmanifold_edges": 5,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 336057.8379246211,
+    "topology_pass": false
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "status": "VALID_NATIVE_FLAT_PLATE_PROOF",
+  "hand": "right",
+  "keys": 6,
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 15699.629982694514,
+  "cut_volume_mm3": 1514.395002884241,
+  "seat_tolerance_mm": 0.0,
+  "parameters": {
+    "switch_width": 14.5,
+    "switch_radius": 0.75,
+    "clip_width": 14.0,
+    "clip_radius": 0.5,
+    "housing_width": 16.5,
+    "housing_radius": 0.5,
+    "cap_width": 20,
+    "switch_bottom": 3.35,
+    "transition_bottom": 7.35,
+    "clip_bottom": 7.85,
+    "housing_bottom": 8.35,
+    "cap_bottom": 10.1,
+    "cap_top": 28.35
+  },
+  "cuts": [
+    {
+      "index": 1,
+      "removed_mm3": 1514.395002884241
+    },
+    {
+      "index": 2,
+      "removed_mm3": 1514.3950028842592
+    },
+    {
+      "index": 3,
+      "removed_mm3": 1514.395002884241
+    },
+    {
+      "index": 4,
+      "removed_mm3": 1514.3950028843246
+    },
+    {
+      "index": 5,
+      "removed_mm3": 1514.3950028841937
+    },
+    {
+      "index": 6,
+      "removed_mm3": 1514.3950028842264
+    }
+  ],
+  "scope": "Upper MX seat only; no lower socket, wire cavity, full enclosure or print certification."
+}

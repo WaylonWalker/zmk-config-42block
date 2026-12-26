@@ -1,0 +1,10 @@
+{
+  "original_width_mm": 32,
+  "changed_width_mm": 32.2,
+  "original_volume_mm3": 27256.005187779396,
+  "changed_volume_mm3": 27401.34873494882,
+  "delta_mm3": 145.3435471694247,
+  "original_valid": true,
+  "edited_valid": true,
+  "edited_solids": 1
+}

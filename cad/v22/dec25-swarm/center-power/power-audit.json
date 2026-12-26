@@ -1,0 +1,86 @@
+{
+  "False": {
+    "whole": {
+      "reference": 1633.726947385778,
+      "candidate": 1634.5528012497916,
+      "missing_mm3": 1633.7100248230333,
+      "extra_mm3": 1634.55281027761,
+      "boolean_valid": false
+    },
+    "mouth": {
+      "reference": 91.0546091325784,
+      "candidate": 91.05460913258129,
+      "missing_mm3": 0.0,
+      "extra_mm3": 0.0,
+      "boolean_valid": true
+    },
+    "shoulder": {
+      "reference": 252.81291367967907,
+      "candidate": 252.81291367968592,
+      "missing_mm3": 0.0,
+      "extra_mm3": 0.0,
+      "boolean_valid": true
+    },
+    "chamber": {
+      "reference": 794.2689354174648,
+      "candidate": 794.2689354174755,
+      "missing_mm3": 0.0,
+      "extra_mm3": 0.0,
+      "boolean_valid": true
+    },
+    "tip": {
+      "reference": 89.13628179866643,
+      "candidate": 89.13628179866913,
+      "missing_mm3": 0.0,
+      "extra_mm3": 0.0,
+      "boolean_valid": true
+    },
+    "rear_tip": {
+      "reference": 42.588908063014436,
+      "candidate": 42.58890806302262,
+      "missing_mm3": 0.0,
+      "extra_mm3": 0.0,
+      "boolean_valid": true
+    }
+  },
+  "True": {
+    "whole": {
+      "error": "Null TopoDS_Shape object"
+    },
+    "mouth": {
+      "reference": 91.0546091325784,
+      "candidate": 91.05460913258126,
+      "missing_mm3": 0.0,
+      "extra_mm3": 0.0,
+      "boolean_valid": true
+    },
+    "shoulder": {
+      "reference": 252.81291367967907,
+      "candidate": 252.812913679679,
+      "missing_mm3": 0.0,
+      "extra_mm3": 0.0,
+      "boolean_valid": true
+    },
+    "chamber": {
+      "reference": 794.2689354174648,
+      "candidate": 794.2689354174756,
+      "missing_mm3": 0.0,
+      "extra_mm3": 0.0,
+      "boolean_valid": true
+    },
+    "tip": {
+      "reference": 89.13628179866643,
+      "candidate": 89.13671906322429,
+      "missing_mm3": 0.0,
+      "extra_mm3": 0.0004372635354387422,
+      "boolean_valid": true
+    },
+    "rear_tip": {
+      "reference": 42.588908063014436,
+      "candidate": 42.58890806302148,
+      "missing_mm3": 0.0,
+      "extra_mm3": 0.0,
+      "boolean_valid": true
+    }
+  }
+}

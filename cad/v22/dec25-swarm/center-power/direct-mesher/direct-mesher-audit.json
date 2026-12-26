@@ -1,0 +1,104 @@
+[
+  {
+    "name": "watson-default",
+    "algo": "Watson",
+    "internal_vertices": true,
+    "min_size": -1.0,
+    "all_surface_control": false,
+    "mesh": {
+      "triangles": 45305,
+      "degenerate": 13,
+      "boundary_edges": 13,
+      "nonmanifold_edges": 13,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 335642.06545147044,
+      "topology_pass": false
+    }
+  },
+  {
+    "name": "delabella-default",
+    "algo": "Delabella",
+    "internal_vertices": true,
+    "min_size": -1.0,
+    "all_surface_control": false,
+    "mesh": {
+      "triangles": 45311,
+      "degenerate": 13,
+      "boundary_edges": 13,
+      "nonmanifold_edges": 13,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 335642.1509024696,
+      "topology_pass": false
+    }
+  },
+  {
+    "name": "watson-nointernal",
+    "algo": "Watson",
+    "internal_vertices": false,
+    "min_size": -1.0,
+    "all_surface_control": false,
+    "mesh": {
+      "triangles": 45305,
+      "degenerate": 13,
+      "boundary_edges": 13,
+      "nonmanifold_edges": 81,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 335689.74951091607,
+      "topology_pass": false
+    }
+  },
+  {
+    "name": "delabella-nointernal",
+    "algo": "Delabella",
+    "internal_vertices": false,
+    "min_size": -1.0,
+    "all_surface_control": false,
+    "mesh": {
+      "triangles": 45311,
+      "degenerate": 13,
+      "boundary_edges": 13,
+      "nonmanifold_edges": 81,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 335689.83496191463,
+      "topology_pass": false
+    }
+  },
+  {
+    "name": "watson-min",
+    "algo": "Watson",
+    "internal_vertices": true,
+    "min_size": 0.001,
+    "all_surface_control": true,
+    "mesh": {
+      "triangles": 47531,
+      "degenerate": 13,
+      "boundary_edges": 13,
+      "nonmanifold_edges": 13,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 335642.0574842453,
+      "topology_pass": false
+    }
+  },
+  {
+    "name": "delabella-min",
+    "algo": "Delabella",
+    "internal_vertices": true,
+    "min_size": 0.001,
+    "all_surface_control": true,
+    "mesh": {
+      "triangles": 45311,
+      "degenerate": 13,
+      "boundary_edges": 13,
+      "nonmanifold_edges": 13,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 335642.1509024696,
+      "topology_pass": false
+    }
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "status": "actual native Boolean intersections against proposed M4 underside bridge v2; rear stations NOT approved",
+  "candidate_geometry": "Bridge dataclass and cut_tools from M4 support-free-seam-v2; rear insert_len 6 and screw_len 10; front default",
+  "route": "three-key V6 recreated trunk and branches; world coordinates after original 6 degree yaw",
+  "stations": [
+    {"name":"front","xy_mm":[56.5,-41],"trunk_overlap_mm3":0,"trunk_distance_mm":91.2088066,"preferred_0.8mm_guard_overlap_mm3":0,"branch_overlap_mm3":[0,0,0]},
+    {"name":"rear candidate","xy_mm":[108,70.6],"trunk_overlap_mm3":60.7407008,"trunk_distance_mm":0,"preferred_0.8mm_guard_overlap_mm3":158.7114875,"branch_overlap_mm3":[0,0,14.6973197]},
+    {"name":"alternate rear","xy_mm":[104,70.6],"trunk_overlap_mm3":73.5987678,"trunk_distance_mm":0,"preferred_0.8mm_guard_overlap_mm3":196.231912,"branch_overlap_mm3":[0,0,20.8912857]},
+    {"name":"alternate rear","xy_mm":[113,70.6],"trunk_overlap_mm3":44.9311021,"trunk_distance_mm":0,"preferred_0.8mm_guard_overlap_mm3":113.0691719,"branch_overlap_mm3":[0,0,20.4772515]}
+  ],
+  "limitation": "Front result applies to the local rear trace only, not the full front wiring. Rear conflict needs avoidance or a deliberate accessible bridge path. No complete center/rear seam routing."
+}

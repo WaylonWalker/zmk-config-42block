@@ -1,0 +1,30 @@
+Observed v2 checks:
+- Real HTTP GET served the interface. POST /api/outer generated source-native uncut stock: valid one B-rep solid, 1,223,421.2307166744 mm³, raw STL audit passed; Z+ downward >45° away from bed area 0 mm².
+- Real HTTP POST /api/solid generated native one-piece 1×3 stock with full v2 negative cuts and peaked wiring groove: valid one B-rep solid, 42,556.0010348 mm³, 101,768 STL triangles with zero topology errors. Independent raw geometry orientation scan found 427.1123 mm² steep downward area; geometric layer support raster verified 8.6mm max bounded X/Y bridge estimate and zero unbounded area. No slicer or physical print.
+- Python compile and JS parse passed. Actual JS state logic tested via mock DOM/canvas: add keys, mirror, hand switch, reset, top orbit, and existing 42-position load all passed. Cloud browser cannot access sandbox loopback; no real UI screenshot or browser E2E claim.
+- Actual Blender images of uncut native stock and native 21 upper-seat right crop were rendered and visually inspected. Raw CAD-derived geometry, no fabricated image.
+- Exact dimensional browser JS verified against independently recovered Python layout equations: max center deviation 7.1e-15 mm; pitch edit produces a different layout. Full 42-upper-seat integration via local HTTP started using earlier rounded coordinate audit (not exact equations); result pending at packaging. Exact both-hand path also requires end-to-end validation. Do not infer final keyboard/print certification.
+
+## v3 native seam endpoint verification
+- Actual local HTTP POST /api/seam at gap 0.1 mm: 3 valid native independent B-rep solids, all three raw STL audits passed, removed gap volume 839.28837947 mm³. At 0.4 mm: 3 valid native solids, all mesh audits passed, removed gap volume 3356.15804063 mm³. Each piece passed STEP reload and had zero computed >45° downward face area away from bed (uncut stock only; no slicer or print certification).
+- All separate part STEP and STL URLs returned success; combined assembly files are inspection only.
+- Actual HTTP POST /api/render at 28mm visual explosion per side, draft mode, finished and produced PNG. Separately verified 1200×900 studio native exploded image.
+- JavaScript execution smoke test with mock DOM/canvas confirmed visual explosion leaves the original triangles' source coordinates untouched. Browser loopback restrictions still prevent real browser screenshot.
+- No hardware, mounting holes, covers or switches in this seam generation route. Native thumb cleanup is separate ongoing geometry work and not claimed in this checkpoint.
+
+## v3.1 actual corrected rounded proof
+- Actual HTTP POST /api/rounded rejected invalid R8 with 400 and explicit constrained radius ranges. Nominal right-hand request succeeded: 21 native upper seats, 1 valid B-rep solid, STEP reload valid, raw mesh audit passed, volume 299356.10240928154 mm³, lower guard below Z10.0 independently found 0 added/removed mm³, actual raw-STL geometry showed zero >45° downward area away from bed. Inspection STEP/STL downloads worked.
+- Independent VTK all-mesh-vertex nearest-triangle comparison against the CAD agent's independently source-generated corrected right stock: p95 0mm both ways, max 0.0205206/0.0162309mm, B-rep volume delta 0.0089612mm³. This comparison is generated-vs-generated, not original-reference or exact equivalence certification. No mesh repair used. Script and audit JSON included.
+- Both corrected CAD sides separately passed independent agent validity, raw mesh and geometric orientation checks. To avoid repeating heavy work only one hand was tested through the v3.1 HTTP route; both-hands route uses the same native algorithm per side plus uncut center.
+- Actual identical-camera before/after renders show pointed fins removed, and corrected exploded studio rendered both actual sides and uncut native center. Render outputs and source addendum stored separately; no CAD reference binaries included.
+
+## v4 redesigned interface and depth fix
+
+Root cause in the old v3.1 canvas renderer: global face-centroid painter sorting did not provide pixel-level depth. An independently reproduced nominal right layout lost caps 15–20 at yaw 0 / pitch .8 and eight at yaw 90° / pitch .8, despite those caps being nearer the camera at affected pixels.
+
+- Replaced painter sorting with actual dependency-free WebGL depth buffer (depth:true, DEPTH_TEST/LEQUAL, clears color+depth each frame, triangle draw with culling disabled). Camera has yaw-derived stable basis, no roll jump at top, and geometry-fit bounds remain fixed during orbit.
+- `node tests/viewport-smoke.cjs`: actual emitted 6/21/42 cap geometry IDs and fitted frustum passed across 25 camera poses each. Actual Viewer GL API call sequence exercised with mock GL (depth enabled, both buffers cleared, all triangles submitted, coordinates unchanged).
+- `node tests/ui-smoke.cjs`: actual v4 app state logic exercised with mock DOM/network. Nominal42/right21/fixed solid3, scope/target disclosure, native rounded job contract, three-part download outputs, explosion/render payload, stale geometry invalidation, offline actions disabled — all pass.
+- Independent numerical review of actual emitted v4 geometry/matrices: 30 orbit poses each for 21 right, full 42, and 6-key layouts. All projected vertices clip-safe. Forward vs reversed triangle draw-order depth raster pixel differences ZERO across all poses. Every cap visible at pitch≥.8 and top, including old failing yaw 0 and 90°/pitch .8.
+- Independent actual HTTP test: GET /, /viewer.js, /app.js, /style.css all 200; POST /api/generate returned 202 then completed one-seat native proof (valid one B-rep). Actual STEP 114178 bytes, STL 83684 bytes and report 760 bytes downloaded successfully. All 12 native CAD/studio source generator files unchanged vs v3.1; server change to serve viewer.js.
+- Actual browser screenshot not claimed: the local Chromium wrapper binary is absent and cloud browser cannot route this private sandbox's loopback. Numerical raster, mocked browser APIs, and actual native HTTP tests are disclosed separately.

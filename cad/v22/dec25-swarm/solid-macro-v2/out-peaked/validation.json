@@ -1,0 +1,159 @@
+{
+  "status": "EXPERIMENTAL FULL NATIVE CUT INTO SOLID STOCK; PHYSICAL FIT NOT VERIFIED",
+  "parameters": {
+    "columns": 3,
+    "rows": 1,
+    "pitch": 19.05,
+    "side_margin": 16,
+    "front_margin": 22,
+    "rear_margin": 18,
+    "height": 23,
+    "bottom_z": 0,
+    "corner_radius": 4,
+    "top_chamfer": 3,
+    "allowance": 0,
+    "wire_groove_width": 3.2,
+    "wire_groove_depth": 1.9,
+    "wire_y": 10.28,
+    "route": true
+  },
+  "dimensions": {
+    "width": 70.1,
+    "depth": 40.0,
+    "height": 23,
+    "xmin": -35.05,
+    "ymin": -22.0
+  },
+  "stock_volume_mm3": 63244.383094874116,
+  "after_key_cuts_volume_mm3": 42726.69248098131,
+  "final_volume_mm3": 42556.001034821464,
+  "remaining_stock_percent": 67.28819059074763,
+  "keys": [
+    {
+      "key": 1,
+      "x": -19.05,
+      "y": 0.0,
+      "z": 0,
+      "rotation": 0,
+      "mirror_x": false,
+      "removed_mm3": 7002.630246684377,
+      "remaining_mm3": 56241.75284818974
+    },
+    {
+      "key": 2,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0,
+      "rotation": 0,
+      "mirror_x": false,
+      "removed_mm3": 6757.530206264564,
+      "remaining_mm3": 49484.222641925175
+    },
+    {
+      "key": 3,
+      "x": 19.05,
+      "y": 0.0,
+      "z": 0,
+      "rotation": 0,
+      "mirror_x": false,
+      "removed_mm3": 6757.530160943861,
+      "remaining_mm3": 42726.69248098131
+    }
+  ],
+  "routes": [
+    {
+      "row": 1,
+      "x_start": -20.650000000000002,
+      "x_end": 35.55,
+      "y": 10.28,
+      "zmin": 0,
+      "zmax": 1.9,
+      "removed_mm3": 170.69144615984987,
+      "nominal_section_width": 3.2,
+      "nominal_depth": 1.9,
+      "roof_slope_degrees_from_horizontal": 45
+    }
+  ],
+  "native_tool_volume_mm3": 9993.651401195266,
+  "native_tool": "v22 v2 lower socket provisional, exact scoped upper",
+  "valid": true,
+  "solids": 1,
+  "mesh": {
+    "triangles": 101768,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 42558.31604935043,
+    "topology_pass": true
+  },
+  "mesh_tessellation": {
+    "linear": 0.025,
+    "angular": 0.1
+  },
+  "mesh_volume_relative_error": 5.439924975739438e-05,
+  "step_roundtrip_delta_mm3": 1.3489625416696072e-07,
+  "sections": [
+    {
+      "z": 0.25,
+      "stock_area_mm2": 2790.2654824574392,
+      "after_keys_area_mm2": 2661.626356729527,
+      "after_grooves_area_mm2": 2505.94751204098
+    },
+    {
+      "z": 1.0,
+      "stock_area_mm2": 2790.265482457407,
+      "after_keys_area_mm2": 2661.056279033618,
+      "after_grooves_area_mm2": 2574.360559198589
+    },
+    {
+      "z": 2.75,
+      "stock_area_mm2": 2790.2654824573765,
+      "after_keys_area_mm2": 0.0,
+      "after_grooves_area_mm2": 0.0
+    },
+    {
+      "z": 4.0,
+      "stock_area_mm2": 2790.2654824573765,
+      "after_keys_area_mm2": 1989.9640448543244,
+      "after_grooves_area_mm2": 1989.9640448543244
+    },
+    {
+      "z": 7.6,
+      "stock_area_mm2": 2790.2654824573765,
+      "after_keys_area_mm2": 2182.083908931548,
+      "after_grooves_area_mm2": 2182.083908931548
+    },
+    {
+      "z": 8.1,
+      "stock_area_mm2": 2790.2654824573765,
+      "after_keys_area_mm2": 2202.909287967199,
+      "after_grooves_area_mm2": 2202.909287967199
+    },
+    {
+      "z": 9.0,
+      "stock_area_mm2": 2790.2654824573765,
+      "after_keys_area_mm2": 1974.1592879672016,
+      "after_grooves_area_mm2": 1974.1592879672016
+    },
+    {
+      "z": 10.2,
+      "stock_area_mm2": 2790.2654824573756,
+      "after_keys_area_mm2": 1628.2654824574017,
+      "after_grooves_area_mm2": 1628.2654824574017
+    },
+    {
+      "z": 15.0,
+      "stock_area_mm2": 2790.2654824573765,
+      "after_keys_area_mm2": 1628.265482457402,
+      "after_grooves_area_mm2": 1628.265482457402
+    },
+    {
+      "z": 22.0,
+      "stock_area_mm2": 2376.166396794544,
+      "after_keys_area_mm2": 1214.1663967943625,
+      "after_grooves_area_mm2": 1214.1663967943625
+    }
+  ]
+}

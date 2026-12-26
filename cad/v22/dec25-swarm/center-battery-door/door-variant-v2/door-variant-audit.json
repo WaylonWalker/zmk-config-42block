@@ -1,0 +1,46 @@
+{
+  "status": "DELIBERATE REDESIGN PROOF; NOT ASSEMBLY OR RETENTION CERTIFIED",
+  "params": {
+    "shaft_radius": 2,
+    "screw_length": 8,
+    "head_radius": 3.5,
+    "head_height": 4,
+    "head_access_radius": 4.25,
+    "pass_radius": 2.25,
+    "insert_outer_radius": 3.15,
+    "insert_length": 4,
+    "pilot_radius": 2.8,
+    "insert_start": 6.45,
+    "pilot_depth": 4.5,
+    "cover_bottom": -2,
+    "cover_top": 0,
+    "seat_z": 2.45,
+    "boss_top": 3.5,
+    "boss_radius": 5.25,
+    "boss_clearance": 0.25,
+    "tab_width": 22,
+    "tab_height": 3
+  },
+  "door_case_interference_mm3": 0.0,
+  "screw_case_interference_mm3": 0.0,
+  "door_screw_interference_mm3": 0.0,
+  "nominal_thread_engagement_mm": 3.999999999999999,
+  "screw_tip_mm": 10.45,
+  "insert_end_mm": 10.45,
+  "head_recess_mm": 0.4500000000000002,
+  "limitations": [
+    "station and head/insert envelope only; real insert thread and exact supplier dimensions unavailable",
+    "front tab new conservative profile, insertion path not validated",
+    "battery fit dimensions not confirmed"
+  ],
+  "door_mesh": {
+    "triangles": 3760,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 4299.450542000361,
+    "topology_pass": true
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "stage": "center hardware partial native integration; NOT whole final center",
+  "battery": {
+    "width": 32,
+    "length": 50,
+    "depth": 10,
+    "radius": 4,
+    "extension": 4,
+    "extension_length": 35,
+    "extension_bottom": 1,
+    "rim_offset": 2,
+    "seat_clearance": 0.5,
+    "screw_y": 32.5,
+    "lobe_radius": 6.75,
+    "neck_x": 9,
+    "rim_depth": 4,
+    "rim_bevel": 0.2,
+    "datum_y": 25,
+    "datum_z": 1
+  },
+  "stock_source": "native case_outer.py and seam_native.py or known native STEP checkpoint",
+  "stock_volume_mm3": 357330.6346221758,
+  "cuts": [
+    {
+      "feature": "battery-with-native-latch",
+      "removed_mm3": 19898.720589722332,
+      "remaining_mm3": 337431.9140324535,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "feature": "reset-unblended",
+      "removed_mm3": 1062.215183962835,
+      "remaining_mm3": 336369.69884849066,
+      "valid": true,
+      "solids": 1
+    },
+    {
+      "feature": "original-front-insert-benchmark",
+      "removed_mm3": 730.11424098321,
+      "remaining_mm3": 335639.58460750745,
+      "valid": true,
+      "solids": 1
+    }
+  ],
+  "overlaps": {
+    "battery-with-native-latch / reset-unblended": 0.0,
+    "battery-with-native-latch / original-front-insert-benchmark": 0.0,
+    "original-front-insert-benchmark / reset-unblended": 0.0
+  },
+  "joint_reserve_intersections": {
+    "56.90355,-41": {
+      "battery-with-native-latch": 0.0,
+      "reset-unblended": 0.0,
+      "original-front-insert-benchmark": 0.0
+    },
+    "-56.90355,-41": {
+      "battery-with-native-latch": 0.0,
+      "reset-unblended": 0.0,
+      "original-front-insert-benchmark": 0.0
+    },
+    "108.58783,70.6": {
+      "battery-with-native-latch": 0.0,
+      "reset-unblended": 0.0,
+      "original-front-insert-benchmark": 0.0
+    },
+    "-108.58783,70.6": {
+      "battery-with-native-latch": 0.0,
+      "reset-unblended": 0.0,
+      "original-front-insert-benchmark": 0.0
+    },
+    "81,70": {
+      "battery-with-native-latch": 0.0,
+      "reset-unblended": 0.0,
+      "original-front-insert-benchmark": 0.0
+    },
+    "-81,70": {
+      "battery-with-native-latch": 0.0,
+      "reset-unblended": 0.0,
+      "original-front-insert-benchmark": 0.0
+    }
+  },
+  "volume_mm3": 335639.58460750745,
+  "mesh": {
+    "triangles": 65347,
+    "degenerate": 13,
+    "boundary_edges": 13,
+    "nonmanifold_edges": 13,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 335641.20670567657,
+    "topology_pass": false
+  },
+  "step_roundtrip_delta_mm3": -0.0001703327870927751,
+  "remaining_features": "battery small latch/side junction discrepancy, reset R6 blend, controller/power pockets, return corridors, doors, universal M4 design and full integration"
+}

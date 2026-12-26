@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Porta John Studio</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="app-shell">
+ <header class="topbar">
+  <div class="brand"><div class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></div><div><strong>porta<span>john</span></strong><small>DESIGN STUDIO</small></div></div>
+  <div class="workspace-title"><span>WORKSPACE</span><b>Porta John / Native CAD</b></div>
+  <div class="top-actions"><span class="local-indicator"><i></i> Local bench</span><button class="secondary" id="render" disabled><span class="icon">◈</span> Render</button><button class="primary" id="build"><span class="icon">▧</span> Build CAD</button></div>
+ </header>
+ <main class="workspace">
+  <aside class="inspector" aria-label="Design inspector">
+   <div class="panel-head"><div class="kicker">PARAMETERS</div><h1>Design</h1><p>Set the model and build real CAD.</p></div>
+   <section class="fieldgroup">
+    <label class="field-label" for="mode">Build target</label>
+    <select id="mode" class="target-select"><option value="rounded">Porta John · rounded upper</option><option value="seam">Porta John · split stock</option><option value="outer">Porta John · uncut stock</option><option value="solid">Solid 1×3 fit sample</option><optgroup label="Advanced proof models"><option value="plate">Flat upper-seat proof</option><option value="outer-seats">Legacy pointed upper proof</option><option value="macro">Legacy hollow 2×3</option></optgroup></select>
+    <p class="mode-description" id="modeDescription"></p>
+    <div id="scopeBlock">
+     <label class="field-label">Build scope</label>
+     <div class="segmented" role="group" aria-label="Build scope"><button data-scope="left" id="scopeLeft">Left</button><button data-scope="right" id="scopeRight">Right</button><button data-scope="both" id="scopeBoth" class="selected">Both</button></div>
+    </div>
+    <div class="control-row" id="gapBlock"><label for="seamGap">Seam gap <small>mm</small></label><input id="seamGap" type="number" min=".1" max=".4" step=".05" value=".1"></div>
+    <div class="control-row" id="tolBlock" hidden><label for="tolerance">Switch allowance <small>mm</small></label><input id="tolerance" type="number" min="-.2" max=".4" step=".05" value="0"></div>
+    <div class="hint-card" id="designHint"><span class="hint-icon">✦</span><span id="hintText"></span></div>
+   </section>
+   <details class="disclosure" id="shapeDetails">
+    <summary><span class="summary-icon">⌁</span><span>Geometry parameters</span></summary>
+    <div class="detail-body">
+     <div class="control-row shape-control"><label for="halfWidth">Stock half width</label><input id="halfWidth" type="number" min="179" max="182" step=".5" value="180"></div>
+     <div class="control-row shape-control"><label for="wristRadius">Wrist radius</label><input id="wristRadius" type="number" min="58" max="64" step=".5" value="60"></div>
+     <div class="control-row well-control"><label for="verticalRadius">Vertical fillet R</label><input id="verticalRadius" type="number" min="3.9" max="4" step=".05" value="4"></div>
+     <div class="control-row well-control"><label for="thumbRadius">Thumb fillet R</label><input id="thumbRadius" type="number" min="78" max="80" step="1" value="80"></div>
+     <p class="small-note" id="shapeNote">Verified feature ranges are intentionally narrow.</p>
+    </div>
+   </details>
+   <details class="disclosure" id="layoutDetails">
+    <summary><span class="summary-icon">▤</span><span>Key layout</span><span id="keyCount" class="summary-count">42</span></summary>
+    <div class="detail-body">
+     <p class="small-note" id="layoutNote">Native nominal mode uses exact source constraints.</p>
+     <div class="mini-actions"><button id="nominalLayout">Nominal 42</button><button id="smallLayout">2×3 test</button></div>
+     <details class="sub-disclosure"><summary>Exact layout constraints</summary>
+      <div class="control-row"><label for="layoutPitch">Pitch</label><input id="layoutPitch" type="number" step=".1" value="19"></div>
+      <div class="control-row"><label for="layoutGap">Shoulder gap</label><input id="layoutGap" type="number" step="1" value="140"></div>
+      <div class="control-row"><label for="layoutYaw">Cluster yaw</label><input id="layoutYaw" type="number" step=".5" value="6"></div>
+      <div class="control-row"><label for="layoutMiddle">Middle stagger</label><input id="layoutMiddle" type="number" step=".5" value="8"></div>
+      <div class="control-row"><label for="layoutRing">Ring stagger</label><input id="layoutRing" type="number" step=".5" value="4"></div>
+      <div class="control-row"><label for="layoutPinky">Pinky stagger</label><input id="layoutPinky" type="number" step=".5" value="-10"></div>
+      <div class="control-row"><label for="layoutThumb">Thumb offset</label><input id="layoutThumb" type="number" step=".5" value="5"></div>
+      <div class="control-row"><label for="layoutInner">Inner yaw</label><input id="layoutInner" type="number" step=".5" value="-8"></div>
+      <div class="control-row"><label for="layoutOuter">Outer yaw</label><input id="layoutOuter" type="number" step=".5" value="8"></div>
+      <button id="applyLayout" class="wide">Apply layout constraints</button>
+     </details>
+     <details class="sub-disclosure"><summary>Individual key positions</summary>
+      <div class="mini-actions"><select id="editHand" aria-label="Edit hand"><option value="right">Right hand</option><option value="left">Left hand</option></select><button id="addKey">Add</button></div>
+      <div class="key-table"><table><thead><tr><th>#</th><th>X</th><th>Y</th><th>Z</th><th>Yaw</th><th>M</th><th></th></tr></thead><tbody id="keys"></tbody></table></div>
+      <button id="mirror" class="wide">Mirror right → left</button>
+     </details>
+     <div class="mini-actions"><label class="file-btn">Import JSON<input type="file" id="import" accept=".json"></label><button id="export">Export JSON</button></div>
+    </div>
+   </details>
+   <details class="disclosure" id="renderDetails">
+    <summary><span class="summary-icon">◈</span><span>Studio settings</span></summary>
+    <div class="detail-body">
+     <label class="field-label" for="material">Material</label><select id="material"><option value="slate">Slate blue</option><option value="charcoal">Graphite</option><option value="ivory">Warm ivory</option></select>
+     <label class="field-label" for="quality">Render quality</label><select id="quality"><option value="draft">Draft · 640×480</option><option value="studio" selected>Studio · 1200×900</option></select>
+     <p class="small-note">Studio uses generated CAD triangles and a real Cycles render, not a proxy.</p>
+    </div>
+   </details>
+   <div class="inspector-footer"><span class="mini-dot"></span> Native CadQuery · local generation</div>
+  </aside>
+  <section class="main-pane">
+   <div class="viewport-head"><div><div class="kicker">MODEL VIEW</div><h2 id="viewTitle">Porta John</h2></div><div class="view-tabs" role="group" aria-label="Viewport mode"><button id="liveTab" class="selected">Layout</button><button id="cadTab" disabled>CAD</button><button id="studioTab" disabled>Studio</button></div></div>
+   <div class="viewport" id="viewport">
+    <div class="viewport-grid"></div><canvas id="view" tabindex="0" aria-label="Interactive model viewport. Drag to orbit, scroll to zoom, arrow keys rotate."></canvas>
+    <img id="studioImage" hidden alt="Actual Blender Cycles render of the generated CAD">
+    <div class="viewport-top"><div id="modeBadge" class="badge proxy"><i></i> LIVE LAYOUT</div><div id="viewportMeta" class="meta">42 key envelopes</div></div>
+    <div class="axis" aria-hidden="true"><span class="axis-z">Z</span><span class="axis-y">Y</span><span class="axis-x">X</span></div>
+    <div class="viewport-tools" id="orbitTools"><button data-view="iso" title="Isometric view" class="selected">Iso</button><button data-view="top" title="Top view">Top</button><button data-view="front" title="Front view">Front</button><span></span><button data-view="fit" title="Fit to viewport">Fit</button></div>
+    <div id="explodeRow" class="explode-control" hidden><label for="explode">Explode</label><input type="range" id="explode" min="0" max="40" value="28"><b id="explodeValue">28 mm</b><small>visual only</small></div>
+    <div class="viewport-help" id="viewportHelp">Drag to orbit <i>•</i> Scroll to zoom</div>
+   </div>
+   <div class="status-strip" id="statusStrip"><div class="status-icon" id="statusIcon">○</div><div class="status-copy"><strong id="statusTitle">Layout preview ready</strong><span id="statusText">Build real native CAD to inspect or export actual geometry.</span></div><span class="status-tag" id="statusTag">PREVIEW</span></div>
+   <section class="output-card" id="outputCard" hidden>
+    <div class="output-heading"><div><span class="kicker">BUILD OUTPUT</span><h3>Generated files</h3></div><span id="auditBadge" class="pill">VALID</span></div>
+    <div class="files" id="downloads"></div>
+    <details class="sub-disclosure"><summary>Validation details</summary><div id="reportText" class="report-text"></div></details>
+   </section>
+  </section>
+ </main>
+</div>
+<div role="status" class="sr-only" id="announcement" aria-live="polite"></div>
+<script src="viewer.js"></script><script src="app.js"></script>
+</body></html>
