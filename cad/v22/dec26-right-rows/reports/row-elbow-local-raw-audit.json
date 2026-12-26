@@ -1,0 +1,38 @@
+[
+  {
+    "triangles": 20440,
+    "vertices": 10222,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 4,
+    "signed_volume_mm3": 1165.8800108136077,
+    "file": "corner-miter-0.stl",
+    "expected_components": 4
+  },
+  {
+    "triangles": 45632,
+    "vertices": 22818,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 4,
+    "signed_volume_mm3": 1172.524135243082,
+    "file": "corner-tangent-spine-1.25.stl",
+    "expected_components": 4
+  },
+  {
+    "triangles": 46622,
+    "vertices": 23313,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 4,
+    "signed_volume_mm3": 1173.8772325949221,
+    "file": "corner-tangent-spine-1.5.stl",
+    "expected_components": 4
+  }
+]

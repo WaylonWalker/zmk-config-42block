@@ -1,0 +1,742 @@
+[
+  {
+    "row": 2,
+    "params": {
+      "diameter": 2.0,
+      "trunk_z": 0.9,
+      "behind": 14.0,
+      "trunk_start_from_first": -10.8,
+      "branch_z": 0.8,
+      "branch_x": 6.9,
+      "branch_y": 6.68,
+      "branch_length": 7.0,
+      "source_corner_fillet": 1.0,
+      "transition_mode": "round",
+      "preferred_wall": 0.8,
+      "minimum_wall": 0.4
+    },
+    "trunk_points_local": [
+      [
+        59.2,
+        52.0,
+        0.9
+      ],
+      [
+        97.2,
+        52.0,
+        0.9
+      ],
+      [
+        97.2,
+        60.0,
+        0.9
+      ],
+      [
+        116.2,
+        60.0,
+        0.9
+      ],
+      [
+        116.2,
+        56.0,
+        0.9
+      ],
+      [
+        135.2,
+        56.0,
+        0.9
+      ],
+      [
+        135.2,
+        42.0,
+        0.9
+      ],
+      [
+        173.2,
+        42.0,
+        0.9
+      ]
+    ],
+    "branches": [
+      {
+        "key": 4,
+        "column": 0,
+        "expected_socket_mm3": 1.5707963267948828,
+        "trunk_overlap_mm3": 1.646519435263247,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 3,
+        "column": 1,
+        "expected_socket_mm3": 1.570796326794886,
+        "trunk_overlap_mm3": 1.6465194342780256,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 1,
+        "column": 2,
+        "expected_socket_mm3": 1.5707963267949372,
+        "trunk_overlap_mm3": 4.343477070792191,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 2,
+        "column": 3,
+        "expected_socket_mm3": 1.5707963267948906,
+        "trunk_overlap_mm3": 6.325591684346868,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 6,
+        "column": 4,
+        "expected_socket_mm3": 1.5707963267949046,
+        "trunk_overlap_mm3": 1.6465194350800205,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 5,
+        "column": 5,
+        "expected_socket_mm3": 1.570796326794905,
+        "trunk_overlap_mm3": 1.6465194374832046,
+        "foreign_socket_overlap": []
+      }
+    ],
+    "trunk_hits": [
+      {
+        "key": 2,
+        "volume_mm3": 6.055261519562665
+      }
+    ],
+    "marker_hits": [
+      {
+        "key": 1,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 2,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 3,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 4,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 5,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 6,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 7,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 8,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 9,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 10,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 11,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 12,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 13,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 14,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 15,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 16,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 17,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 18,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 19,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 20,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 21,
+        "volume_mm3": 0.0
+      }
+    ],
+    "guard_preferred_hits": [
+      {
+        "key": 1,
+        "volume_mm3": 0.2663359331958274
+      },
+      {
+        "key": 2,
+        "volume_mm3": 14.818835339804012
+      }
+    ],
+    "guard_minimum_hits": [
+      {
+        "key": 2,
+        "volume_mm3": 9.954167709297867
+      }
+    ],
+    "source": "FS Sketch43 line constraints, Sketch44 \u00d82, Sweep16, Transform40 x\u221210.8,y14,z.9; Sketch45/Extrude12 length7, Transform41 x6.9,y6.68,z.8; native round sweep corner approximation because source R1 full edge fillet failed OCC"
+  },
+  {
+    "row": 1,
+    "params": {
+      "diameter": 2.0,
+      "trunk_z": 0.9,
+      "behind": 14.0,
+      "trunk_start_from_first": -10.8,
+      "branch_z": 0.8,
+      "branch_x": 6.9,
+      "branch_y": 6.68,
+      "branch_length": 7.0,
+      "source_corner_fillet": 1.0,
+      "transition_mode": "round",
+      "preferred_wall": 0.8,
+      "minimum_wall": 0.4
+    },
+    "trunk_points_local": [
+      [
+        59.2,
+        33.0,
+        0.9
+      ],
+      [
+        97.2,
+        33.0,
+        0.9
+      ],
+      [
+        97.2,
+        41.0,
+        0.9
+      ],
+      [
+        116.2,
+        41.0,
+        0.9
+      ],
+      [
+        116.2,
+        37.0,
+        0.9
+      ],
+      [
+        135.2,
+        37.0,
+        0.9
+      ],
+      [
+        135.2,
+        23.0,
+        0.9
+      ],
+      [
+        173.2,
+        23.0,
+        0.9
+      ]
+    ],
+    "branches": [
+      {
+        "key": 10,
+        "column": 0,
+        "expected_socket_mm3": 1.5707963267949003,
+        "trunk_overlap_mm3": 1.6465194366879707,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 9,
+        "column": 1,
+        "expected_socket_mm3": 1.5707963267948861,
+        "trunk_overlap_mm3": 1.646519436063423,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 7,
+        "column": 2,
+        "expected_socket_mm3": 1.5707963267948857,
+        "trunk_overlap_mm3": 4.343477068910701,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 8,
+        "column": 3,
+        "expected_socket_mm3": 1.5707963267949014,
+        "trunk_overlap_mm3": 6.32559168188593,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 12,
+        "column": 4,
+        "expected_socket_mm3": 1.5707963267949157,
+        "trunk_overlap_mm3": 1.6465194384708017,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 11,
+        "column": 5,
+        "expected_socket_mm3": 1.5707963267949052,
+        "trunk_overlap_mm3": 1.6465194360626363,
+        "foreign_socket_overlap": []
+      }
+    ],
+    "trunk_hits": [
+      {
+        "key": 3,
+        "volume_mm3": 2.2787805610515037
+      },
+      {
+        "key": 8,
+        "volume_mm3": 6.055261519590485
+      }
+    ],
+    "marker_hits": [
+      {
+        "key": 1,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 2,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 3,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 4,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 5,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 6,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 7,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 8,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 9,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 10,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 11,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 12,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 13,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 14,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 15,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 16,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 17,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 18,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 19,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 20,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 21,
+        "volume_mm3": 0.0
+      }
+    ],
+    "guard_preferred_hits": [
+      {
+        "key": 1,
+        "volume_mm3": 1.3237615527970668
+      },
+      {
+        "key": 2,
+        "volume_mm3": 1.3237615527970603
+      },
+      {
+        "key": 3,
+        "volume_mm3": 7.734599156717174
+      },
+      {
+        "key": 4,
+        "volume_mm3": 1.323761552797049
+      },
+      {
+        "key": 5,
+        "volume_mm3": 1.323761552796978
+      },
+      {
+        "key": 6,
+        "volume_mm3": 5.409782755891279
+      },
+      {
+        "key": 7,
+        "volume_mm3": 0.26633593319604465
+      },
+      {
+        "key": 8,
+        "volume_mm3": 14.818835339812432
+      }
+    ],
+    "guard_minimum_hits": [
+      {
+        "key": 1,
+        "volume_mm3": 0.22571551731977182
+      },
+      {
+        "key": 2,
+        "volume_mm3": 0.22571551731977357
+      },
+      {
+        "key": 3,
+        "volume_mm3": 4.303883481163565
+      },
+      {
+        "key": 4,
+        "volume_mm3": 0.22571551731977252
+      },
+      {
+        "key": 5,
+        "volume_mm3": 0.22571551731976952
+      },
+      {
+        "key": 6,
+        "volume_mm3": 0.5093318752250808
+      },
+      {
+        "key": 8,
+        "volume_mm3": 9.954167709290399
+      }
+    ],
+    "source": "FS Sketch43 line constraints, Sketch44 \u00d82, Sweep16, Transform40 x\u221210.8,y14,z.9; Sketch45/Extrude12 length7, Transform41 x6.9,y6.68,z.8; native round sweep corner approximation because source R1 full edge fillet failed OCC"
+  },
+  {
+    "row": 0,
+    "params": {
+      "diameter": 2.0,
+      "trunk_z": 0.9,
+      "behind": 14.0,
+      "trunk_start_from_first": -10.8,
+      "branch_z": 0.8,
+      "branch_x": 6.9,
+      "branch_y": 6.68,
+      "branch_length": 7.0,
+      "source_corner_fillet": 1.0,
+      "transition_mode": "round",
+      "preferred_wall": 0.8,
+      "minimum_wall": 0.4
+    },
+    "trunk_points_local": [
+      [
+        59.2,
+        14.0,
+        0.9
+      ],
+      [
+        97.2,
+        14.0,
+        0.9
+      ],
+      [
+        97.2,
+        22.0,
+        0.9
+      ],
+      [
+        116.2,
+        22.0,
+        0.9
+      ],
+      [
+        116.2,
+        18.0,
+        0.9
+      ],
+      [
+        135.2,
+        18.0,
+        0.9
+      ],
+      [
+        135.2,
+        4.0,
+        0.9
+      ],
+      [
+        173.2,
+        4.0,
+        0.9
+      ]
+    ],
+    "branches": [
+      {
+        "key": 16,
+        "column": 0,
+        "expected_socket_mm3": 1.5707963267948915,
+        "trunk_overlap_mm3": 1.6465194384709514,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 15,
+        "column": 1,
+        "expected_socket_mm3": 1.5707963267948941,
+        "trunk_overlap_mm3": 1.6465194376778243,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 13,
+        "column": 2,
+        "expected_socket_mm3": 1.570796326794897,
+        "trunk_overlap_mm3": 4.343477071016767,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 14,
+        "column": 3,
+        "expected_socket_mm3": 1.5707963267948974,
+        "trunk_overlap_mm3": 6.32559168152706,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 18,
+        "column": 4,
+        "expected_socket_mm3": 1.5707963267948988,
+        "trunk_overlap_mm3": 1.646519436680283,
+        "foreign_socket_overlap": []
+      },
+      {
+        "key": 17,
+        "column": 5,
+        "expected_socket_mm3": 1.570796326794895,
+        "trunk_overlap_mm3": 1.6465194384803548,
+        "foreign_socket_overlap": []
+      }
+    ],
+    "trunk_hits": [
+      {
+        "key": 9,
+        "volume_mm3": 2.278780561053894
+      },
+      {
+        "key": 14,
+        "volume_mm3": 6.055261519597163
+      }
+    ],
+    "marker_hits": [
+      {
+        "key": 1,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 2,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 3,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 4,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 5,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 6,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 7,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 8,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 9,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 10,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 11,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 12,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 13,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 14,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 15,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 16,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 17,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 18,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 19,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 20,
+        "volume_mm3": 0.0
+      },
+      {
+        "key": 21,
+        "volume_mm3": 0.0
+      }
+    ],
+    "guard_preferred_hits": [
+      {
+        "key": 7,
+        "volume_mm3": 1.323761552796998
+      },
+      {
+        "key": 8,
+        "volume_mm3": 1.3237615527970192
+      },
+      {
+        "key": 9,
+        "volume_mm3": 7.734599156650359
+      },
+      {
+        "key": 10,
+        "volume_mm3": 1.3237615527970212
+      },
+      {
+        "key": 11,
+        "volume_mm3": 1.3237615527970261
+      },
+      {
+        "key": 12,
+        "volume_mm3": 5.4097826083146465
+      },
+      {
+        "key": 13,
+        "volume_mm3": 0.26633593319589394
+      },
+      {
+        "key": 14,
+        "volume_mm3": 14.818835339808677
+      }
+    ],
+    "guard_minimum_hits": [
+      {
+        "key": 7,
+        "volume_mm3": 0.2257155173197713
+      },
+      {
+        "key": 8,
+        "volume_mm3": 0.2257155173197709
+      },
+      {
+        "key": 9,
+        "volume_mm3": 4.303883481123733
+      },
+      {
+        "key": 10,
+        "volume_mm3": 0.22571551731977227
+      },
+      {
+        "key": 11,
+        "volume_mm3": 0.2257155173197722
+      },
+      {
+        "key": 12,
+        "volume_mm3": 0.5093318753320943
+      },
+      {
+        "key": 14,
+        "volume_mm3": 9.954167709298792
+      }
+    ],
+    "source": "FS Sketch43 line constraints, Sketch44 \u00d82, Sweep16, Transform40 x\u221210.8,y14,z.9; Sketch45/Extrude12 length7, Transform41 x6.9,y6.68,z.8; native round sweep corner approximation because source R1 full edge fillet failed OCC"
+  }
+]

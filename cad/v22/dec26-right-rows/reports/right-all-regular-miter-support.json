@@ -1,0 +1,27 @@
+{
+  "source": "right-all-regular-miter.stl",
+  "method": "raw STL triangle normal inclines from original vertical; exclude exact Z=0 floor; no slicing or hardware print",
+  "base_mm2": 17895.17795999863,
+  "downward_above_floor_mm2": 7824.992419675371,
+  "downward_beyond_45_1_deg_mm2": 2845.9639318973386,
+  "downward_near_horizontal_roof_mm2": 1447.2766600964155,
+  "maximum_downward_angle_from_vertical_deg": 90.0,
+  "worst_triangle_xyz": [
+    [
+      155.22140502929688,
+      44.88670349121094,
+      2.549999952316284
+    ],
+    [
+      155.20640563964844,
+      44.84177017211914,
+      2.549999952316284
+    ],
+    [
+      155.21038818359375,
+      44.85601806640625,
+      2.549999952316284
+    ]
+  ],
+  "slicer": "not available in environment"
+}

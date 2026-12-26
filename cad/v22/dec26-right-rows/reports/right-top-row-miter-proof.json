@@ -1,0 +1,126 @@
+{
+  "status": "interim exact source-axis miter native BRep; NOT source R1 fillet or complete actual endpoint trim",
+  "stages": [
+    {
+      "label": "combined-native-tool",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 302.6343975523487
+    }
+  ],
+  "valid": true,
+  "solids": 1,
+  "native_remaining_mm3": 292811.06379703427,
+  "native_removed_mm3": 302.6343975523487,
+  "tool_zmin": -0.20000009999999996,
+  "tool_zmax": 1.9000001,
+  "exact_tool_overlap_above_z2_1_mm3": 0.0,
+  "all_markers_tool_overlap_mm3": [
+    {
+      "key": 1,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 2,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 3,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 4,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 5,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 6,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 7,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 8,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 9,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 10,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 11,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 12,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 13,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 14,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 15,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 16,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 17,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 18,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 19,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 20,
+      "intrusion_mm3": 0.0
+    },
+    {
+      "key": 21,
+      "intrusion_mm3": 0.0
+    }
+  ],
+  "analytic_mouth": {
+    "row": 2,
+    "branch_axis_x": 133.9,
+    "trunk_axis_x": 135.2,
+    "branch_z": 0.8,
+    "trunk_z": 0.9,
+    "radius_mm": 1.0,
+    "source_overlap_y": [
+      48.68,
+      55.68
+    ],
+    "analytic_lower_intersection_z": 0.09394600255085317,
+    "relief_only_below_z": 0.09394600255085317,
+    "method": "explicit mouth bridge cut between exact source axes where original reference shows continuous void; source-informed approximation, not independently recovered FS feature"
+  },
+  "actual_upper_local_guard_z": [
+    2.15,
+    2.3
+  ],
+  "actual_upper_guard_before_mm3": 273.7206497026431,
+  "actual_upper_guard_after_mm3": 273.72064995330396,
+  "actual_upper_local_guard_delta_mm3": 2.5066088937819586e-07
+}

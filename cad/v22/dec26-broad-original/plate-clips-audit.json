@@ -1,0 +1,26 @@
+[
+  {
+    "plate": 0,
+    "source_idx": 10,
+    "native_volume": 68077.94715875626,
+    "source_volume": 68077.89885101386,
+    "missing_mm3": 0.0,
+    "extra_mm3": 0.0,
+    "unsigned_pct": 0.0,
+    "native_valid": true,
+    "missing_valid": true,
+    "extra_valid": true
+  },
+  {
+    "plate": 1,
+    "source_idx": 3,
+    "native_volume": 94480.73409015572,
+    "source_volume": 94480.66530207754,
+    "missing_mm3": 0.0,
+    "extra_mm3": 0.0,
+    "unsigned_pct": 0.0,
+    "native_valid": true,
+    "missing_valid": true,
+    "extra_valid": true
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "source": "center-M4-socket-case-RAW.stl",
+  "method": "raw STL triangle normal inclines from original vertical; exclude exact Z=0 floor; no slicing or hardware print",
+  "base_mm2": 13145.808678772299,
+  "downward_above_floor_mm2": 4604.1725393056295,
+  "downward_beyond_45_1_deg_mm2": 2433.9487497423534,
+  "downward_near_horizontal_roof_mm2": 1785.694143783167,
+  "maximum_downward_angle_from_vertical_deg": 90.0,
+  "worst_triangle_xyz": [
+    [
+      5.0,
+      -48.0,
+      11.100000381469727
+    ],
+    [
+      -5.0,
+      -48.0,
+      11.100000381469727
+    ],
+    [
+      -5.0,
+      -47.3831787109375,
+      11.100000381469727
+    ]
+  ],
+  "slicer": "not available in environment"
+}

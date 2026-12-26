@@ -1,0 +1,2445 @@
+{
+  "status": "Exact source binding mapping to 42 actual native cap positions, text abbreviations documented; transparent falls through layer0 only if no other lower layer active.",
+  "source_manifest": {
+    "config/portajohn.keymap": {
+      "sha": "9a0dc1faf17bb1b05f67cffcb560b664c6b239cb",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/config/portajohn.keymap"
+    },
+    "config/42block.keymap": {
+      "sha": "88045aba8e7ebe94faebd23a1f97d15a0df4213a",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/config/42block.keymap"
+    },
+    "config/portajohn.json": {
+      "sha": "a8cd11a7291d1684545baebaf8e2e3e59ab9af63",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/config/portajohn.json"
+    },
+    "config/boards/shields/portajohn/portajohn.overlay": {
+      "sha": "1ee1e6f4c0e59d0fbf6284b0402c86c0e9209457",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/config/boards/shields/portajohn/portajohn.overlay"
+    },
+    "config/boards/shields/42block/42block.overlay": {
+      "sha": "8376a4e015bd78a3668ccc40871fa37ade9bd77a",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/config/boards/shields/42block/42block.overlay"
+    },
+    "tests/test_portajohn_layout.py": {
+      "sha": "a19eef7aed1308e0a0c828429916a13436f9ae58",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/tests/test_portajohn_layout.py"
+    },
+    "_repository": {
+      "repo": "WaylonWalker/zmk-config-42block",
+      "commit_sha": "c2981d66a193c91d52fea0bcc216458244953723",
+      "commit_url": "https://github.com/WaylonWalker/zmk-config-42block/commit/c2981d66a193c91d52fea0bcc216458244953723"
+    }
+  },
+  "matrix_order": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      0,
+      4
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      0,
+      6
+    ],
+    [
+      0,
+      7
+    ],
+    [
+      0,
+      8
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      10
+    ],
+    [
+      0,
+      11
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      1,
+      3
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      6
+    ],
+    [
+      1,
+      7
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      1,
+      9
+    ],
+    [
+      1,
+      10
+    ],
+    [
+      1,
+      11
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      2,
+      6
+    ],
+    [
+      2,
+      7
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      2,
+      11
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      3,
+      8
+    ]
+  ],
+  "firmware_to_cad_shift_mm": [
+    -184.14139704761905,
+    76.03708097333296
+  ],
+  "geometry_match_max_mm": 1.3020183586557393e-05,
+  "layer_names": [
+    "Default",
+    "Symbols",
+    "Numpad"
+  ],
+  "entries": [
+    {
+      "position": 0,
+      "row": 0,
+      "col": 0,
+      "hand": "left",
+      "cad_key": 5,
+      "profile": "standard",
+      "x": -161.1693157642708,
+      "y": 45.093809509474475,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 4.782564776475066e-06,
+      "layers": [
+        {
+          "binding": "&kp TAB",
+          "behavior": "kp",
+          "tap": "Tab",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "Tab",
+          "resolved_when_only_this_layer_active": "Tab"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 1,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "Tab"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "Tab"
+        }
+      ]
+    },
+    {
+      "position": 1,
+      "row": 0,
+      "col": 1,
+      "hand": "left",
+      "cad_key": 6,
+      "profile": "standard",
+      "x": -142.2733997522736,
+      "y": 43.107768707389056,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 6.826702323418138e-06,
+      "layers": [
+        {
+          "binding": "&gaming_active",
+          "behavior": "gaming_active",
+          "tap": "Q",
+          "hold": null,
+          "transparent": false,
+          "tap_dance": [
+            "Q",
+            "Q",
+            "Layer 3"
+          ],
+          "layer": 0,
+          "printed": "Q",
+          "resolved_when_only_this_layer_active": "Q"
+        },
+        {
+          "binding": "&kp LS(EXCL)",
+          "behavior": "kp",
+          "tap": "!",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "!",
+          "resolved_when_only_this_layer_active": "!"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "Q"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "row": 0,
+      "col": 2,
+      "hand": "left",
+      "cad_key": 2,
+      "profile": "standard",
+      "x": -121.91408525452925,
+      "y": 55.04503444045947,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 1.0498474436552287e-05,
+      "layers": [
+        {
+          "binding": "&kp W",
+          "behavior": "kp",
+          "tap": "W",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "W",
+          "resolved_when_only_this_layer_active": "W"
+        },
+        {
+          "binding": "&kp LS(AT)",
+          "behavior": "kp",
+          "tap": "@",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "@",
+          "resolved_when_only_this_layer_active": "@"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "W"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "row": 0,
+      "col": 3,
+      "hand": "left",
+      "cad_key": 1,
+      "profile": "standard",
+      "x": -102.60005538946146,
+      "y": 57.037081219847146,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 8.345484043039497e-06,
+      "layers": [
+        {
+          "binding": "&kp E",
+          "behavior": "kp",
+          "tap": "E",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "E",
+          "resolved_when_only_this_layer_active": "E"
+        },
+        {
+          "binding": "&kp LS(POUND)",
+          "behavior": "kp",
+          "tap": "#",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "#",
+          "resolved_when_only_this_layer_active": "#"
+        },
+        {
+          "binding": "&kp LBKT",
+          "behavior": "kp",
+          "tap": "[",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "[",
+          "resolved_when_only_this_layer_active": "["
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "row": 0,
+      "col": 4,
+      "hand": "left",
+      "cad_key": 3,
+      "profile": "standard",
+      "x": -84.5403670836055,
+      "y": 47.094865254815545,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 1.2903466890438e-05,
+      "layers": [
+        {
+          "binding": "&kp R",
+          "behavior": "kp",
+          "tap": "R",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "R",
+          "resolved_when_only_this_layer_active": "R"
+        },
+        {
+          "binding": "&kp LS(DLLR)",
+          "behavior": "kp",
+          "tap": "$",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "$",
+          "resolved_when_only_this_layer_active": "$"
+        },
+        {
+          "binding": "&kp RBKT",
+          "behavior": "kp",
+          "tap": "]",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "]",
+          "resolved_when_only_this_layer_active": "]"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "row": 0,
+      "col": 5,
+      "hand": "left",
+      "cad_key": 4,
+      "profile": "standard",
+      "x": -65.6444510716083,
+      "y": 45.10882445273013,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 6.992463633333845e-06,
+      "layers": [
+        {
+          "binding": "&hl 8 T",
+          "behavior": "hl",
+          "tap": "T",
+          "hold": "Layer 8",
+          "transparent": false,
+          "layer": 0,
+          "printed": "T",
+          "resolved_when_only_this_layer_active": "T"
+        },
+        {
+          "binding": "&kp LS(PRCNT)",
+          "behavior": "kp",
+          "tap": "%",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "%",
+          "resolved_when_only_this_layer_active": "%"
+        },
+        {
+          "binding": "&hl 8 PERCENT",
+          "behavior": "hl",
+          "tap": "%",
+          "hold": "Layer 8",
+          "transparent": false,
+          "layer": 2,
+          "printed": "%",
+          "resolved_when_only_this_layer_active": "%"
+        }
+      ]
+    },
+    {
+      "position": 6,
+      "row": 0,
+      "col": 6,
+      "hand": "right",
+      "cad_key": 4,
+      "profile": "standard",
+      "x": 65.6444510716083,
+      "y": 45.10882445273013,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 7.895340340438593e-06,
+      "layers": [
+        {
+          "binding": "&hl 8 Y",
+          "behavior": "hl",
+          "tap": "Y",
+          "hold": "Layer 8",
+          "transparent": false,
+          "layer": 0,
+          "printed": "Y",
+          "resolved_when_only_this_layer_active": "Y"
+        },
+        {
+          "binding": "&kp LS(CARET)",
+          "behavior": "kp",
+          "tap": "^",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "^",
+          "resolved_when_only_this_layer_active": "^"
+        },
+        {
+          "binding": "&hl 8 PLUS",
+          "behavior": "hl",
+          "tap": "+",
+          "hold": "Layer 8",
+          "transparent": false,
+          "layer": 2,
+          "printed": "+",
+          "resolved_when_only_this_layer_active": "+"
+        }
+      ]
+    },
+    {
+      "position": 7,
+      "row": 0,
+      "col": 7,
+      "hand": "right",
+      "cad_key": 3,
+      "profile": "standard",
+      "x": 84.5403670836055,
+      "y": 47.094865254815545,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 1.3020183586557393e-05,
+      "layers": [
+        {
+          "binding": "&kp U",
+          "behavior": "kp",
+          "tap": "U",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "U",
+          "resolved_when_only_this_layer_active": "U"
+        },
+        {
+          "binding": "&kp LS(AMPS)",
+          "behavior": "kp",
+          "tap": "&",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "&",
+          "resolved_when_only_this_layer_active": "&"
+        },
+        {
+          "binding": "&kp N7",
+          "behavior": "kp",
+          "tap": "7",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "7",
+          "resolved_when_only_this_layer_active": "7"
+        }
+      ]
+    },
+    {
+      "position": 8,
+      "row": 0,
+      "col": 8,
+      "hand": "right",
+      "cad_key": 1,
+      "profile": "standard",
+      "x": 102.60005538946146,
+      "y": 57.037081219847146,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 7.441164948397765e-06,
+      "layers": [
+        {
+          "binding": "&kp I",
+          "behavior": "kp",
+          "tap": "I",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "I",
+          "resolved_when_only_this_layer_active": "I"
+        },
+        {
+          "binding": "&kp LS(STAR)",
+          "behavior": "kp",
+          "tap": "*",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "*",
+          "resolved_when_only_this_layer_active": "*"
+        },
+        {
+          "binding": "&kp N8",
+          "behavior": "kp",
+          "tap": "8",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "8",
+          "resolved_when_only_this_layer_active": "8"
+        }
+      ]
+    },
+    {
+      "position": 9,
+      "row": 0,
+      "col": 9,
+      "hand": "right",
+      "cad_key": 2,
+      "profile": "standard",
+      "x": 121.91408525452925,
+      "y": 55.04503444045947,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 9.990245640728869e-06,
+      "layers": [
+        {
+          "binding": "&kp O",
+          "behavior": "kp",
+          "tap": "O",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "O",
+          "resolved_when_only_this_layer_active": "O"
+        },
+        {
+          "binding": "&kp LS(LPAR)",
+          "behavior": "kp",
+          "tap": "(",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "(",
+          "resolved_when_only_this_layer_active": "("
+        },
+        {
+          "binding": "&kp N9",
+          "behavior": "kp",
+          "tap": "9",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "9",
+          "resolved_when_only_this_layer_active": "9"
+        }
+      ]
+    },
+    {
+      "position": 10,
+      "row": 0,
+      "col": 10,
+      "hand": "right",
+      "cad_key": 6,
+      "profile": "standard",
+      "x": 142.2733997522736,
+      "y": 43.107768707389056,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 6.381128297593017e-06,
+      "layers": [
+        {
+          "binding": "&kp P",
+          "behavior": "kp",
+          "tap": "P",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "P",
+          "resolved_when_only_this_layer_active": "P"
+        },
+        {
+          "binding": "&kp LS(RPAR)",
+          "behavior": "kp",
+          "tap": ")",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": ")",
+          "resolved_when_only_this_layer_active": ")"
+        },
+        {
+          "binding": "&kp STAR",
+          "behavior": "kp",
+          "tap": "*",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "*",
+          "resolved_when_only_this_layer_active": "*"
+        }
+      ]
+    },
+    {
+      "position": 11,
+      "row": 0,
+      "col": 11,
+      "hand": "right",
+      "cad_key": 5,
+      "profile": "standard",
+      "x": 161.1693157642708,
+      "y": 45.093809509474475,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 4.537091336602411e-06,
+      "layers": [
+        {
+          "binding": "&kp BACKSPACE",
+          "behavior": "kp",
+          "tap": "Bksp",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "Bksp",
+          "resolved_when_only_this_layer_active": "Bksp"
+        },
+        {
+          "binding": "&kp DEL",
+          "behavior": "kp",
+          "tap": "Del",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "Del",
+          "resolved_when_only_this_layer_active": "Del"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "Bksp"
+        }
+      ]
+    },
+    {
+      "position": 12,
+      "row": 1,
+      "col": 0,
+      "hand": "left",
+      "cad_key": 11,
+      "profile": "standard",
+      "x": -163.15535656635623,
+      "y": 26.19789349747728,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 8.8352521440301e-06,
+      "layers": [
+        {
+          "binding": "&kp ESC",
+          "behavior": "kp",
+          "tap": "Esc",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "Esc",
+          "resolved_when_only_this_layer_active": "Esc"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 1,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "Esc"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "Esc"
+        }
+      ]
+    },
+    {
+      "position": 13,
+      "row": 1,
+      "col": 1,
+      "hand": "left",
+      "cad_key": 12,
+      "profile": "standard",
+      "x": -144.25944055435903,
+      "y": 24.211852695391865,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 1.0089232854530267e-05,
+      "layers": [
+        {
+          "binding": "&hl 4 A",
+          "behavior": "hl",
+          "tap": "A",
+          "hold": "Layer 4",
+          "transparent": false,
+          "layer": 0,
+          "printed": "A",
+          "resolved_when_only_this_layer_active": "A"
+        },
+        {
+          "binding": "&kp DOUBLE_QUOTES",
+          "behavior": "kp",
+          "tap": "\"",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "\"",
+          "resolved_when_only_this_layer_active": "\""
+        },
+        {
+          "binding": "&kp SQT",
+          "behavior": "kp",
+          "tap": "'",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "'",
+          "resolved_when_only_this_layer_active": "'"
+        }
+      ]
+    },
+    {
+      "position": 14,
+      "row": 1,
+      "col": 2,
+      "hand": "left",
+      "cad_key": 8,
+      "profile": "standard",
+      "x": -123.90012605661467,
+      "y": 36.14911842846227,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 9.430956003365716e-06,
+      "layers": [
+        {
+          "binding": "&hl 2 S",
+          "behavior": "hl",
+          "tap": "S",
+          "hold": "Layer 2",
+          "transparent": false,
+          "layer": 0,
+          "printed": "S",
+          "resolved_when_only_this_layer_active": "S"
+        },
+        {
+          "binding": "&kp SQT",
+          "behavior": "kp",
+          "tap": "'",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "'",
+          "resolved_when_only_this_layer_active": "'"
+        },
+        {
+          "binding": "&kp UNDER",
+          "behavior": "kp",
+          "tap": "_",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "_",
+          "resolved_when_only_this_layer_active": "_"
+        }
+      ]
+    },
+    {
+      "position": 15,
+      "row": 1,
+      "col": 3,
+      "hand": "left",
+      "cad_key": 7,
+      "profile": "standard",
+      "x": -104.58609619154687,
+      "y": 38.14116520784995,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 2.904835635117762e-06,
+      "layers": [
+        {
+          "binding": "&hm LEFT_SHIFT D",
+          "behavior": "hm",
+          "tap": "D",
+          "hold": "L Shift",
+          "transparent": false,
+          "layer": 0,
+          "printed": "D",
+          "resolved_when_only_this_layer_active": "D"
+        },
+        {
+          "binding": "&hm LEFT_SHIFT TILDE",
+          "behavior": "hm",
+          "tap": "~",
+          "hold": "L Shift",
+          "transparent": false,
+          "layer": 1,
+          "printed": "~",
+          "resolved_when_only_this_layer_active": "~"
+        },
+        {
+          "binding": "&hm LEFT_SHIFT LEFT_PARENTHESIS",
+          "behavior": "hm",
+          "tap": "(",
+          "hold": "L Shift",
+          "transparent": false,
+          "layer": 2,
+          "printed": "(",
+          "resolved_when_only_this_layer_active": "("
+        }
+      ]
+    },
+    {
+      "position": 16,
+      "row": 1,
+      "col": 4,
+      "hand": "left",
+      "cad_key": 9,
+      "profile": "standard",
+      "x": -86.52640788569092,
+      "y": 28.19894924281835,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 7.732210348210341e-06,
+      "layers": [
+        {
+          "binding": "&hm LCTRL F",
+          "behavior": "hm",
+          "tap": "F",
+          "hold": "L Ctrl",
+          "transparent": false,
+          "layer": 0,
+          "printed": "F",
+          "resolved_when_only_this_layer_active": "F"
+        },
+        {
+          "binding": "&hm LEFT_CONTROL GRAVE",
+          "behavior": "hm",
+          "tap": "`",
+          "hold": "L Ctrl",
+          "transparent": false,
+          "layer": 1,
+          "printed": "`",
+          "resolved_when_only_this_layer_active": "`"
+        },
+        {
+          "binding": "&hm LEFT_CONTROL RIGHT_PARENTHESIS",
+          "behavior": "hm",
+          "tap": ")",
+          "hold": "L Ctrl",
+          "transparent": false,
+          "layer": 2,
+          "printed": ")",
+          "resolved_when_only_this_layer_active": ")"
+        }
+      ]
+    },
+    {
+      "position": 17,
+      "row": 1,
+      "col": 5,
+      "hand": "left",
+      "cad_key": 10,
+      "profile": "standard",
+      "x": -67.63049187369371,
+      "y": 26.21290844073294,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 3.0696272185226423e-06,
+      "layers": [
+        {
+          "binding": "&kp G",
+          "behavior": "kp",
+          "tap": "G",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "G",
+          "resolved_when_only_this_layer_active": "G"
+        },
+        {
+          "binding": "&kp ESCAPE",
+          "behavior": "kp",
+          "tap": "Esc",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "Esc",
+          "resolved_when_only_this_layer_active": "Esc"
+        },
+        {
+          "binding": "&kp LS(DLLR)",
+          "behavior": "kp",
+          "tap": "$",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "$",
+          "resolved_when_only_this_layer_active": "$"
+        }
+      ]
+    },
+    {
+      "position": 18,
+      "row": 1,
+      "col": 6,
+      "hand": "right",
+      "cad_key": 10,
+      "profile": "standard",
+      "x": 67.63049187369371,
+      "y": 26.21290844073294,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 2.63379571303542e-06,
+      "layers": [
+        {
+          "binding": "&kp H",
+          "behavior": "kp",
+          "tap": "H",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "H",
+          "resolved_when_only_this_layer_active": "H"
+        },
+        {
+          "binding": "&kp TAB",
+          "behavior": "kp",
+          "tap": "Tab",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "Tab",
+          "resolved_when_only_this_layer_active": "Tab"
+        },
+        {
+          "binding": "&kp MINUS",
+          "behavior": "kp",
+          "tap": "\u2212",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "\u2212",
+          "resolved_when_only_this_layer_active": "\u2212"
+        }
+      ]
+    },
+    {
+      "position": 19,
+      "row": 1,
+      "col": 7,
+      "hand": "right",
+      "cad_key": 9,
+      "profile": "standard",
+      "x": 86.52640788569092,
+      "y": 28.19894924281835,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 7.803760871560269e-06,
+      "layers": [
+        {
+          "binding": "&hm RCTRL J",
+          "behavior": "hm",
+          "tap": "J",
+          "hold": "R Ctrl",
+          "transparent": false,
+          "layer": 0,
+          "printed": "J",
+          "resolved_when_only_this_layer_active": "J"
+        },
+        {
+          "binding": "&hm RIGHT_CONTROL BACKSPACE",
+          "behavior": "hm",
+          "tap": "Bksp",
+          "hold": "R Ctrl",
+          "transparent": false,
+          "layer": 1,
+          "printed": "Bksp",
+          "resolved_when_only_this_layer_active": "Bksp"
+        },
+        {
+          "binding": "&kp N4",
+          "behavior": "kp",
+          "tap": "4",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "4",
+          "resolved_when_only_this_layer_active": "4"
+        }
+      ]
+    },
+    {
+      "position": 20,
+      "row": 1,
+      "col": 8,
+      "hand": "right",
+      "cad_key": 7,
+      "profile": "standard",
+      "x": 104.58609619154687,
+      "y": 38.14116520784995,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 3.5517982935774296e-06,
+      "layers": [
+        {
+          "binding": "&hm RIGHT_SHIFT K",
+          "behavior": "hm",
+          "tap": "K",
+          "hold": "R Shift",
+          "transparent": false,
+          "layer": 0,
+          "printed": "K",
+          "resolved_when_only_this_layer_active": "K"
+        },
+        {
+          "binding": "&hm RIGHT_SHIFT DEL",
+          "behavior": "hm",
+          "tap": "Del",
+          "hold": "R Shift",
+          "transparent": false,
+          "layer": 1,
+          "printed": "Del",
+          "resolved_when_only_this_layer_active": "Del"
+        },
+        {
+          "binding": "&kp N5",
+          "behavior": "kp",
+          "tap": "5",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "5",
+          "resolved_when_only_this_layer_active": "5"
+        }
+      ]
+    },
+    {
+      "position": 21,
+      "row": 1,
+      "col": 9,
+      "hand": "right",
+      "cad_key": 8,
+      "profile": "standard",
+      "x": 123.90012605661467,
+      "y": 36.14911842846227,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 9.848012104206822e-06,
+      "layers": [
+        {
+          "binding": "&hl 2 L",
+          "behavior": "hl",
+          "tap": "L",
+          "hold": "Layer 2",
+          "transparent": false,
+          "layer": 0,
+          "printed": "L",
+          "resolved_when_only_this_layer_active": "L"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 1,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "L"
+        },
+        {
+          "binding": "&kp N6",
+          "behavior": "kp",
+          "tap": "6",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "6",
+          "resolved_when_only_this_layer_active": "6"
+        }
+      ]
+    },
+    {
+      "position": 22,
+      "row": 1,
+      "col": 10,
+      "hand": "right",
+      "cad_key": 12,
+      "profile": "standard",
+      "x": 144.25944055435903,
+      "y": 24.211852695391865,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 1.0693966621919449e-05,
+      "layers": [
+        {
+          "binding": "&hl 4 SEMICOLON",
+          "behavior": "hl",
+          "tap": ";",
+          "hold": "Layer 4",
+          "transparent": false,
+          "layer": 0,
+          "printed": ";",
+          "resolved_when_only_this_layer_active": ";"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 1,
+          "printed": null,
+          "resolved_when_only_this_layer_active": ";"
+        },
+        {
+          "binding": "&kp LS(UNDER)",
+          "behavior": "kp",
+          "tap": "_",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "_",
+          "resolved_when_only_this_layer_active": "_"
+        }
+      ]
+    },
+    {
+      "position": 23,
+      "row": 1,
+      "col": 11,
+      "hand": "right",
+      "cad_key": 11,
+      "profile": "standard",
+      "x": 163.15535656635623,
+      "y": 26.19789349747728,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 9.707075891542622e-06,
+      "layers": [
+        {
+          "binding": "&kp SQT",
+          "behavior": "kp",
+          "tap": "'",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "'",
+          "resolved_when_only_this_layer_active": "'"
+        },
+        {
+          "binding": "&kp GRAVE",
+          "behavior": "kp",
+          "tap": "`",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "`",
+          "resolved_when_only_this_layer_active": "`"
+        },
+        {
+          "binding": "&kp GRAVE",
+          "behavior": "kp",
+          "tap": "`",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "`",
+          "resolved_when_only_this_layer_active": "`"
+        }
+      ]
+    },
+    {
+      "position": 24,
+      "row": 2,
+      "col": 0,
+      "hand": "left",
+      "cad_key": 17,
+      "profile": "standard",
+      "x": -165.14139736844163,
+      "y": 7.301977485480091,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 5.838900087959217e-07,
+      "layers": [
+        {
+          "binding": "&kp LSHFT",
+          "behavior": "kp",
+          "tap": "L Shift",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "L Shift",
+          "resolved_when_only_this_layer_active": "L Shift"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 1,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "L Shift"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "L Shift"
+        }
+      ]
+    },
+    {
+      "position": 25,
+      "row": 2,
+      "col": 1,
+      "hand": "left",
+      "cad_key": 18,
+      "profile": "standard",
+      "x": -146.24548135644443,
+      "y": 5.315936683394673,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 9.572545531166848e-06,
+      "layers": [
+        {
+          "binding": "&kp Z",
+          "behavior": "kp",
+          "tap": "Z",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "Z",
+          "resolved_when_only_this_layer_active": "Z"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 1,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "Z"
+        },
+        {
+          "binding": "&kp UNDER",
+          "behavior": "kp",
+          "tap": "_",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "_",
+          "resolved_when_only_this_layer_active": "_"
+        }
+      ]
+    },
+    {
+      "position": 26,
+      "row": 2,
+      "col": 2,
+      "hand": "left",
+      "cad_key": 14,
+      "profile": "standard",
+      "x": -125.8861668587001,
+      "y": 17.253202416465083,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 8.132589817629886e-06,
+      "layers": [
+        {
+          "binding": "&hm LALT X",
+          "behavior": "hm",
+          "tap": "X",
+          "hold": "L Alt",
+          "transparent": false,
+          "layer": 0,
+          "printed": "X",
+          "resolved_when_only_this_layer_active": "X"
+        },
+        {
+          "binding": "&kp BACKSLASH",
+          "behavior": "kp",
+          "tap": "\\",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "\\",
+          "resolved_when_only_this_layer_active": "\\"
+        },
+        {
+          "binding": "&kp DOT",
+          "behavior": "kp",
+          "tap": ".",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": ".",
+          "resolved_when_only_this_layer_active": "."
+        }
+      ]
+    },
+    {
+      "position": 27,
+      "row": 2,
+      "col": 3,
+      "hand": "left",
+      "cad_key": 13,
+      "profile": "standard",
+      "x": -106.57213699363228,
+      "y": 19.24524919585276,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 8.12876209545778e-06,
+      "layers": [
+        {
+          "binding": "&hl 5 C",
+          "behavior": "hl",
+          "tap": "C",
+          "hold": "Layer 5",
+          "transparent": false,
+          "layer": 0,
+          "printed": "C",
+          "resolved_when_only_this_layer_active": "C"
+        },
+        {
+          "binding": "&kp SLASH",
+          "behavior": "kp",
+          "tap": "/",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "/",
+          "resolved_when_only_this_layer_active": "/"
+        },
+        {
+          "binding": "&kp LS(LEFT_BRACE)",
+          "behavior": "kp",
+          "tap": "{",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "{",
+          "resolved_when_only_this_layer_active": "{"
+        }
+      ]
+    },
+    {
+      "position": 28,
+      "row": 2,
+      "col": 4,
+      "hand": "left",
+      "cad_key": 15,
+      "profile": "standard",
+      "x": -88.51244868777633,
+      "y": 9.303033230821159,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 1.0374428154767512e-05,
+      "layers": [
+        {
+          "binding": "&hl 6 V",
+          "behavior": "hl",
+          "tap": "V",
+          "hold": "Layer 6",
+          "transparent": false,
+          "layer": 0,
+          "printed": "V",
+          "resolved_when_only_this_layer_active": "V"
+        },
+        {
+          "binding": "&kp PIPE",
+          "behavior": "kp",
+          "tap": "|",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "|",
+          "resolved_when_only_this_layer_active": "|"
+        },
+        {
+          "binding": "&kp LS(RIGHT_BRACE)",
+          "behavior": "kp",
+          "tap": "}",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "}",
+          "resolved_when_only_this_layer_active": "}"
+        }
+      ]
+    },
+    {
+      "position": 29,
+      "row": 2,
+      "col": 5,
+      "hand": "left",
+      "cad_key": 16,
+      "profile": "standard",
+      "x": -69.61653267577913,
+      "y": 7.316992428735743,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 9.48358147516581e-06,
+      "layers": [
+        {
+          "binding": "&hl 7 B",
+          "behavior": "hl",
+          "tap": "B",
+          "hold": "Layer 7",
+          "transparent": false,
+          "layer": 0,
+          "printed": "B",
+          "resolved_when_only_this_layer_active": "B"
+        },
+        {
+          "binding": "&kp UNDER",
+          "behavior": "kp",
+          "tap": "_",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "_",
+          "resolved_when_only_this_layer_active": "_"
+        },
+        {
+          "binding": "&kp N0",
+          "behavior": "kp",
+          "tap": "0",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "0",
+          "resolved_when_only_this_layer_active": "0"
+        }
+      ]
+    },
+    {
+      "position": 30,
+      "row": 2,
+      "col": 6,
+      "hand": "right",
+      "cad_key": 16,
+      "profile": "standard",
+      "x": 69.61653267577913,
+      "y": 7.316992428735743,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 1.029106192934992e-05,
+      "layers": [
+        {
+          "binding": "&kp N",
+          "behavior": "kp",
+          "tap": "N",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "N",
+          "resolved_when_only_this_layer_active": "N"
+        },
+        {
+          "binding": "&kp MINUS",
+          "behavior": "kp",
+          "tap": "\u2212",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "\u2212",
+          "resolved_when_only_this_layer_active": "\u2212"
+        },
+        {
+          "binding": "&kp N0",
+          "behavior": "kp",
+          "tap": "0",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "0",
+          "resolved_when_only_this_layer_active": "0"
+        }
+      ]
+    },
+    {
+      "position": 31,
+      "row": 2,
+      "col": 7,
+      "hand": "right",
+      "cad_key": 15,
+      "profile": "standard",
+      "x": 88.51244868777633,
+      "y": 9.303033230821159,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 9.633939139208262e-06,
+      "layers": [
+        {
+          "binding": "&kp M",
+          "behavior": "kp",
+          "tap": "M",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "M",
+          "resolved_when_only_this_layer_active": "M"
+        },
+        {
+          "binding": "&kp EQUAL",
+          "behavior": "kp",
+          "tap": "=",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "=",
+          "resolved_when_only_this_layer_active": "="
+        },
+        {
+          "binding": "&kp N1",
+          "behavior": "kp",
+          "tap": "1",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "1",
+          "resolved_when_only_this_layer_active": "1"
+        }
+      ]
+    },
+    {
+      "position": 32,
+      "row": 2,
+      "col": 8,
+      "hand": "right",
+      "cad_key": 13,
+      "profile": "standard",
+      "x": 106.57213699363228,
+      "y": 19.24524919585276,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 7.370643877139949e-06,
+      "layers": [
+        {
+          "binding": "&kp COMMA",
+          "behavior": "kp",
+          "tap": ",",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": ",",
+          "resolved_when_only_this_layer_active": ","
+        },
+        {
+          "binding": "&kp LS(LBRC)",
+          "behavior": "kp",
+          "tap": "{",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "{",
+          "resolved_when_only_this_layer_active": "{"
+        },
+        {
+          "binding": "&kp N2",
+          "behavior": "kp",
+          "tap": "2",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "2",
+          "resolved_when_only_this_layer_active": "2"
+        }
+      ]
+    },
+    {
+      "position": 33,
+      "row": 2,
+      "col": 9,
+      "hand": "right",
+      "cad_key": 14,
+      "profile": "standard",
+      "x": 125.8861668587001,
+      "y": 17.253202416465083,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 7.632289644765748e-06,
+      "layers": [
+        {
+          "binding": "&hm RIGHT_ALT PERIOD",
+          "behavior": "hm",
+          "tap": ".",
+          "hold": "R Alt",
+          "transparent": false,
+          "layer": 0,
+          "printed": ".",
+          "resolved_when_only_this_layer_active": "."
+        },
+        {
+          "binding": "&kp LS(RBRC)",
+          "behavior": "kp",
+          "tap": "}",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "}",
+          "resolved_when_only_this_layer_active": "}"
+        },
+        {
+          "binding": "&kp N3",
+          "behavior": "kp",
+          "tap": "3",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "3",
+          "resolved_when_only_this_layer_active": "3"
+        }
+      ]
+    },
+    {
+      "position": 34,
+      "row": 2,
+      "col": 10,
+      "hand": "right",
+      "cad_key": 18,
+      "profile": "standard",
+      "x": 146.24548135644443,
+      "y": 5.315936683394673,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 9.395442912790632e-06,
+      "layers": [
+        {
+          "binding": "&kp SLASH",
+          "behavior": "kp",
+          "tap": "/",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "/",
+          "resolved_when_only_this_layer_active": "/"
+        },
+        {
+          "binding": "&kp LS(PIPE)",
+          "behavior": "kp",
+          "tap": "|",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "|",
+          "resolved_when_only_this_layer_active": "|"
+        },
+        {
+          "binding": "&kp DOT",
+          "behavior": "kp",
+          "tap": ".",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": ".",
+          "resolved_when_only_this_layer_active": "."
+        }
+      ]
+    },
+    {
+      "position": 35,
+      "row": 2,
+      "col": 11,
+      "hand": "right",
+      "cad_key": 17,
+      "profile": "standard",
+      "x": 165.14139736844163,
+      "y": 7.301977485480091,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 7.609110114459275e-07,
+      "layers": [
+        {
+          "binding": "&kp LS(LG(LA(LCTRL)))",
+          "behavior": "kp",
+          "tap": "Hyper",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "Hyper",
+          "resolved_when_only_this_layer_active": "Hyper"
+        },
+        {
+          "binding": "&kp LS(TILDE)",
+          "behavior": "kp",
+          "tap": "~",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "~",
+          "resolved_when_only_this_layer_active": "~"
+        },
+        {
+          "binding": "&kp FSLH",
+          "behavior": "kp",
+          "tap": "/",
+          "hold": null,
+          "transparent": false,
+          "layer": 2,
+          "printed": "/",
+          "resolved_when_only_this_layer_active": "/"
+        }
+      ]
+    },
+    {
+      "position": 36,
+      "row": 3,
+      "col": 3,
+      "hand": "left",
+      "cad_key": 19,
+      "profile": "saddle",
+      "x": -96.91406788291287,
+      "y": -10.415830748031086,
+      "yaw": 2,
+      "firmware_yaw": -2,
+      "match_error_mm": 4.862902321373792e-06,
+      "layers": [
+        {
+          "binding": "&kp LGUI",
+          "behavior": "kp",
+          "tap": "GUI",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "GUI",
+          "resolved_when_only_this_layer_active": "GUI"
+        },
+        {
+          "binding": "&kp BACKSPACE",
+          "behavior": "kp",
+          "tap": "Bksp",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "Bksp",
+          "resolved_when_only_this_layer_active": "Bksp"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "GUI"
+        }
+      ]
+    },
+    {
+      "position": 37,
+      "row": 3,
+      "col": 4,
+      "hand": "left",
+      "cad_key": 20,
+      "profile": "saddle",
+      "x": -76.57518295470591,
+      "y": -11.056281266923182,
+      "yaw": -6,
+      "firmware_yaw": 6,
+      "match_error_mm": 6.737427928330434e-06,
+      "layers": [
+        {
+          "binding": "&kp LALT",
+          "behavior": "kp",
+          "tap": "L Alt",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "L Alt",
+          "resolved_when_only_this_layer_active": "L Alt"
+        },
+        {
+          "binding": "&kp TAB",
+          "behavior": "kp",
+          "tap": "Tab",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "Tab",
+          "resolved_when_only_this_layer_active": "Tab"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "L Alt"
+        }
+      ]
+    },
+    {
+      "position": 38,
+      "row": 3,
+      "col": 5,
+      "hand": "left",
+      "cad_key": 21,
+      "profile": "saddle",
+      "x": -56.54759431031135,
+      "y": -14.658518083251508,
+      "yaw": -14,
+      "firmware_yaw": 14,
+      "match_error_mm": 9.798701442810515e-06,
+      "layers": [
+        {
+          "binding": "&kp LCTRL",
+          "behavior": "kp",
+          "tap": "L Ctrl",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "L Ctrl",
+          "resolved_when_only_this_layer_active": "L Ctrl"
+        },
+        {
+          "binding": "&kp DEL",
+          "behavior": "kp",
+          "tap": "Del",
+          "hold": null,
+          "transparent": false,
+          "layer": 1,
+          "printed": "Del",
+          "resolved_when_only_this_layer_active": "Del"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "L Ctrl"
+        }
+      ]
+    },
+    {
+      "position": 39,
+      "row": 3,
+      "col": 6,
+      "hand": "right",
+      "cad_key": 21,
+      "profile": "saddle",
+      "x": 56.54759431031135,
+      "y": -14.658518083251508,
+      "yaw": 14,
+      "firmware_yaw": -14,
+      "match_error_mm": 1.0354464678627829e-05,
+      "layers": [
+        {
+          "binding": "&kp RET",
+          "behavior": "kp",
+          "tap": "Enter",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "Enter",
+          "resolved_when_only_this_layer_active": "Enter"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 1,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "Enter"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "Enter"
+        }
+      ]
+    },
+    {
+      "position": 40,
+      "row": 3,
+      "col": 7,
+      "hand": "right",
+      "cad_key": 20,
+      "profile": "saddle",
+      "x": 76.57518295470591,
+      "y": -11.056281266923182,
+      "yaw": 6,
+      "firmware_yaw": -6,
+      "match_error_mm": 5.960076727365197e-06,
+      "layers": [
+        {
+          "binding": "&lt 1 SPACE",
+          "behavior": "lt",
+          "tap": "Space",
+          "hold": "Layer 1",
+          "transparent": false,
+          "layer": 0,
+          "printed": "Space",
+          "resolved_when_only_this_layer_active": "Space"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 1,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "Space"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "Space"
+        }
+      ]
+    },
+    {
+      "position": 41,
+      "row": 3,
+      "col": 8,
+      "hand": "right",
+      "cad_key": 19,
+      "profile": "saddle",
+      "x": 96.91406788291287,
+      "y": -10.415830748031086,
+      "yaw": -2,
+      "firmware_yaw": 2,
+      "match_error_mm": 5.154995315941916e-06,
+      "layers": [
+        {
+          "binding": "&kp RSHFT",
+          "behavior": "kp",
+          "tap": "R Shift",
+          "hold": null,
+          "transparent": false,
+          "layer": 0,
+          "printed": "R Shift",
+          "resolved_when_only_this_layer_active": "R Shift"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 1,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "R Shift"
+        },
+        {
+          "binding": "&trans",
+          "behavior": "trans",
+          "tap": null,
+          "hold": null,
+          "transparent": true,
+          "layer": 2,
+          "printed": null,
+          "resolved_when_only_this_layer_active": "R Shift"
+        }
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "name": "jk-esc",
+      "binding": "&kp ESCAPE",
+      "positions": [
+        19,
+        20
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "ui-backspace",
+      "binding": "&kp BACKSPACE",
+      "positions": [
+        7,
+        8
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "uio-select-all-delete",
+      "binding": "&select_all_delete",
+      "positions": [
+        7,
+        8,
+        9
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "m,-del",
+      "binding": "&kp DELETE",
+      "positions": [
+        31,
+        32
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "df-tab",
+      "binding": "&kp TAB",
+      "positions": [
+        16,
+        15
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "gaming-active",
+      "binding": "&to 3",
+      "positions": [
+        38,
+        39
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "gaming-deactive",
+      "binding": "&to 0",
+      "positions": [
+        37,
+        40
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "caret",
+      "binding": "&kp CARET",
+      "positions": [
+        6,
+        40
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "ampersand",
+      "binding": "&kp AMPERSAND",
+      "positions": [
+        7,
+        40
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "asterisk",
+      "binding": "&kp ASTERISK",
+      "positions": [
+        8,
+        40
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "percent",
+      "binding": "&kp PERCENT",
+      "positions": [
+        5,
+        40
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "dollar",
+      "binding": "&kp DOLLAR",
+      "positions": [
+        4,
+        40
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "hash",
+      "binding": "&kp HASH",
+      "positions": [
+        3,
+        40
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "at",
+      "binding": "&kp AT_SIGN",
+      "positions": [
+        2,
+        40
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "bang",
+      "binding": "&kp EXCLAMATION",
+      "positions": [
+        1,
+        40
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "esc",
+      "binding": "&kp ESCAPE",
+      "positions": [
+        3,
+        4
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "grave",
+      "binding": "&kp GRAVE",
+      "positions": [
+        16,
+        17
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "under",
+      "binding": "&kp UNDERSCORE",
+      "positions": [
+        28,
+        29
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "pipe",
+      "binding": "&kp PIPE",
+      "positions": [
+        27,
+        28
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "left-baracket",
+      "binding": "&kp LEFT_BRACKET",
+      "positions": [
+        4,
+        7
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "right-bracket",
+      "binding": "&kp RIGHT_BRACKET",
+      "positions": [
+        3,
+        8
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "left-brace",
+      "binding": "&kp LEFT_BRACE",
+      "positions": [
+        28,
+        31
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "right-brace",
+      "binding": "&kp RIGHT_BRACE",
+      "positions": [
+        27,
+        32
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "fj-paren",
+      "binding": "&kp LPAR",
+      "positions": [
+        16,
+        19
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "dk-paren",
+      "binding": "&kp RPAR",
+      "positions": [
+        15,
+        20
+      ],
+      "layers": [
+        "0"
+      ]
+    },
+    {
+      "name": "bootloader",
+      "binding": "&bootloader",
+      "positions": [
+        5,
+        38,
+        39,
+        6
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "tn-f10",
+      "binding": "&kp F10",
+      "positions": [
+        5,
+        30
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "hj-playpause",
+      "binding": "&kp K_PLAY_PAUSE",
+      "positions": [
+        18,
+        19
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "nm-steam-marker",
+      "binding": "&kp LC(F12)",
+      "positions": [
+        30,
+        31
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "yu-c-next",
+      "binding": "&kp C_NEXT",
+      "positions": [
+        6,
+        7
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "two-hand-sleep",
+      "binding": "&none",
+      "positions": [
+        0,
+        24,
+        11,
+        35
+      ],
+      "layers": "all/default behavior"
+    },
+    {
+      "name": "capslock",
+      "binding": "&kp CAPSLOCK",
+      "positions": [
+        41,
+        20
+      ],
+      "layers": "all/default behavior"
+    }
+  ],
+  "print_scope": "Composite preview: transparent layer entries blank, separate sheets show dim inherited base. Layer hold/shift annotations and combo behaviors separately recorded. No legend manufacturing fit claim."
+}

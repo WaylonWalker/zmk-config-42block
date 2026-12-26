@@ -1,0 +1,115 @@
+{
+  "params": {
+    "screw_length": 8.0,
+    "head_radius": 3.5,
+    "head_height": 4.0,
+    "shank_radius": 2.0,
+    "head_clearance_radius": 3.8,
+    "shaft_clearance_radius": 2.25,
+    "insert_od": 6.3,
+    "insert_length": 4.0,
+    "pilot_radius": 2.8,
+    "pilot_depth": 5.2,
+    "radial_wall": 1.0,
+    "boss_clearance": 0.25,
+    "axial_boss_clearance": 0.2,
+    "slope": 0.84,
+    "roof_tip_r": 0.05
+  },
+  "insert_face": 7.188095238095238,
+  "screw_seat": 3.1880952380952383,
+  "roof_top": 15.661904761904763,
+  "center_restore_other_hardware_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "rows": [
+    {
+      "hand": "left",
+      "position": [
+        -165.0,
+        -93.0
+      ],
+      "insert_guard_missing_mm3": 0.0,
+      "socket_removed_material_local_mm3": 754.6273978195491,
+      "roof_guard_missing_mm3": 0.0,
+      "before_plate_overlap_mm3": 297.60284192985165,
+      "after_plate_overlap_mm3": 0.0,
+      "screw_material_overlap_mm3": 0.0,
+      "insert_wall_material_missing_mm3": 0.0,
+      "nominal_insert_engagement_mm": 4.0,
+      "head_recess_mm": 2.1880952380952383,
+      "case_valid": true
+    },
+    {
+      "hand": "left",
+      "position": [
+        -162.891461131602,
+        67.0
+      ],
+      "insert_guard_missing_mm3": 0.0,
+      "socket_removed_material_local_mm3": 754.6273978195491,
+      "roof_guard_missing_mm3": 0.0,
+      "before_plate_overlap_mm3": 297.60284192985165,
+      "after_plate_overlap_mm3": 0.0,
+      "screw_material_overlap_mm3": 0.0,
+      "insert_wall_material_missing_mm3": 0.0,
+      "nominal_insert_engagement_mm": 4.0,
+      "head_recess_mm": 2.1880952380952383,
+      "case_valid": true
+    },
+    {
+      "hand": "right",
+      "position": [
+        165.0,
+        -93.0
+      ],
+      "insert_guard_missing_mm3": 0.0,
+      "socket_removed_material_local_mm3": 754.6273978195491,
+      "roof_guard_missing_mm3": 0.0,
+      "before_plate_overlap_mm3": 297.60284192985165,
+      "after_plate_overlap_mm3": 0.0,
+      "screw_material_overlap_mm3": 0.0,
+      "insert_wall_material_missing_mm3": 0.0,
+      "nominal_insert_engagement_mm": 4.0,
+      "head_recess_mm": 2.1880952380952383,
+      "case_valid": true
+    },
+    {
+      "hand": "right",
+      "position": [
+        162.891461131602,
+        67.0
+      ],
+      "insert_guard_missing_mm3": 0.0,
+      "socket_removed_material_local_mm3": 754.6273978195491,
+      "roof_guard_missing_mm3": 0.0,
+      "before_plate_overlap_mm3": 297.60284192985165,
+      "after_plate_overlap_mm3": 0.0,
+      "screw_material_overlap_mm3": 0.0,
+      "insert_wall_material_missing_mm3": 0.0,
+      "nominal_insert_engagement_mm": 4.0,
+      "head_recess_mm": 2.1880952380952383,
+      "case_valid": true
+    },
+    {
+      "hand": "center",
+      "position": [
+        0.0,
+        -4.0
+      ],
+      "insert_guard_missing_mm3": 0.0,
+      "socket_removed_material_local_mm3": 754.62739781955,
+      "roof_guard_missing_mm3": 0.0,
+      "before_plate_overlap_mm3": 297.60284192985205,
+      "after_plate_overlap_mm3": 0.0,
+      "screw_material_overlap_mm3": 0.0,
+      "insert_wall_material_missing_mm3": 0.0,
+      "nominal_insert_engagement_mm": 4.0,
+      "head_recess_mm": 2.1880952380952383,
+      "case_valid": true
+    }
+  ],
+  "scope": "actual source-native current stable side/center bodies; latest row routing and seam M4 overlays need independent later integration; physical heatset/print not verified"
+}

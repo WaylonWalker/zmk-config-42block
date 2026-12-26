@@ -1,0 +1,199 @@
+{
+  "status": "geometric existing rail guide continuity; electrical column assignment unverified",
+  "source": "Sketch20/Extrude4 extra straight tunnel features if(false) suppressed; V9a elliptic rail source x\u22129, z4, length28.5, pitch19",
+  "center": "center-transverse.step",
+  "rows": [
+    {
+      "side": "right",
+      "column": 1,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 4.303996968056118,
+      "latest_native_center_intrusion_mm3": 4.303996968056118,
+      "guard_volume_mm3": 133.7061833367816,
+      "world_start": [
+        59.04146329828534,
+        21.831106513349827,
+        4.0
+      ]
+    },
+    {
+      "side": "right",
+      "column": 2,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 1.4878583534612644,
+      "latest_native_center_intrusion_mm3": 1.4878583534612644,
+      "guard_volume_mm3": 133.7061833367816,
+      "world_start": [
+        77.93737931028252,
+        23.817147315435246,
+        4.0
+      ]
+    },
+    {
+      "side": "right",
+      "column": 3,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 4.303996966782485,
+      "latest_native_center_intrusion_mm3": 4.303996966782485,
+      "guard_volume_mm3": 133.70618333678158,
+      "world_start": [
+        95.99706761613847,
+        33.75936328046685,
+        4.0
+      ]
+    },
+    {
+      "side": "right",
+      "column": 4,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 0.0,
+      "latest_native_center_intrusion_mm3": 0.0,
+      "guard_volume_mm3": 133.7061833367816,
+      "world_start": [
+        115.31109748120629,
+        31.76731650107917,
+        4.0
+      ]
+    },
+    {
+      "side": "right",
+      "column": 5,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 0.0,
+      "latest_native_center_intrusion_mm3": 0.0,
+      "guard_volume_mm3": 133.7061833367817,
+      "world_start": [
+        135.67041197895063,
+        19.830050768008764,
+        4.0
+      ]
+    },
+    {
+      "side": "right",
+      "column": 6,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 0.0,
+      "latest_native_center_intrusion_mm3": 0.0,
+      "guard_volume_mm3": 133.70618333678166,
+      "world_start": [
+        154.56632799094788,
+        21.816091570094184,
+        4.0
+      ]
+    },
+    {
+      "side": "left",
+      "column": 1,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 1.4878583534607515,
+      "latest_native_center_intrusion_mm3": 1.4878583534607515,
+      "guard_volume_mm3": 133.7061833367816,
+      "world_start": [
+        -76.94285741491424,
+        23.712618852167584,
+        3.999999999999999
+      ]
+    },
+    {
+      "side": "left",
+      "column": 2,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 0.0,
+      "latest_native_center_intrusion_mm3": 0.0,
+      "guard_volume_mm3": 133.7061833367816,
+      "world_start": [
+        -95.83877342691144,
+        25.69865965425301,
+        4.0
+      ]
+    },
+    {
+      "side": "left",
+      "column": 3,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 0.0,
+      "latest_native_center_intrusion_mm3": 0.0,
+      "guard_volume_mm3": 133.7061833367816,
+      "world_start": [
+        -113.89846173276742,
+        35.64087561928461,
+        4.0
+      ]
+    },
+    {
+      "side": "left",
+      "column": 4,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 0.0,
+      "latest_native_center_intrusion_mm3": 0.0,
+      "guard_volume_mm3": 133.7061833367816,
+      "world_start": [
+        -133.21249159783525,
+        33.648828839896936,
+        4.000000000000001
+      ]
+    },
+    {
+      "side": "left",
+      "column": 5,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 0.0,
+      "latest_native_center_intrusion_mm3": 0.0,
+      "guard_volume_mm3": 133.70618333678166,
+      "world_start": [
+        -153.57180609557957,
+        21.711563106826528,
+        4.0
+      ]
+    },
+    {
+      "side": "left",
+      "column": 6,
+      "guard_radius_mm": 0.8,
+      "length_mm": 66.5,
+      "original_overlap_per_adjacent_mm": 9.5,
+      "candidate_material_intrusion_mm3": 0.0,
+      "uncut_native_center_stock_overlap_mm3": 0.0,
+      "latest_native_center_intrusion_mm3": 0.0,
+      "guard_volume_mm3": 133.70618333678166,
+      "world_start": [
+        -172.46772210757672,
+        23.69760390891194,
+        4.0
+      ]
+    }
+  ]
+}

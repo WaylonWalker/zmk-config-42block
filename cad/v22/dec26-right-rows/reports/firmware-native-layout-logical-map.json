@@ -1,0 +1,788 @@
+{
+  "source": "WaylonWalker/zmk-config-42block main: config/boards/shields/42block/42block.overlay; config/42block.keymap",
+  "original_status": "Firmware-derived logical netlist; physical key mapping inferred from top-view ordering; socket terminal and MCU pad coordinates not verified",
+  "diode_direction": "col2row",
+  "row_gpio": [
+    "P0.10",
+    "P0.09",
+    "P1.04",
+    "P1.06"
+  ],
+  "column_gpio": [
+    "P1.11",
+    "P1.13",
+    "P1.15",
+    "P0.02",
+    "P0.29",
+    "P0.31",
+    "P0.17",
+    "P0.20",
+    "P0.22",
+    "P0.24",
+    "P1.00",
+    "P0.11"
+  ],
+  "logical_nets": 16,
+  "current_key_count": 42,
+  "largest_pose_difference_mm": 6.599473994559395e-07,
+  "physical_nets_verified": 0,
+  "physical_terminal_assignments_verified": 0,
+  "keys": [
+    {
+      "side": "left",
+      "key": 5,
+      "firmware_position": 0,
+      "label": "Tab",
+      "row": 0,
+      "column": 0,
+      "row_gpio": "P0.10",
+      "column_gpio": "P1.11",
+      "source_pose_error_mm": 5.442274758057829e-07,
+      "current_pose": {
+        "x": -161.1693157642708,
+        "y": 45.093809509474475,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 6,
+      "firmware_position": 1,
+      "label": "Q",
+      "row": 0,
+      "column": 1,
+      "row_gpio": "P0.10",
+      "column_gpio": "P1.13",
+      "source_pose_error_mm": 3.83392142328065e-07,
+      "current_pose": {
+        "x": -142.2733997522736,
+        "y": 43.107768707389056,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 2,
+      "firmware_position": 2,
+      "label": "W",
+      "row": 0,
+      "column": 2,
+      "row_gpio": "P0.10",
+      "column_gpio": "P1.15",
+      "source_pose_error_mm": 5.087137533253416e-07,
+      "current_pose": {
+        "x": -121.91408525452925,
+        "y": 55.04503444045947,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 1,
+      "firmware_position": 3,
+      "label": "E",
+      "row": 0,
+      "column": 3,
+      "row_gpio": "P0.10",
+      "column_gpio": "P0.02",
+      "source_pose_error_mm": 4.472281270979245e-07,
+      "current_pose": {
+        "x": -102.60005538946146,
+        "y": 57.037081219847146,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 3,
+      "firmware_position": 4,
+      "label": "R",
+      "row": 0,
+      "column": 4,
+      "row_gpio": "P0.10",
+      "column_gpio": "P0.29",
+      "source_pose_error_mm": 2.681806149594728e-07,
+      "current_pose": {
+        "x": -84.5403670836055,
+        "y": 47.094865254815545,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 4,
+      "firmware_position": 5,
+      "label": "T",
+      "row": 0,
+      "column": 5,
+      "row_gpio": "P0.10",
+      "column_gpio": "P0.31",
+      "source_pose_error_mm": 4.5835829087408673e-07,
+      "current_pose": {
+        "x": -65.6444510716083,
+        "y": 45.10882445273013,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 4,
+      "firmware_position": 6,
+      "label": "Y",
+      "row": 0,
+      "column": 6,
+      "row_gpio": "P0.10",
+      "column_gpio": "P0.17",
+      "source_pose_error_mm": 4.5835829087408673e-07,
+      "current_pose": {
+        "x": 65.6444510716083,
+        "y": 45.10882445273013,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 3,
+      "firmware_position": 7,
+      "label": "U",
+      "row": 0,
+      "column": 7,
+      "row_gpio": "P0.10",
+      "column_gpio": "P0.20",
+      "source_pose_error_mm": 2.681806149594728e-07,
+      "current_pose": {
+        "x": 84.5403670836055,
+        "y": 47.094865254815545,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 1,
+      "firmware_position": 8,
+      "label": "I",
+      "row": 0,
+      "column": 8,
+      "row_gpio": "P0.10",
+      "column_gpio": "P0.22",
+      "source_pose_error_mm": 4.472281270979245e-07,
+      "current_pose": {
+        "x": 102.60005538946146,
+        "y": 57.037081219847146,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 2,
+      "firmware_position": 9,
+      "label": "O",
+      "row": 0,
+      "column": 9,
+      "row_gpio": "P0.10",
+      "column_gpio": "P0.24",
+      "source_pose_error_mm": 5.087137533253416e-07,
+      "current_pose": {
+        "x": 121.91408525452925,
+        "y": 55.04503444045947,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 6,
+      "firmware_position": 10,
+      "label": "P",
+      "row": 0,
+      "column": 10,
+      "row_gpio": "P0.10",
+      "column_gpio": "P1.00",
+      "source_pose_error_mm": 3.83392142328065e-07,
+      "current_pose": {
+        "x": 142.2733997522736,
+        "y": 43.107768707389056,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 5,
+      "firmware_position": 11,
+      "label": "Backspace",
+      "row": 0,
+      "column": 11,
+      "row_gpio": "P0.10",
+      "column_gpio": "P0.11",
+      "source_pose_error_mm": 5.442274758057829e-07,
+      "current_pose": {
+        "x": 161.1693157642708,
+        "y": 45.093809509474475,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 11,
+      "firmware_position": 12,
+      "label": "Esc",
+      "row": 1,
+      "column": 0,
+      "row_gpio": "P0.09",
+      "column_gpio": "P1.11",
+      "source_pose_error_mm": 6.599473994559395e-07,
+      "current_pose": {
+        "x": -163.15535656635623,
+        "y": 26.19789349747728,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 12,
+      "firmware_position": 13,
+      "label": "A",
+      "row": 1,
+      "column": 1,
+      "row_gpio": "P0.09",
+      "column_gpio": "P1.13",
+      "source_pose_error_mm": 5.397981086701518e-07,
+      "current_pose": {
+        "x": -144.25944055435903,
+        "y": 24.211852695391865,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 8,
+      "firmware_position": 14,
+      "label": "S",
+      "row": 1,
+      "column": 2,
+      "row_gpio": "P0.09",
+      "column_gpio": "P1.15",
+      "source_pose_error_mm": 4.3218646313529704e-07,
+      "current_pose": {
+        "x": -123.90012605661467,
+        "y": 36.14911842846227,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 7,
+      "firmware_position": 15,
+      "label": "D",
+      "row": 1,
+      "column": 3,
+      "row_gpio": "P0.09",
+      "column_gpio": "P0.02",
+      "source_pose_error_mm": 2.8265138781836846e-07,
+      "current_pose": {
+        "x": -104.58609619154687,
+        "y": 38.14116520784995,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 9,
+      "firmware_position": 16,
+      "label": "F",
+      "row": 1,
+      "column": 4,
+      "row_gpio": "P0.09",
+      "column_gpio": "P0.29",
+      "source_pose_error_mm": 2.683790599271488e-07,
+      "current_pose": {
+        "x": -86.52640788569092,
+        "y": 28.19894924281835,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 10,
+      "firmware_position": 17,
+      "label": "G",
+      "row": 1,
+      "column": 5,
+      "row_gpio": "P0.09",
+      "column_gpio": "P0.31",
+      "source_pose_error_mm": 4.5847443024981064e-07,
+      "current_pose": {
+        "x": -67.63049187369371,
+        "y": 26.21290844073294,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 10,
+      "firmware_position": 18,
+      "label": "H",
+      "row": 1,
+      "column": 6,
+      "row_gpio": "P0.09",
+      "column_gpio": "P0.17",
+      "source_pose_error_mm": 4.5847443024981064e-07,
+      "current_pose": {
+        "x": 67.63049187369371,
+        "y": 26.21290844073294,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 9,
+      "firmware_position": 19,
+      "label": "J",
+      "row": 1,
+      "column": 7,
+      "row_gpio": "P0.09",
+      "column_gpio": "P0.20",
+      "source_pose_error_mm": 2.683790599271488e-07,
+      "current_pose": {
+        "x": 86.52640788569092,
+        "y": 28.19894924281835,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 7,
+      "firmware_position": 20,
+      "label": "K",
+      "row": 1,
+      "column": 8,
+      "row_gpio": "P0.09",
+      "column_gpio": "P0.22",
+      "source_pose_error_mm": 2.8265138781836846e-07,
+      "current_pose": {
+        "x": 104.58609619154687,
+        "y": 38.14116520784995,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 8,
+      "firmware_position": 21,
+      "label": "L",
+      "row": 1,
+      "column": 9,
+      "row_gpio": "P0.09",
+      "column_gpio": "P0.24",
+      "source_pose_error_mm": 4.3218646313529704e-07,
+      "current_pose": {
+        "x": 123.90012605661467,
+        "y": 36.14911842846227,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 12,
+      "firmware_position": 22,
+      "label": ";",
+      "row": 1,
+      "column": 10,
+      "row_gpio": "P0.09",
+      "column_gpio": "P1.00",
+      "source_pose_error_mm": 5.397981086701518e-07,
+      "current_pose": {
+        "x": 144.25944055435903,
+        "y": 24.211852695391865,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 11,
+      "firmware_position": 23,
+      "label": "'",
+      "row": 1,
+      "column": 11,
+      "row_gpio": "P0.09",
+      "column_gpio": "P0.11",
+      "source_pose_error_mm": 6.599473994559395e-07,
+      "current_pose": {
+        "x": 163.15535656635623,
+        "y": 26.19789349747728,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 17,
+      "firmware_position": 24,
+      "label": "LShift",
+      "row": 2,
+      "column": 0,
+      "row_gpio": "P1.04",
+      "column_gpio": "P1.11",
+      "source_pose_error_mm": 6.094588951163703e-07,
+      "current_pose": {
+        "x": -165.14139736844163,
+        "y": 7.301977485480091,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 18,
+      "firmware_position": 25,
+      "label": "Z",
+      "row": 2,
+      "column": 1,
+      "row_gpio": "P1.04",
+      "column_gpio": "P1.13",
+      "source_pose_error_mm": 4.7675104138668536e-07,
+      "current_pose": {
+        "x": -146.24548135644443,
+        "y": 5.315936683394673,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 14,
+      "firmware_position": 26,
+      "label": "X",
+      "row": 2,
+      "column": 2,
+      "row_gpio": "P1.04",
+      "column_gpio": "P1.15",
+      "source_pose_error_mm": 4.397827048117459e-07,
+      "current_pose": {
+        "x": -125.8861668587001,
+        "y": 17.253202416465083,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 13,
+      "firmware_position": 27,
+      "label": "C",
+      "row": 2,
+      "column": 3,
+      "row_gpio": "P1.04",
+      "column_gpio": "P0.02",
+      "source_pose_error_mm": 1.9595624841101438e-07,
+      "current_pose": {
+        "x": -106.57213699363228,
+        "y": 19.24524919585276,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 15,
+      "firmware_position": 28,
+      "label": "V",
+      "row": 2,
+      "column": 4,
+      "row_gpio": "P1.04",
+      "column_gpio": "P0.29",
+      "source_pose_error_mm": 3.8828086701597885e-07,
+      "current_pose": {
+        "x": -88.51244868777633,
+        "y": 9.303033230821159,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 16,
+      "firmware_position": 29,
+      "label": "B",
+      "row": 2,
+      "column": 5,
+      "row_gpio": "P1.04",
+      "column_gpio": "P0.31",
+      "source_pose_error_mm": 5.375253619913386e-07,
+      "current_pose": {
+        "x": -69.61653267577913,
+        "y": 7.316992428735743,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 16,
+      "firmware_position": 30,
+      "label": "N",
+      "row": 2,
+      "column": 6,
+      "row_gpio": "P1.04",
+      "column_gpio": "P0.17",
+      "source_pose_error_mm": 5.375253619913386e-07,
+      "current_pose": {
+        "x": 69.61653267577913,
+        "y": 7.316992428735743,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 15,
+      "firmware_position": 31,
+      "label": "M",
+      "row": 2,
+      "column": 7,
+      "row_gpio": "P1.04",
+      "column_gpio": "P0.20",
+      "source_pose_error_mm": 3.8828086701597885e-07,
+      "current_pose": {
+        "x": 88.51244868777633,
+        "y": 9.303033230821159,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 13,
+      "firmware_position": 32,
+      "label": ",",
+      "row": 2,
+      "column": 8,
+      "row_gpio": "P1.04",
+      "column_gpio": "P0.22",
+      "source_pose_error_mm": 1.9595624841101438e-07,
+      "current_pose": {
+        "x": 106.57213699363228,
+        "y": 19.24524919585276,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 14,
+      "firmware_position": 33,
+      "label": ".",
+      "row": 2,
+      "column": 9,
+      "row_gpio": "P1.04",
+      "column_gpio": "P0.24",
+      "source_pose_error_mm": 4.397827048117459e-07,
+      "current_pose": {
+        "x": 125.8861668587001,
+        "y": 17.253202416465083,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 18,
+      "firmware_position": 34,
+      "label": "/",
+      "row": 2,
+      "column": 10,
+      "row_gpio": "P1.04",
+      "column_gpio": "P1.00",
+      "source_pose_error_mm": 4.7675104138668536e-07,
+      "current_pose": {
+        "x": 146.24548135644443,
+        "y": 5.315936683394673,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "right",
+      "key": 17,
+      "firmware_position": 35,
+      "label": "Hyper",
+      "row": 2,
+      "column": 11,
+      "row_gpio": "P1.04",
+      "column_gpio": "P0.11",
+      "source_pose_error_mm": 6.094588951163703e-07,
+      "current_pose": {
+        "x": 165.14139736844163,
+        "y": 7.301977485480091,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": null
+    },
+    {
+      "side": "left",
+      "key": 19,
+      "firmware_position": 36,
+      "label": "LGUI",
+      "row": 3,
+      "column": 3,
+      "row_gpio": "P1.06",
+      "column_gpio": "P0.02",
+      "source_pose_error_mm": 2.778447933311655e-07,
+      "current_pose": {
+        "x": -96.91406788291287,
+        "y": -10.415830748031086,
+        "z": 0,
+        "yaw": 2
+      },
+      "thumb": 1
+    },
+    {
+      "side": "left",
+      "key": 20,
+      "firmware_position": 37,
+      "label": "LAlt",
+      "row": 3,
+      "column": 4,
+      "row_gpio": "P1.06",
+      "column_gpio": "P0.29",
+      "source_pose_error_mm": 2.7073887696233414e-07,
+      "current_pose": {
+        "x": -76.57518295470591,
+        "y": -11.056281266923182,
+        "z": 0,
+        "yaw": -6
+      },
+      "thumb": 2
+    },
+    {
+      "side": "left",
+      "key": 21,
+      "firmware_position": 38,
+      "label": "LCtrl",
+      "row": 3,
+      "column": 5,
+      "row_gpio": "P1.06",
+      "column_gpio": "P0.31",
+      "source_pose_error_mm": 3.212848383111725e-07,
+      "current_pose": {
+        "x": -56.54759431031135,
+        "y": -14.658518083251508,
+        "z": 0,
+        "yaw": -14
+      },
+      "thumb": 3
+    },
+    {
+      "side": "right",
+      "key": 21,
+      "firmware_position": 39,
+      "label": "Enter",
+      "row": 3,
+      "column": 6,
+      "row_gpio": "P1.06",
+      "column_gpio": "P0.17",
+      "source_pose_error_mm": 3.212848383111725e-07,
+      "current_pose": {
+        "x": 56.54759431031135,
+        "y": -14.658518083251508,
+        "z": 0,
+        "yaw": 14
+      },
+      "thumb": 3
+    },
+    {
+      "side": "right",
+      "key": 20,
+      "firmware_position": 40,
+      "label": "Space",
+      "row": 3,
+      "column": 7,
+      "row_gpio": "P1.06",
+      "column_gpio": "P0.20",
+      "source_pose_error_mm": 2.7073887696233414e-07,
+      "current_pose": {
+        "x": 76.57518295470591,
+        "y": -11.056281266923182,
+        "z": 0,
+        "yaw": 6
+      },
+      "thumb": 2
+    },
+    {
+      "side": "right",
+      "key": 19,
+      "firmware_position": 41,
+      "label": "RShift",
+      "row": 3,
+      "column": 8,
+      "row_gpio": "P1.06",
+      "column_gpio": "P0.22",
+      "source_pose_error_mm": 2.778447933311655e-07,
+      "current_pose": {
+        "x": 96.91406788291287,
+        "y": -10.415830748031086,
+        "z": 0,
+        "yaw": -2
+      },
+      "thumb": 1
+    }
+  ]
+}

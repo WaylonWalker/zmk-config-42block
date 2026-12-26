@@ -1,0 +1,31 @@
+{
+  "config/portajohn.keymap": {
+    "sha": "9a0dc1faf17bb1b05f67cffcb560b664c6b239cb",
+    "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/config/portajohn.keymap"
+  },
+  "config/42block.keymap": {
+    "sha": "88045aba8e7ebe94faebd23a1f97d15a0df4213a",
+    "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/config/42block.keymap"
+  },
+  "config/portajohn.json": {
+    "sha": "a8cd11a7291d1684545baebaf8e2e3e59ab9af63",
+    "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/config/portajohn.json"
+  },
+  "config/boards/shields/portajohn/portajohn.overlay": {
+    "sha": "1ee1e6f4c0e59d0fbf6284b0402c86c0e9209457",
+    "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/config/boards/shields/portajohn/portajohn.overlay"
+  },
+  "config/boards/shields/42block/42block.overlay": {
+    "sha": "8376a4e015bd78a3668ccc40871fa37ade9bd77a",
+    "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/config/boards/shields/42block/42block.overlay"
+  },
+  "tests/test_portajohn_layout.py": {
+    "sha": "a19eef7aed1308e0a0c828429916a13436f9ae58",
+    "url": "https://github.com/WaylonWalker/zmk-config-42block/blob/main/tests/test_portajohn_layout.py"
+  },
+  "_repository": {
+    "repo": "WaylonWalker/zmk-config-42block",
+    "commit_sha": "c2981d66a193c91d52fea0bcc216458244953723",
+    "commit_url": "https://github.com/WaylonWalker/zmk-config-42block/commit/c2981d66a193c91d52fea0bcc216458244953723"
+  }
+}
