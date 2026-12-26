@@ -1,0 +1,36 @@
+{
+  "scope": "Real V5 app and viewer source against actual local HTTP native assets; DOM/GL recording double, not browser screenshot.",
+  "rows": [
+    {
+      "model": "original42",
+      "actual_instances": 45,
+      "shared_buffers": 5
+    },
+    {
+      "model": "narrow36",
+      "actual_instances": 39,
+      "shared_buffers": 5
+    },
+    {
+      "model": "split36",
+      "actual_instances": 38,
+      "shared_buffers": 4,
+      "rigid_split_adjustment": true
+    },
+    {
+      "model": "macro9",
+      "actual_instances": 10,
+      "shared_buffers": 2
+    },
+    {
+      "model": "macro15",
+      "actual_instances": 16,
+      "shared_buffers": 2,
+      "native_download_links": 2
+    },
+    {
+      "model": "original42",
+      "rapid_change_stale_result_rejected": true
+    }
+  ]
+}

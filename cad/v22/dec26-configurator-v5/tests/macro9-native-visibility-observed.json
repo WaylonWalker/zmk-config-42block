@@ -1,0 +1,14 @@
+{
+"cap_count":9,"actual_instances":10,"shared_assets":2,"poses":[{
+"yaw":-1.5708,"pitch":0.88,"visible_caps":9,"actual_cap_pixels":[1990,1987,2006,1834,1838,1860,1824,1823,1844],"reversed_draw_order_pixel_difference":0},{
+"yaw":-1.5708,"pitch":1.25,"visible_caps":9,"actual_cap_pixels":[2168,2168,2197,2148,2152,2181,2171,2169,2195],"reversed_draw_order_pixel_difference":0},{
+"yaw":-1.5708,"pitch":1.5698,"visible_caps":9,"actual_cap_pixels":[2218,2212,2243,2212,2218,2246,2246,2240,2269],"reversed_draw_order_pixel_difference":0},{
+"yaw":0,"pitch":0.88,"visible_caps":9,"actual_cap_pixels":[1835,1820,2002,1834,1822,2004,1835,1820,2002],"reversed_draw_order_pixel_difference":0},{
+"yaw":0,"pitch":1.25,"visible_caps":9,"actual_cap_pixels":[2175,2152,2165,2178,2148,2162,2175,2152,2165],"reversed_draw_order_pixel_difference":0},{
+"yaw":0,"pitch":1.5698,"visible_caps":9,"actual_cap_pixels":[2218,2212,2243,2212,2218,2246,2218,2212,2243],"reversed_draw_order_pixel_difference":0},{
+"yaw":1.5708,"pitch":0.88,"visible_caps":9,"actual_cap_pixels":[1825,1822,1843,1834,1838,1860,1990,1987,2006],"reversed_draw_order_pixel_difference":0},{
+"yaw":1.5708,"pitch":1.25,"visible_caps":9,"actual_cap_pixels":[2171,2169,2195,2148,2152,2181,2168,2168,2197],"reversed_draw_order_pixel_difference":0},{
+"yaw":1.5708,"pitch":1.5698,"visible_caps":9,"actual_cap_pixels":[2246,2239,2269,2212,2218,2246,2218,2212,2243],"reversed_draw_order_pixel_difference":0},{
+"yaw":3.14159,"pitch":0.88,"visible_caps":9,"actual_cap_pixels":[1984,1831,1820,1985,1835,1821,1984,1831,1820],"reversed_draw_order_pixel_difference":0},{
+"yaw":3.14159,"pitch":1.25,"visible_caps":9,"actual_cap_pixels":[2170,2152,2146,2176,2146,2154,2170,2152,2146],"reversed_draw_order_pixel_difference":0},{
+"yaw":3.14159,"pitch":1.5698,"visible_caps":9,"actual_cap_pixels":[2218,2240,2242,2212,2246,2246,2218,2239,2242],"reversed_draw_order_pixel_difference":0}],"poses_all_caps_visible":12,"scope":"Independent CPU per-pixel native triangle depth audit; not WebGL/browser screenshot. Natural low-angle occlusion may occur."}

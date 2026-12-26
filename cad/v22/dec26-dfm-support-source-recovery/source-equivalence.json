@@ -1,0 +1,24 @@
+{
+  "scope": "Recovered source regenerated exact support positives, compared with separately archived authorized native STEP; not new mechanical change or physical claim",
+  "helper_sha256": "954fd6ef2a2f0e03b630d2930c386d4df17092b51bd65711ec585b745663929e",
+  "base_helper_sha256": "5b88ab6792ad1a69609acbf1cb393f559f8404a3f1d21f47ce0add3599b18956",
+  "archive_sha256": "fd646269cb3bf80fc83db032922343c68ac097d72a41904ebffcd73d2bf34dcb",
+  "parts": [
+    {
+      "name": "support-battery",
+      "archived_step_sha256": "9ec1a80a782e3ef84cc4efc146742e5d42a6d2ec6117b227671e5d631ef03a2b",
+      "regenerated_minus_archive_mm3": 0,
+      "archive_minus_regenerated_mm3": 0,
+      "native_valid": true,
+      "expected_solids": 1
+    },
+    {
+      "name": "support-nrf-v3",
+      "archived_step_sha256": "dcb1bdca293bd86fb0fa23bdc341947bf0f5967712d16c5f3d13bc51a51e223d",
+      "regenerated_minus_archive_mm3": 0,
+      "archive_minus_regenerated_mm3": 0,
+      "native_valid": true,
+      "expected_solids": 1
+    }
+  ]
+}

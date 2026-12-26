@@ -1,0 +1,1244 @@
+{
+  "scope": "Engineering geometry evidence, no slicer/print/hardware release.",
+  "intended_recovery_base": "0989d33044b78c8971b11deb6ee480182a7f092d",
+  "observed_runtime": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "vtk": "9.3.1",
+    "cadquery": "2.7.0"
+  },
+  "tool_sha256": {
+    "coprint_support_replay.py": "01a3cfd776d5383158712f91ec346f7e965a08f1ead6cbaf19e38e14c7713c1b",
+    "focus_island_replay.py": "a5b74938fcab050937a887363fa981c0744250df1c3ec50104263c54e5075787",
+    "layer_support_qa.py": "8482b8218eecc8b8678664e3648d6b5d37e2d21b93c729889df6b74598375a3c",
+    "test_layer_support_qa.py": "3b619ca5f5dd4d7a63d6dbb6c0eb2cab4fef3fb4d5a1937b0b123f608cf7d741"
+  },
+  "reused_validation_sha256": {
+    "swarm-validation/raw_check.py": "e47214947b1ec6bb3ff227d1cf1e92252bf072188e8a72f9ef3755ed0a4550f7",
+    "overnight-mesh-qa/audit_stl.py": "58790ea2df5f2fd07c9cbdb99d47c9219c19d2e8e8670826d7625e1bb73b2186"
+  },
+  "tests": {
+    "count": 11,
+    "passed": true,
+    "log_sha256": "86bd74d2ab4c2ecd7577bcc769d57d85aea13b3d9037c21a8d0574ea79772c4c"
+  },
+  "actual": {
+    "v2-center-screen.json": {
+      "report_sha256": "0098c8e574f61fbfdf54c07f3e5cf1505019936696f7f548a5c1c2ccf02cfe40",
+      "input": "25-center.stl",
+      "input_sha256": "ad1ecd923ac1144c3f8364c440d007fea43d8611357da61278e77f7bf6d4b6e3",
+      "raw_mesh_pass": true,
+      "raw_facets": 1450,
+      "status": "geometry_review_required",
+      "bed": {
+        "dimensions_mm": [
+          22.550000000745058,
+          18.0,
+          23.0
+        ],
+        "bed_xyz_mm": [
+          256.0,
+          256.0,
+          256.0
+        ],
+        "clearance_margin_each_side_mm": 0.0,
+        "required_xy_envelope_mm": [
+          22.550000000745058,
+          18.0
+        ],
+        "xy_fit_with_translation_only": true,
+        "zmin_on_declared_build_plane": true,
+        "z_within_nominal_bed": true,
+        "passed": true
+      },
+      "downward_v2_horizontal_area_mm2": 0.28999969124801694,
+      "profiles": [
+        {
+          "layer_mm": 0.2,
+          "xy_sample_mm": 0.05,
+          "summary": {
+            "occupied_layers": 115,
+            "first_occupied_layer_index": 0,
+            "last_occupied_layer_index": 114,
+            "first_layer_sampled_area_mm2": 321.5950000000001,
+            "nominal_risk_layers": 10,
+            "robust_risk_layers": 5,
+            "max_finite_previous_layer_growth_mm": 0.8732124598286491,
+            "any_noninitial_occupied_layer_without_previous_occupied_layer": false,
+            "max_nominal_risk_area_mm2": 0.4050000000000001,
+            "max_robust_risk_area_mm2": 0.3350000000000001,
+            "max_robust_unresolved_area_mm2": 0.09500000000000001,
+            "max_candidate_anchored_gap_span_mm": 6.599999904632568,
+            "robust_section_island_layer_count": 0,
+            "robust_thin_core_island_layer_count_diagnostic": 0
+          },
+          "highest_unresolved_layers": [
+            {
+              "z_center_mm": 7.7,
+              "nominal_risk_area_mm2": 0.14500000000000002,
+              "robust_unresolved_area_mm2": 0.09500000000000001,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 0.07250000000000001,
+                  "max_growth_mm": 0.632455532033676,
+                  "span_xy_mm": [
+                    0.25,
+                    0.6000000000000001
+                  ],
+                  "bbox_xy_mm": [
+                    -11.3,
+                    0.8500000000000014,
+                    -11.05,
+                    1.450000000000001
+                  ],
+                  "robust_area_mm2": 0.04750000000000001,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.07250000000000001,
+                  "max_growth_mm": 0.632455532033676,
+                  "span_xy_mm": [
+                    0.25,
+                    0.6000000000000001
+                  ],
+                  "bbox_xy_mm": [
+                    -11.3,
+                    -1.4499999999999993,
+                    -11.05,
+                    -0.8499999999999996
+                  ],
+                  "robust_area_mm2": 0.04750000000000001,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                }
+              ]
+            },
+            {
+              "z_center_mm": 7.9,
+              "nominal_risk_area_mm2": 0.4050000000000001,
+              "robust_unresolved_area_mm2": 0.08000000000000002,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 0.4050000000000001,
+                  "max_growth_mm": 0.8732124598286491,
+                  "span_xy_mm": [
+                    0.35000000000000003,
+                    1.7000000000000002
+                  ],
+                  "bbox_xy_mm": [
+                    -11.5,
+                    -0.8499999999999996,
+                    -11.15,
+                    0.8500000000000014
+                  ],
+                  "robust_area_mm2": 0.3350000000000001,
+                  "xy_bridge_candidate_area_mm2": 0.30000000000000004,
+                  "max_candidate_anchored_gap_span_mm": 6.599999904632568
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "layer_mm": 0.08,
+          "xy_sample_mm": 0.05,
+          "summary": {
+            "occupied_layers": 287,
+            "first_occupied_layer_index": 0,
+            "last_occupied_layer_index": 286,
+            "first_layer_sampled_area_mm2": 321.57750000000004,
+            "nominal_risk_layers": 186,
+            "robust_risk_layers": 6,
+            "max_finite_previous_layer_growth_mm": 0.7017834423809101,
+            "any_noninitial_occupied_layer_without_previous_occupied_layer": false,
+            "max_nominal_risk_area_mm2": 0.6950000000000002,
+            "max_robust_risk_area_mm2": 0.07500000000000001,
+            "max_robust_unresolved_area_mm2": 0.04000000000000001,
+            "max_candidate_anchored_gap_span_mm": 14.100000381469727,
+            "robust_section_island_layer_count": 0,
+            "robust_thin_core_island_layer_count_diagnostic": 0
+          },
+          "highest_unresolved_layers": [
+            {
+              "z_center_mm": 7.72,
+              "nominal_risk_area_mm2": 0.3400000000000001,
+              "robust_unresolved_area_mm2": 0.04000000000000001,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 0.14250000000000002,
+                  "max_growth_mm": 0.36400549446402597,
+                  "span_xy_mm": [
+                    0.15000000000000002,
+                    2.5500000000000003
+                  ],
+                  "bbox_xy_mm": [
+                    -11.350000000000001,
+                    0.7000000000000011,
+                    -11.200000000000001,
+                    3.2500000000000018
+                  ],
+                  "robust_area_mm2": 0.020000000000000004,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.14250000000000002,
+                  "max_growth_mm": 0.36400549446402597,
+                  "span_xy_mm": [
+                    0.15000000000000002,
+                    2.5500000000000003
+                  ],
+                  "bbox_xy_mm": [
+                    -11.350000000000001,
+                    -3.249999999999999,
+                    -11.200000000000001,
+                    -0.6999999999999993
+                  ],
+                  "robust_area_mm2": 0.020000000000000004,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.0075000000000000015,
+                  "max_growth_mm": 0.1,
+                  "span_xy_mm": [
+                    0.05,
+                    0.15000000000000002
+                  ],
+                  "bbox_xy_mm": [
+                    -13.500000000000002,
+                    -0.5,
+                    -13.450000000000001,
+                    -0.34999999999999964
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.0075000000000000015,
+                  "max_growth_mm": 0.1,
+                  "span_xy_mm": [
+                    0.05,
+                    0.15000000000000002
+                  ],
+                  "bbox_xy_mm": [
+                    -13.500000000000002,
+                    0.3500000000000014,
+                    -13.450000000000001,
+                    0.5
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                }
+              ]
+            },
+            {
+              "z_center_mm": 7.640000000000001,
+              "nominal_risk_area_mm2": 0.30500000000000005,
+              "robust_unresolved_area_mm2": 0.030000000000000006,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 0.12500000000000003,
+                  "max_growth_mm": 0.316227766016838,
+                  "span_xy_mm": [
+                    0.15000000000000002,
+                    2.3000000000000003
+                  ],
+                  "bbox_xy_mm": [
+                    -11.25,
+                    1.0500000000000007,
+                    -11.100000000000001,
+                    3.3500000000000014
+                  ],
+                  "robust_area_mm2": 0.015000000000000003,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.12500000000000003,
+                  "max_growth_mm": 0.316227766016838,
+                  "span_xy_mm": [
+                    0.15000000000000002,
+                    2.3000000000000003
+                  ],
+                  "bbox_xy_mm": [
+                    -11.25,
+                    -3.3499999999999996,
+                    -11.100000000000001,
+                    -1.049999999999999
+                  ],
+                  "robust_area_mm2": 0.015000000000000003,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.015000000000000003,
+                  "max_growth_mm": 0.1,
+                  "span_xy_mm": [
+                    0.05,
+                    0.30000000000000004
+                  ],
+                  "bbox_xy_mm": [
+                    -13.600000000000001,
+                    0.10000000000000142,
+                    -13.55,
+                    0.40000000000000036
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.015000000000000003,
+                  "max_growth_mm": 0.1,
+                  "span_xy_mm": [
+                    0.05,
+                    0.30000000000000004
+                  ],
+                  "bbox_xy_mm": [
+                    -13.600000000000001,
+                    -0.3999999999999986,
+                    -13.55,
+                    -0.09999999999999964
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "v2-side-screen.json": {
+      "report_sha256": "26bdfc07d05c4a381c28d893e30d7bc01880c6950d45a7f85a59f94d115d2eb7",
+      "input": "25-side.stl",
+      "input_sha256": "9f7ead2b65cdda0d9440762bc73cceba4058e952ec54e7158eaa38954ab9e319",
+      "raw_mesh_pass": true,
+      "raw_facets": 13350,
+      "status": "geometry_review_required",
+      "bed": {
+        "dimensions_mm": [
+          21.949999809265137,
+          18.0,
+          23.0
+        ],
+        "bed_xyz_mm": [
+          256.0,
+          256.0,
+          256.0
+        ],
+        "clearance_margin_each_side_mm": 0.0,
+        "required_xy_envelope_mm": [
+          21.949999809265137,
+          18.0
+        ],
+        "xy_fit_with_translation_only": true,
+        "zmin_on_declared_build_plane": true,
+        "z_within_nominal_bed": true,
+        "passed": true
+      },
+      "downward_v2_horizontal_area_mm2": 0.00785191370956173,
+      "profiles": [
+        {
+          "layer_mm": 0.2,
+          "xy_sample_mm": 0.05,
+          "summary": {
+            "occupied_layers": 115,
+            "first_occupied_layer_index": 0,
+            "last_occupied_layer_index": 114,
+            "first_layer_sampled_area_mm2": 215.10000000000005,
+            "nominal_risk_layers": 9,
+            "robust_risk_layers": 5,
+            "max_finite_previous_layer_growth_mm": 0.97082439194738,
+            "any_noninitial_occupied_layer_without_previous_occupied_layer": false,
+            "max_nominal_risk_area_mm2": 0.4000000000000001,
+            "max_robust_risk_area_mm2": 0.3350000000000001,
+            "max_robust_unresolved_area_mm2": 0.3350000000000001,
+            "max_candidate_anchored_gap_span_mm": 0.0,
+            "robust_section_island_layer_count": 0,
+            "robust_thin_core_island_layer_count_diagnostic": 0
+          },
+          "highest_unresolved_layers": [
+            {
+              "z_center_mm": 10.700000000000001,
+              "nominal_risk_area_mm2": 0.4000000000000001,
+              "robust_unresolved_area_mm2": 0.3350000000000001,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 0.4000000000000001,
+                  "max_growth_mm": 0.97082439194738,
+                  "span_xy_mm": [
+                    0.35000000000000003,
+                    1.9000000000000001
+                  ],
+                  "bbox_xy_mm": [
+                    -8.649999809265136,
+                    -0.9499999999999993,
+                    -8.299999809265136,
+                    0.9500000000000011
+                  ],
+                  "robust_area_mm2": 0.3350000000000001,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                }
+              ]
+            },
+            {
+              "z_center_mm": 10.5,
+              "nominal_risk_area_mm2": 0.15500000000000003,
+              "robust_unresolved_area_mm2": 0.10000000000000002,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 0.07500000000000001,
+                  "max_growth_mm": 0.632455532033676,
+                  "span_xy_mm": [
+                    0.25,
+                    0.6000000000000001
+                  ],
+                  "bbox_xy_mm": [
+                    -8.449999809265137,
+                    0.9500000000000011,
+                    -8.199999809265137,
+                    1.5500000000000007
+                  ],
+                  "robust_area_mm2": 0.05000000000000001,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.07500000000000001,
+                  "max_growth_mm": 0.632455532033676,
+                  "span_xy_mm": [
+                    0.25,
+                    0.6000000000000001
+                  ],
+                  "bbox_xy_mm": [
+                    -8.449999809265137,
+                    -1.549999999999999,
+                    -8.199999809265137,
+                    -0.9499999999999993
+                  ],
+                  "robust_area_mm2": 0.05000000000000001,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.0025000000000000005,
+                  "max_growth_mm": 0.20615528128088306,
+                  "span_xy_mm": [
+                    0.05,
+                    0.05
+                  ],
+                  "bbox_xy_mm": [
+                    -8.199999809265137,
+                    1.3500000000000014,
+                    -8.149999809265136,
+                    1.4000000000000004
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.0025000000000000005,
+                  "max_growth_mm": 0.20615528128088306,
+                  "span_xy_mm": [
+                    0.05,
+                    0.05
+                  ],
+                  "bbox_xy_mm": [
+                    -8.199999809265137,
+                    -1.3999999999999995,
+                    -8.149999809265136,
+                    -1.3499999999999996
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "layer_mm": 0.08,
+          "xy_sample_mm": 0.05,
+          "summary": {
+            "occupied_layers": 287,
+            "first_occupied_layer_index": 0,
+            "last_occupied_layer_index": 286,
+            "first_layer_sampled_area_mm2": 215.10000000000005,
+            "nominal_risk_layers": 126,
+            "robust_risk_layers": 8,
+            "max_finite_previous_layer_growth_mm": 0.5099019513592785,
+            "any_noninitial_occupied_layer_without_previous_occupied_layer": false,
+            "max_nominal_risk_area_mm2": 0.7250000000000001,
+            "max_robust_risk_area_mm2": 0.09500000000000001,
+            "max_robust_unresolved_area_mm2": 0.09500000000000001,
+            "max_candidate_anchored_gap_span_mm": 0.699999988079071,
+            "robust_section_island_layer_count": 0,
+            "robust_thin_core_island_layer_count_diagnostic": 0
+          },
+          "highest_unresolved_layers": [
+            {
+              "z_center_mm": 10.68,
+              "nominal_risk_area_mm2": 0.6400000000000001,
+              "robust_unresolved_area_mm2": 0.09500000000000001,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 0.6300000000000001,
+                  "max_growth_mm": 0.4123105625617661,
+                  "span_xy_mm": [
+                    0.2,
+                    10.9
+                  ],
+                  "bbox_xy_mm": [
+                    -8.649999809265136,
+                    -5.449999999999999,
+                    -8.449999809265137,
+                    5.450000000000001
+                  ],
+                  "robust_area_mm2": 0.09500000000000001,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.0025000000000000005,
+                  "max_growth_mm": 0.1,
+                  "span_xy_mm": [
+                    0.05,
+                    0.05
+                  ],
+                  "bbox_xy_mm": [
+                    -8.399999809265136,
+                    0.6500000000000004,
+                    -8.349999809265135,
+                    0.7000000000000011
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.0025000000000000005,
+                  "max_growth_mm": 0.1,
+                  "span_xy_mm": [
+                    0.05,
+                    0.05
+                  ],
+                  "bbox_xy_mm": [
+                    -8.449999809265137,
+                    0.5,
+                    -8.399999809265136,
+                    0.5500000000000007
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.0025000000000000005,
+                  "max_growth_mm": 0.1,
+                  "span_xy_mm": [
+                    0.05,
+                    0.05
+                  ],
+                  "bbox_xy_mm": [
+                    -8.449999809265137,
+                    -0.5499999999999989,
+                    -8.399999809265136,
+                    -0.5
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                }
+              ]
+            },
+            {
+              "z_center_mm": 10.6,
+              "nominal_risk_area_mm2": 0.5400000000000001,
+              "robust_unresolved_area_mm2": 0.06000000000000001,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 0.2700000000000001,
+                  "max_growth_mm": 0.5099019513592785,
+                  "span_xy_mm": [
+                    0.15000000000000002,
+                    5.050000000000001
+                  ],
+                  "bbox_xy_mm": [
+                    -8.549999809265136,
+                    0.40000000000000036,
+                    -8.399999809265136,
+                    5.450000000000001
+                  ],
+                  "robust_area_mm2": 0.030000000000000006,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.2700000000000001,
+                  "max_growth_mm": 0.5099019513592785,
+                  "span_xy_mm": [
+                    0.15000000000000002,
+                    5.050000000000001
+                  ],
+                  "bbox_xy_mm": [
+                    -8.549999809265136,
+                    -5.449999999999999,
+                    -8.399999809265136,
+                    -0.3999999999999986
+                  ],
+                  "robust_area_mm2": 0.030000000000000006,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "macro15-cover-screen.json": {
+      "report_sha256": "ebada8e284e2d208d34476dd8e5d2de79af3df2ee738be2358f1499f6cee09fa",
+      "input": "bottom-cover-PRINT.stl",
+      "input_sha256": "161d7bea50c2573070613fc66f897cf9d4a20a52835867c727a6d3bebb6c7502",
+      "raw_mesh_pass": true,
+      "raw_facets": 9552,
+      "status": "geometry_review_required",
+      "bed": {
+        "dimensions_mm": [
+          116.0,
+          148.0,
+          5.5
+        ],
+        "bed_xyz_mm": [
+          256.0,
+          256.0,
+          256.0
+        ],
+        "clearance_margin_each_side_mm": 5.0,
+        "required_xy_envelope_mm": [
+          126.0,
+          158.0
+        ],
+        "xy_fit_with_translation_only": true,
+        "zmin_on_declared_build_plane": true,
+        "z_within_nominal_bed": true,
+        "passed": true
+      },
+      "downward_v2_horizontal_area_mm2": 113.05048234108472,
+      "profiles": [
+        {
+          "layer_mm": 0.2,
+          "xy_sample_mm": 0.1,
+          "summary": {
+            "occupied_layers": 27,
+            "first_occupied_layer_index": 0,
+            "last_occupied_layer_index": 26,
+            "first_layer_sampled_area_mm2": 14614.440000000002,
+            "nominal_risk_layers": 2,
+            "robust_risk_layers": 1,
+            "max_finite_previous_layer_growth_mm": 1.5231546211727818,
+            "any_noninitial_occupied_layer_without_previous_occupied_layer": false,
+            "max_nominal_risk_area_mm2": 96.48000000000002,
+            "max_robust_risk_area_mm2": 85.44000000000001,
+            "max_robust_unresolved_area_mm2": 14.400000000000002,
+            "max_candidate_anchored_gap_span_mm": 6.0,
+            "robust_section_island_layer_count": 0,
+            "robust_thin_core_island_layer_count_diagnostic": 0
+          },
+          "highest_unresolved_layers": [
+            {
+              "z_center_mm": 4.5,
+              "nominal_risk_area_mm2": 96.48000000000002,
+              "robust_unresolved_area_mm2": 14.400000000000002,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 24.120000000000005,
+                  "max_growth_mm": 1.5231546211727818,
+                  "span_xy_mm": [
+                    7.0,
+                    7.0
+                  ],
+                  "bbox_xy_mm": [
+                    34.5,
+                    46.000000000000014,
+                    41.5,
+                    53.000000000000014
+                  ],
+                  "robust_area_mm2": 21.360000000000003,
+                  "xy_bridge_candidate_area_mm2": 19.800000000000004,
+                  "max_candidate_anchored_gap_span_mm": 6.0
+                },
+                {
+                  "area_mm2": 24.120000000000005,
+                  "max_growth_mm": 1.5231546211727818,
+                  "span_xy_mm": [
+                    7.0,
+                    7.0
+                  ],
+                  "bbox_xy_mm": [
+                    -41.5,
+                    46.000000000000014,
+                    -34.5,
+                    53.000000000000014
+                  ],
+                  "robust_area_mm2": 21.360000000000003,
+                  "xy_bridge_candidate_area_mm2": 19.800000000000004,
+                  "max_candidate_anchored_gap_span_mm": 6.0
+                },
+                {
+                  "area_mm2": 24.120000000000005,
+                  "max_growth_mm": 1.5231546211727818,
+                  "span_xy_mm": [
+                    7.0,
+                    7.0
+                  ],
+                  "bbox_xy_mm": [
+                    45.5,
+                    -87.0,
+                    52.5,
+                    -80.0
+                  ],
+                  "robust_area_mm2": 21.360000000000003,
+                  "xy_bridge_candidate_area_mm2": 19.800000000000004,
+                  "max_candidate_anchored_gap_span_mm": 6.0
+                },
+                {
+                  "area_mm2": 24.120000000000005,
+                  "max_growth_mm": 1.5231546211727818,
+                  "span_xy_mm": [
+                    7.0,
+                    7.0
+                  ],
+                  "bbox_xy_mm": [
+                    6.5,
+                    -87.0,
+                    13.5,
+                    -80.0
+                  ],
+                  "robust_area_mm2": 21.360000000000003,
+                  "xy_bridge_candidate_area_mm2": 19.800000000000004,
+                  "max_candidate_anchored_gap_span_mm": 6.0
+                }
+              ]
+            },
+            {
+              "z_center_mm": 0.30000000000000004,
+              "nominal_risk_area_mm2": 1.6000000000000003,
+              "robust_unresolved_area_mm2": 0.0,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 0.010000000000000002,
+                  "max_growth_mm": 0.223606797749979,
+                  "span_xy_mm": [
+                    0.1,
+                    0.1
+                  ],
+                  "bbox_xy_mm": [
+                    36.7,
+                    53.10000000000001,
+                    36.8,
+                    53.2
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.010000000000000002,
+                  "max_growth_mm": 0.223606797749979,
+                  "span_xy_mm": [
+                    0.1,
+                    0.1
+                  ],
+                  "bbox_xy_mm": [
+                    -39.3,
+                    53.10000000000001,
+                    -39.2,
+                    53.2
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.010000000000000002,
+                  "max_growth_mm": 0.223606797749979,
+                  "span_xy_mm": [
+                    0.1,
+                    0.1
+                  ],
+                  "bbox_xy_mm": [
+                    39.7,
+                    52.89999999999999,
+                    39.8,
+                    53.000000000000014
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.010000000000000002,
+                  "max_growth_mm": 0.223606797749979,
+                  "span_xy_mm": [
+                    0.1,
+                    0.1
+                  ],
+                  "bbox_xy_mm": [
+                    36.2,
+                    52.89999999999999,
+                    36.3,
+                    53.000000000000014
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "macro15-case-screen.json": {
+      "report_sha256": "21e7b3ce96570ceb8886bafde8359381af5b3ac0f9fa673a9932e38a1b601b56",
+      "input": "case-PRINT.stl",
+      "input_sha256": "7e110311a4a2712b6226e3cb8af9ae34880a78e1d9aa6cbbc3dc5638cfe8836d",
+      "raw_mesh_pass": true,
+      "raw_facets": 641864,
+      "status": "blocked_sampled_island",
+      "bed": {
+        "dimensions_mm": [
+          116.0,
+          148.0,
+          17.99999989897831
+        ],
+        "bed_xyz_mm": [
+          256.0,
+          256.0,
+          256.0
+        ],
+        "clearance_margin_each_side_mm": 5.0,
+        "required_xy_envelope_mm": [
+          126.0,
+          158.0
+        ],
+        "xy_fit_with_translation_only": true,
+        "zmin_on_declared_build_plane": true,
+        "z_within_nominal_bed": true,
+        "passed": true
+      },
+      "downward_v2_horizontal_area_mm2": 3837.6171587683425,
+      "profiles": [
+        {
+          "layer_mm": 0.2,
+          "xy_sample_mm": 0.14,
+          "summary": {
+            "occupied_layers": 90,
+            "first_occupied_layer_index": 0,
+            "last_occupied_layer_index": 89,
+            "first_layer_sampled_area_mm2": 9700.255600000002,
+            "nominal_risk_layers": 68,
+            "robust_risk_layers": 36,
+            "max_finite_previous_layer_growth_mm": 14.980000000000002,
+            "any_noninitial_occupied_layer_without_previous_occupied_layer": false,
+            "max_nominal_risk_area_mm2": 1228.4692000000002,
+            "max_robust_risk_area_mm2": 1206.3604000000003,
+            "max_robust_unresolved_area_mm2": 1206.3604000000003,
+            "max_candidate_anchored_gap_span_mm": 15.260000228881836,
+            "robust_section_island_layer_count": 2,
+            "robust_thin_core_island_layer_count_diagnostic": 4
+          },
+          "highest_unresolved_layers": [
+            {
+              "z_center_mm": 10.10000010102169,
+              "nominal_risk_area_mm2": 1228.4692000000002,
+              "robust_unresolved_area_mm2": 1206.3604000000003,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 1226.7052,
+                  "max_growth_mm": 14.980000000000002,
+                  "span_xy_mm": [
+                    43.400000000000006,
+                    29.540000000000003
+                  ],
+                  "bbox_xy_mm": [
+                    -9.719999999999992,
+                    -70.28,
+                    33.680000000000014,
+                    -40.74
+                  ],
+                  "robust_area_mm2": 1206.3604000000003,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.35280000000000006,
+                  "max_growth_mm": 0.28,
+                  "span_xy_mm": [
+                    2.5200000000000005,
+                    0.14
+                  ],
+                  "bbox_xy_mm": [
+                    -53.82,
+                    -43.68,
+                    -51.3,
+                    -43.54
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.27440000000000003,
+                  "max_growth_mm": 0.28,
+                  "span_xy_mm": [
+                    0.14,
+                    1.9600000000000002
+                  ],
+                  "bbox_xy_mm": [
+                    36.62000000000001,
+                    -89.88000000000001,
+                    36.76000000000001,
+                    -87.92
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 0.27440000000000003,
+                  "max_growth_mm": 0.28,
+                  "span_xy_mm": [
+                    0.14,
+                    1.9600000000000002
+                  ],
+                  "bbox_xy_mm": [
+                    23.320000000000014,
+                    -89.74000000000001,
+                    23.460000000000015,
+                    -87.78
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                }
+              ]
+            },
+            {
+              "z_center_mm": 14.10000010102169,
+              "nominal_risk_area_mm2": 1037.4672,
+              "robust_unresolved_area_mm2": 803.0708000000001,
+              "largest_risk_regions": [
+                {
+                  "area_mm2": 1003.8924000000002,
+                  "max_growth_mm": 13.160000000000002,
+                  "span_xy_mm": [
+                    25.900000000000002,
+                    48.86000000000001
+                  ],
+                  "bbox_xy_mm": [
+                    -48.92,
+                    -87.22000000000001,
+                    -23.019999999999996,
+                    -38.36
+                  ],
+                  "robust_area_mm2": 982.6656000000002,
+                  "xy_bridge_candidate_area_mm2": 187.35640000000004,
+                  "max_candidate_anchored_gap_span_mm": 11.34000015258789
+                },
+                {
+                  "area_mm2": 12.387200000000002,
+                  "max_growth_mm": 1.2600000000000002,
+                  "span_xy_mm": [
+                    11.06,
+                    1.12
+                  ],
+                  "bbox_xy_mm": [
+                    -41.5,
+                    -30.1,
+                    -30.439999999999998,
+                    -28.980000000000004
+                  ],
+                  "robust_area_mm2": 10.564400000000001,
+                  "xy_bridge_candidate_area_mm2": 9.290400000000002,
+                  "max_candidate_anchored_gap_span_mm": 11.34000015258789
+                },
+                {
+                  "area_mm2": 10.3488,
+                  "max_growth_mm": 0.28,
+                  "span_xy_mm": [
+                    73.92,
+                    0.14
+                  ],
+                  "bbox_xy_mm": [
+                    -23.999999999999993,
+                    -30.800000000000004,
+                    49.92000000000001,
+                    -30.660000000000004
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                },
+                {
+                  "area_mm2": 10.152800000000001,
+                  "max_growth_mm": 0.31304951684997057,
+                  "span_xy_mm": [
+                    0.14,
+                    72.52000000000001
+                  ],
+                  "bbox_xy_mm": [
+                    -53.12,
+                    -30.1,
+                    -52.98,
+                    42.420000000000016
+                  ],
+                  "robust_area_mm2": 0.0,
+                  "xy_bridge_candidate_area_mm2": 0.0,
+                  "max_candidate_anchored_gap_span_mm": 0.0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "focused_case": {
+    "macro15-island-0.05.json": {
+      "report_sha256": "14144c320c92a9fe1ff8b4f176b4eb41cacd5bd348b928cbbd5f79ef2afbb8cb",
+      "input_sha256": "7e110311a4a2712b6226e3cb8af9ae34880a78e1d9aa6cbbc3dc5638cfe8836d",
+      "full_report_sha256": "21e7b3ce96570ceb8886bafde8359381af5b3ac0f9fa673a9932e38a1b601b56",
+      "roi_xy_mm": [
+        -15.0,
+        -82.0,
+        7.0,
+        -69.0
+      ],
+      "xy_sample_mm": 0.05,
+      "layer_mm": 0.2,
+      "rows": [
+        {
+          "z_center_mm": 1.3000001010216908,
+          "section_islands": [
+            {
+              "area_mm2": 4.0425,
+              "minimum_prior_distance_mm": 1.6620770138594663,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -8.7,
+                -74.6,
+                2.0999999999999996,
+                -74.19999999999999
+              ],
+              "minimum_focus_margin_mm": 4.9,
+              "interior_bounded_prior_distance": true
+            }
+          ]
+        }
+      ]
+    },
+    "macro15-island-0.025.json": {
+      "report_sha256": "4c9c882215bc96fdab688743521120e51d79c89a0738463fbe176e370fca7ecc",
+      "input_sha256": "7e110311a4a2712b6226e3cb8af9ae34880a78e1d9aa6cbbc3dc5638cfe8836d",
+      "full_report_sha256": "21e7b3ce96570ceb8886bafde8359381af5b3ac0f9fa673a9932e38a1b601b56",
+      "roi_xy_mm": [
+        -15.0,
+        -82.0,
+        7.0,
+        -69.0
+      ],
+      "xy_sample_mm": 0.025,
+      "layer_mm": 0.2,
+      "rows": [
+        {
+          "z_center_mm": 1.3000001010216908,
+          "section_islands": [
+            {
+              "area_mm2": 4.034375000000001,
+              "minimum_prior_distance_mm": 1.6095418602819873,
+              "robust_no_near_prior_support": true,
+              "bbox_xy_mm": [
+                -8.75,
+                -74.6,
+                2.1000000000000014,
+                -74.2
+              ],
+              "minimum_focus_margin_mm": 4.899999999999999,
+              "interior_bounded_prior_distance": true
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "coprint": {
+    "report_sha256": "6b3d25eb7269354792704aa832029592d90d8edeeadfee958ef5e96728f8d113",
+    "schema": 1,
+    "scope": "Actual retained V3 separate native supports, rechecked against exact cold direct-board Macro15 STEP in original world/print pose; no geometry modification.",
+    "source_commit": "7943b6cb7523f977fca008e6e2e74c3a9dc71219",
+    "case_step_sha256": "d42b2ea3cb738019084ce65d19fc2cf2a60d1ca8bf65331bf3aff73d614426b9",
+    "case_print_stl_sha256": "7e110311a4a2712b6226e3cb8af9ae34880a78e1d9aa6cbbc3dc5638cfe8836d",
+    "full_report_sha256": "21e7b3ce96570ceb8886bafde8359381af5b3ac0f9fa673a9932e38a1b601b56",
+    "support_archive_sha256": "fd646269cb3bf80fc83db032922343c68ac097d72a41904ebffcd73d2bf34dcb",
+    "supports": {
+      "battery": {
+        "step_sha256": "9ec1a80a782e3ef84cc4efc146742e5d42a6d2ec6117b227671e5d631ef03a2b",
+        "raw_stl_sha256": "ca3f9d761de1925c85125e8037583b6f5155b56049a075d1b2b6da32296afa1d",
+        "bounds_mm": [
+          -8.5,
+          -62.9,
+          0.0,
+          32.5,
+          -44.1,
+          9.8
+        ],
+        "native_static_overlap_mm3": 0,
+        "exact_native_minimum_gap_mm": 0.1999999999999993,
+        "continuous_downward_extraction_overlap_mm3": 0,
+        "contact_plus_0p3mm_overlap_mm3": 43.70346457922901,
+        "crop_xy_margin_mm": 3.0,
+        "fit_gate_pass": true
+      },
+      "nrf": {
+        "step_sha256": "dcb1bdca293bd86fb0fa23bdc341947bf0f5967712d16c5f3d13bc51a51e223d",
+        "raw_stl_sha256": "bdfd2421655cab25a53de3a7492190e8a4c5aa11fa6b07bea5d27a2e65d708c7",
+        "bounds_mm": [
+          -51.75,
+          -83.5,
+          0.0,
+          -20.25,
+          -44.25,
+          13.8
+        ],
+        "native_static_overlap_mm3": 0,
+        "exact_native_minimum_gap_mm": 0.1999999999999993,
+        "continuous_downward_extraction_overlap_mm3": 0,
+        "contact_plus_0p3mm_overlap_mm3": 40.63580186124517,
+        "crop_xy_margin_mm": 3.0,
+        "fit_gate_pass": true
+      }
+    },
+    "projection": [
+      {
+        "roof": "battery",
+        "support": "battery",
+        "roof_z_mm": 10.0,
+        "roi_xy_mm": [
+          -14,
+          38,
+          -70,
+          -37
+        ],
+        "grid_xy_mm": 0.14,
+        "body_midlayer_z_mm": 10.1,
+        "body_previous_midlayer_z_mm": 9.9,
+        "support_sample_z_mm": 9.700000000000001,
+        "intended_gap_mm": 0.2,
+        "assumed_support_top_projected_across_positive_gap": true,
+        "body_robust_risk_area_mm2": 1202.2640000000001,
+        "body_max_prior_growth_mm": 14.840000000000002,
+        "support_direct_projection_on_risk_area_mm2": 433.78720000000004,
+        "risk_within_angle_band_after_projection_area_mm2": 487.88320000000004,
+        "remaining_robust_risk_area_mm2": 714.3808000000001,
+        "max_prior_or_projected_support_distance_mm": 4.62,
+        "remaining_xy_bridge_candidate_area_mm2": 691.2136000000002,
+        "remaining_xy_candidate_max_gap_mm": 19.459999084472656,
+        "remaining_unresolved_area_mm2": 23.167200000000005,
+        "limitation": "Projection across intentionally positive air gap assumes extrudate spans/contact; XY-only bridge search is conservative and not the same as the existing 16-direction projected span audit."
+      },
+      {
+        "roof": "nrf-main",
+        "support": "nrf",
+        "roof_z_mm": 14.0,
+        "roi_xy_mm": [
+          -51,
+          -21,
+          -89,
+          -53
+        ],
+        "grid_xy_mm": 0.14,
+        "body_midlayer_z_mm": 14.1,
+        "body_previous_midlayer_z_mm": 13.9,
+        "support_sample_z_mm": 13.700000000000001,
+        "intended_gap_mm": 0.2,
+        "assumed_support_top_projected_across_positive_gap": true,
+        "body_robust_risk_area_mm2": 823.7096000000001,
+        "body_max_prior_growth_mm": 13.160000000000002,
+        "support_direct_projection_on_risk_area_mm2": 297.7436,
+        "risk_within_angle_band_after_projection_area_mm2": 334.90520000000004,
+        "remaining_robust_risk_area_mm2": 488.80440000000004,
+        "max_prior_or_projected_support_distance_mm": 5.74,
+        "remaining_xy_bridge_candidate_area_mm2": 428.16200000000003,
+        "remaining_xy_candidate_max_gap_mm": 14.279999732971191,
+        "remaining_unresolved_area_mm2": 60.64240000000001,
+        "limitation": "Projection across intentionally positive air gap assumes extrudate spans/contact; XY-only bridge search is conservative and not the same as the existing 16-direction projected span audit."
+      },
+      {
+        "roof": "nrf-lower-wings",
+        "support": "nrf",
+        "roof_z_mm": 8.0,
+        "roi_xy_mm": [
+          -54.2,
+          -23.8,
+          -54.2,
+          -26.5
+        ],
+        "grid_xy_mm": 0.14,
+        "body_midlayer_z_mm": 8.1,
+        "body_previous_midlayer_z_mm": 7.8999999999999995,
+        "support_sample_z_mm": 7.699999999999999,
+        "intended_gap_mm": 0.2,
+        "assumed_support_top_projected_across_positive_gap": true,
+        "body_robust_risk_area_mm2": 90.98320000000001,
+        "body_max_prior_growth_mm": 11.521753338793536,
+        "support_direct_projection_on_risk_area_mm2": 87.5336,
+        "risk_within_angle_band_after_projection_area_mm2": 89.96400000000001,
+        "remaining_robust_risk_area_mm2": 1.0192,
+        "max_prior_or_projected_support_distance_mm": 0.5772347875864725,
+        "remaining_xy_bridge_candidate_area_mm2": 0.07840000000000001,
+        "remaining_xy_candidate_max_gap_mm": 0.8399999737739563,
+        "remaining_unresolved_area_mm2": 0.9408000000000001,
+        "limitation": "Projection across intentionally positive air gap assumes extrudate spans/contact; XY-only bridge search is conservative and not the same as the existing 16-direction projected span audit."
+      }
+    ],
+    "manufacturing_release": false,
+    "between_supports_overlap_mm3": 0,
+    "combined_raw_three_component_audit": {
+      "input": "macro15-cold-plus-actual-V3-supports.stl",
+      "sha256": "4fac0790798d56739224df5dca4d5e7dce43fae473c70c8cf7580229fac11604",
+      "passed": true,
+      "faces": 645088,
+      "audited_faces": 645088,
+      "vertices": 322376,
+      "edges": 967632,
+      "edge_face_components": 3,
+      "expected_components": 3,
+      "component_count_matches": true,
+      "repeated_vertex_faces": 0,
+      "duplicate_faces": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "inconsistent_winding_edges": 0,
+      "nonmanifold_vertices": 0,
+      "disconnected_vertex_links": 0,
+      "vertex_link_examples": [],
+      "zero_area_faces": 0,
+      "nonfinite_normal_faces": 0,
+      "signed_volume_mm3": 179647.064963785
+    },
+    "status": "native_coprint_fit_pass_projection_review_required",
+    "explicit_limits": "Supports remain separate solids and positive gap. Projected roof screen does not demonstrate actual extrusion support. Early raceway-strip island is outside both supports, still open. No physical or slicer approval."
+  }
+}

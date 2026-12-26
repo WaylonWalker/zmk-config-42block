@@ -1,0 +1,14 @@
+{'diameter': 'nominal7', 'radial_offset': 0, 'plate_overlap': 0.0, 'case_overlap': 0.0}
+{'diameter': 'max7.22', 'radial_offset': 0, 'plate_overlap': 0.0, 'case_overlap': 0.0}
+{'diameter': 'nominal7', 'radial_offset': 0.05, 'plate_overlap': 0.0, 'case_overlap': 0.0}
+{'diameter': 'max7.22', 'radial_offset': 0.05, 'plate_overlap': 0.0, 'case_overlap': 0.0}
+{'diameter': 'nominal7', 'radial_offset': 0.1, 'plate_overlap': 0.0, 'case_overlap': 0.0}
+{'diameter': 'max7.22', 'radial_offset': 0.1, 'plate_overlap': 0.0, 'case_overlap': 0.0}
+{'diameter': 'nominal7', 'radial_offset': 0.14, 'plate_overlap': 0.0, 'case_overlap': 0.0}
+{'diameter': 'max7.22', 'radial_offset': 0.14, 'plate_overlap': 0.0, 'case_overlap': 0.0}
+{'diameter': 'nominal7', 'radial_offset': 0.15, 'plate_overlap': 0.0, 'case_overlap': 0.0}
+{'diameter': 'max7.22', 'radial_offset': 0.15, 'plate_overlap': 0.07189379448241034, 'case_overlap': 0.0}
+{'diameter': 'nominal7', 'radial_offset': 0.2, 'plate_overlap': 0.0, 'case_overlap': 0.0}
+{'diameter': 'max7.22', 'radial_offset': 0.2, 'plate_overlap': 0.9262932790900757, 'case_overlap': 0.0}
+{'diameter': 'nominal7', 'radial_offset': 0.25, 'plate_overlap': 0.0, 'case_overlap': 0.0}
+{'diameter': 'max7.22', 'radial_offset': 0.25, 'plate_overlap': 2.072526938894203, 'case_overlap': 0.0}

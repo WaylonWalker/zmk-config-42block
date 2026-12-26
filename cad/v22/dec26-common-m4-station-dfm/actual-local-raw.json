@@ -1,0 +1,42 @@
+{
+  "actual-source-old-case": {
+    "triangles": 3994,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding": 0,
+    "components": 1,
+    "volume": 3530.7535798350655,
+    "pass": true
+  },
+  "actual-source-old-plate": {
+    "triangles": 2386,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding": 0,
+    "components": 1,
+    "volume": 583.8010583977756,
+    "pass": true
+  },
+  "actual-source-new-local-case": {
+    "triangles": 4468,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding": 0,
+    "components": 1,
+    "volume": 3504.1566111013312,
+    "pass": true
+  },
+  "actual-source-new-local-plate": {
+    "triangles": 20092,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding": 0,
+    "components": 1,
+    "volume": 588.0733726815569,
+    "pass": true
+  }
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "model": "original42",
+    "keys": 42,
+    "instances": 45,
+    "asset_count": 5,
+    "source": [
+      "cad/v22/dec26-compact36/combined-candidate/family.py",
+      "cad/v22/dec26-compact36/combined-candidate/split_stock.py",
+      "cad/v22/dec26-compact36/case_outer.py",
+      "cad/v22/dec26-compact36/cap_well_round.py",
+      "cad/v22/dec26-compact36/family_rim.py",
+      "cad/v22/dec26-compact36/layout_exact.py",
+      "cad/v22/dec26-compact36/seam_native.py",
+      "cad/v22/dec25-followup/standard-cap-transverse/standard_shell_v22_transverse.py",
+      "cad/v22/dec25-swarm/saddle-v23/saddle_r6_v23.py",
+      "cad/v22/dec25-swarm/saddle-v23/saddle_native_v22.py",
+      "cad/v22/dec25-swarm/saddle-v23/saddle_v22_trial.py"
+    ]
+  },
+  {
+    "model": "narrow36",
+    "assembly": "joined",
+    "keys": 36,
+    "instances": 39,
+    "asset_count": 5,
+    "stock_width_mm": 289.0,
+    "scope": "Native joined three-piece stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification. 289mm latest compact candidate, not an integrated release."
+  },
+  {
+    "model": "wide36",
+    "assembly": "joined",
+    "keys": 36,
+    "instances": 39,
+    "asset_count": 5,
+    "stock_width_mm": 360,
+    "scope": "Native joined three-piece stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification."
+  },
+  {
+    "model": "extended54",
+    "assembly": "joined",
+    "keys": 54,
+    "instances": 57,
+    "asset_count": 5,
+    "stock_width_mm": 360,
+    "scope": "Native joined three-piece stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification."
+  },
+  {
+    "model": "split36",
+    "assembly": "split",
+    "keys": 36,
+    "instances": 38,
+    "asset_count": 4,
+    "stock_width_mm": 328.0,
+    "scope": "Native independent two-half stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification."
+  },
+  {
+    "model": "original42",
+    "assembly": "split",
+    "keys": 42,
+    "instances": 44,
+    "asset_count": 4,
+    "stock_width_mm": 366.0,
+    "scope": "Native independent two-half stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification."
+  },
+  {
+    "model": "extended54",
+    "assembly": "split",
+    "keys": 54,
+    "instances": 56,
+    "asset_count": 4,
+    "stock_width_mm": 366.0,
+    "scope": "Native independent two-half stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification."
+  },
+  {
+    "model": "macro3",
+    "assembly": "joined",
+    "keys": 3,
+    "instances": 4,
+    "asset_count": 2,
+    "stock_width_mm": 70.1,
+    "scope": "Actual source-native solid 1\u00d73 sample: repeated provisional full negative and peaked wire raceway. Physical fit/support-free print unverified."
+  },
+  {
+    "model": "macro9",
+    "assembly": "joined",
+    "keys": 9,
+    "instances": 10,
+    "asset_count": 2,
+    "stock_width_mm": 92,
+    "scope": "Native 92\u00d784 compact 3\u00d73 stock/well study from stated dimensions; no recovered controller/cover/battery/full switch negatives in this preview."
+  },
+  {
+    "model": "macro15",
+    "assembly": "joined",
+    "keys": 15,
+    "instances": 16,
+    "asset_count": 2,
+    "stock_width_mm": 116,
+    "scope": "Native Macro15 outer stock and rounded keywell source dimensions; full lower, routing, controller, cover and M4 not included in fast scene."
+  },
+  {
+    "studio": {
+      "mode": "studio",
+      "scope": "Native joined three-piece stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification.",
+      "instance_count": 45,
+      "triangles_instances": 1434922,
+      "native_mesh_only": true,
+      "assembly_fit_certified": false
+    },
+    "png_bytes": 669344,
+    "job": "eb452a7071024c529b5687dd69e39316"
+  },
+  {
+    "build_scope": "Real one-piece 23mm solid stock, repeated native v2 full switch negative and underside wiring raceway. Lower geometry is provisional; no physical fit or support-free certification. Fixed 1\u00d73 sample grid, not editable layout.",
+    "build_keys": 3,
+    "files": [
+      {
+        "name": "plate.step",
+        "url": "/build/570c0c24e873476191eaf69f5d981691/plate.step"
+      },
+      {
+        "name": "plate.stl",
+        "url": "/build/570c0c24e873476191eaf69f5d981691/plate.stl"
+      },
+      {
+        "name": "result.json",
+        "url": "/build/570c0c24e873476191eaf69f5d981691/result.json"
+      }
+    ]
+  }
+]

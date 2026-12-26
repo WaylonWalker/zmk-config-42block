@@ -1,0 +1,645 @@
+{
+  "scope": "Native local service-route candidate with source cold crop+mount and independent archived historical local case; not full assembled final body certification, no mechanical geometry edits.",
+  "motion": "Rigid Z\u221210..0, source full populated PCB and male strip conservative native envelope, USB cable removed; cover removed for service",
+  "historical_collision": {
+    "battery-negative-direct": {
+      "keepout": 15.245753939575325,
+      "PCB at -2.1 mm": 7.798275595776102,
+      "PCB at -2.5 mm": 14.808034536698543
+    },
+    "switch-positive-return": {
+      "keepout": 7.135825708926736,
+      "PCB at -2.1 mm": 3.876653844209532,
+      "PCB at -2.5 mm": 6.689083765140056
+    }
+  },
+  "new": {
+    "battery-positive-feed": {
+      "points": [
+        [
+          -10.45,
+          -65.5,
+          1.2
+        ],
+        [
+          -10.45,
+          -71.2,
+          1.2
+        ],
+        [
+          -7.5,
+          -73.0,
+          0.55
+        ],
+        [
+          1.5,
+          -73.0,
+          0.55
+        ],
+        [
+          5.5,
+          -74.9,
+          0.55
+        ],
+        [
+          23.5,
+          -74.9,
+          0.55
+        ],
+        [
+          27.5,
+          -75.0,
+          2.35
+        ],
+        [
+          28.6,
+          -76.0,
+          4.7
+        ],
+        [
+          27.46,
+          -78.2,
+          6
+        ],
+        [
+          27.46,
+          -80.0,
+          6
+        ]
+      ],
+      "length_mm": 51.79194415639983,
+      "min_bend_radius_mm": 2.0,
+      "guard_OD_mm": 0.8,
+      "wire_OD_mm": 0.7,
+      "overlap": {
+        "withdrawal": 0.0,
+        "main": 0.0,
+        "keeper": 0.0,
+        "female-housing": 0.0,
+        "female-metal": 0.0,
+        "moving-board": 0.0,
+        "male-housing": 0.0,
+        "male-metal": 0.0,
+        "sled-M4-reinforced-case-crop": 0.0,
+        "new-service-crop": 0,
+        "pack": 0,
+        "clearance": 0.07589563028539073,
+        "bottom-cover": 0,
+        "battery-door": 0,
+        "sled-screws": 0.0,
+        "reset-holder": 0,
+        "power-holder": 0,
+        "all-cover-screws": 0
+      },
+      "keepout_clearance_mm": 16.149,
+      "tail_guard_overlaps": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0,
+        "13": 0.0,
+        "14": 0.0,
+        "15": 0.0,
+        "16": 0.0,
+        "17": 0.0,
+        "18": 0.0,
+        "19": 0.0,
+        "20": 0.0,
+        "21": 0.0,
+        "22": 0.0,
+        "23": 0.0,
+        "24": 0.0,
+        "25": 0.0
+      },
+      "pcb_motion_samples_mm3": {
+        "0": 0.0,
+        "-1": 0.0,
+        "-2.1": 0.0,
+        "-2.5": 0.0,
+        "-3": 0.0,
+        "-5": 0.0,
+        "-7.5": 0.0,
+        "-10": 0.0
+      }
+    },
+    "switch-positive-return": {
+      "points": [
+        [
+          -27.58,
+          -87.14,
+          12
+        ],
+        [
+          -23.2,
+          -87.14,
+          12
+        ],
+        [
+          -23.2,
+          -87.14,
+          1.65
+        ],
+        [
+          -23.2,
+          -77.1,
+          1.65
+        ],
+        [
+          -19,
+          -76.1,
+          0.55
+        ],
+        [
+          -14,
+          -76.1,
+          0.55
+        ],
+        [
+          -10,
+          -74.0,
+          0.55
+        ],
+        [
+          1.5,
+          -74.0,
+          0.55
+        ],
+        [
+          5.5,
+          -76.1,
+          0.55
+        ],
+        [
+          24.5,
+          -76.1,
+          0.55
+        ],
+        [
+          30.6,
+          -76.8,
+          1.6
+        ],
+        [
+          30.6,
+          -77.0,
+          4.6
+        ],
+        [
+          30,
+          -78.2,
+          6
+        ],
+        [
+          30,
+          -80,
+          6
+        ]
+      ],
+      "length_mm": 83.82513082857926,
+      "min_bend_radius_mm": 1.6157941651596566,
+      "guard_OD_mm": 0.8,
+      "wire_OD_mm": 0.7,
+      "overlap": {
+        "withdrawal": 0,
+        "main": 0,
+        "keeper": 0.0,
+        "female-housing": 0,
+        "female-metal": 0.0,
+        "moving-board": 0,
+        "male-housing": 0,
+        "male-metal": 0.0,
+        "sled-M4-reinforced-case-crop": 0,
+        "new-service-crop": 0,
+        "pack": 0.0,
+        "clearance": 0.0,
+        "bottom-cover": 0,
+        "battery-door": 0.0,
+        "sled-screws": 0.0,
+        "reset-holder": 0,
+        "power-holder": 0,
+        "all-cover-screws": 0
+      },
+      "keepout_clearance_mm": 2.1213113868548388,
+      "tail_guard_overlaps": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0,
+        "13": 0.0,
+        "14": 0.0,
+        "15": 0.0,
+        "16": 0.0,
+        "17": 0.0,
+        "18": 0.0,
+        "19": 0.0,
+        "20": 0.0,
+        "21": 0.0,
+        "22": 0.0,
+        "23": 0.0,
+        "24": 0.0,
+        "25": 0.0
+      },
+      "pcb_motion_samples_mm3": {
+        "0": 0,
+        "-1": 0,
+        "-2.1": 0,
+        "-2.5": 0,
+        "-3": 0,
+        "-5": 0.0,
+        "-7.5": 0.0,
+        "-10": 0.0
+      }
+    },
+    "battery-negative-direct": {
+      "points": [
+        [
+          -11.25,
+          -65.5,
+          1.2
+        ],
+        [
+          -11.25,
+          -70.6,
+          1.2
+        ],
+        [
+          -16.5,
+          -70.6,
+          0.55
+        ],
+        [
+          -23.7,
+          -70.63,
+          0.55
+        ],
+        [
+          -23.7,
+          -70.63,
+          12
+        ],
+        [
+          -48.3,
+          -70.63,
+          12
+        ],
+        [
+          -48.3,
+          -87.14,
+          12
+        ],
+        [
+          -44.42,
+          -87.14,
+          12
+        ]
+      ],
+      "length_mm": 69.84681603097616,
+      "min_bend_radius_mm": 1.7459999999999982,
+      "guard_OD_mm": 0.8,
+      "wire_OD_mm": 0.7,
+      "overlap": {
+        "withdrawal": 0,
+        "main": 0,
+        "keeper": 0.0,
+        "female-housing": 0,
+        "female-metal": 0,
+        "moving-board": 0,
+        "male-housing": 0,
+        "male-metal": 0,
+        "sled-M4-reinforced-case-crop": 0,
+        "new-service-crop": 0,
+        "pack": 0.0,
+        "clearance": 0.0,
+        "bottom-cover": 0,
+        "battery-door": 0,
+        "sled-screws": 0.0,
+        "reset-holder": 0,
+        "power-holder": 0.0,
+        "all-cover-screws": 0
+      },
+      "keepout_clearance_mm": 2.1213113868548388,
+      "tail_guard_overlaps": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 0,
+        "20": 0,
+        "21": 0,
+        "22": 0.0,
+        "23": 0.0,
+        "24": 0.0,
+        "25": 0.0
+      },
+      "pcb_motion_samples_mm3": {
+        "0": 0,
+        "-1": 0,
+        "-2.1": 0,
+        "-2.5": 0,
+        "-3": 0,
+        "-5": 0.0,
+        "-7.5": 0.0,
+        "-10": 0.0
+      }
+    },
+    "reset-RST": {
+      "points": [
+        [
+          -5,
+          -79.5,
+          4.65
+        ],
+        [
+          -5,
+          -79.5,
+          9.4
+        ],
+        [
+          -9,
+          -79.5,
+          9.4
+        ],
+        [
+          -16,
+          -79.5,
+          3.2
+        ],
+        [
+          -18.5,
+          -79.5,
+          0.55
+        ],
+        [
+          -24,
+          -78.0,
+          0.55
+        ],
+        [
+          -25.1,
+          -79.52,
+          0.55
+        ],
+        [
+          -25.1,
+          -79.52,
+          12
+        ],
+        [
+          -27.58,
+          -79.52,
+          12
+        ]
+      ],
+      "length_mm": 41.24949736654026,
+      "min_bend_radius_mm": 0.8443228055666852,
+      "guard_OD_mm": 0.8,
+      "wire_OD_mm": 0.7,
+      "overlap": {
+        "withdrawal": 0,
+        "main": 0,
+        "keeper": 0.0,
+        "female-housing": 0,
+        "female-metal": 0.0,
+        "moving-board": 0,
+        "male-housing": 0,
+        "male-metal": 0.0,
+        "sled-M4-reinforced-case-crop": 0,
+        "new-service-crop": 0,
+        "pack": 0.0,
+        "clearance": 0.0,
+        "bottom-cover": 0,
+        "battery-door": 0.0,
+        "sled-screws": 0.0,
+        "reset-holder": 0,
+        "power-holder": 0.0,
+        "all-cover-screws": 0
+      },
+      "keepout_clearance_mm": 1.4989999999999988,
+      "tail_guard_overlaps": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0,
+        "13": 0.0,
+        "14": 0.0,
+        "15": 0.0,
+        "16": 0.0,
+        "17": 0.0,
+        "18": 0.0,
+        "19": 0.0,
+        "20": 0.0,
+        "21": 0.0,
+        "22": 0.0,
+        "23": 0.0,
+        "24": 0.0,
+        "25": 0.0
+      },
+      "pcb_motion_samples_mm3": {
+        "0": 0,
+        "-1": 0,
+        "-2.1": 0,
+        "-2.5": 0,
+        "-3": 0,
+        "-5": 0.0,
+        "-7.5": 0.0,
+        "-10": 0.0
+      }
+    },
+    "reset-GND": {
+      "points": [
+        [
+          -5,
+          -81.5,
+          4.65
+        ],
+        [
+          -5,
+          -81.5,
+          9.4
+        ],
+        [
+          -9,
+          -81.5,
+          9.4
+        ],
+        [
+          -16,
+          -81.5,
+          3.2
+        ],
+        [
+          -18.5,
+          -81.5,
+          0.55
+        ],
+        [
+          -24,
+          -83.65,
+          0.55
+        ],
+        [
+          -25.1,
+          -82.06,
+          0.55
+        ],
+        [
+          -25.1,
+          -82.06,
+          12
+        ],
+        [
+          -27.58,
+          -82.06,
+          12
+        ]
+      ],
+      "length_mm": 41.43091851065723,
+      "min_bend_radius_mm": 0.8700374991918469,
+      "guard_OD_mm": 0.8,
+      "wire_OD_mm": 0.7,
+      "overlap": {
+        "withdrawal": 0,
+        "main": 0,
+        "keeper": 0.0,
+        "female-housing": 0,
+        "female-metal": 0.0,
+        "moving-board": 0,
+        "male-housing": 0,
+        "male-metal": 0.0,
+        "sled-M4-reinforced-case-crop": 0,
+        "new-service-crop": 0,
+        "pack": 0.0,
+        "clearance": 0.0,
+        "bottom-cover": 0,
+        "battery-door": 0.0,
+        "sled-screws": 0.0,
+        "reset-holder": 0,
+        "power-holder": 0.0,
+        "all-cover-screws": 0
+      },
+      "keepout_clearance_mm": 1.4989999999999775,
+      "tail_guard_overlaps": {
+        "0": 0.0,
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0,
+        "12": 0.0,
+        "13": 0.0,
+        "14": 0.0,
+        "15": 0.0,
+        "16": 0.0,
+        "17": 0.0,
+        "18": 0.0,
+        "19": 0.0,
+        "20": 0.0,
+        "21": 0.0,
+        "22": 0.0,
+        "23": 0.0,
+        "24": 0.0,
+        "25": 0.0
+      },
+      "pcb_motion_samples_mm3": {
+        "0": 0,
+        "-1": 0,
+        "-2.1": 0,
+        "-2.5": 0,
+        "-3": 0,
+        "-5": 0.0,
+        "-7.5": 0.0,
+        "-10": 0.0
+      }
+    }
+  },
+  "wire_pairs": {
+    "battery-positive-feed / switch-positive-return": {
+      "overlap": 0,
+      "minimum_guard_clearance_mm": 0.12139544278052773
+    },
+    "battery-positive-feed / battery-negative-direct": {
+      "overlap": 0,
+      "minimum_guard_clearance_mm": 0.0
+    },
+    "battery-positive-feed / reset-RST": {
+      "overlap": 0,
+      "minimum_guard_clearance_mm": 6.949829930005179
+    },
+    "battery-positive-feed / reset-GND": {
+      "overlap": 0.0,
+      "minimum_guard_clearance_mm": 8.678546139112798
+    },
+    "switch-positive-return / battery-negative-direct": {
+      "overlap": 0,
+      "minimum_guard_clearance_mm": 3.519662502922507
+    },
+    "switch-positive-return / reset-RST": {
+      "overlap": 0,
+      "minimum_guard_clearance_mm": 0.28432256208816953
+    },
+    "switch-positive-return / reset-GND": {
+      "overlap": 0,
+      "minimum_guard_clearance_mm": 0.30000000000000027
+    },
+    "battery-negative-direct / reset-RST": {
+      "overlap": 0,
+      "minimum_guard_clearance_mm": 6.781805455498771
+    },
+    "battery-negative-direct / reset-GND": {
+      "overlap": 0,
+      "minimum_guard_clearance_mm": 10.111717787177739
+    },
+    "reset-RST / reset-GND": {
+      "overlap": 0.0,
+      "minimum_guard_clearance_mm": 1.1999999999999886
+    }
+  }
+}

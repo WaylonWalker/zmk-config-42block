@@ -1,0 +1,8 @@
+{
+  "scope": "actual common service crop BRep comparison; source and archive both independently tested; not equivalent",
+  "same_region_mm": {"x": [-59.1,-12.9], "y": [-91.1,-43.9], "z": [-0.1,18.1]},
+  "archive_volume_mm3": 18298.129527688638,
+  "regenerated_volume_mm3": 18318.179400252426,
+  "archive_minus_regenerated_mm3": 41.94292992131423,
+  "regenerated_minus_archive_mm3": 61.99263116005426
+}

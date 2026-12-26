@@ -1,0 +1,14 @@
+{
+  "scope": "Actual native STL mesh buffers and real Viewer pointer/wheel/key interactions. GL recorder, not browser screenshot; independent CPU depth raster separate.",
+  "caps": 42,
+  "actual_instances": 45,
+  "shared_buffers": 5,
+  "uploads": 5,
+  "orbit_moves": 36,
+  "frames": 44,
+  "all_instances_drawn_each_orbit": true,
+  "depth_test_enabled": true,
+  "color_and_depth_clear_every_frame": true,
+  "yaw_transform_uniform_calls": 1935,
+  "buffer_uploads_during_orbit": 0
+}

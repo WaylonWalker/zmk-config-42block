@@ -1,0 +1,41 @@
+[
+  {
+    "route": "native preview studio",
+    "meta": {
+      "mode": "studio",
+      "scope": "Native joined three-piece stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification.",
+      "instance_count": 45,
+      "triangles_instances": 1434922,
+      "native_mesh_only": true,
+      "assembly_fit_certified": false
+    },
+    "job": "13426bbf44d6437aa8b56340dab612c0"
+  },
+  {
+    "route": "actual built native studio",
+    "build_keys": 3,
+    "meta": {
+      "mode": "studio",
+      "scope": "Actual native built proof, not fast upper-well study. Real one-piece 23mm solid stock, repeated native v2 full switch negative and underside wiring raceway. Lower geometry is provisional; no physical fit or support-free certification. Fixed 1\u00d73 sample grid, not editable layout. Cap poses remain provisional.",
+      "instance_count": 4,
+      "triangles_instances": 206750,
+      "native_mesh_only": true,
+      "assembly_fit_certified": false
+    },
+    "job": "83e35558bfca459cac2fc18a427b19b1"
+  },
+  {
+    "route": "native rigid arranged split studio",
+    "meta": {
+      "mode": "studio",
+      "scope": "Native independent two-half stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification.",
+      "instance_count": 38,
+      "triangles_instances": 1229288,
+      "native_mesh_only": true,
+      "assembly_fit_certified": false
+    },
+    "job": "7171d803d97d4356bfc1a883cbe5d374",
+    "spacing": 25,
+    "yaw": 12
+  }
+]

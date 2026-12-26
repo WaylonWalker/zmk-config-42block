@@ -1,0 +1,1418 @@
+{
+  "scope": "static source variant inventory and callsite numeric fields, not actual native fit certification",
+  "files": [
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-macro15-full-depth/hardware/door_m4.py",
+      "sha256": "f776a941560d5b19caed2032fa19dea40f7c7d8a6446f10b073026878bc81e71",
+      "fields": {
+        "Hardware": {
+          "shaft_radius": 2,
+          "screw_length": 8,
+          "head_radius": 3.5,
+          "head_height": 4,
+          "head_access_radius": 4.25,
+          "pass_radius": 2.25,
+          "insert_outer_radius": 3.15,
+          "insert_length": 4,
+          "pilot_radius": 2.8,
+          "insert_start": 6.45,
+          "pilot_depth": 4.5,
+          "cover_bottom": -2,
+          "cover_top": 0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "boss_radius": 5.25,
+          "boss_clearance": 0.25
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 42,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-macro15-full-depth/macro15.py",
+      "sha256": "58567072bf9f86718fc2175e7ce2223b2b06c55fd295a06e696d48867bda18fa",
+      "fields": {
+        "Pad": {
+          "cover_thickness": 6.0,
+          "screw_x": 52.0,
+          "screw_front_y": -47.0,
+          "screw_back_y": 43.0,
+          "screw_shaft_r": 2.25,
+          "screw_head_r": 3.85,
+          "screw_head_depth": 4.2,
+          "insert_pilot_r": 2.8,
+          "insert_depth": 7.0,
+          "insert_guard_r": 3.95
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-macro15-narrow-final/source/hardware/door_m4.py",
+      "sha256": "3e57dd86cf6aaaa85f5aed942aca2807ab33e9e9757e47481e2e581ff3dd668b",
+      "fields": {
+        "Hardware": {
+          "shaft_radius": 2,
+          "screw_length": 8,
+          "head_radius": 3.5,
+          "head_height": 4,
+          "head_access_radius": 4.25,
+          "pass_radius": 2.25,
+          "insert_outer_radius": 3.15,
+          "insert_length": 4,
+          "pilot_radius": 2.8,
+          "insert_start": 6.45,
+          "pilot_depth": 4.5,
+          "roof_tip_radius": 0.1,
+          "cover_bottom": -2,
+          "cover_top": 0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "boss_radius": 5.25,
+          "boss_clearance": 0.25
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 43,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-macro15-narrow-final/source/hardware/door_m4_pointed_legacy.py",
+      "sha256": "f776a941560d5b19caed2032fa19dea40f7c7d8a6446f10b073026878bc81e71",
+      "fields": {
+        "Hardware": {
+          "shaft_radius": 2,
+          "screw_length": 8,
+          "head_radius": 3.5,
+          "head_height": 4,
+          "head_access_radius": 4.25,
+          "pass_radius": 2.25,
+          "insert_outer_radius": 3.15,
+          "insert_length": 4,
+          "pilot_radius": 2.8,
+          "insert_start": 6.45,
+          "pilot_depth": 4.5,
+          "cover_bottom": -2,
+          "cover_top": 0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "boss_radius": 5.25,
+          "boss_clearance": 0.25
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 42,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-macro15-narrow-final/source/macro15.py",
+      "sha256": "58567072bf9f86718fc2175e7ce2223b2b06c55fd295a06e696d48867bda18fa",
+      "fields": {
+        "Pad": {
+          "cover_thickness": 6.0,
+          "screw_x": 52.0,
+          "screw_front_y": -47.0,
+          "screw_back_y": 43.0,
+          "screw_shaft_r": 2.25,
+          "screw_head_r": 3.85,
+          "screw_head_depth": 4.2,
+          "insert_pilot_r": 2.8,
+          "insert_depth": 7.0,
+          "insert_guard_r": 3.95
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-macro15-narrow-final/source/narrow_complete.py",
+      "sha256": "c47a9e4a5d9ded1f65530b1f2837e8797606116633f07fe55e8f733bd76a5d8b",
+      "fields": {},
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-macro15-narrow-final/source/narrow_merged.py",
+      "sha256": "94acf5440fbabb29579890365a6b71f5e8e11ad2885e9f76db5ae1873df8e28e",
+      "fields": {
+        "Narrow": {
+          "rear_screw_y": 49.5,
+          "front_screw_y": -83.5,
+          "rear_screw_x": 38,
+          "center_screw_x": 10,
+          "front_right_screw_x": 49
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-macro15-narrow-final/source/pilot_roof_native.py",
+      "sha256": "b29bd55b9dbe10a019d0e70e23aa8c73b9338286092f1bcd170e99f440b0212d",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 11,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-macro15-narrow-merged/narrow_complete.py",
+      "sha256": "c47a9e4a5d9ded1f65530b1f2837e8797606116633f07fe55e8f733bd76a5d8b",
+      "fields": {},
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-macro15-narrow-merged/narrow_merged.py",
+      "sha256": "78e68c3b8dacea5ae550473b017ad693b1fde3eedbe884ab91bb6d9a81c54e72",
+      "fields": {
+        "Narrow": {
+          "rear_screw_y": 49.5,
+          "front_screw_y": -83.5,
+          "rear_screw_x": 38,
+          "center_screw_x": 10,
+          "front_right_screw_x": 49
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-swarm/center-battery-door/door_m4.py",
+      "sha256": "f776a941560d5b19caed2032fa19dea40f7c7d8a6446f10b073026878bc81e71",
+      "fields": {
+        "Hardware": {
+          "shaft_radius": 2,
+          "screw_length": 8,
+          "head_radius": 3.5,
+          "head_height": 4,
+          "head_access_radius": 4.25,
+          "pass_radius": 2.25,
+          "insert_outer_radius": 3.15,
+          "insert_length": 4,
+          "pilot_radius": 2.8,
+          "insert_start": 6.45,
+          "pilot_depth": 4.5,
+          "cover_bottom": -2,
+          "cover_top": 0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "boss_radius": 5.25,
+          "boss_clearance": 0.25
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 42,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-swarm/m4-direct-registration/bridge_seam.py",
+      "sha256": "db59de06292627d0a23e521eee8bf93b36d5f18f5d98fab16b0d2c1b142e52eb",
+      "fields": {
+        "Bridge": {
+          "screw_r": 2,
+          "screw_head_r": 3.5,
+          "screw_head_h": 4.0,
+          "screw_pass_r": 2.25,
+          "pilot_r": 2.8,
+          "insert_od": 6.3,
+          "insert_len": 4,
+          "screw_len": 8
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec25-swarm/m4-direct-registration/proof_coupon.py",
+      "sha256": "536ccea58588a9bf84bbe6df32828f8f370ee88e322bb21dddc43b99f052be9d",
+      "fields": {},
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-battery-m4-roof-flat/native_m4_roof_flat.py",
+      "sha256": "f6adeccd26724f3a1c2c328ff93153c1f43776b9451d09155339f9d99b793688",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 15,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),(h.pilot_radius,end),(f.tip_radius,top),(0,top)]"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-battery-service-v2/broad_m4.py",
+      "sha256": "09f0cb3db4aafbec1b966de1e5b99b88235150ee11d90d69c47a3c1abdafb68c",
+      "fields": {
+        "M4": {
+          "screw_length": 8.0,
+          "head_radius": 3.5,
+          "head_height": 4.0,
+          "head_clearance_radius": 3.8,
+          "shaft_clearance_radius": 2.25,
+          "insert_od": 6.3,
+          "insert_length": 4.0,
+          "pilot_radius": 2.8,
+          "pilot_depth": 5.2,
+          "radial_wall": 1.0,
+          "boss_clearance": 0.25,
+          "axial_boss_clearance": 0.2,
+          "roof_tip_r": 0.05
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-battery-service-v2/plate_boss.py",
+      "sha256": "4d66a78d7dc0b5ff8c98b4c39c04acac0fce3176ed2e33963596db12e8d53d37",
+      "fields": {
+        "Plate": {
+          "boss_front_x": 165.0,
+          "boss_front_y": -93.0,
+          "boss_rear_x": 162.891461131602,
+          "boss_rear_y": 67.0
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-broad-m4/broad_m4.py",
+      "sha256": "09f0cb3db4aafbec1b966de1e5b99b88235150ee11d90d69c47a3c1abdafb68c",
+      "fields": {
+        "M4": {
+          "screw_length": 8.0,
+          "head_radius": 3.5,
+          "head_height": 4.0,
+          "head_clearance_radius": 3.8,
+          "shaft_clearance_radius": 2.25,
+          "insert_od": 6.3,
+          "insert_length": 4.0,
+          "pilot_radius": 2.8,
+          "pilot_depth": 5.2,
+          "radial_wall": 1.0,
+          "boss_clearance": 0.25,
+          "axial_boss_clearance": 0.2,
+          "roof_tip_r": 0.05
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-broad-m4/plate_boss.py",
+      "sha256": "4d66a78d7dc0b5ff8c98b4c39c04acac0fce3176ed2e33963596db12e8d53d37",
+      "fields": {
+        "Plate": {
+          "boss_front_x": 165.0,
+          "boss_front_y": -93.0,
+          "boss_rear_x": 162.891461131602,
+          "boss_rear_y": 67.0
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-broad-original/plate_boss.py",
+      "sha256": "4d66a78d7dc0b5ff8c98b4c39c04acac0fce3176ed2e33963596db12e8d53d37",
+      "fields": {
+        "Plate": {
+          "boss_front_x": 165.0,
+          "boss_front_y": -93.0,
+          "boss_rear_x": 162.891461131602,
+          "boss_rear_y": 67.0
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-broad-plate-standard-recess/broad_m4.py",
+      "sha256": "d7e6acd7dfdd2e6f948afcee18cec089d14436084dd5bb3749ccab5ff0368787",
+      "fields": {
+        "M4": {
+          "screw_length": 8.0,
+          "head_radius": 3.5,
+          "head_height": 4.0,
+          "head_clearance_radius": 3.75,
+          "shaft_clearance_radius": 2.25,
+          "insert_od": 6.3,
+          "insert_length": 4.0,
+          "pilot_radius": 2.8,
+          "pilot_depth": 5.2,
+          "radial_wall": 1.0,
+          "boss_clearance": 0.25,
+          "axial_boss_clearance": 0.2,
+          "roof_tip_r": 0.05
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 64,
+          "text": "return plate_m4_recess(PlateRecess(plate_bottom=-3.,seat_z=p.screw_seat,boss_top=6.,head_bore_d=2*p.head_clearance_radius,entry_chamfer=p.entry_chamfer,shaft_bore_d=2*p.shaft_clearance_radius))"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-broad-plate-standard-recess/m4_shcs.py",
+      "sha256": "f9872425abcc471cc0c3d725b8db6b0d08c573987420533ea7a4aa166b0e937b",
+      "fields": {
+        "M4": {
+          "head_d": 7.0,
+          "head_h": 4.0,
+          "head_outer_chamfer": 0.25,
+          "head_seat_chamfer": 0.12
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-broad-plate-standard-recess/plate_boss.py",
+      "sha256": "4d66a78d7dc0b5ff8c98b4c39c04acac0fce3176ed2e33963596db12e8d53d37",
+      "fields": {
+        "Plate": {
+          "boss_front_x": 165.0,
+          "boss_front_y": -93.0,
+          "boss_rear_x": 162.891461131602,
+          "boss_rear_y": 67.0
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-broad-plate-standard-recess/plate_m4_recess.py",
+      "sha256": "28a812a01e1d7fcb13938bd6decbdbb52567d07ba793306fb5957aa9546096f1",
+      "fields": {
+        "PlateRecess": {
+          "plate_bottom": -2.0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "head_bore_d": 7.5,
+          "shaft_bore_d": 4.5
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 20,
+          "text": "def plate_m4_recess(p=PlateRecess(),xy=(0.,0.)):"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-center-door-standard-recess/flush_door_standard_recess.py",
+      "sha256": "03331917a095f3768ba8c643651ddb9886fb5f32b18ade60e2347d1ea0fa7347",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 21,
+          "text": "recess=PlateRecess(plate_bottom=-4,seat_z=h.seat_z,boss_top=h.boss_top,head_bore_d=7.5,entry_chamfer=.4,shaft_bore_d=4.5);t=plate_m4_recess(recess,xy=(0,p.screw_y));s=valid(blank.cut(t).clean(),'canonical source head bore and entry chamfer');sc=screw(p,h);w=positioned(s,p);sw=positioned(sc,p)"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-center-door-standard-recess/plate_m4_recess.py",
+      "sha256": "28a812a01e1d7fcb13938bd6decbdbb52567d07ba793306fb5957aa9546096f1",
+      "fields": {
+        "PlateRecess": {
+          "plate_bottom": -2.0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "head_bore_d": 7.5,
+          "shaft_bore_d": 4.5
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 20,
+          "text": "def plate_m4_recess(p=PlateRecess(),xy=(0.,0.)):"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-common-native-m4/m4_shcs.py",
+      "sha256": "f9872425abcc471cc0c3d725b8db6b0d08c573987420533ea7a4aa166b0e937b",
+      "fields": {
+        "M4": {
+          "head_d": 7.0,
+          "head_h": 4.0,
+          "head_outer_chamfer": 0.25,
+          "head_seat_chamfer": 0.12
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-compact-broad-service-v2/broad_m4.py",
+      "sha256": "09f0cb3db4aafbec1b966de1e5b99b88235150ee11d90d69c47a3c1abdafb68c",
+      "fields": {
+        "M4": {
+          "screw_length": 8.0,
+          "head_radius": 3.5,
+          "head_height": 4.0,
+          "head_clearance_radius": 3.8,
+          "shaft_clearance_radius": 2.25,
+          "insert_od": 6.3,
+          "insert_length": 4.0,
+          "pilot_radius": 2.8,
+          "pilot_depth": 5.2,
+          "radial_wall": 1.0,
+          "boss_clearance": 0.25,
+          "axial_boss_clearance": 0.2,
+          "roof_tip_r": 0.05
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-compact-broad-service-v2/plate_boss.py",
+      "sha256": "9507299f8597d8dc96906828e7417f0c1f5f77c48d72c0c42c0d0c2719305ba5",
+      "fields": {
+        "Plate": {
+          "boss_front_x": 129.5,
+          "boss_front_y": -93.0,
+          "boss_rear_x": 136.5,
+          "boss_rear_y": 63.0
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-compact-broad-standard-recess/broad_m4.py",
+      "sha256": "d7e6acd7dfdd2e6f948afcee18cec089d14436084dd5bb3749ccab5ff0368787",
+      "fields": {
+        "M4": {
+          "screw_length": 8.0,
+          "head_radius": 3.5,
+          "head_height": 4.0,
+          "head_clearance_radius": 3.75,
+          "shaft_clearance_radius": 2.25,
+          "insert_od": 6.3,
+          "insert_length": 4.0,
+          "pilot_radius": 2.8,
+          "pilot_depth": 5.2,
+          "radial_wall": 1.0,
+          "boss_clearance": 0.25,
+          "axial_boss_clearance": 0.2,
+          "roof_tip_r": 0.05
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 64,
+          "text": "return plate_m4_recess(PlateRecess(plate_bottom=-3.,seat_z=p.screw_seat,boss_top=6.,head_bore_d=2*p.head_clearance_radius,entry_chamfer=p.entry_chamfer,shaft_bore_d=2*p.shaft_clearance_radius))"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-compact-broad-standard-recess/m4_shcs.py",
+      "sha256": "f9872425abcc471cc0c3d725b8db6b0d08c573987420533ea7a4aa166b0e937b",
+      "fields": {
+        "M4": {
+          "head_d": 7.0,
+          "head_h": 4.0,
+          "head_outer_chamfer": 0.25,
+          "head_seat_chamfer": 0.12
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-compact-broad-standard-recess/plate_boss.py",
+      "sha256": "9507299f8597d8dc96906828e7417f0c1f5f77c48d72c0c42c0d0c2719305ba5",
+      "fields": {
+        "Plate": {
+          "boss_front_x": 129.5,
+          "boss_front_y": -93.0,
+          "boss_rear_x": 136.5,
+          "boss_rear_y": 63.0
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-compact-broad-standard-recess/plate_m4_recess.py",
+      "sha256": "28a812a01e1d7fcb13938bd6decbdbb52567d07ba793306fb5957aa9546096f1",
+      "fields": {
+        "PlateRecess": {
+          "plate_bottom": -2.0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "head_bore_d": 7.5,
+          "shaft_bore_d": 4.5
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 20,
+          "text": "def plate_m4_recess(p=PlateRecess(),xy=(0.,0.)):"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-compact-full-source-ci/hardware/door_m4.py",
+      "sha256": "f776a941560d5b19caed2032fa19dea40f7c7d8a6446f10b073026878bc81e71",
+      "fields": {
+        "Hardware": {
+          "shaft_radius": 2,
+          "screw_length": 8,
+          "head_radius": 3.5,
+          "head_height": 4,
+          "head_access_radius": 4.25,
+          "pass_radius": 2.25,
+          "insert_outer_radius": 3.15,
+          "insert_length": 4,
+          "pilot_radius": 2.8,
+          "insert_start": 6.45,
+          "pilot_depth": 4.5,
+          "cover_bottom": -2,
+          "cover_top": 0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "boss_radius": 5.25,
+          "boss_clearance": 0.25
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 42,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-hardware-family-review/broad-plates-benchmark/plate_boss.py",
+      "sha256": "4d66a78d7dc0b5ff8c98b4c39c04acac0fce3176ed2e33963596db12e8d53d37",
+      "fields": {
+        "Plate": {
+          "boss_front_x": 165.0,
+          "boss_front_y": -93.0,
+          "boss_rear_x": 162.891461131602,
+          "boss_rear_y": 67.0
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-hardware-family-review/direct-front-local/bridge_seam.py",
+      "sha256": "db59de06292627d0a23e521eee8bf93b36d5f18f5d98fab16b0d2c1b142e52eb",
+      "fields": {
+        "Bridge": {
+          "screw_r": 2,
+          "screw_head_r": 3.5,
+          "screw_head_h": 4.0,
+          "screw_pass_r": 2.25,
+          "pilot_r": 2.8,
+          "insert_od": 6.3,
+          "insert_len": 4,
+          "screw_len": 8
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-hardware-family-review/direct-front-local/proof_coupon.py",
+      "sha256": "536ccea58588a9bf84bbe6df32828f8f370ee88e322bb21dddc43b99f052be9d",
+      "fields": {},
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-hardware-family-review/direct-rear-hidden-local/bridge_seam.py",
+      "sha256": "db59de06292627d0a23e521eee8bf93b36d5f18f5d98fab16b0d2c1b142e52eb",
+      "fields": {
+        "Bridge": {
+          "screw_r": 2,
+          "screw_head_r": 3.5,
+          "screw_head_h": 4.0,
+          "screw_pass_r": 2.25,
+          "pilot_r": 2.8,
+          "insert_od": 6.3,
+          "insert_len": 4,
+          "screw_len": 8
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-hardware-family-review/direct-rear-hidden-local/proof_coupon.py",
+      "sha256": "536ccea58588a9bf84bbe6df32828f8f370ee88e322bb21dddc43b99f052be9d",
+      "fields": {},
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-cold-source-rebuild/source/hardware/door_m4.py",
+      "sha256": "3e57dd86cf6aaaa85f5aed942aca2807ab33e9e9757e47481e2e581ff3dd668b",
+      "fields": {
+        "Hardware": {
+          "shaft_radius": 2,
+          "screw_length": 8,
+          "head_radius": 3.5,
+          "head_height": 4,
+          "head_access_radius": 4.25,
+          "pass_radius": 2.25,
+          "insert_outer_radius": 3.15,
+          "insert_length": 4,
+          "pilot_radius": 2.8,
+          "insert_start": 6.45,
+          "pilot_depth": 4.5,
+          "roof_tip_radius": 0.1,
+          "cover_bottom": -2,
+          "cover_top": 0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "boss_radius": 5.25,
+          "boss_clearance": 0.25
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 43,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-cold-source-rebuild/source/hardware/door_m4_pointed_legacy.py",
+      "sha256": "f776a941560d5b19caed2032fa19dea40f7c7d8a6446f10b073026878bc81e71",
+      "fields": {
+        "Hardware": {
+          "shaft_radius": 2,
+          "screw_length": 8,
+          "head_radius": 3.5,
+          "head_height": 4,
+          "head_access_radius": 4.25,
+          "pass_radius": 2.25,
+          "insert_outer_radius": 3.15,
+          "insert_length": 4,
+          "pilot_radius": 2.8,
+          "insert_start": 6.45,
+          "pilot_depth": 4.5,
+          "cover_bottom": -2,
+          "cover_top": 0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "boss_radius": 5.25,
+          "boss_clearance": 0.25
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 42,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-cold-source-rebuild/source/macro15.py",
+      "sha256": "58567072bf9f86718fc2175e7ce2223b2b06c55fd295a06e696d48867bda18fa",
+      "fields": {
+        "Pad": {
+          "cover_thickness": 6.0,
+          "screw_x": 52.0,
+          "screw_front_y": -47.0,
+          "screw_back_y": 43.0,
+          "screw_shaft_r": 2.25,
+          "screw_head_r": 3.85,
+          "screw_head_depth": 4.2,
+          "insert_pilot_r": 2.8,
+          "insert_depth": 7.0,
+          "insert_guard_r": 3.95
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-cold-source-rebuild/source/narrow_complete.py",
+      "sha256": "8f954b61829410080e3ebddbbe5d7b430dcbae8a8d43238c5915ca977717004e",
+      "fields": {},
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-cold-source-rebuild/source/narrow_merged.py",
+      "sha256": "1cf53986a6d4605d7f1eb9ec6be9767929b04f35c1903df6cbd8269b0f5c5db7",
+      "fields": {
+        "Narrow": {
+          "rear_screw_y": 49.5,
+          "front_screw_y": -83.5,
+          "rear_screw_x": 38,
+          "center_screw_x": 10,
+          "front_right_screw_x": 49
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-cold-source-rebuild/source/pilot_roof_native.py",
+      "sha256": "b29bd55b9dbe10a019d0e70e23aa8c73b9338286092f1bcd170e99f440b0212d",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 11,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-common-shcs/source/m4_shcs.py",
+      "sha256": "f9872425abcc471cc0c3d725b8db6b0d08c573987420533ea7a4aa166b0e937b",
+      "fields": {
+        "M4": {
+          "head_d": 7.0,
+          "head_h": 4.0,
+          "head_outer_chamfer": 0.25,
+          "head_seat_chamfer": 0.12
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-latest-cold-source/hardware/door_m4.py",
+      "sha256": "79477ac17ae264cb5a89bad6b843ed283b26ea2bb430e33238e3a6c7339464c8",
+      "fields": {
+        "Hardware": {
+          "shaft_radius": 2,
+          "screw_length": 8,
+          "head_radius": 3.5,
+          "head_height": 4,
+          "head_access_radius": 4.25,
+          "pass_radius": 2.25,
+          "insert_outer_radius": 3.15,
+          "insert_length": 4,
+          "pilot_radius": 2.8,
+          "insert_start": 6.45,
+          "pilot_depth": 4.5,
+          "roof_tip_radius": 0.1,
+          "cover_bottom": -2,
+          "cover_top": 0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "boss_radius": 5.25,
+          "boss_clearance": 0.25
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 43,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-latest-cold-source/hardware/door_m4_pointed_legacy.py",
+      "sha256": "204b8ec066d751b02fd7474fd3402095cafcd566953e6623135d975cc86c8751",
+      "fields": {
+        "Hardware": {
+          "shaft_radius": 2,
+          "screw_length": 8,
+          "head_radius": 3.5,
+          "head_height": 4,
+          "head_access_radius": 4.25,
+          "pass_radius": 2.25,
+          "insert_outer_radius": 3.15,
+          "insert_length": 4,
+          "pilot_radius": 2.8,
+          "insert_start": 6.45,
+          "pilot_depth": 4.5,
+          "cover_bottom": -2,
+          "cover_top": 0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "boss_radius": 5.25,
+          "boss_clearance": 0.25
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 42,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-latest-cold-source/latest_cold.py",
+      "sha256": "f6902e3fc2ed1221418d517013536acc10ae8548c6734b9ec80eade5a8a0a7bf",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 84,
+          "text": "profile=PlateRecess(h.cover_bottom,h.seat_z,h.boss_top)"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-latest-cold-source/m4_shcs.py",
+      "sha256": "ea2f6f756aad32634673edb8ce830ce7d98700c230bb65a610a8f9587d6d0eb3",
+      "fields": {
+        "M4": {
+          "head_d": 7.0,
+          "head_h": 4.0,
+          "head_outer_chamfer": 0.25,
+          "head_seat_chamfer": 0.12
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-latest-cold-source/macro15.py",
+      "sha256": "0750c6ec89e0549a1325418a98fa31143b2aa4c903f6da2b70b7f00f8ec579d1",
+      "fields": {
+        "Pad": {
+          "cover_thickness": 6.0,
+          "screw_x": 52.0,
+          "screw_front_y": -47.0,
+          "screw_back_y": 43.0,
+          "screw_shaft_r": 2.25,
+          "screw_head_r": 3.85,
+          "screw_head_depth": 4.2,
+          "insert_pilot_r": 2.8,
+          "insert_depth": 7.0,
+          "insert_guard_r": 3.95
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-latest-cold-source/narrow_complete.py",
+      "sha256": "8f954b61829410080e3ebddbbe5d7b430dcbae8a8d43238c5915ca977717004e",
+      "fields": {},
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-latest-cold-source/narrow_merged.py",
+      "sha256": "8ea3995e86a3b747cc1515d449d51cb4ac00b177230aed22e581b26e0e7c0171",
+      "fields": {
+        "Narrow": {
+          "rear_screw_y": 49.5,
+          "front_screw_y": -83.5,
+          "rear_screw_x": 38,
+          "center_screw_x": 10,
+          "front_right_screw_x": 49
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-latest-cold-source/pilot_roof_native.py",
+      "sha256": "b29bd55b9dbe10a019d0e70e23aa8c73b9338286092f1bcd170e99f440b0212d",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 11,
+          "text": "profile=[(0,-4),(recess,-4),(recess,roof),(h.pilot_radius,roof+recess-h.pilot_radius),"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-latest-cold-source/plate_m4_recess.py",
+      "sha256": "28a812a01e1d7fcb13938bd6decbdbb52567d07ba793306fb5957aa9546096f1",
+      "fields": {
+        "PlateRecess": {
+          "plate_bottom": -2.0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "head_bore_d": 7.5,
+          "shaft_bore_d": 4.5
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 20,
+          "text": "def plate_m4_recess(p=PlateRecess(),xy=(0.,0.)):"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-original-plate-recess/source/macro15_original_recess_successor.py",
+      "sha256": "6d01567b63ea9162facd049e107a24ef9a1844c1eff79ae46e875b7fb2c7f381",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 14,
+          "text": "p=Narrow();h=Hardware();q=PlateRecess(h.cover_bottom,h.seat_z,h.boss_top);m=M4();L=Layout(width=p.stock_width,back=p.back_y);S=Slack();bp=Battery();by=L.battery_y+S.battery_shift_y;ry=L.reset_y+S.reset_shift_y"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-original-plate-recess/source/plate_m4_recess.py",
+      "sha256": "28a812a01e1d7fcb13938bd6decbdbb52567d07ba793306fb5957aa9546096f1",
+      "fields": {
+        "PlateRecess": {
+          "plate_bottom": -2.0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "head_bore_d": 7.5,
+          "shaft_bore_d": 4.5
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 20,
+          "text": "def plate_m4_recess(p=PlateRecess(),xy=(0.,0.)):"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-plate-recess-coupon/source/plate_m4_recess.py",
+      "sha256": "28a812a01e1d7fcb13938bd6decbdbb52567d07ba793306fb5957aa9546096f1",
+      "fields": {
+        "PlateRecess": {
+          "plate_bottom": -2.0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "head_bore_d": 7.5,
+          "shaft_bore_d": 4.5
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 20,
+          "text": "def plate_m4_recess(p=PlateRecess(),xy=(0.,0.)):"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro15-reset-cover-capture/native_internal_m4_mounts.py",
+      "sha256": "e323dc627cbaa59621f63a564d331e1bbd0d414b7480e089dccf111d51414837",
+      "fields": {
+        "InternalM4": {
+          "nrf_seat": 5.35,
+          "nrf_under": 1.0,
+          "nrf_insert_depth": 5.0,
+          "insert_radius": 3.15,
+          "insert_length": 4.0,
+          "pilot_radius": 2.8,
+          "pilot_tip_radius": 0.1,
+          "guard_wall": 1.0,
+          "reset_seat": 4.45,
+          "reset_pilot_depth": 4.5,
+          "reset_cover_button_r": 2.5,
+          "reset_cover_entry_chamfer": 0.4
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 56,
+          "text": "tools=[plate_m4_recess(PlateRecess(p.nrf_under,p.nrf_seat,p.nrf_top),(x,-48.9))for x in [-47,-25]]"
+        },
+        {
+          "line": 88,
+          "text": "t=plate_m4_recess(PlateRecess(0,p.reset_seat,p.reset_ear_h),(p.reset_ear_x,p.reset_ear_y))"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro9-compact-usb-housing/source/compact_usb_housing.py",
+      "sha256": "921f5753329c863afbf1a130c691fac0f3b3a686b6011879d5e5c8f2ad4f91a1",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 37,
+          "text": "cover=valid(cut(cover,plate_m4_recess(PlateRecess(h.cover_bottom,h.seat_z,h.boss_top),(x,y))),'native shared cap-head recess')"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro9-compact-wireless-M4/source/compact_wireless_m4.py",
+      "sha256": "f59624012a8c6788d9661ccd7374bc975596a4887767e49e27edfa209199daa8",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 13,
+          "text": "stations=[(-38,34),(38,34),(-10,-35),(38,-34)];screws=[];r={'scope':'actual native module-to-module joining geometry, nominal M4\u00d78 vertical from bottom; heat-set supplier and actual print/service plate unverified','stations':[],'seat_z':7.,'head_bottom_z':3.,'screw_tip_z':15.,'insert_start_z':11.,'nominal_insert_engagement_mm':4.,'tool_pilot_radius_mm':2.8,'insert_outer_radius_mm':3.15,'pilot_flat_tip_diameter_mm':.1}"
+        },
+        {
+          "line": 18,
+          "text": "low=plate_m4_recess(PlateRecess(plate_bottom=0,seat_z=7,boss_top=11),(x,y));up=native_pilot.translate((x,y,0));bg=cq.Solid.makeCylinder(6,11,V(x,y,0));tg=cq.Solid.makeCylinder(6,7.3,V(x,y,11));low_stock=cut(bg,base).Volume();upper_stock=cut(tg,top).Volume();a={'xy':[x,y],'base_stock_guard_missing_mm3':low_stock,'upper_stock_guard_missing_mm3':upper_stock,'hardware_guard':{k:overlap(t,v)for k,v in [('noncompression',pack),('terminal',terminal),('shield',shield)]for t in [cq.Compound.makeCompound("
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro9-compact-wireless-service/source/compact_wireless_service_plate.py",
+      "sha256": "7c79c0fa3bff05302c7a04ebafbf8f8a51258052ee5ab552b112969d88875d36",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 45,
+          "text": "q=door if role=='door' else cover;q=valid(fuse(q,cylinder(h.boss_radius,h.boss_top,x,y,0)).clean(),'native plate M4 boss');q=valid(cut(q,plate_m4_recess(PlateRecess(h.cover_bottom,h.seat_z,h.boss_top),(x,y))),'native common plate cylindrical head bore')"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-macro9-tapered/source/native_tapered_macro9.py",
+      "sha256": "e58cdaffa3862e2aef408f508c96abed6bec07c526e57f65b59cd138704a6de7",
+      "fields": {
+        "Nine": {
+          "rear_mount_x": 28.0,
+          "front_right_mount_x": 45.0
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 78,
+          "text": "cover=valid(fuse(cover,cylinder(h.boss_radius,h.boss_top,x,y,0)).clean(),'native common M4 boss');cover=valid(cut(cover,plate_m4_recess(PlateRecess(h.cover_bottom,h.seat_z,h.boss_top),(x,y))),'native shared M4 recess')"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-nrf-four-strip-sled/full_sled_mount_case.py",
+      "sha256": "be37fe152032854064878cef90792e56075c69001ad65da1e1c0f3017aea2cab",
+      "fields": {},
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-nrf-four-strip-sled/sled_native_fit_v2.py",
+      "sha256": "ec042336dae7c83173c9ca2f6b70e86efc542475bbe078a7fe5ff8bd7429a4c0",
+      "fields": {},
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-nrf-four-strip-sled/socket_sled_native_v3_core.py",
+      "sha256": "d5390befa2281f044dce2945d8ffb83dc575965405cf20e91f02b93100f3f054",
+      "fields": {
+        "Sled": {
+          "mount_bottom": 1.0,
+          "mount_seat": 5.35,
+          "mount_top": 7.2,
+          "mount_r": 5.2,
+          "mount_x_offset": 11.0,
+          "mount_y": -48.9
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 90,
+          "text": "tools=[plate_m4_recess(PlateRecess(p.mount_bottom,p.mount_seat,p.mount_top),(h.center_x+sx*p.mount_x_offset,p.mount_y))for sx in [-1,1]]"
+        }
+      ]
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-nrf-sled-serial-mount-supports/full_sled_mount_case_serial.py",
+      "sha256": "854828b4d95492d563cba8b86c04b1c452e9e9209d2c274f12fe4f7cf7f612a2",
+      "fields": {},
+      "callsite_lines": []
+    },
+    {
+      "source_group": "repository-v22",
+      "path": "dec26-physical-calibration-kit/m4_plate_minimum_coupon.py",
+      "sha256": "2a5789a4edb27ea9a8321b8bf9da79350cf4518c0deace85695277463361364a",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 14,
+          "text": "p=PlateRecess(h.cover_bottom,h.seat_z,h.boss_top)"
+        },
+        {
+          "line": 22,
+          "text": "rep=dict(scope='actual common native M4 production recess/pilot and boss registration. Reduced stock footprint, no structural rating. Fit hardware physical pending.',footprint_mm=[18,18],body_height_mm=18.,plate_exterior_thickness_mm=2.,plate_boss_d_mm=2*h.boss_radius,case_boss_recess_d_mm=2*(h.boss_radius+h.boss_clearance),radial_registration_clearance_mm=h.boss_clearance,head_d_mm=2*h.head_radius,head_h_mm=h.head_height,head_recess_mm=h.seat_z-h.head_height-h.cover_bottom,head_radial_clearance"
+        }
+      ]
+    },
+    {
+      "source_group": "wide36-current-plate-source",
+      "path": "broad_m4.py",
+      "sha256": "d7e6acd7dfdd2e6f948afcee18cec089d14436084dd5bb3749ccab5ff0368787",
+      "fields": {
+        "M4": {
+          "screw_length": 8.0,
+          "head_radius": 3.5,
+          "head_height": 4.0,
+          "head_clearance_radius": 3.75,
+          "shaft_clearance_radius": 2.25,
+          "insert_od": 6.3,
+          "insert_length": 4.0,
+          "pilot_radius": 2.8,
+          "pilot_depth": 5.2,
+          "radial_wall": 1.0,
+          "boss_clearance": 0.25,
+          "axial_boss_clearance": 0.2,
+          "roof_tip_r": 0.05
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 64,
+          "text": "return plate_m4_recess(PlateRecess(plate_bottom=-3.,seat_z=p.screw_seat,boss_top=6.,head_bore_d=2*p.head_clearance_radius,entry_chamfer=p.entry_chamfer,shaft_bore_d=2*p.shaft_clearance_radius))"
+        }
+      ]
+    },
+    {
+      "source_group": "wide36-current-plate-source",
+      "path": "m4_shcs.py",
+      "sha256": "f9872425abcc471cc0c3d725b8db6b0d08c573987420533ea7a4aa166b0e937b",
+      "fields": {
+        "M4": {
+          "head_d": 7.0,
+          "head_h": 4.0,
+          "head_outer_chamfer": 0.25,
+          "head_seat_chamfer": 0.12
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "wide36-current-plate-source",
+      "path": "plate_boss.py",
+      "sha256": "4d66a78d7dc0b5ff8c98b4c39c04acac0fce3176ed2e33963596db12e8d53d37",
+      "fields": {
+        "Plate": {
+          "boss_front_x": 165.0,
+          "boss_front_y": -93.0,
+          "boss_rear_x": 162.891461131602,
+          "boss_rear_y": 67.0
+        }
+      },
+      "callsite_lines": []
+    },
+    {
+      "source_group": "wide36-current-plate-source",
+      "path": "plate_m4_recess.py",
+      "sha256": "28a812a01e1d7fcb13938bd6decbdbb52567d07ba793306fb5957aa9546096f1",
+      "fields": {
+        "PlateRecess": {
+          "plate_bottom": -2.0,
+          "seat_z": 2.45,
+          "boss_top": 3.5,
+          "head_bore_d": 7.5,
+          "shaft_bore_d": 4.5
+        }
+      },
+      "callsite_lines": [
+        {
+          "line": 20,
+          "text": "def plate_m4_recess(p=PlateRecess(),xy=(0.,0.)):"
+        }
+      ]
+    },
+    {
+      "source_group": "wide36-current-plate-source",
+      "path": "wide36_two_mm_plate.py",
+      "sha256": "4cf90b067b7e6a6c15c295dc50bb1089bb00f44bd98866d6cc2535d9cf8f8cda",
+      "fields": {},
+      "callsite_lines": [
+        {
+          "line": 17,
+          "text": "q=Plate(thickness=2.,split_x=-38.005);b=Boss(base_thickness=q.thickness);m=M4();s=plate_stock(q);p=positive(b);r=PlateRecess(plate_bottom=-q.thickness,seat_z=m.screw_seat,boss_top=b.height+.5,head_bore_d=7.5,entry_chamfer=.4,shaft_bore_d=4.5);n=plate_m4_recess(r);stations=centers(q)"
+        }
+      ]
+    }
+  ],
+  "byte_identical_groups": {
+    "f776a941560d5b19caed2032fa19dea40f7c7d8a6446f10b073026878bc81e71": [
+      "repository-v22/dec25-macro15-full-depth/hardware/door_m4.py",
+      "repository-v22/dec25-macro15-narrow-final/source/hardware/door_m4_pointed_legacy.py",
+      "repository-v22/dec25-swarm/center-battery-door/door_m4.py",
+      "repository-v22/dec26-compact-full-source-ci/hardware/door_m4.py",
+      "repository-v22/dec26-macro15-cold-source-rebuild/source/hardware/door_m4_pointed_legacy.py"
+    ],
+    "58567072bf9f86718fc2175e7ce2223b2b06c55fd295a06e696d48867bda18fa": [
+      "repository-v22/dec25-macro15-full-depth/macro15.py",
+      "repository-v22/dec25-macro15-narrow-final/source/macro15.py",
+      "repository-v22/dec26-macro15-cold-source-rebuild/source/macro15.py"
+    ],
+    "3e57dd86cf6aaaa85f5aed942aca2807ab33e9e9757e47481e2e581ff3dd668b": [
+      "repository-v22/dec25-macro15-narrow-final/source/hardware/door_m4.py",
+      "repository-v22/dec26-macro15-cold-source-rebuild/source/hardware/door_m4.py"
+    ],
+    "c47a9e4a5d9ded1f65530b1f2837e8797606116633f07fe55e8f733bd76a5d8b": [
+      "repository-v22/dec25-macro15-narrow-final/source/narrow_complete.py",
+      "repository-v22/dec25-macro15-narrow-merged/narrow_complete.py"
+    ],
+    "94acf5440fbabb29579890365a6b71f5e8e11ad2885e9f76db5ae1873df8e28e": [
+      "repository-v22/dec25-macro15-narrow-final/source/narrow_merged.py"
+    ],
+    "b29bd55b9dbe10a019d0e70e23aa8c73b9338286092f1bcd170e99f440b0212d": [
+      "repository-v22/dec25-macro15-narrow-final/source/pilot_roof_native.py",
+      "repository-v22/dec26-macro15-cold-source-rebuild/source/pilot_roof_native.py",
+      "repository-v22/dec26-macro15-latest-cold-source/pilot_roof_native.py"
+    ],
+    "78e68c3b8dacea5ae550473b017ad693b1fde3eedbe884ab91bb6d9a81c54e72": [
+      "repository-v22/dec25-macro15-narrow-merged/narrow_merged.py"
+    ],
+    "db59de06292627d0a23e521eee8bf93b36d5f18f5d98fab16b0d2c1b142e52eb": [
+      "repository-v22/dec25-swarm/m4-direct-registration/bridge_seam.py",
+      "repository-v22/dec26-hardware-family-review/direct-front-local/bridge_seam.py",
+      "repository-v22/dec26-hardware-family-review/direct-rear-hidden-local/bridge_seam.py"
+    ],
+    "536ccea58588a9bf84bbe6df32828f8f370ee88e322bb21dddc43b99f052be9d": [
+      "repository-v22/dec25-swarm/m4-direct-registration/proof_coupon.py",
+      "repository-v22/dec26-hardware-family-review/direct-front-local/proof_coupon.py",
+      "repository-v22/dec26-hardware-family-review/direct-rear-hidden-local/proof_coupon.py"
+    ],
+    "f6adeccd26724f3a1c2c328ff93153c1f43776b9451d09155339f9d99b793688": [
+      "repository-v22/dec26-battery-m4-roof-flat/native_m4_roof_flat.py"
+    ],
+    "09f0cb3db4aafbec1b966de1e5b99b88235150ee11d90d69c47a3c1abdafb68c": [
+      "repository-v22/dec26-battery-service-v2/broad_m4.py",
+      "repository-v22/dec26-broad-m4/broad_m4.py",
+      "repository-v22/dec26-compact-broad-service-v2/broad_m4.py"
+    ],
+    "4d66a78d7dc0b5ff8c98b4c39c04acac0fce3176ed2e33963596db12e8d53d37": [
+      "repository-v22/dec26-battery-service-v2/plate_boss.py",
+      "repository-v22/dec26-broad-m4/plate_boss.py",
+      "repository-v22/dec26-broad-original/plate_boss.py",
+      "repository-v22/dec26-broad-plate-standard-recess/plate_boss.py",
+      "repository-v22/dec26-hardware-family-review/broad-plates-benchmark/plate_boss.py",
+      "wide36-current-plate-source/plate_boss.py"
+    ],
+    "d7e6acd7dfdd2e6f948afcee18cec089d14436084dd5bb3749ccab5ff0368787": [
+      "repository-v22/dec26-broad-plate-standard-recess/broad_m4.py",
+      "repository-v22/dec26-compact-broad-standard-recess/broad_m4.py",
+      "wide36-current-plate-source/broad_m4.py"
+    ],
+    "f9872425abcc471cc0c3d725b8db6b0d08c573987420533ea7a4aa166b0e937b": [
+      "repository-v22/dec26-broad-plate-standard-recess/m4_shcs.py",
+      "repository-v22/dec26-common-native-m4/m4_shcs.py",
+      "repository-v22/dec26-compact-broad-standard-recess/m4_shcs.py",
+      "repository-v22/dec26-macro15-common-shcs/source/m4_shcs.py",
+      "wide36-current-plate-source/m4_shcs.py"
+    ],
+    "28a812a01e1d7fcb13938bd6decbdbb52567d07ba793306fb5957aa9546096f1": [
+      "repository-v22/dec26-broad-plate-standard-recess/plate_m4_recess.py",
+      "repository-v22/dec26-center-door-standard-recess/plate_m4_recess.py",
+      "repository-v22/dec26-compact-broad-standard-recess/plate_m4_recess.py",
+      "repository-v22/dec26-macro15-latest-cold-source/plate_m4_recess.py",
+      "repository-v22/dec26-macro15-original-plate-recess/source/plate_m4_recess.py",
+      "repository-v22/dec26-macro15-plate-recess-coupon/source/plate_m4_recess.py",
+      "wide36-current-plate-source/plate_m4_recess.py"
+    ],
+    "03331917a095f3768ba8c643651ddb9886fb5f32b18ade60e2347d1ea0fa7347": [
+      "repository-v22/dec26-center-door-standard-recess/flush_door_standard_recess.py"
+    ],
+    "9507299f8597d8dc96906828e7417f0c1f5f77c48d72c0c42c0d0c2719305ba5": [
+      "repository-v22/dec26-compact-broad-service-v2/plate_boss.py",
+      "repository-v22/dec26-compact-broad-standard-recess/plate_boss.py"
+    ],
+    "8f954b61829410080e3ebddbbe5d7b430dcbae8a8d43238c5915ca977717004e": [
+      "repository-v22/dec26-macro15-cold-source-rebuild/source/narrow_complete.py",
+      "repository-v22/dec26-macro15-latest-cold-source/narrow_complete.py"
+    ],
+    "1cf53986a6d4605d7f1eb9ec6be9767929b04f35c1903df6cbd8269b0f5c5db7": [
+      "repository-v22/dec26-macro15-cold-source-rebuild/source/narrow_merged.py"
+    ],
+    "79477ac17ae264cb5a89bad6b843ed283b26ea2bb430e33238e3a6c7339464c8": [
+      "repository-v22/dec26-macro15-latest-cold-source/hardware/door_m4.py"
+    ],
+    "204b8ec066d751b02fd7474fd3402095cafcd566953e6623135d975cc86c8751": [
+      "repository-v22/dec26-macro15-latest-cold-source/hardware/door_m4_pointed_legacy.py"
+    ],
+    "f6902e3fc2ed1221418d517013536acc10ae8548c6734b9ec80eade5a8a0a7bf": [
+      "repository-v22/dec26-macro15-latest-cold-source/latest_cold.py"
+    ],
+    "ea2f6f756aad32634673edb8ce830ce7d98700c230bb65a610a8f9587d6d0eb3": [
+      "repository-v22/dec26-macro15-latest-cold-source/m4_shcs.py"
+    ],
+    "0750c6ec89e0549a1325418a98fa31143b2aa4c903f6da2b70b7f00f8ec579d1": [
+      "repository-v22/dec26-macro15-latest-cold-source/macro15.py"
+    ],
+    "8ea3995e86a3b747cc1515d449d51cb4ac00b177230aed22e581b26e0e7c0171": [
+      "repository-v22/dec26-macro15-latest-cold-source/narrow_merged.py"
+    ],
+    "6d01567b63ea9162facd049e107a24ef9a1844c1eff79ae46e875b7fb2c7f381": [
+      "repository-v22/dec26-macro15-original-plate-recess/source/macro15_original_recess_successor.py"
+    ],
+    "e323dc627cbaa59621f63a564d331e1bbd0d414b7480e089dccf111d51414837": [
+      "repository-v22/dec26-macro15-reset-cover-capture/native_internal_m4_mounts.py"
+    ],
+    "921f5753329c863afbf1a130c691fac0f3b3a686b6011879d5e5c8f2ad4f91a1": [
+      "repository-v22/dec26-macro9-compact-usb-housing/source/compact_usb_housing.py"
+    ],
+    "f59624012a8c6788d9661ccd7374bc975596a4887767e49e27edfa209199daa8": [
+      "repository-v22/dec26-macro9-compact-wireless-M4/source/compact_wireless_m4.py"
+    ],
+    "7c79c0fa3bff05302c7a04ebafbf8f8a51258052ee5ab552b112969d88875d36": [
+      "repository-v22/dec26-macro9-compact-wireless-service/source/compact_wireless_service_plate.py"
+    ],
+    "e58cdaffa3862e2aef408f508c96abed6bec07c526e57f65b59cd138704a6de7": [
+      "repository-v22/dec26-macro9-tapered/source/native_tapered_macro9.py"
+    ],
+    "be37fe152032854064878cef90792e56075c69001ad65da1e1c0f3017aea2cab": [
+      "repository-v22/dec26-nrf-four-strip-sled/full_sled_mount_case.py"
+    ],
+    "ec042336dae7c83173c9ca2f6b70e86efc542475bbe078a7fe5ff8bd7429a4c0": [
+      "repository-v22/dec26-nrf-four-strip-sled/sled_native_fit_v2.py"
+    ],
+    "d5390befa2281f044dce2945d8ffb83dc575965405cf20e91f02b93100f3f054": [
+      "repository-v22/dec26-nrf-four-strip-sled/socket_sled_native_v3_core.py"
+    ],
+    "854828b4d95492d563cba8b86c04b1c452e9e9209d2c274f12fe4f7cf7f612a2": [
+      "repository-v22/dec26-nrf-sled-serial-mount-supports/full_sled_mount_case_serial.py"
+    ],
+    "2a5789a4edb27ea9a8321b8bf9da79350cf4518c0deace85695277463361364a": [
+      "repository-v22/dec26-physical-calibration-kit/m4_plate_minimum_coupon.py"
+    ],
+    "4cf90b067b7e6a6c15c295dc50bb1089bb00f44bd98866d6cc2535d9cf8f8cda": [
+      "wide36-current-plate-source/wide36_two_mm_plate.py"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+"cap_count":15,"actual_instances":16,"shared_assets":2,"poses":[{
+"yaw":-1.5708,"pitch":0.88,"visible_caps":15,"actual_cap_pixels":[887,897,886,885,899,820,836,820,821,836,812,827,811,813,827],"reversed_draw_order_pixel_difference":0},{
+"yaw":-1.5708,"pitch":1.25,"visible_caps":15,"actual_cap_pixels":[953,967,954,954,966,969,989,969,969,989,954,969,954,953,967],"reversed_draw_order_pixel_difference":0},{
+"yaw":-1.5708,"pitch":1.5698,"visible_caps":15,"actual_cap_pixels":[986,1008,987,985,1007,1007,1024,1007,1008,1022,986,1008,985,987,1007],"reversed_draw_order_pixel_difference":0},{
+"yaw":0,"pitch":0.88,"visible_caps":15,"actual_cap_pixels":[814,823,810,821,887,827,835,825,838,901,811,822,812,824,886],"reversed_draw_order_pixel_difference":0},{
+"yaw":0,"pitch":1.25,"visible_caps":15,"actual_cap_pixels":[953,967,970,965,972,967,990,987,987,988,953,967,973,966,970],"reversed_draw_order_pixel_difference":0},{
+"yaw":0,"pitch":1.5698,"visible_caps":15,"actual_cap_pixels":[987,1008,986,985,1007,1007,1025,1007,1007,1022,986,1008,985,987,1007],"reversed_draw_order_pixel_difference":0},{
+"yaw":1.5708,"pitch":0.88,"visible_caps":15,"actual_cap_pixels":[812,826,812,809,827,822,833,822,822,835,885,900,885,888,900],"reversed_draw_order_pixel_difference":0},{
+"yaw":1.5708,"pitch":1.25,"visible_caps":15,"actual_cap_pixels":[952,971,952,953,971,969,990,969,970,990,955,968,955,953,966],"reversed_draw_order_pixel_difference":0},{
+"yaw":1.5708,"pitch":1.5698,"visible_caps":15,"actual_cap_pixels":[988,1008,987,985,1007,1007,1025,1007,1007,1022,986,1008,986,987,1007],"reversed_draw_order_pixel_difference":0},{
+"yaw":3.14159,"pitch":0.88,"visible_caps":15,"actual_cap_pixels":[887,821,814,817,814,899,837,827,834,830,885,820,811,820,816],"reversed_draw_order_pixel_difference":0},{
+"yaw":3.14159,"pitch":1.25,"visible_caps":15,"actual_cap_pixels":[962,970,964,971,967,981,989,984,988,988,961,970,966,973,967],"reversed_draw_order_pixel_difference":0},{
+"yaw":3.14159,"pitch":1.5698,"visible_caps":15,"actual_cap_pixels":[988,1008,987,985,1007,1007,1024,1007,1007,1022,986,1007,986,986,1007],"reversed_draw_order_pixel_difference":0}],"poses_all_caps_visible":12,"scope":"Independent CPU per-pixel native triangle depth audit; not WebGL/browser screenshot. Natural low-angle occlusion may occur."}

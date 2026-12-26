@@ -1,0 +1,117 @@
+[
+  {
+    "radius": 1.0,
+    "valid": true,
+    "solids": 1,
+    "volume_delta": 0.26396176609523536,
+    "added": 0,
+    "removed": 0.2640932533981948,
+    "raw": {
+      "triangles": 74519,
+      "vertices": 37237,
+      "duplicate": 0,
+      "degenerate": 1,
+      "boundary": 1,
+      "nonmanifold": 1,
+      "winding_conflicts": 0,
+      "components": 1,
+      "signed_volume_mm3": 12583.317678126798,
+      "downward_over_45_mm2": 330.7811171415857,
+      "near_horizontal_roof_mm2": 139.02284878036016,
+      "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+      "topology_pass": false
+    }
+  },
+  {
+    "radius": 0.8,
+    "valid": true,
+    "solids": 1,
+    "volume_delta": 0.1688775052807614,
+    "added": 0,
+    "removed": 0.16885867145992373,
+    "raw": {
+      "triangles": 74589,
+      "vertices": 37272,
+      "duplicate": 0,
+      "degenerate": 1,
+      "boundary": 1,
+      "nonmanifold": 1,
+      "winding_conflicts": 0,
+      "components": 1,
+      "signed_volume_mm3": 12583.413634236453,
+      "downward_over_45_mm2": 330.3557594136532,
+      "near_horizontal_roof_mm2": 139.02470206003198,
+      "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+      "topology_pass": false
+    }
+  },
+  {
+    "radius": 0.6,
+    "valid": true,
+    "solids": 1,
+    "volume_delta": 0.09505443179114081,
+    "added": 0,
+    "removed": 0.09506531501589899,
+    "raw": {
+      "triangles": 74771,
+      "vertices": 37363,
+      "duplicate": 0,
+      "degenerate": 1,
+      "boundary": 1,
+      "nonmanifold": 1,
+      "winding_conflicts": 0,
+      "components": 1,
+      "signed_volume_mm3": 12583.487604288166,
+      "downward_over_45_mm2": 330.4097824628701,
+      "near_horizontal_roof_mm2": 139.02458239452628,
+      "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+      "topology_pass": false
+    }
+  },
+  {
+    "radius": 0.4,
+    "valid": true,
+    "solids": 1,
+    "volume_delta": 0.04235604933819559,
+    "added": 0,
+    "removed": 0.04237082146341736,
+    "raw": {
+      "triangles": 74899,
+      "vertices": 37427,
+      "duplicate": 0,
+      "degenerate": 1,
+      "boundary": 1,
+      "nonmanifold": 1,
+      "winding_conflicts": 0,
+      "components": 1,
+      "signed_volume_mm3": 12583.541060090118,
+      "downward_over_45_mm2": 330.5331864981314,
+      "near_horizontal_roof_mm2": 139.02350871549896,
+      "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+      "topology_pass": false
+    }
+  },
+  {
+    "radius": 0.25,
+    "valid": true,
+    "solids": 1,
+    "volume_delta": 0.01661070785667107,
+    "added": 0,
+    "removed": 0.01661491431755935,
+    "raw": {
+      "triangles": 75345,
+      "vertices": 37650,
+      "duplicate": 0,
+      "degenerate": 1,
+      "boundary": 1,
+      "nonmanifold": 1,
+      "winding_conflicts": 0,
+      "components": 1,
+      "signed_volume_mm3": 12583.566716395879,
+      "downward_over_45_mm2": 330.41810888435896,
+      "near_horizontal_roof_mm2": 139.42312311327984,
+      "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+      "topology_pass": false
+    }
+  }
+]

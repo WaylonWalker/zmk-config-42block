@@ -1,0 +1,7 @@
+# Pinned libraries verified in the source-native CAD environment.
+numpy==2.3.5
+scipy==1.17.0
+vtk==9.3.1
+# Required only for native regression fixtures and exact V3 co-print STEP replay:
+cadquery==2.7.0
+cadquery-ocp==7.8.1.1.post1

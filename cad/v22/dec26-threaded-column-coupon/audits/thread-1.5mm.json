@@ -1,0 +1,189 @@
+{
+  "scope": "Native source-feature local threaded copper calibration; no full keyboard modification, no physical print/thread/solder or Durock pose certification",
+  "params": {
+    "width": 30.0,
+    "length": 53.0,
+    "height": 10.1,
+    "pitch": 19.0,
+    "tunnel_x": -11.2,
+    "tunnel_width": 1.5,
+    "tunnel_floor_z": 2.35,
+    "entry_extra_radius": 0.45,
+    "entry_length": 1.6,
+    "window_width": 2.8,
+    "window_right_x": -9.35,
+    "window_peak_clearance": 0.3,
+    "window_offset_y": 2.54,
+    "row_offset_y": 14.0,
+    "row_center_z": 0.9,
+    "row_radius": 1.0,
+    "branch_x": 6.9,
+    "branch_start_y": 6.0,
+    "branch_center_z": 0.8,
+    "mouth_width": 1.6,
+    "mouth_height": 1.25,
+    "guard_diameter": 0.8,
+    "bare_diameter": 0.511,
+    "protect_x_min": -9.2
+  },
+  "key_pitch_mm": 19.0,
+  "teardrop": {
+    "center_x": -11.2,
+    "center_z": 3.1,
+    "bottom_z": 2.35,
+    "peak_z": 4.1606601717798215,
+    "roof_angle_deg": 45,
+    "nominal_radial_wire_clearance_mm": 0.4945,
+    "guard_radial_clearance_mm": 0.35,
+    "row_roof_to_tunnel_floor_mm": 0.4500000000000002
+  },
+  "source_marker_expected_mm3": 0.0009817477042468104,
+  "source_marker_before_mm3": [
+    0.0009817477042468109,
+    0.0009817477042468091
+  ],
+  "source_marker_after_mm3": [
+    0.0009817477042468109,
+    0.0009817477042468091
+  ],
+  "protected_source_checks": [
+    {
+      "feature": "straight enclosed teardrop",
+      "protected_source_overlap_mm3": 0.0
+    },
+    {
+      "feature": "front flared entry",
+      "protected_source_overlap_mm3": 0.0
+    },
+    {
+      "feature": "rear flared entry",
+      "protected_source_overlap_mm3": 0.0
+    },
+    {
+      "feature": "local solder access window 1",
+      "protected_source_overlap_mm3": 0.0
+    },
+    {
+      "feature": "local solder access window 2",
+      "protected_source_overlap_mm3": 0.0
+    }
+  ],
+  "actual_full_continuous_guard_interference_mm3": 0.0,
+  "actual_nominal_Cu_interference_mm3": 0.0,
+  "actual_solder_windows": [
+    {
+      "key": 1,
+      "y_mm": -6.96,
+      "actual_window_to_native_existing_void_mm3": 3.01911216198331,
+      "underside_to_wire_guard_mm3": 0.0,
+      "window_to_outer_source_socket_guard_mm3": 0.0,
+      "window_to_continuous_wire_guard_overlap_mm3": 1.3010887110897524,
+      "estimated_physical_fork_tap_body_overlap_mm3": 0.280965016739572,
+      "terminal_scope": "Native outer socket approach connects existing source void; exact installed Durock terminal/photo pose unresolved. Physical solder tap fit only."
+    },
+    {
+      "key": 2,
+      "y_mm": 12.04,
+      "actual_window_to_native_existing_void_mm3": 3.0191121619833057,
+      "underside_to_wire_guard_mm3": 0.0,
+      "window_to_outer_source_socket_guard_mm3": 0.0,
+      "window_to_continuous_wire_guard_overlap_mm3": 1.3010887110900113,
+      "estimated_physical_fork_tap_body_overlap_mm3": 0.280965016739572,
+      "terminal_scope": "Native outer socket approach connects existing source void; exact installed Durock terminal/photo pose unresolved. Physical solder tap fit only."
+    }
+  ],
+  "actual_row_branch_guards_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "actual_column_vs_rows_guards_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "stages": [
+    {
+      "stage": "exact native V9a source",
+      "key_y": -9.5,
+      "removed_mm3": 1842.7024088471699
+    },
+    {
+      "stage": "exact native V9a source",
+      "key_y": 9.5,
+      "removed_mm3": 1787.4730984347116
+    },
+    {
+      "stage": "row trace",
+      "removed_mm3": 92.4860036015707
+    },
+    {
+      "stage": "row open mouth",
+      "removed_mm3": 2.7429215058782574
+    },
+    {
+      "stage": "row branch",
+      "removed_mm3": 19.67910239617595
+    },
+    {
+      "stage": "branch open mouth",
+      "removed_mm3": 0.2425885180964542
+    },
+    {
+      "stage": "row trace",
+      "removed_mm3": 92.4860013574762
+    },
+    {
+      "stage": "row open mouth",
+      "removed_mm3": 2.7429200252754526
+    },
+    {
+      "stage": "row branch",
+      "removed_mm3": 19.679262032752376
+    },
+    {
+      "stage": "branch open mouth",
+      "removed_mm3": 0.24258168692540494
+    },
+    {
+      "stage": "straight enclosed teardrop",
+      "removed_mm3": 100.0565459105801
+    },
+    {
+      "stage": "front flared entry",
+      "removed_mm3": 1.897369851176336
+    },
+    {
+      "stage": "rear flared entry",
+      "removed_mm3": 1.8973642859054962
+    },
+    {
+      "stage": "local solder access window 1",
+      "removed_mm3": 23.64253822588762
+    },
+    {
+      "stage": "local solder access window 2",
+      "removed_mm3": 23.642520559462355
+    }
+  ],
+  "source_material_removed_by_new_route_mm3": 151.1363388330119,
+  "raw": {
+    "body": {
+      "triangles": 76144,
+      "vertices": 38044,
+      "duplicate": 0,
+      "degenerate": 0,
+      "boundary": 0,
+      "nonmanifold": 0,
+      "winding_conflicts": 0,
+      "components": 1,
+      "signed_volume_mm3": 12048.837633987248,
+      "downward_over_45_mm2": 324.27437064958366,
+      "near_horizontal_roof_mm2": 138.89401467659056,
+      "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+      "topology_pass": true
+    }
+  }
+}

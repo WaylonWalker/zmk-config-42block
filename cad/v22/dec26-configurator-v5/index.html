@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>Porta John — Studio</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<header class="topbar">
+ <div class="brand"><span class="mark"><i></i><i></i><i></i></span><div><strong>porta<span>john</span></strong><small>NATIVE DESIGN STUDIO</small></div></div>
+ <div class="workspace-tag"><span class="status-dot"></span> Local CAD bench</div>
+ <div class="view-switch" role="group" aria-label="Render mode"><button id="fastTab" aria-pressed="true"><span>◎</span> Fast preview</button><button id="studioTab" aria-pressed="false"><span>◇</span> Studio</button></div>
+ <button class="icon-button info-button" id="infoButton" aria-label="About this proof" title="About this proof">i</button>
+</header>
+<main>
+ <aside class="inspector">
+  <div class="section-title"><span>01</span><h1>Design</h1></div>
+  <p class="intro">Choose your layout. Inspect the real geometry.</p>
+  <div class="category segmented" role="group" aria-label="Product"><button id="keyboardTab" class="active">Keyboard</button><button id="macroTab">Macropad</button></div>
+  <div id="keyboardControls">
+   <div class="field-label">Architecture</div>
+   <div class="segmented architecture" role="group" aria-label="Architecture"><button id="joined" class="active" aria-pressed="true">Joined</button><button id="split" aria-pressed="false">Split</button></div>
+  </div>
+  <div class="field-label" id="modelLabel">Layout</div>
+  <div id="models" class="model-grid" role="group" aria-label="Keyboard layouts"></div>
+  <div id="modelSummary" class="model-summary" aria-live="polite">
+   <div class="metric"><b id="keyCount">42</b><span>Keys</span></div><div class="metric"><b id="modelWidth">360</b><span>Width · mm</span></div><div class="metric"><b id="modelDepth">185</b><span>Depth · mm</span></div>
+  </div>
+  <details id="advanced" class="advanced"><summary>Fine adjustments <span>+</span></summary>
+   <section id="wideControls" hidden><label for="wideOffset">Shoulder opening / hand</label><select id="wideOffset"><option value="6">+6 mm</option><option value="9.5" selected>+9.5 mm</option><option value="12">+12 mm</option></select></section>
+   <section id="splitControls" hidden><label for="splitSpacing">Desk gap <output id="spacingValue">0 mm</output></label><input id="splitSpacing" type="range" min="-20" max="160" step="5" value="0"><label for="splitYaw">Desk angle <output id="yawValue">0°</output></label><input id="splitYaw" type="range" min="-15" max="30" step="1" value="0"><p>Rigid desk placement only. Native stock remains straight.</p></section>
+   <section id="renderSettings"><label for="material">Studio material</label><select id="material"><option value="graphite">Graphite</option><option value="ivory">Warm ivory</option><option value="teal">Deep teal</option></select><label for="quality">Studio quality</label><select id="quality"><option value="studio" selected>Studio · 1440 × 1020</option><option value="draft">Draft Cycles · 720 × 510</option></select></section>
+   <section id="buildScope"><label for="hand">Original42 build</label><select id="hand"><option value="both">Both hands</option><option value="right">Right hand · quicker</option><option value="left">Left hand · quicker</option></select></section>
+  </details>
+  <div class="proof-card"><span class="mini-label">CURRENT PROOF</span><b id="proofKind">Native upper well</b><p id="proofScope">Actual source-native bodies and caps. No electronics or full lower cuts.</p></div>
+  <div class="primary-actions">
+   <button id="build" class="primary" disabled><span>▧</span> <span id="buildLabel">Build upper seats</span><i>→</i></button>
+   <button id="download" class="secondary" disabled>Export native proof <span>↓</span></button>
+  </div>
+ </aside>
+ <section class="workbench">
+  <div class="workbench-head"><div><div class="eyebrow">WORKSPACE / <span id="familyName">ORIGINAL 42</span></div><h2 id="viewTitle">Porta John 42</h2><p id="viewSubtitle">Joined · Native rounded capwell review</p></div><div class="scene-chip" id="sceneChip"><span></span> <b>Native loading</b></div></div>
+  <div class="viewport" id="viewport">
+   <canvas id="view" tabindex="0" aria-label="Native CAD orbit viewport. Drag, scroll or use arrow keys."></canvas>
+   <img id="studioImage" hidden alt="Actual Blender Cycles render of the native review geometry">
+   <div class="viewport-badge" id="modeBadge"><span></span> FAST · NATIVE MESH</div>
+   <div class="loader" id="loader"><div class="loader-icon"></div><b id="loaderTitle">Opening native source</b><p id="loaderText">Building the real geometry, then loading it once.</p></div>
+   <div class="view-tools" id="viewTools" role="group" aria-label="Camera"><button data-camera="iso" class="selected" title="Isometric">Iso</button><button data-camera="top" title="Top">Top</button><button data-camera="front" title="Front">Front</button><span></span><button data-camera="fit" title="Fit view">Fit</button></div>
+   <div class="view-hint" id="viewHint">Drag to orbit <span>·</span> Scroll to zoom</div>
+   <div class="axis" aria-hidden="true"><i class="x">X</i><i class="y">Y</i><i class="z">Z</i></div>
+   <button id="renderNow" class="render-action" hidden>◇ Render actual studio</button>
+  </div>
+  <footer class="statusbar"><span id="stateIcon" class="state-icon">●</span><div><strong id="statusTitle">Preparing actual geometry</strong><small id="statusText">Native source only. No generated concept image.</small></div><span id="meshStats">—</span></footer>
+  <section id="output" class="output" hidden><div><h3>Native build output</h3><p id="outputScope"></p></div><div id="outputFiles"></div></section>
+ </section>
+</main>
+<dialog id="infoDialog"><form method="dialog"><button class="close" aria-label="Close">×</button><h2>What you are looking at</h2><p id="infoScope"></p><p><strong>Fast preview:</strong> directly tessellated native BRep parts and native cap instances. Cap height is provisional. The depth buffer resolves actual occlusion; it does not hide whole objects by guessed depth.</p><p><strong>Studio:</strong> the same pinned native geometry in Blender Cycles, with camera, light and materials. Not an AI image or manufacturing certificate.</p><p><strong>Build:</strong> original42 upper seats or the solid 1×3 sample. Other presets export native stock/well proof only until full switch and hardware integration is verified.</p><button class="primary">Close</button></form></dialog>
+<div id="announcement" class="sr-only" role="status" aria-live="polite"></div>
+<script src="/viewer.js"></script><script src="/app.js"></script>
+</body></html>

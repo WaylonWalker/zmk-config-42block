@@ -1,0 +1,76 @@
+{
+  "scope": "Actual native triangle independent per-pixel depth audit over all ten real HTTP source preview presets; not browser screenshot.",
+  "models": [
+    {
+      "model": "extended54-joined",
+      "caps": 54,
+      "poses": 12,
+      "poses_all_caps_visible": 12,
+      "max_reversed_draw_order_diff": 0
+    },
+    {
+      "model": "extended54-split",
+      "caps": 54,
+      "poses": 12,
+      "poses_all_caps_visible": 12,
+      "max_reversed_draw_order_diff": 0
+    },
+    {
+      "model": "macro15",
+      "caps": 15,
+      "poses": 12,
+      "poses_all_caps_visible": 12,
+      "max_reversed_draw_order_diff": 0
+    },
+    {
+      "model": "macro3",
+      "caps": 3,
+      "poses": 12,
+      "poses_all_caps_visible": 12,
+      "max_reversed_draw_order_diff": 0
+    },
+    {
+      "model": "macro9",
+      "caps": 9,
+      "poses": 12,
+      "poses_all_caps_visible": 12,
+      "max_reversed_draw_order_diff": 0
+    },
+    {
+      "model": "narrow36-joined",
+      "caps": 36,
+      "poses": 12,
+      "poses_all_caps_visible": 12,
+      "max_reversed_draw_order_diff": 0
+    },
+    {
+      "model": "original42",
+      "caps": 42,
+      "poses": 12,
+      "poses_all_caps_visible": 12,
+      "max_reversed_draw_order_diff": 0
+    },
+    {
+      "model": "original42-split",
+      "caps": 42,
+      "poses": 12,
+      "poses_all_caps_visible": 12,
+      "max_reversed_draw_order_diff": 0
+    },
+    {
+      "model": "split36-split",
+      "caps": 36,
+      "poses": 12,
+      "poses_all_caps_visible": 12,
+      "max_reversed_draw_order_diff": 0
+    },
+    {
+      "model": "wide36-joined-9p5",
+      "caps": 36,
+      "poses": 12,
+      "poses_all_caps_visible": 12,
+      "max_reversed_draw_order_diff": 0
+    }
+  ],
+  "total_poses": 120
+}

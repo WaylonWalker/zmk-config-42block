@@ -1,0 +1,14 @@
+{
+"cap_count":3,"actual_instances":4,"shared_assets":2,"poses":[{
+"yaw":-1.5708,"pitch":0.88,"visible_caps":3,"actual_cap_pixels":[3455,3478,3456],"reversed_draw_order_pixel_difference":0},{
+"yaw":-1.5708,"pitch":1.25,"visible_caps":3,"actual_cap_pixels":[4629,4664,4629],"reversed_draw_order_pixel_difference":0},{
+"yaw":-1.5708,"pitch":1.5698,"visible_caps":3,"actual_cap_pixels":[5095,5134,5095],"reversed_draw_order_pixel_difference":0},{
+"yaw":0,"pitch":0.88,"visible_caps":3,"actual_cap_pixels":[4192,4196,3449],"reversed_draw_order_pixel_difference":0},{
+"yaw":0,"pitch":1.25,"visible_caps":3,"actual_cap_pixels":[4963,4924,4675],"reversed_draw_order_pixel_difference":0},{
+"yaw":0,"pitch":1.5698,"visible_caps":3,"actual_cap_pixels":[5094,5094,5093],"reversed_draw_order_pixel_difference":0},{
+"yaw":1.5708,"pitch":0.88,"visible_caps":3,"actual_cap_pixels":[3481,3510,3479],"reversed_draw_order_pixel_difference":0},{
+"yaw":1.5708,"pitch":1.25,"visible_caps":3,"actual_cap_pixels":[4673,4702,4673],"reversed_draw_order_pixel_difference":0},{
+"yaw":1.5708,"pitch":1.5698,"visible_caps":3,"actual_cap_pixels":[5092,5134,5092],"reversed_draw_order_pixel_difference":0},{
+"yaw":3.14159,"pitch":0.88,"visible_caps":3,"actual_cap_pixels":[3449,4196,4191],"reversed_draw_order_pixel_difference":0},{
+"yaw":3.14159,"pitch":1.25,"visible_caps":3,"actual_cap_pixels":[4675,4924,4961],"reversed_draw_order_pixel_difference":0},{
+"yaw":3.14159,"pitch":1.5698,"visible_caps":3,"actual_cap_pixels":[5094,5094,5095],"reversed_draw_order_pixel_difference":0}],"poses_all_caps_visible":12,"scope":"Independent CPU per-pixel native triangle depth audit; not WebGL/browser screenshot. Natural low-angle occlusion may occur."}

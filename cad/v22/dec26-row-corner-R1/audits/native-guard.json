@@ -1,0 +1,136 @@
+[
+  {
+    "name": "R1-native-loft-ruled",
+    "source_tool_bounds": [
+      116.16755941899001,
+      118.20000010000001,
+      55.96755941899,
+      58.0000001,
+      -0.040000100000000004,
+      1.8300001000000001
+    ],
+    "native_removed_material_volume_mm3": 0.26291326918915436,
+    "nominal_body_delta_mm3": 0.2629197252790618,
+    "changed_solids": 1,
+    "changed_bounds": [
+      116.63588979435,
+      118.20000010000001,
+      56.435889794352214,
+      58.0000001,
+      -1.0000088429263911e-07,
+      1.641206063192329
+    ],
+    "actual_body_added_mm3": 0,
+    "upper_tool_overlap_mm3": 0.0,
+    "actual_upper_before_mm3": 9588.547159420888,
+    "actual_upper_after_mm3": 9588.547160323478,
+    "source_key_footprint_cut_overlap_mm3": [
+      0.0,
+      0.0
+    ],
+    "actual_changed_to_V9a_void_overlap_mm3": [
+      0,
+      0.0
+    ],
+    "actual_changed_min_distance_to_V9a_mm": [
+      3.1584145449943373,
+      3.9812365180325195
+    ],
+    "marker_expected_mm3": 0.0009817477042467775,
+    "marker_before_mm3": [
+      0.0009817477042467985,
+      0.0009817477042467983
+    ],
+    "marker_after_mm3": [
+      0.0009817477042467985,
+      0.0009817477042467983
+    ],
+    "row_guard_old_mm3": [
+      0,
+      0,
+      0
+    ],
+    "row_guard_new_mm3": [
+      0,
+      0,
+      0
+    ],
+    "bare_old_mm3": [
+      0,
+      0,
+      0
+    ],
+    "bare_new_mm3": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "name": "R1-native-loft-smooth",
+    "source_tool_bounds": [
+      116.12895160137316,
+      118.20257719318768,
+      55.92895160153956,
+      58.002577193188245,
+      -0.04000010000000001,
+      1.8300001000000097
+    ],
+    "native_removed_material_volume_mm3": 0.30710235615858567,
+    "nominal_body_delta_mm3": 0.30723274584488536,
+    "changed_solids": 1,
+    "changed_bounds": [
+      116.59626910593325,
+      118.20000009999957,
+      56.39626909994005,
+      58.00000009999975,
+      -1.0000088429263911e-07,
+      1.8181344698966966
+    ],
+    "actual_body_added_mm3": 0,
+    "upper_tool_overlap_mm3": 0.0,
+    "actual_upper_before_mm3": 9588.547159420888,
+    "actual_upper_after_mm3": 9588.547160323478,
+    "source_key_footprint_cut_overlap_mm3": [
+      0.0,
+      0.0
+    ],
+    "actual_changed_to_V9a_void_overlap_mm3": [
+      0,
+      0.0
+    ],
+    "actual_changed_min_distance_to_V9a_mm": [
+      3.154019027386954,
+      3.6529224851217355
+    ],
+    "marker_expected_mm3": 0.0009817477042467775,
+    "marker_before_mm3": [
+      0.0009817477042467985,
+      0.0009817477042467983
+    ],
+    "marker_after_mm3": [
+      0.0009817477042467985,
+      0.0009817477042467983
+    ],
+    "row_guard_old_mm3": [
+      0,
+      0,
+      0
+    ],
+    "row_guard_new_mm3": [
+      0,
+      0,
+      0
+    ],
+    "bare_old_mm3": [
+      0,
+      0,
+      0
+    ],
+    "bare_new_mm3": [
+      0,
+      0,
+      0
+    ]
+  }
+]

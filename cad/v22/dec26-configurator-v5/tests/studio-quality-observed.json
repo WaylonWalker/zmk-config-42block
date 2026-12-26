@@ -1,0 +1,21 @@
+{
+  "mode": "studio",
+  "camera": "iso",
+  "scene_sha256": "f3e4a63127446e760e4e8eea0786cb0677985fcc1d7bac0efbd0b833045c2d2a",
+  "scope": "Native joined three-piece stock, native rounded capwell and 1mm rim; provisional native cap poses. No repeated switch cuts, USB/controller, wiring, M4, or physical fit certification.",
+  "variant": "original42-joined",
+  "instance_count": 45,
+  "triangles_instances": 1434922,
+  "native_mesh_only": true,
+  "assembly_fit_certified": false,
+  "transparent_studio": true,
+  "render_denoising": false,
+  "camera_vector": [
+    1.15,
+    -2.35,
+    2.12
+  ],
+  "orthographic_scale": 1.2589898109436035,
+  "native_framing_span_mm": 360.0,
+  "note": "Workbench fast/diagnostic is opaque material shading; Cycles true transmission; no image generation or geometric alteration."
+}

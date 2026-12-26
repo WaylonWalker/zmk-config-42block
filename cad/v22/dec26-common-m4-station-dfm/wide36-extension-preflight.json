@@ -1,0 +1,77 @@
+{
+  "old_actual_native_equivalence": [
+    0.0,
+    0.0
+  ],
+  "tip_extra": 1.4,
+  "delta_volume": 4.926017280828817,
+  "key_bounding_circle_radius": 20.338242439847157,
+  "scope": "actual generated wide36 2mm plate and source stock+all36 key negative preflight, no full post-routing or actual source joint claim",
+  "rows": [
+    {
+      "x": -165,
+      "y": -93,
+      "hand": "left",
+      "delta_outside_source_stock": 0.0,
+      "insert_wall_outside_stock": 0.0,
+      "roof_guard_outside_stock": 0.0,
+      "key_hits": [],
+      "actual_max_cap_plate_overlap": 0.0,
+      "actual_native_max_cap_plate_overlap": 0.0,
+      "driver_plate_overlap": 0.0,
+      "bearing_max_head_mm2": 22.360599871190683
+    },
+    {
+      "x": -162.891461131602,
+      "y": 67,
+      "hand": "left",
+      "delta_outside_source_stock": 0.0,
+      "insert_wall_outside_stock": 0.0,
+      "roof_guard_outside_stock": 0.0,
+      "key_hits": [],
+      "actual_max_cap_plate_overlap": 0.0,
+      "actual_native_max_cap_plate_overlap": 0.0,
+      "driver_plate_overlap": 0.0,
+      "bearing_max_head_mm2": 22.360599871190672
+    },
+    {
+      "x": 165,
+      "y": -93,
+      "hand": "right",
+      "delta_outside_source_stock": 0.0,
+      "insert_wall_outside_stock": 0.0,
+      "roof_guard_outside_stock": 0.0,
+      "key_hits": [],
+      "actual_max_cap_plate_overlap": 0.0,
+      "actual_native_max_cap_plate_overlap": 0.0,
+      "driver_plate_overlap": 0.0,
+      "bearing_max_head_mm2": 22.360599871190683
+    },
+    {
+      "x": 162.891461131602,
+      "y": 67,
+      "hand": "right",
+      "delta_outside_source_stock": 0.0,
+      "insert_wall_outside_stock": 0.0,
+      "roof_guard_outside_stock": 0.0,
+      "key_hits": [],
+      "actual_max_cap_plate_overlap": 0.0,
+      "actual_native_max_cap_plate_overlap": 0.0,
+      "driver_plate_overlap": 0.0,
+      "bearing_max_head_mm2": 22.360599871190683
+    },
+    {
+      "x": 0,
+      "y": -4,
+      "hand": "center",
+      "delta_outside_source_stock": 0.0,
+      "insert_wall_outside_stock": 0.0,
+      "roof_guard_outside_stock": 0.0,
+      "key_hits": [],
+      "actual_max_cap_plate_overlap": 0.0,
+      "actual_native_max_cap_plate_overlap": 0.0,
+      "driver_plate_overlap": 0.0,
+      "bearing_max_head_mm2": 22.36059987119062
+    }
+  ]
+}

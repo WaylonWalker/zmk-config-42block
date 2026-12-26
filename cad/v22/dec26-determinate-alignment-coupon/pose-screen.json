@@ -1,0 +1,518 @@
+[
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": -0.1,
+    "base_dx": 0,
+    "collision": 0.5580000000000002
+  },
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": -0.1,
+    "base_dx": 0.3,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": -0.1,
+    "base_dx": 0.5,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": -0.15,
+    "base_dx": 0,
+    "collision": 3.848486842105424
+  },
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": -0.15,
+    "base_dx": 0.3,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": -0.15,
+    "base_dx": 0.5,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": 0.1,
+    "base_dx": 0,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": 0.1,
+    "base_dx": 0.3,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": 0.1,
+    "base_dx": 0.5,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": 0.15,
+    "base_dx": 0,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": 0.15,
+    "base_dx": 0.3,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "X",
+    "delta": 0.15,
+    "base_dx": 0.5,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": -0.1,
+    "base_dx": 0,
+    "collision": 0.2429999999999991
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": -0.1,
+    "base_dx": 0.3,
+    "collision": 0.2429999999999991
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": -0.1,
+    "base_dx": 0.5,
+    "collision": 0.2429999999999991
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": -0.15,
+    "base_dx": 0,
+    "collision": 0.3645000000000008
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": -0.15,
+    "base_dx": 0.3,
+    "collision": 0.3645000000000008
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": -0.15,
+    "base_dx": 0.5,
+    "collision": 0.3645000000000008
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": 0.1,
+    "base_dx": 0,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": 0.1,
+    "base_dx": 0.3,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": 0.1,
+    "base_dx": 0.5,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": 0.15,
+    "base_dx": 0,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": 0.15,
+    "base_dx": 0.3,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Y",
+    "delta": 0.15,
+    "base_dx": 0.5,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": -0.1,
+    "base_dx": 0,
+    "collision": 0.32199999999999956
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": -0.1,
+    "base_dx": 0.3,
+    "collision": 0.18399999999999975
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": -0.1,
+    "base_dx": 0.5,
+    "collision": 0.09199999999999965
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": -0.15,
+    "base_dx": 0,
+    "collision": 0.4830000000000002
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": -0.15,
+    "base_dx": 0.3,
+    "collision": 0.2760000000000005
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": -0.15,
+    "base_dx": 0.5,
+    "collision": 0.1379999999999999
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": 0.1,
+    "base_dx": 0,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": 0.1,
+    "base_dx": 0.3,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": 0.1,
+    "base_dx": 0.5,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": 0.15,
+    "base_dx": 0,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": 0.15,
+    "base_dx": 0.3,
+    "collision": 0.0
+  },
+  {
+    "type": "linear",
+    "axis": "Z",
+    "delta": 0.15,
+    "base_dx": 0.5,
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "yaw",
+    "angle": -0.5,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "yaw",
+    "angle": -0.5,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "yaw",
+    "angle": 0.5,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "yaw",
+    "angle": 0.5,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "yaw",
+    "angle": -1.0,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "yaw",
+    "angle": -1.0,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "yaw",
+    "angle": 1.0,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "yaw",
+    "angle": 1.0,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "pitch",
+    "angle": -0.5,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "pitch",
+    "angle": -0.5,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "pitch",
+    "angle": 0.5,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "pitch",
+    "angle": 0.5,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "pitch",
+    "angle": -1.0,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "pitch",
+    "angle": -1.0,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "pitch",
+    "angle": 1.0,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "pitch",
+    "angle": 1.0,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "roll",
+    "angle": -0.5,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "roll",
+    "angle": -0.5,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "roll",
+    "angle": 0.5,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "roll",
+    "angle": 0.5,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "roll",
+    "angle": -1.0,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.2170290338176571
+  },
+  {
+    "type": "rotation",
+    "axis": "roll",
+    "angle": -1.0,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 9.201088488033804e-06
+  },
+  {
+    "type": "rotation",
+    "axis": "roll",
+    "angle": 1.0,
+    "offset": [
+      0.5,
+      0.2,
+      0.15
+    ],
+    "collision": 0.0
+  },
+  {
+    "type": "rotation",
+    "axis": "roll",
+    "angle": 1.0,
+    "offset": [
+      1.0,
+      0.25,
+      0.25
+    ],
+    "collision": 0.0
+  }
+]

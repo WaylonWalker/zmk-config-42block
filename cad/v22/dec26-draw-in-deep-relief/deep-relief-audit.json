@@ -1,0 +1,83 @@
+{
+  "scope": "Optional 1.2mm axial straight relief only; center unchanged, test physical insert dimensions first",
+  "params": {
+    "angle": 45.0,
+    "sx": -9.40685424949,
+    "sz": 5.8,
+    "grip": 4.0,
+    "insert_len": 4.0,
+    "insert_od": 6.3,
+    "tip_relief": 1.2,
+    "head_r": 3.5,
+    "head_h": 4.0,
+    "access_r": 4.25,
+    "shaft_r": 2.8,
+    "pilot_r": 2.8,
+    "wall": 1.35,
+    "clearance": 0.25,
+    "reach": 9.95,
+    "h": 23.0,
+    "half_x": 22.5,
+    "right_x": 12.0,
+    "half_y": 9.0,
+    "seam_gap": 0.1,
+    "datum_y": 5.45
+  },
+  "raw": {
+    "triangles": 13354,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding": 0,
+    "components": 1,
+    "volume": 6465.823034412311,
+    "pass": true
+  },
+  "full_diameter_screw_extra_1p2_offset_checks_mm3": [
+    [
+      -0.35,
+      -0.35,
+      0.0
+    ],
+    [
+      -0.35,
+      0,
+      0.0
+    ],
+    [
+      -0.35,
+      0.35,
+      0.0
+    ],
+    [
+      0,
+      -0.35,
+      0.0
+    ],
+    [
+      0,
+      0,
+      0.0
+    ],
+    [
+      0,
+      0.35,
+      0.0
+    ],
+    [
+      0.35,
+      -0.35,
+      0.0
+    ],
+    [
+      0.35,
+      0,
+      0.0
+    ],
+    [
+      0.35,
+      0.35,
+      0.0
+    ]
+  ]
+}

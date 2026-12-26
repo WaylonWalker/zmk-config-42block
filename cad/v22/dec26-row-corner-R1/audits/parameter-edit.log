@@ -1,0 +1,4 @@
+1.0 tool 0.9673710863304388 removed 0.2629177574599453
+{'triangles': 74434, 'vertices': 37195, 'duplicate': 0, 'degenerate': 0, 'boundary': 0, 'nonmanifold': 0, 'winding_conflicts': 0, 'components': 1, 'signed_volume_mm3': 12583.317290187553, 'downward_over_45_mm2': 330.90687966941846, 'near_horizontal_roof_mm2': 139.02284878036014, 'scope': 'exact raw topology and normal screen; not exhaustive crossings or slicer certification', 'topology_pass': True}
+0.8 tool 0.7341576552514799 removed 0.16217727061666665
+{'triangles': 74410, 'vertices': 37183, 'duplicate': 0, 'degenerate': 0, 'boundary': 0, 'nonmanifold': 0, 'winding_conflicts': 0, 'components': 1, 'signed_volume_mm3': 12583.417703488949, 'downward_over_45_mm2': 330.7525679879342, 'near_horizontal_roof_mm2': 139.02284878036014, 'scope': 'exact raw topology and normal screen; not exhaustive crossings or slicer certification', 'topology_pass': True}
