@@ -39,3 +39,10 @@ reference geometry is needed for these native builds, and none of these checks
 establish reference fidelity, physical fit or print success.
 
 See [review implementation and limits](../../cad/v22/swarm-review/README.md).
+
+The follow-up also supports `macro9-usb`, `macro9-wireless-modular`,
+`battery-exit` and `configurator-coupon`. Macro9 assembly STEP covers the
+nominal housing only, with world STLs for review and separately named
+print-pose STLs. The configurator proof drives two real local HTTP jobs,
+measures both exported meshes and native solids, and renders the 24 mm pitch
+coupon in the product gallery. Both producers run headlessly from the checkout.

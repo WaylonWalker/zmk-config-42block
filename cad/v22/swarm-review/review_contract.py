@@ -11,7 +11,7 @@ MACRO9_PARTS = {
 BATTERY_EXIT_LEADS = ("battery-negative-direct", "battery-positive-feed")
 BATTERY_EXIT_MODELS = ("guard", "nominal")
 TARGETS = ("joined42", "joined36-compact", "joined36-narrow", "macro15", "calibration",
-           *MACRO9_PARTS, "battery-exit")
+           *MACRO9_PARTS, "battery-exit", "configurator-coupon")
 PARTS = ("left", "right", "center")
 MACRO_PARTS = ("case", "bottom-cover", "battery-door")
 GAP_TAGS = ("0p15", "0p2", "0p25")
@@ -61,6 +61,9 @@ def expected_geometry(target):
         out["cad/mechanical-housing-assembly.step"] = Model(
             "step", 2 if target == "macro9-usb" else 4,
         )
+    elif target == "configurator-coupon":
+        for pitch in (21, 24):
+            pair(f"cad/pitch-{pitch}")
     elif target == "battery-exit":
         for model in BATTERY_EXIT_MODELS:
             out[f"cad/battery-exit-{model}.step"] = Model("step", 2)

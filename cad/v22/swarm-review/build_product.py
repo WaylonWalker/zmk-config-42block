@@ -64,6 +64,10 @@ PRODUCTS = {
         "Nine native cuts and nominal four-body wireless mechanical housing assembly",
         9, "Installed controller, retention, battery clearance, insulation and physical fit.",
     ),
+    "configurator-coupon": Product(
+        "Studio HTTP regeneration of two-key rounded native coupons at 21 and 24 mm pitch",
+        2, "Whole-layout editability and physical fit require separate qualification.",
+    ),
     "battery-exit": Product(
         "Source-only Macro15 battery exit clearance fixture",
         None, "Nominal jacket clearance is 0.10 mm. Actual jacket OD, assembly and service remain open.",
@@ -108,6 +112,7 @@ class Build:
         self.models = {}
         self.step_only = {}
         self.renders = []
+        self.parameters = {}
         self.producer_report = output / "validation" / "producer"
         self.producer_report.mkdir(parents=True)
         (output / "logs").mkdir()
@@ -260,6 +265,31 @@ class Build:
             "offsets": {path.name: [0, 0, -20 * i] for i, path in enumerate(self.renders)},
         })
 
+    def configurator_coupon(self):
+        source = self.scratch / "configurator"
+        self.run("native-loopback-coupon", [
+            "python", "cad/v22/dec26-configurator-compact-candidate/tests/verify_coupon.py",
+            "--out", source,
+        ])
+        proof = read_json(source / "verification.json")
+        pitches = [row["pitch_mm"] for row in proof["builds"]]
+        if pitches != [21, 24] or len(proof["rejected_requests"]) != 6:
+            raise ValueError("Configurator did not produce both tested native pitches")
+        for row in proof["builds"]:
+            pitch = row["pitch_mm"]
+            folder = source / f"pitch-{pitch}"
+            if (sha256(folder / "plate.step") != row["step_sha256"]
+                    or sha256(folder / "plate.stl") != row["raw_topology"]["sha256"]):
+                raise ValueError(f"Configurator HTTP result does not match pitch {pitch} proof")
+            mesh = self.add_model(folder, "plate", target=f"pitch-{pitch}")
+            copy_file(folder / "input.json", self.producer_report / f"pitch-{pitch}-input.json")
+            if pitch == 24:
+                self.renders.append(mesh)
+        self.parameters.update(pitch_mm=pitches, gallery_pitch_mm=24)
+        copy_file(source / "verification.json", self.producer_report / "http-verification.json")
+        copy_file(source / "server.log", self.output / "logs/configurator-server.log")
+        self.render_world_parts()
+
     def battery_exit(self):
         source = self.scratch / "battery-exit"
         self.run("battery-exit", ["python", "cad/v22/swarm-mechanical/battery_exit.py", "--output", source])
@@ -408,7 +438,7 @@ class Build:
         write_json(self.output / "parameters.json", asdict(self.spec) | {
             "product": self.target, "units": "mm", "geometry_variant": "pinned source defaults",
             "source_only": True,
-        })
+        } | self.parameters)
         files = {p.relative_to(self.output).as_posix(): sha256(p)
                  for p in sorted(self.output.rglob("*")) if p.is_file()}
         write_json(self.output / "manifest.json", {

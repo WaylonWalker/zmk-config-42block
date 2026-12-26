@@ -10,6 +10,7 @@ on:
       - 'cad/v22/swarm-products/**'
       - 'cad/v22/swarm-render/**'
       - 'cad/v22/swarm-mechanical/**'
+      - 'cad/v22/dec26-configurator-compact-candidate/**'
       - 'cad/v22/overnight-mesh-qa/**'
       - 'cad/v22/overnight-component-contract/**'
       - 'cad/v22/native-gallery-ci/**'
@@ -18,7 +19,7 @@ on:
       target:
         description: Native source-only product review
         type: choice
-        options: [all, smoke, joined42, joined36-compact, joined36-narrow, macro15, calibration, macro9-usb, macro9-wireless-modular, battery-exit]
+        options: [all, smoke, joined42, joined36-compact, joined36-narrow, macro15, calibration, macro9-usb, macro9-wireless-modular, battery-exit, configurator-coupon]
         default: all
 
 permissions:
