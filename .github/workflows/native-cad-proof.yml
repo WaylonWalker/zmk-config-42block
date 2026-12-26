@@ -12,6 +12,7 @@ on:
     paths:
       - 'cad/v22/**'
       - '.github/workflows/native-cad-proof.yml'
+      - '.github/workflows/native-cad-proof-release-draft.yml'
 
 permissions:
   contents: read
@@ -76,3 +77,136 @@ jobs:
         run: |
           echo "## Native Porta John proof" >> "$GITHUB_STEP_SUMMARY"
           echo "Generated native CAD pieces and standard top, underside, isometric and real section images are in this run's artifacts. This validates the scoped proof, not a production keyboard or physical support-free print." >> "$GITHUB_STEP_SUMMARY"
+
+  gallery-variants:
+    name: Native gallery / ${{ matrix.variant }}
+    if: ${{ inputs.scope != 'smoke' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [joined36-wide, joined36-narrow, joined36-compact, joined54, split36, split42, split54]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: cad/v22/native-proof-ci/requirements.txt
+      - run: python -m pip install -r cad/v22/native-proof-ci/requirements.txt
+      - name: Rebuild actual scoped variant from native source and validate/render
+        run: python cad/v22/native-gallery-ci/build_variant.py "${{ matrix.variant }}" --output gallery-out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gallery-${{ matrix.variant }}
+          path: gallery-out/
+          if-no-files-found: error
+          retention-days: 14
+
+  gallery-canonical:
+    name: Native gallery / joined42 full lower population
+    if: ${{ inputs.scope != 'smoke' }}
+    needs: build-native
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: native-proof-*
+          path: proof-input
+          merge-multiple: true
+      - name: Validate same-run full native parts and create gallery proof
+        run: python cad/v22/native-gallery-ci/build_variant.py joined42 --canonical-input proof-input --output gallery-out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gallery-joined42
+          path: gallery-out/
+          if-no-files-found: error
+          retention-days: 14
+
+  publish-gallery:
+    name: Update stable last-successful native gallery
+    # A failed individual variant cannot overwrite its previously valid render.
+    if: ${{ always() && !cancelled() && inputs.scope != 'smoke' && github.ref == 'refs/heads/feat/portajohn-v22-native' }}
+    needs: [gallery-variants, gallery-canonical]
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    concurrency:
+      group: native-cad-gallery-publish
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          path: source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+      - name: Test gallery validation and retention
+        run: python source/cad/v22/native-gallery-ci/test_gallery.py -v
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: gallery-*
+          path: incoming
+          merge-multiple: false
+      - name: Validate and publish PNG-only generated branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          src="$GITHUB_WORKSPACE/source"
+          gallery="$RUNNER_TEMP/gallery-tree"
+          branch=refs/heads/cad-gallery
+          # Never replace current gallery with an older queued source build.
+          latest() { git -C "$src" ls-remote origin "$GITHUB_REF" | cut -f1; }
+          if [ "$(latest)" != "$GITHUB_SHA" ]; then echo 'Source moved; skip stale gallery'; exit 0; fi
+          if git -C "$src" ls-remote --exit-code --heads origin cad-gallery >/dev/null; then
+            git -C "$src" fetch --depth=1 origin "$branch:refs/remotes/origin/cad-gallery"
+            git -C "$src" worktree add --detach "$gallery" refs/remotes/origin/cad-gallery
+          else
+            git -C "$src" worktree add --detach "$gallery" "$GITHUB_SHA"
+            git -C "$gallery" checkout --orphan generated-cad-gallery
+            git -C "$gallery" rm -rf .
+          fi
+          # Keep the generated branch free from unexpected user/source files.
+          if git -C "$gallery" ls-files | grep -Ev '^(README\.md|gallery\.png|index\.json|(joined42|joined36-wide|joined36-narrow|joined36-compact|joined54|split36|split42|split54)/(manifest\.json|top\.png|bottom\.png|iso\.png))$'; then
+            echo 'Unexpected tracked gallery files; stop for review'; exit 1
+          fi
+          mkdir -p "$RUNNER_TEMP/release-json"
+          python - "$GITHUB_WORKSPACE/incoming" "$gallery" <<'PY' > "$RUNNER_TEMP/shas-to-check"
+          import pathlib,json,re,sys
+          paths=[*pathlib.Path(sys.argv[1]).glob('gallery-*/manifest.json'),*pathlib.Path(sys.argv[2]).glob('*/manifest.json')]
+          values=set()
+          for p in paths:
+              try:
+                  s=json.loads(p.read_text())['source_sha']
+                  if re.fullmatch('[0-9a-f]{40}',s):values.add(s)
+              except Exception:continue
+          print('\n'.join(sorted(values)))
+          PY
+          while read -r sha; do
+            [ -n "$sha" ] || continue
+            gh api "repos/$GITHUB_REPOSITORY/releases/tags/cad-proof-$sha" > "$RUNNER_TEMP/release-json/$sha.json" 2>/dev/null || rm -f "$RUNNER_TEMP/release-json/$sha.json"
+          done < "$RUNNER_TEMP/shas-to-check"
+          python "$src/cad/v22/native-gallery-ci/publish_gallery.py" --incoming "$GITHUB_WORKSPACE/incoming" --dest "$gallery" --sha "$GITHUB_SHA" --run-id "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --release-json-dir "$RUNNER_TEMP/release-json"
+          git -C "$gallery" config user.name 'github-actions[bot]'
+          git -C "$gallery" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C "$gallery" add -- README.md gallery.png index.json
+          for v in joined42 joined36-wide joined36-narrow joined36-compact joined54 split36 split42 split54; do
+            if [ -d "$gallery/$v" ] || [ -n "$(git -C "$gallery" ls-files -- "$v")" ]; then git -C "$gallery" add -A -- "$v"; fi
+          done
+          if git -C "$gallery" diff --cached --quiet; then echo 'Gallery already current'; exit 0; fi
+          git -C "$gallery" commit -m "CAD gallery: $GITHUB_SHA"
+          if [ "$(latest)" != "$GITHUB_SHA" ]; then echo 'Source moved; skip stale gallery'; exit 0; fi
+          git -C "$gallery" push origin "HEAD:$branch"
+          echo 'Verified CAD pictures and manifest published to cad-gallery; source branch unchanged.' >> "$GITHUB_STEP_SUMMARY"

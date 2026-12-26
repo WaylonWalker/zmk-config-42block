@@ -1,0 +1,115 @@
+"""Validate successful actual CAD outputs; update generated PNG-only gallery tree.
+No GitHub writes here. Workflow publishes the tree only after this passes.
+"""
+from pathlib import Path
+from variants import VARIANTS
+import argparse,hashlib,json,math,re,shutil,zipfile,importlib.util
+from PIL import Image,ImageDraw,ImageFont
+
+def read(p):return json.loads(p.read_text())
+def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def sha_ok(s):return isinstance(s,str) and bool(re.fullmatch('[0-9a-f]{40}',s))
+def checked(p,metadata):
+ if not p.is_file() or p.stat().st_size!=metadata['bytes'] or digest(p)!=metadata['sha256'] or p.name!=metadata['name']:raise ValueError('missing or mismatched '+str(p.name))
+def valid_manifest(m,expected_sha=None,expected_run=None):
+ name=m.get('variant');v=VARIANTS.get(name)
+ if not v or not sha_ok(m.get('source_sha')) or not str(m.get('run_id','')).isdigit():raise ValueError('invalid variant/source')
+ if expected_sha and m['source_sha']!=expected_sha:raise ValueError('source SHA mismatch')
+ if expected_run and m['run_id']!=expected_run:raise ValueError('source run mismatch')
+ if m.get('schema')!=1 or m.get('scope')!=v.scope or m.get('key_count')!=v.keys or m.get('lower_cuts')!=v.lower_cuts or m.get('caption')!=v.caption or m.get('title')!=v.title or m.get('size')!=v.size or m.get('artifact_name')!='gallery-'+name:raise ValueError('wrong geometry scope')
+ if not all(m.get(k) is True for k in ('source_only','raw_topology_pass','engineering_preview_only')) or set(m.get('meshes',{}))!=set(v.parts) or set(m.get('images',{}))!={'top','bottom','iso'}:raise ValueError('incomplete geometry or proof')
+ for h,d in m['meshes'].items():
+  if not isinstance(d['triangles'],int) or d['triangles']<=0:raise ValueError('invalid triangle count')
+  stem=h+'-full-lower' if v.scope=='full-lower' else h+'-representative' if h!='center' else 'center-unpopulated-stock'
+  if d['mesh']['name']!=stem+'.stl' or d['step']['name']!=stem+'.step' or d['audit']['name']!=h+'-raw.json':raise ValueError('wrong role/file scope')
+ expected_inputs=[m['meshes'][h]['mesh']['name'] for h in v.parts]+(['power-holder-installed.stl','power-grip-installed.stl'] if name=='joined42' else [])
+ if [q.get('name') for q in m.get('render_inputs',[])]!=expected_inputs:raise ValueError('wrong native render inputs')
+ expected=f'portajohn-{name}-{v.scope}-{m["source_sha"][:12]}-engineering-proof.zip'
+ if m['archive']['name']!=expected:raise ValueError('wrong proof archive scope')
+ return v
+
+def validate_images(p,m):
+ for key,d in m['images'].items():
+  f=p/(key+'.png');checked(f,d)
+  with Image.open(f) as im:
+   if im.format!='PNG' or im.width<600 or im.height<300:raise ValueError('bad render image')
+   im.verify()
+
+def audit_actual_raw(p):
+ src=Path(__file__).resolve().parent.parent/'native-proof-ci/raw_audit.py'
+ spec=importlib.util.spec_from_file_location('gallery_raw_audit',src);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m);return m.audit(p)
+
+def validate_artifact(p,sha,run):
+ m=read(p/'manifest.json');v=valid_manifest(m,sha,run);validate_images(p,m)
+ for h,d in m['meshes'].items():
+  for key in ('mesh','step','audit'):checked(p/d[key]['name'],d[key])
+  r=read(p/d['audit']['name']);keys=('duplicate','degenerate','boundary','nonmanifold','winding_conflicts')
+  if r.get('topology_pass') is not True or r.get('triangles')!=d['triangles'] or any(r.get(k)!=0 for k in keys) or r.get('components')!=1 or not r.get('signed_volume_mm3',0)>0:raise ValueError('bad raw topology evidence')
+  actual=audit_actual_raw(p/d['mesh']['name'])
+  if not actual['topology_pass'] or actual['triangles']!=d['triangles'] or any(actual[k]!=r[k] for k in (*keys,'components','vertices','triangles')):raise ValueError('actual STL topology differs from reported gate')
+ for d in m['render_inputs']:checked(p/d['name'],d)
+ archive=p/m['archive']['name'];checked(archive,m['archive'])
+ with zipfile.ZipFile(archive) as z:
+  if z.testzip() is not None or 'READ-FIRST.txt' not in z.namelist():raise ValueError('invalid proof archive')
+  for h,d in m['meshes'].items():
+   for key in ('mesh','step','audit'):
+    if hashlib.sha256(z.read(d[key]['name'])).hexdigest()!=d[key]['sha256']:raise ValueError('archive evidence mismatch')
+  for d in m['render_inputs']:
+   if hashlib.sha256(z.read(d['name'])).hexdigest()!=d['sha256']:raise ValueError('archive render input mismatch')
+ return m
+
+def public_asset_url(m,releases,repo):
+ p=releases/(m['source_sha']+'.json') if releases else None
+ if p is None or not p.is_file():return None
+ r=read(p);tag='cad-proof-'+m['source_sha'];name=m['archive']['name'];expected=f'https://github.com/{repo}/releases/download/{tag}/{name}'
+ if r.get('tag_name')!=tag or r.get('draft') is not False or r.get('prerelease') is not True:return None
+ for a in r.get('assets',[]):
+  if a.get('name')==name and a.get('browser_download_url')==expected and a.get('state')=='uploaded' and a.get('size')==m['archive']['bytes'] and a.get('digest')=='sha256:'+m['archive']['sha256']:return expected
+ return None
+
+def collect(incoming,dest,sha,run):
+ dest.mkdir(parents=True,exist_ok=True);rows={};bad={}
+ # Keep only previously validated gallery PNGs; never infer a build from a missing artifact.
+ for k in VARIANTS:
+  p=dest/k
+  if p.is_dir():
+   try:
+    m=read(p/'manifest.json');valid_manifest(m);validate_images(p,m);rows[k]=m
+   except Exception:shutil.rmtree(p)
+ for k in VARIANTS:
+  p=incoming/('gallery-'+k)
+  if not p.is_dir():continue
+  try:
+   m=validate_artifact(p,sha,run)
+   if m['variant']!=k:raise ValueError('artifact directory/variant mismatch')
+  except Exception as e:bad[k]=str(e);continue
+  q=dest/k;q.mkdir(exist_ok=True)
+  for f in ('manifest.json','top.png','bottom.png','iso.png'):shutil.copy2(p/f,q/f)
+  rows[k]=m
+ if not rows or not any(m['source_sha']==sha and m['run_id']==run for m in rows.values()):raise RuntimeError('no current successful variant; refuse gallery update')
+ return rows,bad
+
+def present(dest,rows,sha,repo,releases,bad):
+ ordered=[(k,rows[k]) for k in VARIANTS if k in rows];w=700;h=460;cols=2;img=Image.new('RGB',(cols*w,100+math.ceil(len(ordered)/cols)*h),'#101b27');d=ImageDraw.Draw(img)
+ font=lambda n,b=False:ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans'+('-Bold' if b else '')+'.ttf',n)
+ d.text((25,16),'PORTA JOHN · native CAD gallery',font=font(33,True),fill='#8de7d1');d.text((25,61),f'{len(ordered)}/{len(VARIANTS)} variants have verified renders · last evaluated {sha[:12]} · engineering previews',font=font(19),fill='#edf6fa')
+ md=['# Porta John native gallery','','Actual source-generated CAD. Engineering previews, not released print kits.','',f'Last evaluated source: [`{sha[:12]}`](https://github.com/{repo}/commit/{sha}). Each image names its own last successful source commit.','']
+ for i,(k,m) in enumerate(ordered):
+  x=(i%cols)*w;y=100+(i//cols)*h;v=VARIANTS[k];p=dest/k
+  d.rectangle((x+9,y+8,x+w-9,y+h-8),fill='#182837');d.text((x+22,y+18),v.title,font=font(23,True),fill='#8de7d1');d.text((x+22,y+48),f'{v.lower_cuts}/{v.keys} lower cuts · {m["source_sha"][:12]}'+(' · retained' if m['source_sha']!=sha else ''),font=font(17),fill='#edf6fa')
+  with Image.open(p/'iso.png') as im:
+   im.thumbnail((w-36,h-90));img.paste(im,(x+(w-im.width)//2,y+80))
+  md.extend([f'## {v.title}',f'![Actual native {v.title}](./{k}/iso.png)','','[Top](./'+k+'/top.png) · [Underside](./'+k+'/bottom.png) · [Proof manifest](./'+k+'/manifest.json)','',f'{v.size}. {v.caption}. Source [`{m["source_sha"][:12]}`](https://github.com/{repo}/commit/{m["source_sha"]})'+(' (retained last successful proof).' if m['source_sha']!=sha else '.'),''])
+  url=public_asset_url(m,releases,repo)
+  if url:md.append(f'[Download engineering proof STEP/STL ZIP]({url})')
+  else:md.append(f'[Actions run](https://github.com/{repo}/actions/runs/{m["run_id"]}) — artifact `{m["artifact_name"]}` (temporary; may expire). No published durable proof asset yet.')
+  md.append('')
+ missing=[VARIANTS[k].title for k in VARIANTS if k not in rows]
+ if missing:md.extend(['## No verified image yet',', '.join(missing)+'.',''])
+ md.extend(['Proof geometry, wiring and firmware are separate. A representative part must not be printed as a full keyboard.'])
+ img.save(dest/'gallery.png',optimize=True);(dest/'README.md').write_text('\n'.join(md)+'\n');(dest/'index.json').write_text(json.dumps(dict(schema=1,last_evaluated_source_sha=sha,available=list(rows),variants=rows,failed_current=bad),indent=2))
+
+def main():
+ ap=argparse.ArgumentParser();ap.add_argument('--incoming',type=Path,required=True);ap.add_argument('--dest',type=Path,required=True);ap.add_argument('--sha',required=True);ap.add_argument('--run-id',required=True);ap.add_argument('--repo',required=True);ap.add_argument('--release-json-dir',type=Path);a=ap.parse_args();rows,bad=collect(a.incoming,a.dest,a.sha,a.run_id);present(a.dest,rows,a.sha,a.repo,a.release_json_dir,bad)
+ print('verified gallery',len(rows),'failed',bad,flush=True)
+if __name__=='__main__':main()

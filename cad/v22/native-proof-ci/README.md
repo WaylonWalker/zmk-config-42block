@@ -19,7 +19,7 @@ asserted to be a known purchased electrical component.
   Manual `smoke` only cuts one complete lower key per hand, but still regenerates
   all upper seats, actual rim and seam-crossing center. It is clearly labeled.
 - GitHub Actions creates downloadable STEP/STL/JSON source proof logs plus PNG
-  render artifacts; no generated files committed, 14-day retention. Concurrent
+  render artifacts, 14-day retention. No generated CAD is committed to the source branch. Concurrent
   superseded runs may be cancelled so the newest checkpoint can finish.
 - Full wiring, nRF holder integration, hidden M4 fasteners, final covers,
   assembly clearance, split/variant hardware and physical printing remain
@@ -39,3 +39,5 @@ python cad/v22/native-proof-ci/render_proof.py --input proof-input --output proo
 
 The renderer needs a C++17 compiler and DejaVu Sans fonts. The CI workflow
 is independent from the existing firmware and Sculta validation workflows.
+
+The companion [native CAD gallery](../../../docs/cad-gallery.md) rebuilds other verified variant proof scopes from source, publishes only validated PNGs and metadata to a separate generated branch, and provides clearly labeled engineering proof downloads. A representative gallery variant contains three native lower cuts per hand, not a complete keyboard. Durable public assets require a separately reviewed draft prerelease.

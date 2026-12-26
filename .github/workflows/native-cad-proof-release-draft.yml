@@ -1,0 +1,54 @@
+name: Prepare CAD engineering proof release draft
+on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: Successful full Native Porta John CAD proof workflow run ID
+        required: true
+        type: string
+      confirm_draft:
+        description: Type DRAFT ENGINEERING PREVIEWS exactly (does not publish)
+        required: true
+        type: string
+permissions:
+  contents: write
+  actions: read
+jobs:
+  draft:
+    if: ${{ inputs.confirm_draft == 'DRAFT ENGINEERING PREVIEWS' && github.ref == 'refs/heads/feat/portajohn-v22-native' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      SOURCE_RUN: ${{ inputs.source_run_id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+      - name: Validate source run and download only generated gallery artifacts
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$SOURCE_RUN" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" > run.json
+          python - <<'PY' > source-sha
+          import json,re
+          r=json.load(open('run.json'))
+          assert r['path']=='.github/workflows/native-cad-proof.yml' and r['head_branch']=='feat/portajohn-v22-native' and r['status']=='completed' and r['conclusion']=='success'
+          assert re.fullmatch('[0-9a-f]{40}',r['head_sha']) and r['event'] in ('push','workflow_dispatch')
+          print(r['head_sha'])
+          PY
+          gh run download "$SOURCE_RUN" --pattern 'gallery-*' --dir incoming
+      - name: Verify each engineering proof archive and create unpublished draft
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha=$(cat source-sha)
+          python cad/v22/native-gallery-ci/release_draft.py --incoming incoming --sha "$sha" --run-id "$SOURCE_RUN" --output release-assets
+          tag="cad-proof-$sha"
+          # Never overwrite or publish an existing release. User reviews draft manually.
+          if gh release view "$tag" >/dev/null 2>&1; then echo 'Release/tag already exists; review it manually'; exit 1; fi
+          gh release create "$tag" release-assets/*.zip release-assets/proof-index.json --target "$sha" --draft --prerelease --latest=false --title "Porta John engineering previews ${sha:0:12}" --notes-file release-assets/RELEASE-NOTES.md
+          echo 'Unpublished release draft created. Nothing was published.' >> "$GITHUB_STEP_SUMMARY"
