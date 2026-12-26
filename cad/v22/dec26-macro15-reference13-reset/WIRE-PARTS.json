@@ -1,0 +1,28 @@
+{
+  "owner_confirmed_materials": {
+    "matrix_bare_bus": {
+      "product_description": "Craftwire 24 AWG round pure copper dead-soft",
+      "nominal_conductor_OD_mm": 0.511,
+      "insulation": "none; provide physical separation and insulation where required",
+      "mechanical_guard_OD_mm": 0.8
+    },
+    "flexible_insulated_lead": {
+      "product_description": "BNTECHGO 30 AWG silicone flexible lead",
+      "nominal_conductor_OD_mm": 0.255,
+      "actual_insulated_OD_mm": null,
+      "CAD_assumed_insulated_OD_mm": 0.7,
+      "mechanical_guard_OD_mm": 0.8,
+      "note": "Uncalibrated caliper readings do not establish actual outer diameter, and do not justify reducing source grooves. Confirm current rating and strain relief for power leads."
+    },
+    "diode": {
+      "owner_confirmed_type": "1N4148 axial glass",
+      "package_example": "DO-35",
+      "example_manufacturer_body_max_mm": {"diameter": 1.75, "length": 3.4},
+      "example_manufacturer_lead_max_OD_mm": 0.55,
+      "actual_bought_part_dimensions_verified": false,
+      "cathode_band": "toward row for col2row diode scanning",
+      "example_datasheet": "https://www.vishay.com/docs/81857/1n4148.pdf#page=3"
+    }
+  },
+  "electrical_scope": "Mechanical CAD and proposed topology only; exact switch terminal identity, actual board and connectors, permissible current and soldering require physical verification."
+}

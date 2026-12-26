@@ -12,3 +12,9 @@ The [CAD workflow](https://github.com/WaylonWalker/zmk-config-42block/actions/wo
 Durable files are only linked once an actual commit-addressed prerelease is published. The draft-release workflow is manual and creates a draft only; it does not automatically publish anything. An engineering preview is not a production keyboard kit. Firmware artifacts remain separate.
 
 Gallery images and metadata live on the `cad-gallery` branch, not the CAD source branch. Source branch updates happen only after successful rebuilds, and the gallery never commits STL/STEP binaries.
+
+## Full native compact and narrow variants
+
+The canonical proof workflow can build all three native components for Compact 289 and Narrow 322 from a same-run, source-commit/digest-bound native preparation artifact. Relevant source changes automatically enable the full-family jobs; manual dispatch can override this with `full_family`. Each component must pass every native key/marker or center crossover check and raw mesh topology. The gallery independently verifies the actual raw files, preparation and component hashes, and source evidence before showing a fully populated layout. The published native STEP is directly tessellated for the joined center only after strict directed native material equivalence; no mesh repair.
+
+A full successful layout supersedes its representative proof; later incomplete builds cannot downgrade it. The compact source proof includes the center hardware and shared route only, not final assembly/fastening. Narrow full lower population proves native key cuts and center crossovers, not variant hardware/wiring. Downloads remain engineering proofs, never production print certificates.

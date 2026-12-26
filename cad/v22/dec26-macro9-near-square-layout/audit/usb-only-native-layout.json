@@ -1,0 +1,106 @@
+{
+  "scope": "near-square source-stock/keyfield + actual positive pack and official-reference PCB envelope layout; not actual compact sled or electrical/print fit",
+  "params": {
+    "name": "usb-only-side-sled",
+    "width": 92.0,
+    "depth": 84.0,
+    "key_x": 9.0,
+    "key_y": 0.0,
+    "pitch": 19.0,
+    "base_h": 18.0,
+    "raise_keys": 0.0,
+    "battery": false
+  },
+  "assembled_external_mm": [
+    92.0,
+    84.0,
+    20.0
+  ],
+  "key_xy": [
+    [
+      -10.0,
+      -19.0
+    ],
+    [
+      9.0,
+      -19.0
+    ],
+    [
+      28.0,
+      -19.0
+    ],
+    [
+      -10.0,
+      0.0
+    ],
+    [
+      9.0,
+      0.0
+    ],
+    [
+      28.0,
+      0.0
+    ],
+    [
+      -10.0,
+      19.0
+    ],
+    [
+      9.0,
+      19.0
+    ],
+    [
+      28.0,
+      19.0
+    ]
+  ],
+  "actual_key_field_mm": [
+    60,
+    60
+  ],
+  "new_sled_guard_bounds_mm": [
+    -44.0000001,
+    -21.999999899999995,
+    -42.0000001,
+    -2.999999899999996,
+    -0.10000010000000356,
+    13.300000100000005
+  ],
+  "source_key_negative_sled_guard_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "key_well_sled_guard_overlap_mm3": 0.0,
+  "positive_pack": false,
+  "nine_key_raw": {
+    "triangles": 314066,
+    "vertices": 156933,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 94078.34829623294,
+    "topology_pass": true
+  },
+  "marker_volumes_mm3": [
+    0.0009817477042468011,
+    0.0009817477042468013,
+    0.0009817477042468104,
+    0.0009817477042468104,
+    0.0009817477042468107,
+    0.0009817477042468109,
+    0.0009817477042468109,
+    0.0009817477042468202,
+    0.0009817477042468202
+  ],
+  "first_nested_compound_cut_diagnostic_invalid": 959.5673629056984,
+  "board_group_bbox_containment": "all five true; see actual-source-board-bay14-audit.json. First nested compound cut diagnostic incorrectly returned full source compound volume and is not a true outside-material measurement."
+}

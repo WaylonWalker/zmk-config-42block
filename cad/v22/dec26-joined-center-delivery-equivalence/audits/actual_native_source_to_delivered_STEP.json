@@ -1,0 +1,15 @@
+{
+  "native_source_valid": true,
+  "parsed_delivered_STEP_valid": true,
+  "native_source_volume_mm3": 357045.2510078221,
+  "parsed_STEP_volume_mm3": 357045.25098406366,
+  "whole_exact_missing_mm3": 0.0,
+  "whole_exact_added_mm3": 0.0,
+  "delivered_STEP_sha256": "798b43b50f26190880aa19bf716a53e560daccedde868c7d508c7f45fbd45a60",
+  "absolute_volume_difference_mm3": 2.375844633206725e-05,
+  "relative_volume_difference": 6.65418354256356e-11,
+  "original_reproduced_delivery_sha256": "09b1eabd0404f607f3a3f4b166a95db0547c781c8407b150120558eb506e45d0",
+  "source_commit": "495f77f626d4ac7e5c917e2de34312b7db6b0be7",
+  "source_prep_artifact_sha256": "875767e15bf1fa1ea9c6f229a59371f4000d624e304c45b270c2f56e49e0b028",
+  "parsed_raw_gate": "0, 50102 triangles / 25053 vertices / no defects, same original tessellation settings"
+}

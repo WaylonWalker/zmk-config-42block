@@ -25,3 +25,20 @@ VARIANTS={
  'split42':Variant('Standalone split 42',42,('left','right'),'representative','dec26-slim-split','original42','147.84 × 173.78 mm each'),
  'split54':Variant('Standalone split 54',54,('left','right'),'representative','dec26-slim-split','extended54','147.84 × 192.78 mm each'),
 }
+
+# Full source-family proofs are explicit additional scopes, never a relabeling
+# of the existing representative artifact. Full hardware scope differs.
+@dataclass(frozen=True)
+class FullNativeVariant(Variant):
+    native_caption:str=''
+    @property
+    def caption(self):return self.native_caption
+FULL_NATIVE_VARIANTS={
+ 'joined36-compact':FullNativeVariant('Monoblock 36 compact candidate',36,('left','right','center'),'full-lower','dec26-compact-full-source-ci','joined36-compact289','289 × 185 mm','36/36 native lower cuts; center hardware and shared route proof, not final fastening/assembly'),
+ 'joined36-narrow':FullNativeVariant('Monoblock 36 narrow',36,('left','right','center'),'full-lower','dec26-joined-family-full-source-ci','narrow36','322 × 185 mm','36/36 native lower cuts; native center crossovers and rim, hardware/wiring not integrated'),
+}
+def variant_for_manifest(name,scope):
+    if scope=='full-lower' and name in FULL_NATIVE_VARIANTS:return FULL_NATIVE_VARIANTS[name]
+    return VARIANTS.get(name)
+def artifact_name_for(name,scope):
+    return ('gallery-full-' if scope=='full-lower' and name in FULL_NATIVE_VARIANTS else 'gallery-')+name

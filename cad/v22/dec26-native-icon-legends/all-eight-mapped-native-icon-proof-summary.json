@@ -1,0 +1,451 @@
+[
+  {
+    "position": 0,
+    "profile": "standard",
+    "firmware_labels": [
+      "Tab",
+      null,
+      null
+    ],
+    "native_icons": [
+      "ivory-legend-0.stl"
+    ],
+    "exact_material_reassembled_difference_mm3": [
+      0,
+      0
+    ],
+    "raw": [
+      {
+        "file": "cap-with-inlay-recess.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "ivory-legend-0.stl",
+        "connected_components": 2,
+        "expected_components": 2,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      }
+    ],
+    "icon_per_component_nozzle_screen": [
+      {
+        "file": "ivory-legend-0.stl",
+        "pass_each": {
+          "0.4": true,
+          "0.2": true
+        }
+      }
+    ]
+  },
+  {
+    "position": 11,
+    "profile": "standard",
+    "firmware_labels": [
+      "Bksp",
+      "Del",
+      null
+    ],
+    "native_icons": [
+      "ivory-legend-0.stl"
+    ],
+    "exact_material_reassembled_difference_mm3": [
+      0,
+      0
+    ],
+    "raw": [
+      {
+        "file": "cap-with-inlay-recess.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "ivory-legend-0.stl",
+        "connected_components": 2,
+        "expected_components": 2,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "teal-legend-1.stl",
+        "connected_components": 3,
+        "expected_components": 3,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      }
+    ],
+    "icon_per_component_nozzle_screen": [
+      {
+        "file": "ivory-legend-0.stl",
+        "pass_each": {
+          "0.4": true,
+          "0.2": true
+        }
+      }
+    ]
+  },
+  {
+    "position": 12,
+    "profile": "standard",
+    "firmware_labels": [
+      "Esc",
+      null,
+      null
+    ],
+    "native_icons": [
+      "ivory-legend-0.stl"
+    ],
+    "exact_material_reassembled_difference_mm3": [
+      0,
+      0
+    ],
+    "raw": [
+      {
+        "file": "cap-with-inlay-recess.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "ivory-legend-0.stl",
+        "connected_components": 2,
+        "expected_components": 2,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      }
+    ],
+    "icon_per_component_nozzle_screen": [
+      {
+        "file": "ivory-legend-0.stl",
+        "pass_each": {
+          "0.4": true,
+          "0.2": true
+        }
+      }
+    ]
+  },
+  {
+    "position": 17,
+    "profile": "standard",
+    "firmware_labels": [
+      "G",
+      "Esc",
+      "$"
+    ],
+    "native_icons": [
+      "teal-legend-1.stl"
+    ],
+    "exact_material_reassembled_difference_mm3": [
+      0,
+      0
+    ],
+    "raw": [
+      {
+        "file": "cap-with-inlay-recess.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "ivory-legend-0.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "teal-legend-1.stl",
+        "connected_components": 2,
+        "expected_components": 2,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "amber-legend-2.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      }
+    ],
+    "icon_per_component_nozzle_screen": [
+      {
+        "file": "teal-legend-1.stl",
+        "pass_each": {
+          "0.4": true,
+          "0.2": true
+        }
+      }
+    ]
+  },
+  {
+    "position": 18,
+    "profile": "standard",
+    "firmware_labels": [
+      "H",
+      "Tab",
+      "\u2212"
+    ],
+    "native_icons": [
+      "teal-legend-1.stl"
+    ],
+    "exact_material_reassembled_difference_mm3": [
+      0,
+      0
+    ],
+    "raw": [
+      {
+        "file": "cap-with-inlay-recess.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "ivory-legend-0.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "teal-legend-1.stl",
+        "connected_components": 2,
+        "expected_components": 2,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "amber-legend-2.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      }
+    ],
+    "icon_per_component_nozzle_screen": [
+      {
+        "file": "teal-legend-1.stl",
+        "pass_each": {
+          "0.4": true,
+          "0.2": true
+        }
+      }
+    ]
+  },
+  {
+    "position": 19,
+    "profile": "standard",
+    "firmware_labels": [
+      "J",
+      "Bksp",
+      "4"
+    ],
+    "native_icons": [
+      "teal-legend-1.stl"
+    ],
+    "exact_material_reassembled_difference_mm3": [
+      0,
+      0
+    ],
+    "raw": [
+      {
+        "file": "cap-with-inlay-recess.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "ivory-legend-0.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "teal-legend-1.stl",
+        "connected_components": 2,
+        "expected_components": 2,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "amber-legend-2.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      }
+    ],
+    "icon_per_component_nozzle_screen": [
+      {
+        "file": "teal-legend-1.stl",
+        "pass_each": {
+          "0.4": true,
+          "0.2": true
+        }
+      }
+    ]
+  },
+  {
+    "position": 36,
+    "profile": "saddle",
+    "firmware_labels": [
+      "GUI",
+      "Bksp",
+      null
+    ],
+    "native_icons": [
+      "teal-legend-1.stl"
+    ],
+    "exact_material_reassembled_difference_mm3": [
+      0,
+      0
+    ],
+    "raw": [
+      {
+        "file": "cap-with-inlay-recess.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "ivory-legend-0.stl",
+        "connected_components": 3,
+        "expected_components": 3,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "teal-legend-1.stl",
+        "connected_components": 2,
+        "expected_components": 2,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      }
+    ],
+    "icon_per_component_nozzle_screen": [
+      {
+        "file": "teal-legend-1.stl",
+        "pass_each": {
+          "0.4": true,
+          "0.2": true
+        }
+      }
+    ]
+  },
+  {
+    "position": 37,
+    "profile": "saddle",
+    "firmware_labels": [
+      "L Alt",
+      "Tab",
+      null
+    ],
+    "native_icons": [
+      "ivory-legend-0.stl",
+      "teal-legend-1.stl"
+    ],
+    "exact_material_reassembled_difference_mm3": [
+      0,
+      0
+    ],
+    "raw": [
+      {
+        "file": "cap-with-inlay-recess.stl",
+        "connected_components": 1,
+        "expected_components": 1,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "ivory-legend-0.stl",
+        "connected_components": 2,
+        "expected_components": 2,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      },
+      {
+        "file": "teal-legend-1.stl",
+        "connected_components": 2,
+        "expected_components": 2,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0
+      }
+    ],
+    "icon_per_component_nozzle_screen": [
+      {
+        "file": "ivory-legend-0.stl",
+        "pass_each": {
+          "0.4": true,
+          "0.2": true
+        }
+      },
+      {
+        "file": "teal-legend-1.stl",
+        "pass_each": {
+          "0.4": true,
+          "0.2": true
+        }
+      }
+    ]
+  }
+]

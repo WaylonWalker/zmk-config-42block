@@ -23,7 +23,9 @@ Standalone splits come in 36, 42 and 54 keys. They share the same thumb geometry
 ### Macropads
 
 - **3 × 5 (15 keys):** full-height MX, native switch pockets, concealed M4 fasteners and a battery/controller compartment. Latest wiring and removable-support proofs are in development; CI gallery and downloads will follow the combined source verification.
-- **3 × 3 (9 keys):** 111 × 148 mm tapered case, 82 mm upper keyfield, with all nine native lower cuts, 2 mm cover and separate battery door. [Source and digital proof](cad/v22/dec26-macro9-tapered/README.md). The final controller mount and wiring are in progress.
+- **3 × 3 (9 keys):** new compact 92 × 84 mm footprint with actual nine native switch cuts. [USB-only layout](cad/v22/dec26-macro9-near-square-layout/README.md) (18 mm body) and [wireless modular](cad/v22/dec26-macro9-compact-wireless-modular/README.md) (29 mm body, separate insulated battery compartment). Final fastening, removable controller and wiring are in progress. The older [tapered prototype](cad/v22/dec26-macro9-tapered/README.md) is retained as historical design evidence.
+
+Optional detachable flat, 15° and 30° desk stands are in development for the macropads.
 
 The main gallery shows only fully populated native CAD; representative engineering previews are listed separately. Even full-population CAD needs final fastening, wiring and physical fit tests.
 

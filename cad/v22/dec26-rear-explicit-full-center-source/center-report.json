@@ -1,0 +1,19 @@
+{
+  "source": "../../battery-source-corridor/out/center-source-front-access-review.step",
+  "fit": {
+    "screw_overlap": 0.0,
+    "driver_overlap": 0.0,
+    "heater_overlap": 0.0
+  },
+  "raw": {
+    "triangles": 150652,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 317561.371076811,
+    "topology_pass": true
+  },
+  "status": "full right-rear single part native proof; opposite part mating still required"
+}

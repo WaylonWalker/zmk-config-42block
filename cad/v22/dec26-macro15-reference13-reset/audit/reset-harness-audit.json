@@ -1,0 +1,74 @@
+{
+  "scope": "actual native separate reset harness body; physical tactile terminal and wire bends unconfirmed",
+  "valid": true,
+  "solids": 1,
+  "nominal_removed_mm3": 134.77274694934022,
+  "raw": {
+    "triangles": 637552,
+    "vertices": 318604,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 169865.99419612772,
+    "topology_pass": true
+  },
+  "adaptive_crop_before": [
+    3617.0622341067565,
+    1.258974460768389e-10
+  ],
+  "adaptive_crop_after": [
+    3482.2895041157817,
+    1.313514280673906e-10
+  ],
+  "actual_removed_mm3": 134.77272999097477,
+  "adaptive_common": [
+    134.77272828524826,
+    4.3141381383831075e-14
+  ],
+  "delta_mm3": 1.7057265040421044e-06,
+  "all15_marker_volumes": [
+    0.000981747704246803,
+    0.000981747704246803,
+    0.0009817477042468048,
+    0.0009817477042468048,
+    0.0009817477042468072,
+    0.0009817477042468072,
+    0.0009817477042468074,
+    0.0009817477042468091,
+    0.0009817477042468096,
+    0.0009817477042468096,
+    0.0009817477042468113,
+    0.0009817477042468113,
+    0.0009817477042468113,
+    0.0009817477042468135,
+    0.0009817477042468135
+  ],
+  "all_wire_body_overlap": {
+    "battery-positive-feed": 0.0,
+    "switch-positive-return": 0.0,
+    "battery-negative-direct": 0.0,
+    "reset-RST": 0.0,
+    "reset-GND": 0.0,
+    "B+-nominal-solder": 0.0,
+    "B--nominal-solder": 0.0,
+    "RST-nominal-solder": 0.0,
+    "GND-nominal-solder": 0.0
+  },
+  "actual_removed_guard_overlap": {
+    "cover": 0.0,
+    "door": 0.0,
+    "M4": 0.0,
+    "pack": 0.0,
+    "pack-clearance": 0.0,
+    "reset-holder": 0.0,
+    "power-holder": 0.0,
+    "nrf-holder": 0.0
+  },
+  "mating": {
+    "cover": 0.0,
+    "door": 0.0,
+    "M4": 0.0
+  }
+}

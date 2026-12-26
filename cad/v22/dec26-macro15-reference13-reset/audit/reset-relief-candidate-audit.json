@@ -1,0 +1,33 @@
+{
+  "scope": "candidate local reset wire opening in actual existing native power body; actual positive reset terminals unconfirmed",
+  "native_tool_valid": true,
+  "actual_removed_mm3": 134.77272833846243,
+  "actual_removed_bbox": [
+    -18.9000001,
+    -8.489358723623615,
+    -82.70000010000001,
+    -78.29999989999999,
+    -1e-07,
+    11.200000100000011
+  ],
+  "actual_removed_positive_guards": {
+    "pack": 0.0,
+    "pack-clearance": 0.0,
+    "door": 0.0,
+    "cover": 0.0,
+    "M4": 0.0,
+    "reset-holder": 0.0,
+    "power-holder": 0.0,
+    "nrf-holder": 0.0
+  },
+  "mount_guards": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "wire_residual": {
+    "reset-RST": 0.0,
+    "reset-GND": 0.0
+  }
+}

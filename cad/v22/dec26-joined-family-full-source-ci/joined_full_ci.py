@@ -94,7 +94,20 @@ def component(out,h):
     u=u if hand=='right' else u.mirror('YZ');v=overlap(s,u)
     if v<=1e-7:record(dict(stage='center '+n,hand=hand,status='exact no overlap',volume_mm3=v));continue
     bv=s.Volume();s=cut(s,u);assert valid(s);record(dict(stage='center '+n,hand=hand,removed_mm3=bv-s.Volume(),valid=True,solids=1))
- save_shape(s,d/f'{h}.step');s.exportStl(str(d/f'{h}.stl'),.025 if h=='center' else .035,.1 if h=='center' else .12,relative=False)
+ save_shape(s,d/f'{h}.step')
+ if h=='center':
+  # Published STL is a direct native tessellation of the actual delivered STEP,
+  # not of a separately modified mesh. Require exact signed material equality
+  # to the valid source-born solid and strict independently integrated volume.
+  # This avoids the in-memory top seam singular triangle seen on narrow322
+  # without changing geometric tolerances, shape features or the raw gate.
+  parsed=load(d/f'{h}.step');assert valid(s) and valid(parsed)
+  a,b=s.Volume(),parsed.Volume();missing=cut(s,parsed).Volume();added=cut(parsed,s).Volume();absolute=abs(a-b);relative=absolute/max(abs(a),1.)
+  e=dict(native_source_valid=True,parsed_delivered_STEP_valid=True,native_source_volume_mm3=a,parsed_STEP_volume_mm3=b,whole_exact_missing_mm3=missing,whole_exact_added_mm3=added,absolute_volume_difference_mm3=absolute,relative_volume_difference=relative,delivered_STEP_sha256=sha(d/f'{h}.step'))
+  report['delivered_STEP_material_equivalence']=e;write(q,report);log(e)
+  assert max(missing,added)<1e-5 and absolute<1e-4 and relative<1e-9,'source native STEP changed material'
+  parsed.exportStl(str(d/f'{h}.stl'),.025,.1,relative=False)
+ else:s.exportStl(str(d/f'{h}.stl'),.035,.12,relative=False)
  report.update(status='native generated raw pending independent audit',final_volume_mm3=s.Volume(),source_prepare_manifest_sha256=sha(p/'manifest.json'));write(q,report)
  result=subprocess.run([sys.executable,str(ROOT/'audit_raw_stl.py'),str(d/f'{h}.stl')],capture_output=True,text=True);(d/'raw-audit-run.log').write_text(result.stdout+result.stderr);print(result.stdout,flush=True);assert result.returncode==0,'raw mesh failed; preserve native diagnostic, do not repair'
  report.update(status='native engineering proof exact raw topology pass',mesh_sha256=sha(d/f'{h}.stl'),step_sha256=sha(d/f'{h}.step'));write(q,report);print('COMPLETE',h,flush=True)

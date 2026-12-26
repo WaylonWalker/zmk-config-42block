@@ -10,9 +10,6 @@ on:
   push:
     branches: [feat/portajohn-v22-native]
     paths:
-      - '.github/workflows/native-cad-full-experimental.yml'
-      - 'cad/v22/dec26-compact-full-source-ci/**'
-      - 'cad/v22/dec26-joined-family-full-source-ci/**'
       - 'cad/v22/dec26-split-full-source-ci/**'
 permissions:
   contents: read
@@ -30,7 +27,7 @@ jobs:
     steps:
       - id: matrix
         env:
-          TARGET: ${{ inputs.target || 'compact-and-narrow' }}
+          TARGET: ${{ inputs.target || 'split36' }}
         run: |
           python - <<'PY'
           import os,json

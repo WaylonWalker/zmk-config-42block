@@ -1,0 +1,142 @@
+{
+  "scope": "actual source-native compact separate upper MX module and lower electronics base; barrier mechanical envelope, no purchased electrical or final mounts certification",
+  "body_external_mm": [
+    92.0,
+    84.0,
+    29.0
+  ],
+  "assembled_with_optional_2mm_cover_mm": [
+    92.0,
+    84.0,
+    31.0
+  ],
+  "upper_module_bottom_world_z": 11.0,
+  "all9_marker_volumes_mm3": [
+    0.0009817477042468104,
+    0.0009817477042468109,
+    0.0009817477042468104,
+    0.0009817477042468011,
+    0.0009817477042468109,
+    0.0009817477042468013,
+    0.0009817477042468202,
+    0.0009817477042468202,
+    0.0009817477042468107
+  ],
+  "candidate_mounts": [
+    {
+      "xy": [
+        -38,
+        34
+      ],
+      "base_stock_missing_mm3": 0.0,
+      "upper_stock_missing_mm3": 0.0
+    },
+    {
+      "xy": [
+        38,
+        34
+      ],
+      "base_stock_missing_mm3": 0.0,
+      "upper_stock_missing_mm3": 0.0
+    },
+    {
+      "xy": [
+        -10,
+        -35
+      ],
+      "base_stock_missing_mm3": 0.0,
+      "upper_stock_missing_mm3": 0.0
+    },
+    {
+      "xy": [
+        38,
+        -34
+      ],
+      "base_stock_missing_mm3": 0.0,
+      "upper_stock_missing_mm3": 0.0
+    }
+  ],
+  "native_static": {
+    "top/base": 0.0,
+    "top/pack": 0.0,
+    "top/noncompression": 0.0,
+    "top/terminal_guard": 0.0,
+    "base/pack": 0.0,
+    "base/noncompression": 0.0,
+    "base/terminal_guard": 0.0,
+    "barrier/pack": 0.0,
+    "barrier/noncompression": 0.0,
+    "barrier/terminal_guard": 0.0,
+    "barrier/base": 0.0,
+    "barrier/top": 0.0,
+    "barrier/controller_bay": 0.0
+  },
+  "raw": {
+    "upper-key-module": {
+      "triangles": 314082,
+      "vertices": 156941,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 91507.23322952933,
+      "topology_pass": true
+    },
+    "lower-electronics-base": {
+      "triangles": 520,
+      "vertices": 260,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 57140.145767382615,
+      "topology_pass": true
+    },
+    "nonconductive-barrier-envelope": {
+      "triangles": 12,
+      "vertices": 8,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 1765.7599172973642,
+      "topology_pass": true
+    },
+    "measured-pack": {
+      "triangles": 17420,
+      "vertices": 8712,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 8392.224859795482,
+      "topology_pass": true
+    },
+    "measured-pack-clearance": {
+      "triangles": 17420,
+      "vertices": 8712,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 9584.658981093631,
+      "topology_pass": true
+    },
+    "measured-terminal-guard": {
+      "triangles": 17420,
+      "vertices": 8712,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 1516.912960692627,
+      "topology_pass": true
+    }
+  }
+}

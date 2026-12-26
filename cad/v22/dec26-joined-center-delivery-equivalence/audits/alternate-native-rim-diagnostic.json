@@ -1,0 +1,20 @@
+{
+  "rows": [
+    {
+      "x": -60.26647949,
+      "local_exact_missing_mm3": 0.0,
+      "local_exact_added_mm3": 0.0
+    },
+    {
+      "x": 60.26647949,
+      "local_exact_missing_mm3": 0.0,
+      "local_exact_added_mm3": 6.12360305190055e-13
+    }
+  ],
+  "old_volume_mm3": 357045.25098406366,
+  "new_volume_mm3": 357045.24405865447,
+  "signed_whole_missing_mm3": 0.0,
+  "signed_whole_added_mm3": 6.12360305190055e-13,
+  "native_valid": true,
+  "raw_exact_gate_returncode": 0
+}

@@ -1,0 +1,74 @@
+{
+  "scope": "actual native positive group bounding boxes analytically contained in proposed compact rectangular sled envelope; actual header holder/USB access unknown",
+  "source_board_positive_bounds": {
+    "pcb": [
+      -42.0,
+      -23.999999999999996,
+      -39.400000000000006,
+      -6.399999999999997,
+      2.6,
+      4.200000000000002
+    ],
+    "gold": [
+      -41.57,
+      -24.43,
+      -39.09,
+      -6.709999999999996,
+      2.54,
+      4.26
+    ],
+    "metal": [
+      -38.65,
+      -26.7,
+      -39.7,
+      -11.25,
+      1.8,
+      5.000000000000001
+    ],
+    "chip": [
+      -38.65,
+      -26.85,
+      -39.2,
+      -11.600000000000001,
+      1.92,
+      3.650000000000001
+    ],
+    "cream": [
+      -39.9,
+      -26.099999999999998,
+      -33.725,
+      -11.25,
+      2.12,
+      2.6
+    ]
+  },
+  "all_positive_groups_bbox_contained": {
+    "pcb": true,
+    "gold": true,
+    "metal": true,
+    "chip": true,
+    "cream": true
+  },
+  "proposed_sled_envelope_bounds": [
+    -44.0000001,
+    -21.999999899999995,
+    -42.0000001,
+    -2.9999998999999966,
+    -0.10000010000000356,
+    14.000000100000003
+  ],
+  "provisional_tail_top": 13.25,
+  "roof_clearance_mm": 0.75,
+  "all_nine_key_cut_guard_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "old_nested_compound_boolean_note": "first layout-preflight combined PCB compound cut incorrectly returned full positive mass; not an outside-volume witness. Each independent actual positive bounding box is contained in this axis-aligned rectangular envelope."
+}

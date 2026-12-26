@@ -1,0 +1,147 @@
+{
+  "scope": "near-square source-stock/keyfield + actual positive pack and official-reference PCB envelope layout; not actual compact sled or electrical/print fit",
+  "params": {
+    "name": "wireless-measured-pack-stacked",
+    "width": 92.0,
+    "depth": 84.0,
+    "key_x": 9.0,
+    "key_y": 0.0,
+    "pitch": 19.0,
+    "base_h": 18.0,
+    "raise_keys": 10,
+    "battery": true
+  },
+  "assembled_external_mm": [
+    92.0,
+    84.0,
+    30.0
+  ],
+  "key_xy": [
+    [
+      -10.0,
+      -19.0
+    ],
+    [
+      9.0,
+      -19.0
+    ],
+    [
+      28.0,
+      -19.0
+    ],
+    [
+      -10.0,
+      0.0
+    ],
+    [
+      9.0,
+      0.0
+    ],
+    [
+      28.0,
+      0.0
+    ],
+    [
+      -10.0,
+      19.0
+    ],
+    [
+      9.0,
+      19.0
+    ],
+    [
+      28.0,
+      19.0
+    ]
+  ],
+  "actual_key_field_mm": [
+    60,
+    60
+  ],
+  "new_sled_guard_bounds_mm": [
+    -44.0000001,
+    -21.999999899999995,
+    -42.0000001,
+    -2.999999899999996,
+    -0.10000010000000356,
+    13.300000100000005
+  ],
+  "reference13_board_outside_sled_envelope_mm3": 959.5673629056984,
+  "source_key_negative_sled_guard_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "key_well_sled_guard_overlap_mm3": 0.0,
+  "positive_pack": true,
+  "pack_bbox": [
+    -5.960466871621817,
+    23.96046687162182,
+    -21.750466871621818,
+    21.750466871621818,
+    0.3995331283781843,
+    6.860466871621816
+  ],
+  "noncompression_guard_bbox": [
+    -6.360587336791355,
+    24.360587336791355,
+    -22.150587336791354,
+    22.150587336791354,
+    0.39941266320864544,
+    7.460587336791355
+  ],
+  "terminal_guard_bbox": [
+    -6.360421712359673,
+    24.360421712359674,
+    -22.15042171235967,
+    -16.349578287640327,
+    0.3995782876403259,
+    8.98042171235967
+  ],
+  "pack_guard_sled_guard_overlap_mm3": 0.0,
+  "terminal_guard_sled_guard_overlap_mm3": 0.0,
+  "pack_guard_key_negative_overlap_mm3": [
+    138.32090703994268,
+    454.1433581801344,
+    127.46622318829608,
+    223.19874772663792,
+    750.5793161038434,
+    212.34406070444976,
+    186.73725604918585,
+    597.9328643922506,
+    164.4281650584222
+  ],
+  "terminal_guard_key_negative_overlap_mm3": [
+    98.6338030642966,
+    308.275045026156,
+    89.22921053359546,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "pack_chamber_key_negative_overlap_mm3": [
+    243.06271210783703,
+    618.1273513530738,
+    223.80854595047828,
+    314.8062840374228,
+    807.4319332465553,
+    295.5521171475447,
+    268.75423244551513,
+    637.1972509152113,
+    236.30445491160643
+  ],
+  "pack_guard_outside_candidate_cavity_mm3": 0.0,
+  "terminal_guard_outside_candidate_cavity_mm3": 13.656789433172001,
+  "warning": "battery below keyfield, no pouch compression; actual socket insertion through lower support structure and removable electrically insulating shield must be demonstrated. 34mm battery chamber ceiling needs native support audit; do not claim support-free yet.",
+  "decision": "REJECTED monolithic translated lower cutter: all nine overlap measured pack guard, candidate chamber clips terminal guard. Do not print or use; separate native upper/lower module successor required.",
+  "support_claim": false
+}

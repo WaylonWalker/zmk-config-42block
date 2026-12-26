@@ -1,0 +1,17 @@
+loaded full native center ../../battery-source-corridor/out/center-source-front-access-review.step
+center side_scarf_clear cut 317712.0294317468 60.568148282941436 317651.4613117138 adaptive error 2.8249924071133137e-05 default 0.4650294627645053 remaining 0.0 solids 1 valid True
+SAVED rear-explicit-full-right-proof/center-0-side_scarf_clear.step
+center center_scarf union 317651.4613117138 49.041437024324715 13.93293532154324 317686.5698259327 adaptive error 1.251610228791833e-05 default 0.22438830725150183 solids 1 valid True
+SAVED rear-explicit-full-right-proof/center-1-center_scarf.step
+center locator union 317686.5698259327 14.291999999999621 5.498892045105634 317695.36294491467 adaptive error 1.102709211409092e-05 default 0.1259242321830243 solids 1 valid True
+SAVED rear-explicit-full-right-proof/center-2-locator.step
+center insert_guard union 317695.36294491467 216.42431790564547 215.9604938016816 317695.8267914585 adaptive error 2.2439868189394474e-05 default 0.19375868939096108 solids 1 valid True
+SAVED rear-explicit-full-right-proof/center-3-insert_guard.step
+center full positive guard missing 0.0
+SAVED rear-explicit-full-right-proof/center-4-insert_guard.step
+center pilot cut 317695.8267914585 151.08808565065692 317544.7387198162 adaptive error 1.4008372090756893e-05 default 0.1986299511627294 remaining 0.0 solids 1 valid True
+SAVED rear-explicit-full-right-proof/center-5-pilot.step
+center entry cut 317544.7387198162 1.24099159711799 317543.4977432464 adaptive error 1.502729719504714e-05 default 0.16512529784813523 remaining 0.0 solids 1 valid True
+SAVED rear-explicit-full-right-proof/center-6-entry.step
+FIT center {'screw_overlap': 0.0, 'driver_overlap': 0.0, 'heater_overlap': 0.0}
+RAW center {'triangles': 150652, 'degenerate': 0, 'boundary_edges': 0, 'nonmanifold_edges': 0, 'winding_conflict_edges': 0, 'connected_components': 1, 'mesh_signed_volume_mm3': 317561.371076811, 'topology_pass': True}

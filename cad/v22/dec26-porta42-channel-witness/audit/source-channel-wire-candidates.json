@@ -1,0 +1,1130 @@
+{
+  "scope": "native source-route bare matrix conductor candidates; not complete physical wiring",
+  "owner_confirmed_matrix": "Craftwire 24AWG dead-soft bare copper, nominal .511mm OD; physically insulate crossings",
+  "logical_rows": [
+    "P0.10",
+    "P0.09",
+    "P1.04",
+    "P1.06"
+  ],
+  "logical_columns": [
+    "P1.11",
+    "P1.13",
+    "P1.15",
+    "P0.02",
+    "P0.29",
+    "P0.31",
+    "P0.17",
+    "P0.20",
+    "P0.22",
+    "P0.24",
+    "P1.00",
+    "P0.11"
+  ],
+  "diode_direction": "col2row cathode band toward row",
+  "physical_contacts_verified": false,
+  "source_channel_candidates": [
+    {
+      "id": "R0-right-source-bus",
+      "net": "P0.10",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          53.4402161158838,
+          57.903223584595295,
+          0.9
+        ],
+        [
+          91.23204813987817,
+          61.87530518876613,
+          0.9
+        ],
+        [
+          90.39582043373696,
+          69.83148035171232,
+          0.9
+        ],
+        [
+          109.29173644573416,
+          71.81752115379773,
+          0.9
+        ],
+        [
+          109.70985029880477,
+          67.83943357232464,
+          0.9
+        ],
+        [
+          128.60576631080195,
+          69.82547437441005,
+          0.9
+        ],
+        [
+          130.0691647965491,
+          55.902167839254226,
+          0.9
+        ],
+        [
+          173.8480186306605,
+          60.50351079229633,
+          0.9
+        ]
+      ],
+      "source": "native regular source miter trunk; source-authored endpoint",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 144.34610567450014,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "R0-left-source-bus",
+      "net": "P0.10",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -53.4402161158838,
+          57.903223584595295,
+          0.9
+        ],
+        [
+          -94.01670944690935,
+          62.16798488591556,
+          0.9
+        ],
+        [
+          -93.18048174076813,
+          70.12416004886174,
+          0.9
+        ],
+        [
+          -112.07639775276532,
+          72.11020085094717,
+          0.9
+        ],
+        [
+          -112.49451160583592,
+          68.13211326947406,
+          0.9
+        ],
+        [
+          -125.42329624562348,
+          69.49098329195355,
+          0.9
+        ],
+        [
+          -131.80854147090375,
+          66.14006649008638,
+          0.9
+        ],
+        [
+          -132.85382610358027,
+          56.19484753640366,
+          0.9
+        ],
+        [
+          -154.23604685399815,
+          58.44220949665821,
+          0.9
+        ]
+      ],
+      "source": "native regular source miter trunk; source-authored endpoint",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 122.0478610103421,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "R0-center-U",
+      "net": "P0.10",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          53.4402161158838,
+          57.903223584595295,
+          0.9
+        ],
+        [
+          51.451172325147255,
+          57.69416665805999,
+          0.9
+        ],
+        [
+          49.96653027371021,
+          71.81959221949668,
+          0.9
+        ],
+        [
+          -49.96653027371021,
+          71.81959221949668,
+          0.9
+        ],
+        [
+          -51.451172325147255,
+          57.69416665805999,
+          0.9
+        ],
+        [
+          -53.4402161158838,
+          57.903223584595295,
+          0.9
+        ]
+      ],
+      "source": "native exact Sketch47 U center route",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 131.34640950902264,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "R1-right-source-bus",
+      "net": "P0.09",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          55.42625691796922,
+          39.0073075725981,
+          0.9
+        ],
+        [
+          93.2180889419636,
+          42.97938917676893,
+          0.9
+        ],
+        [
+          92.38186123582237,
+          50.93556433971512,
+          0.9
+        ],
+        [
+          111.27777724781957,
+          52.92160514180054,
+          0.9
+        ],
+        [
+          111.69589110089018,
+          48.94351756032744,
+          0.9
+        ],
+        [
+          130.59180711288738,
+          50.929558362412855,
+          0.9
+        ],
+        [
+          132.05520559863453,
+          37.00625182725703,
+          0.9
+        ],
+        [
+          171.6272318153381,
+          41.165439380676965,
+          0.9
+        ]
+      ],
+      "source": "native regular source miter trunk; source-authored endpoint",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 140.11610567450012,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "R1-left-source-bus",
+      "net": "P0.09",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -55.42625691796922,
+          39.0073075725981,
+          0.9
+        ],
+        [
+          -96.00275024899477,
+          43.272068873918364,
+          0.9
+        ],
+        [
+          -95.16652254285354,
+          51.22824403686455,
+          0.9
+        ],
+        [
+          -114.06243855485073,
+          53.214284838949965,
+          0.9
+        ],
+        [
+          -114.48055240792134,
+          49.236197257476874,
+          0.9
+        ],
+        [
+          -127.40933704770889,
+          50.59506727995637,
+          0.9
+        ],
+        [
+          -133.79458227298915,
+          47.244150478089196,
+          0.9
+        ],
+        [
+          -134.8398669056657,
+          37.29893152440646,
+          0.9
+        ],
+        [
+          -156.22208765608357,
+          39.546293484661014,
+          0.9
+        ]
+      ],
+      "source": "native regular source miter trunk; source-authored endpoint",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 122.04786101034213,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "R1-center-U",
+      "net": "P0.09",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          55.42625691796922,
+          39.0073075725981,
+          0.9
+        ],
+        [
+          49.45912554575958,
+          38.38013679299218,
+          0.9
+        ],
+        [
+          46.36491409651886,
+          67.81959221949668,
+          0.9
+        ],
+        [
+          -46.36491409651886,
+          67.81959221949668,
+          0.9
+        ],
+        [
+          -49.45912554575958,
+          38.38013679299218,
+          0.9
+        ],
+        [
+          -55.42625691796922,
+          39.0073075725981,
+          0.9
+        ]
+      ],
+      "source": "native exact Sketch47 U center route",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 162.93994480025722,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "R2-right-source-bus",
+      "net": "P1.04",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          57.41229772005463,
+          20.11139156060091,
+          0.9
+        ],
+        [
+          95.20412974404901,
+          24.083473164771743,
+          0.9
+        ],
+        [
+          94.36790203790778,
+          32.03964832771793,
+          0.9
+        ],
+        [
+          113.26381804990498,
+          34.02568912980335,
+          0.9
+        ],
+        [
+          113.6819319029756,
+          30.04760154833025,
+          0.9
+        ],
+        [
+          132.57784791497278,
+          32.03364235041567,
+          0.9
+        ],
+        [
+          134.04124640071993,
+          18.11033581525984,
+          0.9
+        ],
+        [
+          171.33581747703016,
+          22.03015318779685,
+          0.9
+        ]
+      ],
+      "source": "native regular source miter trunk; source-authored endpoint",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 137.8261056745001,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "R2-left-source-bus",
+      "net": "P1.04",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -57.41229772005463,
+          20.11139156060091,
+          0.9
+        ],
+        [
+          -97.98879105108018,
+          24.37615286192117,
+          0.9
+        ],
+        [
+          -97.15256334493895,
+          32.33232802486736,
+          0.9
+        ],
+        [
+          -116.04847935693614,
+          34.31836882695278,
+          0.9
+        ],
+        [
+          -116.46659321000676,
+          30.34028124547968,
+          0.9
+        ],
+        [
+          -129.3953778497943,
+          31.699151267959174,
+          0.9
+        ],
+        [
+          -135.78062307507457,
+          28.348234466092002,
+          0.9
+        ],
+        [
+          -136.8259077077511,
+          18.403015512409272,
+          0.9
+        ],
+        [
+          -158.20812845816897,
+          20.650377472663823,
+          0.9
+        ]
+      ],
+      "source": "native regular source miter trunk; source-authored endpoint",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 122.04786101034209,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "R2-center-U",
+      "net": "P1.04",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          57.41229772005463,
+          20.11139156060091,
+          0.9
+        ],
+        [
+          47.4670787663719,
+          19.066106927924377,
+          0.9
+        ],
+        [
+          42.76329791932749,
+          63.81959221949668,
+          0.9
+        ],
+        [
+          -42.76329791932749,
+          63.81959221949668,
+          0.9
+        ],
+        [
+          -47.4670787663719,
+          19.066106927924377,
+          0.9
+        ],
+        [
+          -57.41229772005463,
+          20.11139156060091,
+          0.9
+        ]
+      ],
+      "source": "native exact Sketch47 U center route",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 194.53348009149175,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C6-right-rail",
+      "net": "P0.17",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          62.46477047030099,
+          -10.739485559961121,
+          4
+        ],
+        [
+          55.61815612626969,
+          54.40169858666078,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.5,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C7-right-rail",
+      "net": "P0.20",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          81.36068648229818,
+          -8.753444757875705,
+          4
+        ],
+        [
+          74.51407213826688,
+          56.3877393887462,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.49999999999999,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C8-right-rail",
+      "net": "P0.22",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          99.42037478815415,
+          1.188771207155897,
+          4
+        ],
+        [
+          92.57376044412284,
+          66.32995535377779,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.5,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C9-right-rail",
+      "net": "P0.24",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          118.73440465322196,
+          -0.8032755722317813,
+          4
+        ],
+        [
+          111.88779030919065,
+          64.33790857439013,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.5,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C10-right-rail",
+      "net": "P1.00",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          139.09371915096628,
+          -12.740541305302191,
+          4
+        ],
+        [
+          132.247104806935,
+          52.40064284131971,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.49999999999999,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C11-right-rail",
+      "net": "P0.11",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          157.98963516296348,
+          -10.754500503216775,
+          4
+        ],
+        [
+          151.1430208189322,
+          54.38668364340513,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.49999999999999,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C5-left-rail",
+      "net": "P0.31",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -80.3661645869299,
+          -8.857973221143359,
+          4
+        ],
+        [
+          -73.5195502428986,
+          56.28321092547854,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.49999999999999,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C4-left-rail",
+      "net": "P0.29",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -99.2620805989271,
+          -6.871932419057943,
+          4
+        ],
+        [
+          -92.4154662548958,
+          58.26925172756396,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.5,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C3-left-rail",
+      "net": "P0.02",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -117.32176890478307,
+          3.070283545973659,
+          4
+        ],
+        [
+          -110.47515456075176,
+          68.21146769259556,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.5,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C2-left-rail",
+      "net": "P1.15",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -136.63579876985085,
+          1.0782367665859809,
+          4
+        ],
+        [
+          -129.78918442581957,
+          66.21942091320788,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.49999999999999,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C1-left-rail",
+      "net": "P1.13",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -156.9951132675952,
+          -10.85902896648443,
+          4
+        ],
+        [
+          -150.14849892356392,
+          54.28215518013747,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.49999999999999,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C0-left-rail",
+      "net": "P1.11",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -175.8910292795924,
+          -8.872988164399015,
+          4
+        ],
+        [
+          -169.04441493556112,
+          56.26819598222289,
+          4
+        ]
+      ],
+      "source": "native V9a elliptical rail x\u22129 z4, source 28.5mm per key; actual case guard pending",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 65.5,
+      "minimum_native_bend_radius_mm": null,
+      "guard_outside_source_cavity_mm3": null,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "R3-center-thumb-U",
+      "net": "P1.06",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          45.7469749279983,
+          -2.8352871887045357,
+          0.65
+        ],
+        [
+          39.16168174213613,
+          59.81959221949668,
+          0.65
+        ],
+        [
+          -39.16168174213613,
+          59.81959221949668,
+          0.65
+        ],
+        [
+          -45.7469749279983,
+          -2.8352871887045357,
+          0.65
+        ]
+      ],
+      "source": "source Sketch47 fourth row return; candidate lower row plane",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 203.88821251227566,
+      "minimum_native_bend_radius_mm": 0.6500000000000001,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "R3-right-thumb-bus",
+      "net": "P1.06",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          41.40643330606025,
+          -4.174042522801757,
+          0.65
+        ],
+        [
+          65.66382646296016,
+          1.874004867189936,
+          0.65
+        ],
+        [
+          84.55974247495736,
+          3.860045669275351,
+          0.65
+        ],
+        [
+          104.54755901533927,
+          3.162055735225332,
+          0.65
+        ]
+      ],
+      "source": "native stacked thumb row cavity; candidate lower net",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 63.99970453115428,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C6-right-thumb-branch",
+      "net": "P0.17",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          61.576734742218825,
+          7.276382238889134,
+          1.95
+        ],
+        [
+          62.07847136590356,
+          2.5026771411214224,
+          1.95
+        ],
+        [
+          45.61598789626667,
+          -3.481095818402844,
+          1.95
+        ],
+        [
+          47.551363061064,
+          -11.243461628610817,
+          1.95
+        ]
+      ],
+      "source": "native stacked thumb column cavity; candidate upper net",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 29.944791981366166,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C7-right-thumb-branch",
+      "net": "P0.20",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          80.472650754216,
+          9.26242304097455,
+          1.95
+        ],
+        [
+          80.97438737790074,
+          4.488717943206837,
+          1.95
+        ],
+        [
+          67.30555870016599,
+          1.5337486559150673,
+          1.95
+        ],
+        [
+          68.14178640630722,
+          -6.422426507031118,
+          1.95
+        ]
+      ],
+      "source": "native stacked thumb column cavity; candidate upper net",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 26.353079217267705,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C8-right-thumb-branch",
+      "net": "P0.22",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          98.53233906007198,
+          19.204639006006154,
+          1.95
+        ],
+        [
+          99.87030338989794,
+          6.474758745292253,
+          1.95
+        ],
+        [
+          89.48684847995101,
+          3.341756221295487,
+          1.95
+        ],
+        [
+          89.207652506331,
+          -4.653370394857278,
+          1.95
+        ]
+      ],
+      "source": "native stacked thumb column cavity; candidate upper net",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 31.34575935439712,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "R3-left-thumb-bus",
+      "net": "P1.06",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -41.40643330606025,
+          -4.174042522801757,
+          0.65
+        ],
+        [
+          -65.66382646296016,
+          1.874004867189936,
+          0.65
+        ],
+        [
+          -84.55974247495736,
+          3.860045669275351,
+          0.65
+        ],
+        [
+          -104.54755901533927,
+          3.162055735225332,
+          0.65
+        ]
+      ],
+      "source": "native stacked thumb row cavity; candidate lower net",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 63.99970453115428,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C5-left-thumb-branch",
+      "net": "P0.31",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -77.4890850681112,
+          8.94883765117159,
+          1.95
+        ],
+        [
+          -77.88629322852829,
+          5.169654448772151,
+          1.95
+        ],
+        [
+          -60.95214798107698,
+          0.34263834682621575,
+          1.95
+        ],
+        [
+          -62.88752314587432,
+          -7.419727463381756,
+          1.95
+        ]
+      ],
+      "source": "native stacked thumb column cavity; candidate upper net",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 28.966673922048155,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C4-left-thumb-branch",
+      "net": "P0.29",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -96.38500108010838,
+          10.934878453257006,
+          1.95
+        ],
+        [
+          -96.78220924052548,
+          7.155695250857567,
+          1.95
+        ],
+        [
+          -83.02462927028454,
+          3.185889547274578,
+          1.95
+        ],
+        [
+          -83.86085697642577,
+          -4.770285615671607,
+          1.95
+        ]
+      ],
+      "source": "native stacked thumb column cavity; candidate upper net",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 25.753891171973343,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    },
+    {
+      "id": "C3-left-thumb-branch",
+      "net": "P0.02",
+      "kind": "bare_matrix_bus",
+      "points_world_mm": [
+        [
+          -114.44468938596434,
+          20.877094418288607,
+          1.95
+        ],
+        [
+          -114.84189754638143,
+          17.09791121588917,
+          1.95
+        ],
+        [
+          -105.28287570690819,
+          2.790146795617545,
+          1.95
+        ],
+        [
+          -105.00367973328818,
+          -5.20497982053522,
+          1.95
+        ]
+      ],
+      "source": "native stacked thumb column cavity; candidate upper net",
+      "wire_OD_mm": 0.511,
+      "guard_OD_mm": 0.8,
+      "length_mm": 28.978675039881754,
+      "minimum_native_bend_radius_mm": 0.65,
+      "guard_outside_source_cavity_mm3": 0.0,
+      "actual_full_case_overlap_mm3": null,
+      "status": "source-channel candidate only"
+    }
+  ],
+  "different_net_guard_collisions": [],
+  "pending": [
+    "actual full case/cover/joints guard and installation",
+    "source per-key terminal/1N4148 contact lead placement",
+    "MCU breakout to actual new machine-pin sled socket tails",
+    "same-net end-to-end solder/continuity and actual insulation"
+  ]
+}

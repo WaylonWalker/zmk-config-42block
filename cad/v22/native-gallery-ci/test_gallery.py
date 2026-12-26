@@ -67,6 +67,15 @@ class GateTest(unittest.TestCase):
   for key,value in [('head_sha',B),('id',2),('head_repository_id',99),('head_branch','main')]:
    bad=copy.deepcopy(r);bad['workflow_run'][key]=value;write([bad]);self.assertIsNone(actions_artifact_link(m,a,repo,now))
   write([r,r]);self.assertIsNone(actions_artifact_link(m,a,repo,now));write([]);self.assertIsNone(actions_artifact_link(m,a,repo,now))
+ def test_full_native_scope_never_regresses(self):
+  from publish_gallery import should_replace
+  from variants import variant_for_manifest,artifact_name_for
+  self.assertFalse(should_replace({'scope':'full-lower'},{'scope':'representative'}))
+  self.assertTrue(should_replace({'scope':'representative'},{'scope':'full-lower'}))
+  self.assertTrue(should_replace(None,{'scope':'representative'}))
+  self.assertEqual(variant_for_manifest('joined36-compact','full-lower').lower_cuts,36)
+  self.assertEqual(variant_for_manifest('joined36-compact','representative').lower_cuts,6)
+  self.assertEqual(artifact_name_for('joined36-compact','full-lower'),'gallery-full-joined36-compact')
  def test_raw_mismatch_rejected_even_with_hashes(self):
   p,m=fixture(self.inp,'split36');j=p/m['meshes']['left']['audit']['name'];r=json.loads(j.read_text());r['degenerate']=1;j.write_text(json.dumps(r));m['meshes']['left']['audit']=meta(j);(p/'manifest.json').write_text(json.dumps(m));
   with self.assertRaises(ValueError):validate_artifact(p,A,'1')

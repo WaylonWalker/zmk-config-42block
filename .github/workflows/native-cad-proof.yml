@@ -7,6 +7,11 @@ on:
         type: choice
         options: [full, smoke]
         default: full
+      full_family:
+        description: Build fully populated compact/narrow native family
+        type: choice
+        options: [auto, "off", compact-and-narrow]
+        default: auto
   push:
     branches: [feat/portajohn-v22-native]
     paths:
@@ -130,11 +135,190 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
+  full-family-select:
+    name: Select source-changed full family
+    if: ${{ inputs.scope != 'smoke' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      enabled: ${{ steps.matrix.outputs.enabled }}
+      prep: ${{ steps.matrix.outputs.prep }}
+      parts: ${{ steps.matrix.outputs.parts }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - id: matrix
+        env:
+          TARGET: ${{ inputs.full_family || 'auto' }}
+          BEFORE: ${{ github.event.before }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          selected="$TARGET"
+          if [[ "$selected" == auto ]]; then
+            selected=compact-and-narrow
+            if [[ "$GITHUB_EVENT_NAME" == push && -n "$BEFORE" && "$BEFORE" != "0000000000000000000000000000000000000000" ]]; then
+              git cat-file -e "$BEFORE^{commit}" 2>/dev/null || git fetch --no-tags --depth=1 origin "$BEFORE" || true
+              if git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+                if ! git diff --name-only "$BEFORE" "$GITHUB_SHA" > "$RUNNER_TEMP/full-family-changes"; then
+                  echo 'Unable to diff; full native builds remain enabled'
+                elif ! grep -E '^(cad/v22/(dec26-(compact-full-source-ci|joined-family-full-source-ci)/|native-gallery-ci/)|cad/v22/native-proof-ci/requirements\.txt$|\.github/workflows/native-cad-proof\.yml$)' "$RUNNER_TEMP/full-family-changes"; then
+                  selected=off
+                fi
+              fi
+            fi
+          fi
+          export SELECTED="$selected"
+          python - <<'MATRIX'
+          import json,os
+          models=[
+            dict(variant='joined36-compact',folder='dec26-compact-full-source-ci',script='compact_full_ci.py',preset=''),
+            dict(variant='joined36-narrow',folder='dec26-joined-family-full-source-ci',script='joined_full_ci.py',preset='narrow36'),
+          ]
+          on=os.environ['SELECTED']!='off'
+          # Matrix values are nonempty even when skipped by the job-level gate.
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+            print('enabled='+str(on).lower(),file=f)
+            print('prep='+json.dumps(dict(include=models),separators=(',',':')),file=f)
+            print('parts='+json.dumps(dict(include=[dict(m,part=p)for m in models for p in ('left','right','center')]),separators=(',',':')),file=f)
+          MATRIX
+
+  full-family-prepare:
+    name: Full native prep / ${{ matrix.variant }}
+    needs: full-family-select
+    if: ${{ needs.full-family-select.outputs.enabled == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix: ${{ fromJSON(needs.full-family-select.outputs.prep) }}
+    env:
+      SCRIPT: cad/v22/${{ matrix.folder }}/${{ matrix.script }}
+      PRESET: ${{ matrix.preset }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: cad/v22/native-proof-ci/requirements.txt
+      - run: python -m pip install -r cad/v22/native-proof-ci/requirements.txt
+      - shell: bash
+        run: |
+          set -euo pipefail
+          set -- prepare
+          if [[ -n "$PRESET" ]]; then set -- "$@" "$PRESET"; fi
+          python "$SCRIPT" "$@" --output full-proof
+      - uses: actions/upload-artifact@v4
+        with:
+          name: full-family-${{ matrix.variant }}-prepare
+          path: full-proof/prepare/
+          if-no-files-found: error
+          retention-days: 5
+
+  full-family-components:
+    name: Full native / ${{ matrix.variant }} / ${{ matrix.part }}
+    needs: [full-family-select, full-family-prepare]
+    if: ${{ always() && !cancelled() && needs.full-family-select.outputs.enabled == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix: ${{ fromJSON(needs.full-family-select.outputs.parts) }}
+    env:
+      SCRIPT: cad/v22/${{ matrix.folder }}/${{ matrix.script }}
+      PRESET: ${{ matrix.preset }}
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: cad/v22/native-proof-ci/requirements.txt
+      - run: python -m pip install -r cad/v22/native-proof-ci/requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: full-family-${{ matrix.variant }}-prepare
+          path: full-proof/prepare
+      - shell: bash
+        run: |
+          set -euo pipefail
+          set -- "$PART"
+          if [[ -n "$PRESET" ]]; then set -- "$@" "$PRESET"; fi
+          python "$SCRIPT" "$@" --output full-proof | tee "component-$PART.log"
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: full-family-${{ matrix.variant }}-${{ matrix.part }}
+          path: |
+            full-proof/${{ matrix.part }}/${{ matrix.part }}.step
+            full-proof/${{ matrix.part }}/${{ matrix.part }}.stl
+            full-proof/${{ matrix.part }}/proof.json
+            full-proof/${{ matrix.part }}/raw-audit-run.log
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: full-diagnostics-${{ matrix.variant }}-${{ matrix.part }}
+          path: |
+            component-${{ matrix.part }}.log
+            full-proof/${{ matrix.part }}/proof.json
+            full-proof/${{ matrix.part }}/raw-audit-run.log
+          if-no-files-found: warn
+          retention-days: 5
+
+  full-family-gallery:
+    name: Native gallery / ${{ matrix.variant }} full lower population
+    needs: [full-family-select, full-family-prepare, full-family-components]
+    # A failed variant cannot suppress a different variant's complete proof.
+    # Only same-run complete three-part inputs may enter the adapter.
+    if: ${{ always() && !cancelled() && needs.full-family-select.outputs.enabled == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJSON(needs.full-family-select.outputs.prep) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==13.0.0
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: full-family-${{ matrix.variant }}-*
+          path: full-artifacts
+          merge-multiple: false
+      - name: Validate same-run native full family and render
+        env:
+          VARIANT: ${{ matrix.variant }}
+          SOURCE_DIR: cad/v22/${{ matrix.folder }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir full-input
+          for part in prepare left right center; do
+            test -d "full-artifacts/full-family-$VARIANT-$part"
+            mv "full-artifacts/full-family-$VARIANT-$part" "full-input/$part"
+          done
+          python cad/v22/native-gallery-ci/build_full_native_gallery.py "$VARIANT" --input full-input --source-dir "$SOURCE_DIR" --output gallery-out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gallery-full-${{ matrix.variant }}
+          path: gallery-out/
+          if-no-files-found: error
+          retention-days: 14
+
   publish-gallery:
     name: Update stable last-successful native gallery
     # A failed individual variant cannot overwrite its previously valid render.
     if: ${{ always() && !cancelled() && inputs.scope != 'smoke' && github.ref == 'refs/heads/feat/portajohn-v22-native' }}
-    needs: [gallery-variants, gallery-canonical]
+    needs: [gallery-variants, gallery-canonical, full-family-gallery]
     runs-on: ubuntu-latest
     timeout-minutes: 12
     permissions:
@@ -228,3 +412,4 @@ jobs:
           if [ "$(latest)" != "$GITHUB_SHA" ]; then echo 'Source moved; skip stale gallery'; exit 0; fi
           git -C "$gallery" push origin "HEAD:$branch"
           echo 'Verified CAD pictures and manifest published to cad-gallery; source branch unchanged.' >> "$GITHUB_STEP_SUMMARY"
+
