@@ -1,0 +1,33 @@
+{
+  "preset": "wide36",
+  "mode": "split",
+  "source_feature": "Chamfer29 original 1mm equal-offset",
+  "rim": {
+    "params": {
+      "top_z": 23,
+      "chamfer_mm": 1.0
+    },
+    "profile_edges": 41,
+    "base_area_mm2": 6771.200627717747,
+    "top_area_mm2": 7186.68348471528,
+    "placement": "rigid inverse yaw and shoulder translation"
+  },
+  "rows": [
+    {
+      "hand": "left",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 207.21385623584501,
+      "below_z21_9_added_mm3": 0.0,
+      "below_z21_9_removed_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 207.21404563845135,
+      "below_z21_9_added_mm3": 0.0,
+      "below_z21_9_removed_mm3": 0.0
+    }
+  ]
+}

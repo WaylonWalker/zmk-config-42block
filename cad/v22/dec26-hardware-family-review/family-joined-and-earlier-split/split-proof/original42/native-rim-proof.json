@@ -1,0 +1,32 @@
+{
+  "preset": "original42",
+  "mode": "split",
+  "source_feature": "Chamfer29 original 1mm equal-offset",
+  "rim": {
+    "params": {
+      "top_z": 23,
+      "chamfer_mm": 1.0
+    },
+    "profile_edges": 41,
+    "base_area_mm2": 7873.200627717747,
+    "top_area_mm2": 8326.68348471528
+  },
+  "rows": [
+    {
+      "hand": "left",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 224.94035821955185,
+      "below_z21_9_added_mm3": 0.0,
+      "below_z21_9_removed_mm3": 0.0
+    },
+    {
+      "hand": "right",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 224.94053907657508,
+      "below_z21_9_added_mm3": 0.0,
+      "below_z21_9_removed_mm3": 0.0
+    }
+  ]
+}

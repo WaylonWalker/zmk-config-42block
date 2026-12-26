@@ -1,0 +1,25 @@
+{
+  "(19, 0)": {
+    "lower_negative_overlap_mm3": 0.0,
+    "row_trace_foreign_overlap_mm3": 0.0,
+    "branch_foreign_overlap_mm3": 0.0
+  },
+  "(0, 19)": {
+    "lower_negative_overlap_mm3": 59.69026045101706,
+    "row_trace_foreign_overlap_mm3": 0.0,
+    "branch_foreign_overlap_mm3": 0.0
+  },
+  "(19, 19)": {
+    "lower_negative_overlap_mm3": 0.0,
+    "row_trace_foreign_overlap_mm3": 0.0,
+    "branch_foreign_overlap_mm3": 0.0
+  },
+  "(-19, 19)": {
+    "lower_negative_overlap_mm3": 0.0,
+    "row_trace_foreign_overlap_mm3": 0.0,
+    "branch_foreign_overlap_mm3": 0.0
+  },
+  "own_branch": 1.4890457723982604,
+  "own_trunk": 0.0,
+  "branch_trunk": 4.43302335493267
+}

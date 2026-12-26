@@ -1,0 +1,32 @@
+{
+  "status": "native right controller integration validation, not full print release",
+  "placement_mm": [
+    180,
+    -60,
+    0
+  ],
+  "stock_tool_cut_mm3": 21305.934890080534,
+  "keycut_tool_cut_mm3": 21305.956490591925,
+  "existing_keycut_overlap_estimate_mm3": -0.021600511390715837,
+  "right_final_volume_mm3": 271956.4872320756,
+  "right_valid": true,
+  "right_solids": 1,
+  "coupon_volume_mm3": 47422.372527828935,
+  "holder_path": "holder-v3-True.step",
+  "right_native_path": "../porta-geometry/lower-v9a-proof/right-lower-21.step",
+  "stock_native_path": "../porta-geometry/seam-proof/right-stock.step",
+  "palm_coupon_raw_mesh": [
+    {
+      "deflection": 0.025,
+      "angle": 0.1,
+      "triangles": 23926,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 47419.69993520099,
+      "topology_pass": true
+    }
+  ]
+}

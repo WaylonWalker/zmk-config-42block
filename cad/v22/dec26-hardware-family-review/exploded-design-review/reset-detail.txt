@@ -1,0 +1,3 @@
+../../reset-hardware/out/reset-holder-local.stl 100 191 197 0 0 0 0
+../../reset-hardware/out/reset-button-body-envelope.stl 179 134 214 0 -24 12 180
+../../reset-hardware/out/reset-button-stem-envelope.stl 215 179 110 0 -24 -6 180

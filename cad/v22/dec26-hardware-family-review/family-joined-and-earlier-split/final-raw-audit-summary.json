@@ -1,0 +1,178 @@
+[
+  {
+    "path": "proof/extended54/left-representative-rim-strict.log",
+    "triangles": 93694,
+    "vertices": 46819,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 353224.2258177634
+  },
+  {
+    "path": "proof/extended54/right-representative-rim-strict.log",
+    "triangles": 89008,
+    "vertices": 44472,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 353312.4711858709
+  },
+  {
+    "path": "proof/narrow36/left-representative-rim-strict.log",
+    "triangles": 93634,
+    "vertices": 46789,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 285388.5463840686
+  },
+  {
+    "path": "proof/narrow36/right-representative-rim-strict.log",
+    "triangles": 88740,
+    "vertices": 44338,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 285476.8080478737
+  },
+  {
+    "path": "proof/original42/left-representative-rim-strict.log",
+    "triangles": 93660,
+    "vertices": 46802,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 325467.9090014719
+  },
+  {
+    "path": "proof/original42/right-representative-rim-strict.log",
+    "triangles": 88734,
+    "vertices": 44335,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 325556.1544367788
+  },
+  {
+    "path": "proof/wide36/left-representative-rim-strict.log",
+    "triangles": 93768,
+    "vertices": 46856,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 312544.39746323746
+  },
+  {
+    "path": "proof/wide36/right-representative-rim-strict.log",
+    "triangles": 88990,
+    "vertices": 44463,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 312632.63356234494
+  },
+  {
+    "path": "split-proof/extended54/left-representative-rim-strict.log",
+    "triangles": 101450,
+    "vertices": 50697,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 432779.1979276755
+  },
+  {
+    "path": "split-proof/extended54/right-representative-rim-strict.log",
+    "triangles": 101466,
+    "vertices": 50705,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 432779.20729812206
+  },
+  {
+    "path": "split-proof/narrow36/left-representative-rim-strict.log",
+    "triangles": 101244,
+    "vertices": 50594,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 358285.68676284986
+  },
+  {
+    "path": "split-proof/narrow36/right-representative-rim-strict.log",
+    "triangles": 101252,
+    "vertices": 50598,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 358285.6919271481
+  },
+  {
+    "path": "split-proof/original42/left-representative-rim-strict.log",
+    "triangles": 101466,
+    "vertices": 50705,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 398365.10526367574
+  },
+  {
+    "path": "split-proof/original42/right-representative-rim-strict.log",
+    "triangles": 101472,
+    "vertices": 50708,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 398365.1085391675
+  },
+  {
+    "path": "split-proof/wide36/left-representative-rim-strict.log",
+    "triangles": 101466,
+    "vertices": 50705,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 385441.5944776533
+  },
+  {
+    "path": "split-proof/wide36/right-representative-rim-strict.log",
+    "triangles": 101456,
+    "vertices": 50700,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 385441.59419941134
+  }
+]

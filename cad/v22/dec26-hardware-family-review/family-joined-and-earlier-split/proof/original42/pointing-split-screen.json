@@ -1,0 +1,13 @@
+{
+  "preset": "original42",
+  "mode": "split",
+  "minimum_surface_area_mm2": 1720,
+  "stock_top_coverage_mm2": 1534.3203329892394,
+  "cap_well_overlap_mm2": 582.7890861216599,
+  "candidate_center_xy_mm": [
+    61.49479711738729,
+    -27.0
+  ],
+  "surface_clear_screen": false,
+  "note": "active surface ONLY; all depth/controller/battery/wiring/actual module dimensions and holder unresolved; no cuts performed"
+}

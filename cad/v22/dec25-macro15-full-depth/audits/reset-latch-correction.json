@@ -1,0 +1,6 @@
+{
+  "battery_reset_overlap_after_shift_mm3": 0.0,
+  "channel_latch_overlap_mm3": 0.0,
+  "latch_reset_overlap_mm3": 0.0,
+  "reset_channel_overlap_mm3": 0.0
+}

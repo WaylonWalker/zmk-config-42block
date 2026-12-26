@@ -1,0 +1,59 @@
+{
+  "station": [
+    57.27731561676975,
+    -42.5,
+    13.99178096061494
+  ],
+  "Y_transition_local_mm": [
+    -8,
+    -5,
+    12,
+    15
+  ],
+  "source_perpendicular_gap_outside_patch": 0.1,
+  "center_checkpoint": "../../center-roof-orientation/out/center-transverse.step",
+  "side_checkpoint": "../../porta-geometry/lower-v9a-proof/right-lower-21.step",
+  "old_slit_fill_v9a_overlap": [],
+  "native_local_solids_before": [
+    1,
+    1
+  ],
+  "guard_missing": 0.0,
+  "bearing_guard_missing": 0.0,
+  "cut_v9a_overlap": [],
+  "assembly": {
+    "screw": [
+      0.0,
+      0.0
+    ],
+    "driver": [
+      0.0,
+      0.0
+    ],
+    "heater": 0.0,
+    "mating": 0.0
+  },
+  "center_mesh": {
+    "triangles": 5136,
+    "boundary_or_nonmanifold_edges": 0,
+    "components": 1,
+    "degenerate_triangles": 0,
+    "signed_volume_mm3": 7981.15625,
+    "raw_degenerate_triangles": 0,
+    "max_nonflat_downward_mesh_angle_deg": 40.08865409837471,
+    "flat_tip_triangle_count": 0,
+    "max_flat_roof_y_span_mm": 0
+  },
+  "side_mesh": {
+    "triangles": 14812,
+    "boundary_or_nonmanifold_edges": 0,
+    "components": 1,
+    "degenerate_triangles": 0,
+    "signed_volume_mm3": 8739.78515625,
+    "raw_degenerate_triangles": 0,
+    "max_nonflat_downward_mesh_angle_deg": 79.99357373556491,
+    "flat_tip_triangle_count": 179,
+    "max_flat_roof_y_span_mm": 5.465080261230469
+  },
+  "status": "bounded actual native station with explicit ruled Y transitions back to original tangent and 0.1mm source gap; no complete assembly or cover/wire integration"
+}

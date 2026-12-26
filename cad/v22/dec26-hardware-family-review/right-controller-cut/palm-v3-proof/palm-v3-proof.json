@@ -1,0 +1,22 @@
+{
+  "status": "actual source-native rounded palm stock crop, holder only, not full right or original imported",
+  "host_volume": 68728.33242819662,
+  "holder_removed": 21305.959942322086,
+  "coupon_volume": 47422.37248587453,
+  "valid": true,
+  "solids": 1,
+  "mesh": [
+    {
+      "deflection": 0.025,
+      "angle": 0.1,
+      "triangles": 23926,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 47419.69993529879,
+      "topology_pass": true
+    }
+  ]
+}

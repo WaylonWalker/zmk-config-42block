@@ -1,0 +1,58 @@
+{
+  "status": "native holder v4 deliberate fit variant; source base 45-degree chamfer 1.00 to1.15mm, not source exact; no OEM PCB",
+  "source_reference_volume_mm3": 7323.369268677544,
+  "volume_mm3": 7304.625289561029,
+  "rows": [
+    {
+      "name": "Extrude2 source board pocket",
+      "removed": 2448.000000005175,
+      "valid": true
+    },
+    {
+      "name": "Extrude3 source rails",
+      "removed": 545.6814999914423,
+      "valid": true
+    },
+    {
+      "name": "Extrude4 source USB notch + native Chamfer2",
+      "removed": 53.45833334407962,
+      "valid": true
+    },
+    {
+      "name": "Extrude5 source through holes",
+      "removed": 222.59051704682315,
+      "valid": true
+    },
+    {
+      "name": "Extrude6 source explicitly suppressed; Chamfer5 no active referenced edge",
+      "suppressed": true
+    },
+    {
+      "name": "Extrude7 source \u00d8.4 reliefs",
+      "removed": 2.11933321446395,
+      "valid": true
+    },
+    {
+      "name": "Extrude8 source \u00d8.6 reliefs",
+      "removed": 3.3929200687325647,
+      "valid": true
+    },
+    {
+      "name": "Chamfer6 native end wedge interpretation",
+      "removed": 0.1790679778705453,
+      "valid": true
+    },
+    {
+      "name": "Extrude19 native source \u00d88 and Chamfer21 source measured .4 transitions",
+      "removed": 176.53631358143593,
+      "valid": true
+    }
+  ],
+  "outside_native_pocket_mm3": 0.0,
+  "actual_right_case_overlap_mm3": 0.0,
+  "limitations": [
+    "Chamfer6 end wedge interpretation provisional",
+    "native shape not yet exact full positive benchmark",
+    "no purchased PCB model or physical fit"
+  ]
+}

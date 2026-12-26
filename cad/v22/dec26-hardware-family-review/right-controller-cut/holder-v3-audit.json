@@ -1,0 +1,46 @@
+{
+  "True": {
+    "lower_z_minus3_to5p7": {
+      "reference": 14178.46957603204,
+      "candidate": 14184.158599365552,
+      "missing": 0.0,
+      "extra": 5.689022602480605,
+      "valid": true
+    },
+    "straight_lower_side": {
+      "reference": 8936.424212874304,
+      "candidate": 8936.42421287435,
+      "missing": 0.0,
+      "extra": 0.0,
+      "valid": true
+    },
+    "upper_core": {
+      "reference": 2681.0055234299307,
+      "candidate": 2681.005523429931,
+      "missing": 0.0,
+      "extra": 0.0,
+      "valid": true
+    },
+    "tail": {
+      "reference": 1608.5674393615675,
+      "candidate": 1608.5674393615973,
+      "missing": 0.0,
+      "extra": 0.0,
+      "valid": true
+    },
+    "post_pair": {
+      "reference": 618.1909207505615,
+      "candidate": 618.1909207505236,
+      "missing": 0.0,
+      "extra": 0.0,
+      "valid": true
+    },
+    "usb": {
+      "reference": 22.80819072627252,
+      "candidate": 22.808190726273267,
+      "missing": 0.0,
+      "extra": 0.0,
+      "valid": true
+    }
+  }
+}

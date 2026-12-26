@@ -1,0 +1,32 @@
+{
+  "change": "lower chamber width 34.2\u219234.4 mm",
+  "base": 26070.71113971073,
+  "edited": 26176.567307747508,
+  "delta_mm3": 105.8561680367784,
+  "valid": true,
+  "solid_count": 1,
+  "rounds": {
+    "lower": {
+      "rounds": [
+        6,
+        8
+      ],
+      "failed_rounds": [
+        [
+          7,
+          "('R0.5 station 7', 1)"
+        ]
+      ]
+    },
+    "upper": {
+      "rounds": [
+        8.5,
+        11,
+        12,
+        14
+      ],
+      "failed_rounds": []
+    },
+    "limitation": "mixed lower/upper roof transitions and tail junction provisional, no imported originals"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "offset_mm": 12.0,
+  "valid_three_part_split": true,
+  "valid_rounded_well": true,
+  "valid_1mm_rim": true,
+  "representative_actual_switch_valid": true,
+  "case_volume_mm3": 309112.58246628154,
+  "conservative_outer_negative_X_extent_mm": 170.0418993945973,
+  "stock_right_edge_margin_mm": 9.958100605402706,
+  "note": "two discrete proof edits only, not continuous range or complete case hardware validation"
+}

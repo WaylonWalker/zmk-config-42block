@@ -1,0 +1,89 @@
+{
+  "status": "source generated native geometric candidate; proof not full case integration or physical fit",
+  "params": {
+    "x0": -52,
+    "x1": 52,
+    "y": -30.4,
+    "width": 8,
+    "roof_height": 4,
+    "bend_end_radius": 5,
+    "battery_shift_y": -3.5
+  },
+  "channel_volume_mm3": 1918.0470644583538,
+  "channel_bbox_mm": [
+    -57.0,
+    57.0,
+    -35.4,
+    -25.4,
+    -0.1,
+    5.000000000000001
+  ],
+  "key_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "marker_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "channel_hardware_overlap_mm3": {
+    "battery": 0.0,
+    "battery_M4": 0.0,
+    "nRF": 0.0,
+    "power": 0.0,
+    "reset": 0.0
+  },
+  "hardware_pair_overlap_mm3": {
+    "battery/battery_M4": 380.13271108436487,
+    "battery/nRF": 0.0,
+    "battery/power": 0.0,
+    "battery/reset": 0.10807383410327705,
+    "battery_M4/nRF": 0.0,
+    "battery_M4/power": 0.0,
+    "battery_M4/reset": 0.0,
+    "nRF/power": 0.0,
+    "nRF/reset": 0.0,
+    "power/reset": 0.0
+  },
+  "guard_overlap_mm3": [
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "left_link_overlap_mm3": {
+    "battery": 0.0,
+    "battery_M4": 0.0,
+    "nRF": 165.31281220907795,
+    "power": 0.0,
+    "reset": 0.0
+  },
+  "left_link_channel_overlap_mm3": 20.566530289753274,
+  "capacity_assumption": "1mm individual insulated wire, 4mm desired bend radius, two long loose turns ~400mm total individual wire-length; usable capacity depends on retainers and actual cable. End bulges provide 10mm diameter turns; no claim multiwire harness fit."
+}

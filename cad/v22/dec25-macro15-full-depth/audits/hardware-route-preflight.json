@@ -1,0 +1,54 @@
+{
+  "status": "actual native hardware and route placement only; no assembled case/physical fit",
+  "column_trunk_to_hardware": {
+    "battery": 0.0,
+    "battery_M4": 0.0,
+    "nRF": 286.5114134774185,
+    "power": 0.0,
+    "reset": 0.0,
+    "battery_latch": 0.0
+  },
+  "row_side_to_hardware": {
+    "battery": 0.0,
+    "battery_M4": 0.0,
+    "nRF": 402.92919021164136,
+    "power": 0.0,
+    "reset": 0.0,
+    "battery_latch": 0.0
+  },
+  "row_column_trunk_overlap": 0.0,
+  "guards": [
+    {
+      "xy": [
+        -60,
+        -83
+      ],
+      "column_trunk": 0.0,
+      "row_side": 0.0
+    },
+    {
+      "xy": [
+        -60,
+        43
+      ],
+      "column_trunk": 0.0,
+      "row_side": 0.0
+    },
+    {
+      "xy": [
+        60,
+        -83
+      ],
+      "column_trunk": 0.0,
+      "row_side": 0.0
+    },
+    {
+      "xy": [
+        60,
+        43
+      ],
+      "column_trunk": 0.0,
+      "row_side": 0.0
+    }
+  ]
+}

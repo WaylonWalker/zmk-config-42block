@@ -1,0 +1,2517 @@
+[
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 16,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 25,
+    "score": 0,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      143.02759179452346,
+      73.16170644415345,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      132.9667552411357,
+      69.16705224870321,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      155.88905698146044,
+      76.97494676866599,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 16,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 0,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      143.04715499085387,
+      72.45906832298134,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      133.0112979316295,
+      68.55,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      155.91963521470254,
+      76.14999999999999,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 15,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 20,
+    "score": 2,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 2,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      150.32705187466595,
+      71.00209915313965,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      137.24088597043692,
+      67.03448376323699,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      165.34297168457266,
+      74.89462379920363,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 91.35802469135803
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 15,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 20,
+    "score": 2,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 2,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      150.353901452589,
+      72.45968955785509,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      137.284541856,
+      68.55,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      165.37582042067442,
+      76.14999999999999,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 93.82716049382715
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 15,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 20,
+    "score": 2,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 2,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      150.353901452589,
+      72.9596895578551,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      137.284541856,
+      69.05,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      165.37582042067442,
+      76.64999999999999,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 96.29629629629629
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 16,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 25,
+    "score": 15,
+    "tool_samples": 0,
+    "wire_samples": 4,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 1,
+    "mouth_center": [
+      143.02473480466924,
+      71.25648007075269,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      132.97024519080594,
+      67.28764281193413,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      155.8925469311307,
+      75.10818920614696,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 16,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 21,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 7,
+    "mouth_center": [
+      143.04715499085387,
+      72.95906832298134,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      133.0112979316295,
+      69.05,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      155.91963521470254,
+      76.64999999999999,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 17,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 25,
+    "score": 21,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 7,
+    "mouth_center": [
+      145.1707923393597,
+      73.23654865635419,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      135.10995578597192,
+      69.24189446090402,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      158.03225752629666,
+      77.04978898086681,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 88.88888888888889
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 15,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 20,
+    "score": 23,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 23,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      150.3298655029514,
+      73.41732907463529,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      137.23739602076665,
+      69.38069761642295,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      165.33948173490242,
+      77.25395557219778,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 85.18518518518519
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 15,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 20,
+    "score": 26,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 8,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 2,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      150.353901452589,
+      71.95968955785509,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      137.284541856,
+      68.05,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      165.37582042067442,
+      75.64999999999999,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 93.82716049382715
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 16,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 30,
+    "tool_samples": 0,
+    "wire_samples": 2,
+    "guard_key_samples": 8,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      143.04715499085387,
+      71.95906832298134,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      133.0112979316295,
+      68.05,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      155.91963521470254,
+      75.64999999999999,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 15,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 20,
+    "score": 33,
+    "tool_samples": 7,
+    "wire_samples": 0,
+    "guard_key_samples": 8,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 2,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      150.32705187466595,
+      70.50209915313965,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      137.24088597043692,
+      66.53448376323699,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      165.34297168457266,
+      74.39462379920363,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 88.88888888888889
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 17,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 51,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 8,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 9,
+    "mouth_center": [
+      145.19166191136378,
+      71.95906832298134,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      135.15580485213906,
+      68.05,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      158.0641421352121,
+      75.64999999999999,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 15,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 54,
+    "tool_samples": 0,
+    "wire_samples": 18,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      140.90264807034416,
+      72.95906832298134,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      130.86679101111994,
+      69.05,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      153.775128294193,
+      76.64999999999999,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 17,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 25,
+    "score": 60,
+    "tool_samples": 9,
+    "wire_samples": 0,
+    "guard_key_samples": 7,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 10,
+    "mouth_center": [
+      145.16793534950534,
+      70.68163785855197,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      135.11344573564216,
+      66.71280059973331,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      158.0357474759669,
+      74.53334699394615,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 15,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 20,
+    "score": 65,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 2,
+    "guard_stock_outside_samples": 21,
+    "mouth_center": [
+      150.32705187466595,
+      71.50209915313964,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      137.24088597043692,
+      67.53448376323699,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      165.34297168457266,
+      75.39462379920363,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 91.35802469135803
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 15,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 25,
+    "score": 69,
+    "tool_samples": 0,
+    "wire_samples": 23,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      140.88439124968718,
+      73.08686423195263,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      130.82355469629945,
+      69.0922100365024,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      153.74585643662422,
+      76.90010455646518,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 16,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 25,
+    "score": 71,
+    "tool_samples": 8,
+    "wire_samples": 14,
+    "guard_key_samples": 7,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      143.02473480466924,
+      70.75648007075269,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      132.97024519080594,
+      66.78764281193413,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      155.8925469311307,
+      74.60818920614696,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 16,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 20,
+    "score": 74,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 74,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      153.07285560511122,
+      70.90621357399911,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      139.98668970088195,
+      66.93859818409655,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      168.08877541501772,
+      74.79873822006319,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 90.12345679012346
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 16,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 20,
+    "score": 74,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 74,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      153.10137887204334,
+      72.45968955785509,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      140.03201927545464,
+      68.55,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      168.12329784012906,
+      76.14999999999999,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 95.06172839506173
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 16,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 20,
+    "score": 83,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 74,
+    "guard_stock_outside_samples": 3,
+    "mouth_center": [
+      153.10137887204334,
+      72.9596895578551,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      140.03201927545464,
+      69.05,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      168.12329784012906,
+      76.64999999999999,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 95.06172839506173
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 16,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 25,
+    "score": 90,
+    "tool_samples": 0,
+    "wire_samples": 1,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 29,
+    "mouth_center": [
+      143.02473480466924,
+      71.75648007075269,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      132.97024519080594,
+      67.78764281193413,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      155.8925469311307,
+      75.60818920614696,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 17,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 96,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 32,
+    "mouth_center": [
+      145.19166191136378,
+      72.45906832298134,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      135.15580485213906,
+      68.55,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      158.0641421352121,
+      76.14999999999999,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 16,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 20,
+    "score": 98,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 8,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 74,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      153.10137887204334,
+      71.95968955785509,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      140.03201927545464,
+      68.05,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      168.12329784012906,
+      75.64999999999999,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 92.5925925925926
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 15,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 102,
+    "tool_samples": 0,
+    "wire_samples": 34,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      140.90264807034416,
+      72.45906832298134,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      130.86679101111994,
+      68.55,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      153.775128294193,
+      76.14999999999999,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 16,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 20,
+    "score": 103,
+    "tool_samples": 5,
+    "wire_samples": 0,
+    "guard_key_samples": 8,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 74,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      153.07285560511122,
+      70.40621357399912,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      139.98668970088195,
+      66.43859818409655,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      168.08877541501772,
+      74.29873822006319,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 90.12345679012346
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 17,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 25,
+    "score": 111,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 37,
+    "mouth_center": [
+      145.16793534950534,
+      71.18163785855195,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      135.11344573564216,
+      67.21280059973331,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      158.0357474759669,
+      75.03334699394615,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 15,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 25,
+    "score": 121,
+    "tool_samples": 0,
+    "wire_samples": 5,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 106,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      140.88439124968718,
+      73.5868642319526,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      130.82355469629945,
+      69.5922100365024,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      153.74585643662422,
+      77.40010455646518,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 88.88888888888889
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 16,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 20,
+    "score": 132,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 132,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      153.07566923339652,
+      73.51321465377566,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      139.9831997512117,
+      69.47658319556339,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      168.08528546534745,
+      77.34984115133823,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 86.41975308641975
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 16,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 20,
+    "score": 152,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 74,
+    "guard_stock_outside_samples": 26,
+    "mouth_center": [
+      153.07285560511122,
+      71.4062135739991,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      139.98668970088195,
+      67.43859818409655,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      168.08877541501772,
+      75.29873822006319,
+      0.38491463232683243
+    ],
+    "plate_approx_coverage_pct": 92.5925925925926
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 16,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 25,
+    "score": 159,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 159,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      143.02759179452346,
+      73.66170644415347,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      132.9667552411357,
+      69.66705224870321,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      155.88905698146044,
+      77.47494676866599,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 88.88888888888889
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 17,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 30,
+    "score": 213,
+    "tool_samples": 0,
+    "wire_samples": 59,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 12,
+    "mouth_center": [
+      138.04142434731273,
+      73.00256204863263,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      129.69315847666564,
+      69.01554930038526,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      148.16624139043833,
+      76.78578392495747,
+      0.3966333698683009
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 15,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 219,
+    "tool_samples": 0,
+    "wire_samples": 65,
+    "guard_key_samples": 8,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      140.90264807034416,
+      71.95906832298134,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      130.86679101111994,
+      68.05,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      153.775128294193,
+      75.64999999999999,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 17,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 30,
+    "score": 227,
+    "tool_samples": 0,
+    "wire_samples": 21,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 47,
+    "guard_stock_outside_samples": 39,
+    "mouth_center": [
+      138.04142434731273,
+      73.50256204863263,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      129.69315847666564,
+      69.51554930038526,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      148.16624139043833,
+      77.28578392495747,
+      0.3966333698683009
+    ],
+    "plate_approx_coverage_pct": 88.88888888888889
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 15,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 25,
+    "score": 231,
+    "tool_samples": 0,
+    "wire_samples": 58,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 19,
+    "mouth_center": [
+      140.88153425983296,
+      71.83132228295345,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      130.82704464596972,
+      67.86248502413494,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      153.74934638629446,
+      75.68303141834778,
+      0.3993769441184556
+    ],
+    "plate_approx_coverage_pct": 100.0
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 17,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 260,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 2,
+    "guard_stock_outside_samples": 86,
+    "mouth_center": [
+      145.19166191136378,
+      72.95906832298134,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      135.15580485213906,
+      69.05,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      158.0641421352121,
+      76.64999999999999,
+      0.3993769441184556
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 18,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 25,
+    "score": 271,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 7,
+    "guard_stock_outside_samples": 88,
+    "mouth_center": [
+      147.3139928841959,
+      73.31139086855507,
+      0.20089115168337524
+    ],
+    "mouth_min": [
+      137.25315633080814,
+      69.31673667310484,
+      0.012425323881694261
+    ],
+    "mouth_max": [
+      160.17545807113288,
+      77.12463119306761,
+      0.3993769441184538
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 15,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 25,
+    "score": 285,
+    "tool_samples": 0,
+    "wire_samples": 95,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      140.88153425983296,
+      71.33132228295345,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      130.82704464596972,
+      67.36248502413494,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      153.74934638629446,
+      75.18303141834778,
+      0.3993769441184556
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 17,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 25,
+    "score": 301,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 220,
+    "guard_stock_outside_samples": 27,
+    "mouth_center": [
+      145.1707923393597,
+      73.73654865635417,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      135.10995578597192,
+      69.74189446090402,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      158.03225752629666,
+      77.54978898086681,
+      0.3993769441184556
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 17,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 25,
+    "score": 307,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 4,
+    "guard_stock_outside_samples": 101,
+    "mouth_center": [
+      145.16793534950534,
+      71.68163785855194,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      135.11344573564216,
+      67.71280059973331,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      158.0357474759669,
+      75.53334699394615,
+      0.3993769441184556
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 18,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 310,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 8,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 7,
+    "guard_stock_outside_samples": 93,
+    "mouth_center": [
+      147.33616883187295,
+      71.95906832298134,
+      0.20089115168337524
+    ],
+    "mouth_min": [
+      137.30031177264863,
+      68.05,
+      0.012425323881694261
+    ],
+    "mouth_max": [
+      160.20864905572165,
+      75.64999999999999,
+      0.3993769441184538
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 17,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 20,
+    "score": 321,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 8,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 282,
+    "guard_stock_outside_samples": 5,
+    "mouth_center": [
+      155.8488562914985,
+      71.95968955785509,
+      0.19357964451943888
+    ],
+    "mouth_min": [
+      142.77949669490926,
+      68.05,
+      0.0021353971350235312
+    ],
+    "mouth_max": [
+      170.87077525958367,
+      75.64999999999999,
+      0.3849146323268342
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 16,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 30,
+    "score": 321,
+    "tool_samples": 0,
+    "wire_samples": 98,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 21,
+    "guard_stock_outside_samples": 2,
+    "mouth_center": [
+      136.31042865829733,
+      73.44211434718555,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      127.9621627876503,
+      69.45510159893794,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      146.43524570142296,
+      77.22533622351017,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 17,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 20,
+    "score": 330,
+    "tool_samples": 8,
+    "wire_samples": 0,
+    "guard_key_samples": 8,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 283,
+    "guard_stock_outside_samples": 5,
+    "mouth_center": [
+      155.81865933555613,
+      70.31032799485874,
+      0.19357964451943888
+    ],
+    "mouth_min": [
+      142.73249343132701,
+      66.34271260495609,
+      0.0021353971350235312
+    ],
+    "mouth_max": [
+      170.83457914546275,
+      74.20285264092273,
+      0.3849146323268342
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 18,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 25,
+    "score": 334,
+    "tool_samples": 9,
+    "wire_samples": 0,
+    "guard_key_samples": 7,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 10,
+    "guard_stock_outside_samples": 98,
+    "mouth_center": [
+      147.31113589434162,
+      70.60679564635116,
+      0.20089115168337524
+    ],
+    "mouth_min": [
+      137.25664628047838,
+      66.6379583875325,
+      0.012425323881694261
+    ],
+    "mouth_max": [
+      160.17894802080315,
+      74.45850478174533,
+      0.3993769441184538
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 17,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 20,
+    "score": 345,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 282,
+    "guard_stock_outside_samples": 21,
+    "mouth_center": [
+      155.8488562914985,
+      72.45968955785509,
+      0.19357964451943888
+    ],
+    "mouth_min": [
+      142.77949669490926,
+      68.55,
+      0.0021353971350235312
+    ],
+    "mouth_max": [
+      170.87077525958367,
+      76.14999999999999,
+      0.3849146323268342
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 18,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 30,
+    "score": 345,
+    "tool_samples": 0,
+    "wire_samples": 4,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 6,
+    "guard_stock_outside_samples": 109,
+    "mouth_center": [
+      139.77242003632801,
+      73.06300975008025,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      131.42415416568102,
+      69.07599700183258,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      149.89723707945367,
+      76.84623162640479,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 17,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 30,
+    "score": 351,
+    "tool_samples": 0,
+    "wire_samples": 72,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 45,
+    "mouth_center": [
+      138.05847092282406,
+      72.4740356083086,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      129.73570576491505,
+      68.55,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      148.19211222546608,
+      76.14999999999999,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 17,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 20,
+    "score": 355,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 283,
+    "guard_stock_outside_samples": 24,
+    "mouth_center": [
+      155.81865933555613,
+      70.81032799485874,
+      0.19357964451943888
+    ],
+    "mouth_min": [
+      142.73249343132701,
+      66.84271260495609,
+      0.0021353971350235312
+    ],
+    "mouth_max": [
+      170.83457914546275,
+      74.70285264092273,
+      0.3849146323268342
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 17,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 20,
+    "score": 402,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 396,
+    "guard_stock_outside_samples": 2,
+    "mouth_center": [
+      155.8214729638414,
+      73.60910023291599,
+      0.19357964451943888
+    ],
+    "mouth_min": [
+      142.72900348165675,
+      69.57246877470385,
+      0.0021353971350235312
+    ],
+    "mouth_max": [
+      170.83108919579252,
+      77.44572673047868,
+      0.3849146323268342
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 17,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 30,
+    "score": 420,
+    "tool_samples": 0,
+    "wire_samples": 117,
+    "guard_key_samples": 7,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 16,
+    "mouth_center": [
+      138.05847092282406,
+      71.97403560830858,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      129.73570576491505,
+      68.05,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      148.19211222546608,
+      75.64999999999999,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 15,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 25,
+    "score": 421,
+    "tool_samples": 7,
+    "wire_samples": 131,
+    "guard_key_samples": 7,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      140.88153425983296,
+      70.83132228295345,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      130.82704464596972,
+      66.86248502413494,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      153.74934638629446,
+      74.68303141834778,
+      0.3993769441184556
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 18,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 30,
+    "score": 428,
+    "tool_samples": 0,
+    "wire_samples": 19,
+    "guard_key_samples": 7,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 8,
+    "guard_stock_outside_samples": 114,
+    "mouth_center": [
+      139.7905217303924,
+      71.97403560830858,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      131.46775657248392,
+      68.05,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      149.92416303303494,
+      75.64999999999999,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 15,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 20,
+    "score": 430,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 430,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      150.3298655029514,
+      73.91732907463535,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      137.23739602076665,
+      69.88069761642295,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      165.33948173490242,
+      77.75395557219778,
+      0.38491463232683243
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 17,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 30,
+    "score": 444,
+    "tool_samples": 0,
+    "wire_samples": 44,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 6,
+    "guard_stock_outside_samples": 102,
+    "mouth_center": [
+      138.05847092282406,
+      72.97403560830858,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      129.73570576491505,
+      69.05,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      148.19211222546608,
+      76.64999999999999,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 17,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 20,
+    "score": 484,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 283,
+    "guard_stock_outside_samples": 67,
+    "mouth_center": [
+      155.8488562914985,
+      72.9596895578551,
+      0.19357964451943888
+    ],
+    "mouth_min": [
+      142.77949669490926,
+      69.05,
+      0.0021353971350235312
+    ],
+    "mouth_max": [
+      170.87077525958367,
+      76.64999999999999,
+      0.3849146323268342
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 16,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 30,
+    "score": 489,
+    "tool_samples": 0,
+    "wire_samples": 148,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 15,
+    "mouth_center": [
+      136.32642011525374,
+      72.97403560830858,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      128.00365495734616,
+      69.05,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      146.46006141789718,
+      76.64999999999999,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 18,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 525,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 24,
+    "guard_stock_outside_samples": 167,
+    "mouth_center": [
+      147.33616883187295,
+      72.45906832298134,
+      0.20089115168337524
+    ],
+    "mouth_min": [
+      137.30031177264863,
+      68.55,
+      0.012425323881694261
+    ],
+    "mouth_max": [
+      160.20864905572165,
+      76.14999999999999,
+      0.3993769441184538
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 16,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 30,
+    "score": 525,
+    "tool_samples": 0,
+    "wire_samples": 175,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      136.31042865829733,
+      72.94211434718558,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      127.9621627876503,
+      68.95510159893794,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      146.43524570142296,
+      76.72533622351017,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 18,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 25,
+    "score": 547,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 31,
+    "guard_stock_outside_samples": 172,
+    "mouth_center": [
+      147.31113589434162,
+      71.10679564635116,
+      0.20089115168337524
+    ],
+    "mouth_min": [
+      137.25664628047838,
+      67.1379583875325,
+      0.012425323881694261
+    ],
+    "mouth_max": [
+      160.17894802080315,
+      74.95850478174533,
+      0.3993769441184538
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 17,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 20,
+    "score": 548,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 284,
+    "guard_stock_outside_samples": 88,
+    "mouth_center": [
+      155.81865933555613,
+      71.31032799485874,
+      0.19357964451943888
+    ],
+    "mouth_min": [
+      142.73249343132701,
+      67.34271260495609,
+      0.0021353971350235312
+    ],
+    "mouth_max": [
+      170.83457914546275,
+      75.20285264092273,
+      0.3849146323268342
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 18,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 30,
+    "score": 567,
+    "tool_samples": 11,
+    "wire_samples": 56,
+    "guard_key_samples": 6,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 10,
+    "guard_stock_outside_samples": 120,
+    "mouth_center": [
+      139.77060774792363,
+      70.88509310014882,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      131.42764411535126,
+      66.91626908532834,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      149.9007270291239,
+      74.68650370990055,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 18,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 30,
+    "score": 610,
+    "tool_samples": 0,
+    "wire_samples": 4,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 28,
+    "guard_stock_outside_samples": 190,
+    "mouth_center": [
+      139.7905217303924,
+      72.4740356083086,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      131.46775657248392,
+      68.55,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      149.92416303303494,
+      76.14999999999999,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 16,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 30,
+    "score": 624,
+    "tool_samples": 0,
+    "wire_samples": 206,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 2,
+    "mouth_center": [
+      136.32642011525374,
+      72.4740356083086,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      128.00365495734616,
+      68.55,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      146.46006141789718,
+      76.14999999999999,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 17,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 30,
+    "score": 627,
+    "tool_samples": 0,
+    "wire_samples": 161,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 48,
+    "mouth_center": [
+      138.03961205890832,
+      71.44554080159621,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      129.6966484263359,
+      67.47671678677564,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      148.16973134010857,
+      75.24695141134787,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 16,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 20,
+    "score": 640,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 640,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      153.07566923339652,
+      74.01321465377569,
+      0.19357964451943724
+    ],
+    "mouth_min": [
+      139.9831997512117,
+      69.97658319556339,
+      0.002135397135021755
+    ],
+    "mouth_max": [
+      168.08528546534745,
+      77.84984115133823,
+      0.38491463232683243
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 16,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 30,
+    "score": 643,
+    "tool_samples": 0,
+    "wire_samples": 47,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 460,
+    "guard_stock_outside_samples": 14,
+    "mouth_center": [
+      136.31042865829733,
+      73.94211434718557,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      127.9621627876503,
+      69.95510159893794,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      146.43524570142296,
+      77.72533622351017,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 18,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 30,
+    "score": 658,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 109,
+    "guard_stock_outside_samples": 183,
+    "mouth_center": [
+      139.77242003632801,
+      73.56300975008025,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      131.42415416568102,
+      69.57599700183258,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      149.89723707945367,
+      77.34623162640479,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 17,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 30,
+    "score": 666,
+    "tool_samples": 0,
+    "wire_samples": 105,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 6,
+    "guard_stock_outside_samples": 115,
+    "mouth_center": [
+      138.03961205890832,
+      71.9455408015962,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      129.6966484263359,
+      67.97671678677564,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      148.16973134010857,
+      75.74695141134787,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 15,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 30,
+    "score": 671,
+    "tool_samples": 0,
+    "wire_samples": 222,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 5,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      134.57943296928204,
+      73.38166664573812,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      126.23116709863496,
+      69.39465389749063,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      144.7042500124076,
+      77.16488852206285,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 15,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 25,
+    "score": 694,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 694,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      140.88439124968718,
+      74.0868642319526,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      130.82355469629945,
+      70.0922100365024,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      153.74585643662422,
+      77.90010455646518,
+      0.3993769441184556
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72,
+    "z": 17,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 30,
+    "score": 698,
+    "tool_samples": 11,
+    "wire_samples": 206,
+    "guard_key_samples": 6,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 17,
+    "mouth_center": [
+      138.03961205890832,
+      70.94554080159622,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      129.6966484263359,
+      66.97671678677564,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      148.16973134010857,
+      74.74695141134787,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 18,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 30,
+    "score": 721,
+    "tool_samples": 0,
+    "wire_samples": 33,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 37,
+    "guard_stock_outside_samples": 195,
+    "mouth_center": [
+      139.77060774792363,
+      71.38509310014884,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      131.42764411535126,
+      67.41626908532834,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      149.9007270291239,
+      75.18650370990055,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 15,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 30,
+    "score": 762,
+    "tool_samples": 0,
+    "wire_samples": 129,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 375,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      134.57943296928204,
+      73.88166664573812,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      126.23116709863496,
+      69.89465389749063,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      144.7042500124076,
+      77.66488852206285,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 72.5,
+    "z": 18,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 25,
+    "score": 798,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 315,
+    "guard_stock_outside_samples": 161,
+    "mouth_center": [
+      147.3139928841959,
+      73.81139086855508,
+      0.20089115168337524
+    ],
+    "mouth_min": [
+      137.25315633080814,
+      69.81673667310484,
+      0.012425323881694261
+    ],
+    "mouth_max": [
+      160.17545807113288,
+      77.62463119306761,
+      0.3993769441184538
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 16,
+    "head": "side",
+    "yaw": -2.0,
+    "rel_yaw": -2,
+    "axis_angle": 30,
+    "score": 825,
+    "tool_samples": 0,
+    "wire_samples": 241,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 34,
+    "mouth_center": [
+      136.30861636989295,
+      72.00598850304341,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      127.96565273732054,
+      68.03716448822296,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      146.43873565109322,
+      75.80739911279518,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 15,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 30,
+    "score": 846,
+    "tool_samples": 0,
+    "wire_samples": 282,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 0,
+    "guard_stock_outside_samples": 0,
+    "mouth_center": [
+      134.59436930768533,
+      72.97403560830858,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      126.27160414977729,
+      69.05,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      144.7280106103283,
+      76.64999999999999,
+      0.3966333698683009
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 18,
+    "head": "side",
+    "yaw": 0.0,
+    "rel_yaw": 0,
+    "axis_angle": 25,
+    "score": 857,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 68,
+    "guard_stock_outside_samples": 263,
+    "mouth_center": [
+      147.33616883187295,
+      72.95906832298134,
+      0.20089115168337524
+    ],
+    "mouth_min": [
+      137.30031177264863,
+      69.05,
+      0.012425323881694261
+    ],
+    "mouth_max": [
+      160.20864905572165,
+      76.64999999999999,
+      0.3993769441184538
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 16,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 25,
+    "score": 860,
+    "tool_samples": 0,
+    "wire_samples": 0,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 842,
+    "guard_stock_outside_samples": 6,
+    "mouth_center": [
+      143.02759179452346,
+      74.16170644415347,
+      0.20089115168337696
+    ],
+    "mouth_min": [
+      132.9667552411357,
+      70.16705224870321,
+      0.012425323881696038
+    ],
+    "mouth_max": [
+      155.88905698146044,
+      77.97494676866599,
+      0.3993769441184556
+    ]
+  },
+  {
+    "x": 108.58782748387053,
+    "y": 73,
+    "z": 17,
+    "head": "side",
+    "yaw": 2.0,
+    "rel_yaw": 2,
+    "axis_angle": 30,
+    "score": 872,
+    "tool_samples": 0,
+    "wire_samples": 7,
+    "guard_key_samples": 0,
+    "guard_wire_samples": 0,
+    "stock_outside_samples": 554,
+    "guard_stock_outside_samples": 99,
+    "mouth_center": [
+      138.04142434731273,
+      74.0025620486326,
+      0.19361319234505253
+    ],
+    "mouth_min": [
+      129.69315847666564,
+      70.01554930038526,
+      0.00048094716167002005
+    ],
+    "mouth_max": [
+      148.16624139043833,
+      77.78578392495747,
+      0.3966333698683009
+    ]
+  }
+]

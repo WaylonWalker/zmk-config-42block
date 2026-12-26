@@ -1,0 +1,1590 @@
+{
+  "stage": "Parts review, not integrated assembly: original screw plate benchmark, local M4 seam/door candidates, partial center and native nRF holder",
+  "assets": [
+    {
+      "label": "Left case",
+      "source": "porta-geometry/rim-chamfer-proof/left-rim-chamfer-v1.stl",
+      "source_sha256": "09b883130e7b5263a371a89eac28bea8ddc06c874042763d834b1914c0aae3a9",
+      "mesh": "porta-geometry/rim-chamfer-proof/left-rim-chamfer-v1.stl",
+      "rgb": [
+        87,
+        154,
+        165
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        -29,
+        0,
+        0
+      ],
+      "scope": "native latest supplied side geometry",
+      "stage": "case"
+    },
+    {
+      "label": "Center case",
+      "source": "center-roof-orientation/out/center-transverse-RAW-CLEAN-REVIEW.stl",
+      "source_sha256": "5ecf1ddceabbaeed140d845f5908fe7f0f08dfd540d2b5ace7b2e7a8fd1c2dda",
+      "mesh": "center-roof-orientation/out/center-transverse-RAW-CLEAN-REVIEW.stl",
+      "rgb": [
+        92,
+        108,
+        121
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        0,
+        0,
+        0
+      ],
+      "scope": "native center candidate; current completeness determined by supplied source",
+      "stage": "case"
+    },
+    {
+      "label": "Right case",
+      "source": "porta-geometry/rim-chamfer-proof/right-rim-chamfer-v1.stl",
+      "source_sha256": "65adb61b2c12504ecc1d81af9f3023b86699c4f1758c760c5db348c2cfdc5cf2",
+      "mesh": "porta-geometry/rim-chamfer-proof/right-rim-chamfer-v1.stl",
+      "rgb": [
+        87,
+        154,
+        165
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        29,
+        0,
+        0
+      ],
+      "scope": "native latest supplied side geometry",
+      "stage": "case"
+    },
+    {
+      "label": "left 1 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -102.60005538946146,
+        57.037081219847146,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 2 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -121.91408525452925,
+        55.04503444045947,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 3 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -84.5403670836055,
+        47.094865254815545,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 4 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -65.6444510716083,
+        45.10882445273013,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 5 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -161.1693157642708,
+        45.093809509474475,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 6 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -142.2733997522736,
+        43.107768707389056,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 7 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -104.58609619154687,
+        38.14116520784995,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 8 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -123.90012605661467,
+        36.14911842846227,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 9 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -86.52640788569092,
+        28.19894924281835,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 10 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -67.63049187369371,
+        26.21290844073294,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 11 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -163.15535656635623,
+        26.19789349747728,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 12 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -144.25944055435903,
+        24.211852695391865,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 13 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -106.57213699363228,
+        19.24524919585276,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 14 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -125.8861668587001,
+        17.253202416465083,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 15 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -88.51244868777633,
+        9.303033230821159,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 16 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -69.61653267577913,
+        7.316992428735743,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 17 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -165.14139736844163,
+        7.301977485480091,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 18 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        -146.24548135644443,
+        5.315936683394673,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 19 saddle cap",
+      "source": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "source_sha256": "0a6ec55ccb7fd344daf4f4cc91a4d327b325425535cdec291cd435f4bfdd269a",
+      "mesh": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "rgb": [
+        211,
+        151,
+        71
+      ],
+      "pose": [
+        -96.91406788291287,
+        -10.415830748031086,
+        17.0
+      ],
+      "yaw": 2,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 20 saddle cap",
+      "source": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "source_sha256": "0a6ec55ccb7fd344daf4f4cc91a4d327b325425535cdec291cd435f4bfdd269a",
+      "mesh": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "rgb": [
+        211,
+        151,
+        71
+      ],
+      "pose": [
+        -76.57518295470591,
+        -11.056281266923182,
+        17.0
+      ],
+      "yaw": -6,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "left 21 saddle cap",
+      "source": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "source_sha256": "0a6ec55ccb7fd344daf4f4cc91a4d327b325425535cdec291cd435f4bfdd269a",
+      "mesh": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "rgb": [
+        211,
+        151,
+        71
+      ],
+      "pose": [
+        -56.54759431031135,
+        -14.658518083251508,
+        17.0
+      ],
+      "yaw": -14,
+      "explode": [
+        -29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 1 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        102.60005538946146,
+        57.037081219847146,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 2 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        121.91408525452925,
+        55.04503444045947,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 3 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        84.5403670836055,
+        47.094865254815545,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 4 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        65.6444510716083,
+        45.10882445273013,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 5 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        161.1693157642708,
+        45.093809509474475,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 6 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        142.2733997522736,
+        43.107768707389056,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 7 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        104.58609619154687,
+        38.14116520784995,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 8 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        123.90012605661467,
+        36.14911842846227,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 9 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        86.52640788569092,
+        28.19894924281835,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 10 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        67.63049187369371,
+        26.21290844073294,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 11 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        163.15535656635623,
+        26.19789349747728,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 12 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        144.25944055435903,
+        24.211852695391865,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 13 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        106.57213699363228,
+        19.24524919585276,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 14 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        125.8861668587001,
+        17.253202416465083,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 15 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        88.51244868777633,
+        9.303033230821159,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 16 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        69.61653267577913,
+        7.316992428735743,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 17 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        165.14139736844163,
+        7.301977485480091,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 18 standard cap",
+      "source": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "source_sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+      "mesh": "standard-cap-poles/standard-v22-transverse-direct.stl",
+      "rgb": [
+        223,
+        204,
+        171
+      ],
+      "pose": [
+        146.24548135644443,
+        5.315936683394673,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 19 saddle cap",
+      "source": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "source_sha256": "0a6ec55ccb7fd344daf4f4cc91a4d327b325425535cdec291cd435f4bfdd269a",
+      "mesh": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "rgb": [
+        211,
+        151,
+        71
+      ],
+      "pose": [
+        96.91406788291287,
+        -10.415830748031086,
+        17.0
+      ],
+      "yaw": -2,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 20 saddle cap",
+      "source": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "source_sha256": "0a6ec55ccb7fd344daf4f4cc91a4d327b325425535cdec291cd435f4bfdd269a",
+      "mesh": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "rgb": [
+        211,
+        151,
+        71
+      ],
+      "pose": [
+        76.57518295470591,
+        -11.056281266923182,
+        17.0
+      ],
+      "yaw": 6,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "right 21 saddle cap",
+      "source": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "source_sha256": "0a6ec55ccb7fd344daf4f4cc91a4d327b325425535cdec291cd435f4bfdd269a",
+      "mesh": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+      "rgb": [
+        211,
+        151,
+        71
+      ],
+      "pose": [
+        56.54759431031135,
+        -14.658518083251508,
+        17.0
+      ],
+      "yaw": 14,
+      "explode": [
+        29,
+        0,
+        80
+      ],
+      "scope": "native cap; Z17 provisional unverified installed datum",
+      "stage": "caps"
+    },
+    {
+      "label": "Left underside plate",
+      "source": "broad-plate-native/out/plate-0.step",
+      "source_sha256": "a18a11a89c1e98d17dc919eebc1bb2c744e3a8d25a20837b8c93a77f42750771",
+      "mesh": "configurator/full-native-exploded/scene-meshes/plate-0-a18a11a89c1e.stl",
+      "rgb": [
+        118,
+        133,
+        149
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        -34,
+        0,
+        -115
+      ],
+      "scope": "source native cover; plate final features only if supplied verified CAD",
+      "stage": "plates"
+    },
+    {
+      "label": "Right/center underside plate",
+      "source": "broad-plate-native/out/plate-1.step",
+      "source_sha256": "8cfdc5491f7385a6ec15bb95f0bb62406c868e9d68e3c412e548560c5b17d67a",
+      "mesh": "configurator/full-native-exploded/scene-meshes/plate-1-8cfdc5491f73.stl",
+      "rgb": [
+        118,
+        133,
+        149
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        34,
+        0,
+        -115
+      ],
+      "scope": "source native cover; plate final features only if supplied verified CAD",
+      "stage": "plates"
+    },
+    {
+      "label": "Battery door M4\u00d78 candidate",
+      "source": "center-battery/door-variant-v2/door.step",
+      "source_sha256": "2ee77f95d6e6d304a5ca77fc30a51dd0b1d2d56cfb7a46057a3e154c483c652b",
+      "mesh": "configurator/full-native-exploded/scene-meshes/door-2ee77f95d6e6.stl",
+      "rgb": [
+        121,
+        185,
+        172
+      ],
+      "pose": [
+        0,
+        25,
+        1
+      ],
+      "yaw": -90,
+      "explode": [
+        0,
+        0,
+        -59
+      ],
+      "scope": "native door redesign local proof; not integrated entire center",
+      "stage": "hardware"
+    },
+    {
+      "label": "Door screw envelope M4\u00d78 local proof",
+      "source": "center-battery/door-variant-v2/screw-envelope.step",
+      "source_sha256": "dce2f616388ea63a6fc86a5e90a250fa76085b485e536974ec8b32d267ccdd76",
+      "mesh": "configurator/full-native-exploded/scene-meshes/screw-envelope-dce2f616388e.stl",
+      "rgb": [
+        206,
+        207,
+        220
+      ],
+      "pose": [
+        0,
+        25,
+        1
+      ],
+      "yaw": -90,
+      "explode": [
+        0,
+        0,
+        -68
+      ],
+      "scope": "native unthreaded envelope from local door proof",
+      "stage": "hardware"
+    },
+    {
+      "label": "Reset holder candidate",
+      "source": "reset-hardware/out/reset-holder-installed.stl",
+      "source_sha256": "e2defc2ff101eb70dfda99052ae734defa11fc129ee317bbe7afab2b2d167908",
+      "mesh": "reset-hardware/out/reset-holder-installed.stl",
+      "rgb": [
+        119,
+        210,
+        205
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        0,
+        0,
+        -59
+      ],
+      "scope": "native measured positive; lobe blend missing",
+      "stage": "hardware"
+    },
+    {
+      "label": "Reset switch body envelope",
+      "source": "reset-hardware/out/reset-button-body-envelope.stl",
+      "source_sha256": "5787e59394a4ffa8a4405d718437b0f12abbc6a9283f6ececd64e78e9de329f3",
+      "mesh": "reset-hardware/out/reset-button-body-envelope.stl",
+      "rgb": [
+        187,
+        143,
+        224
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        0,
+        0,
+        -47
+      ],
+      "scope": "unconfirmed purchased body envelope",
+      "stage": "hardware"
+    },
+    {
+      "label": "Reset actuator stem envelope",
+      "source": "reset-hardware/out/reset-button-stem-envelope.stl",
+      "source_sha256": "1cb42f28d0dd286e159586e71ad1e9fa1bac7614a4e50ef446d49c6f5fab8119",
+      "mesh": "reset-hardware/out/reset-button-stem-envelope.stl",
+      "rgb": [
+        213,
+        167,
+        94
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        0,
+        0,
+        -67
+      ],
+      "scope": "unconfirmed purchased actuator envelope",
+      "stage": "hardware"
+    },
+    {
+      "label": "Power holder",
+      "source": "power-holder/out/power-holder-installed.stl",
+      "source_sha256": "d5a29063f4b313e87305c1824f92d7a5e4b62b7fe8cd2899be80a750bc8c5f8a",
+      "mesh": "power-holder/out/power-holder-installed.stl",
+      "rgb": [
+        124,
+        212,
+        205
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        0,
+        -18,
+        -53
+      ],
+      "scope": "native original positive holder",
+      "stage": "hardware"
+    },
+    {
+      "label": "Power textured grip",
+      "source": "power-holder/out/power-grip-installed.stl",
+      "source_sha256": "d0ef4b9acca4a663e79e01ff0b0d2d28fce69b6f4c5a489b587bf4e8149bb488",
+      "mesh": "power-holder/out/power-grip-installed.stl",
+      "rgb": [
+        218,
+        169,
+        87
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        0,
+        -28,
+        -52
+      ],
+      "scope": "native original grip interpretation",
+      "stage": "hardware"
+    },
+    {
+      "label": "Power switch body envelope",
+      "source": "power-holder/out/power-switch-body-envelope.stl",
+      "source_sha256": "9d437d5c6c82df10ab0a31af7445096c4e38504cdf3f034655b47b0410227ceb",
+      "mesh": "power-holder/out/power-switch-body-envelope.stl",
+      "rgb": [
+        187,
+        143,
+        224
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        0,
+        -11,
+        -46
+      ],
+      "scope": "unconfirmed purchased slide-switch envelope",
+      "stage": "hardware"
+    },
+    {
+      "label": "nRF holder candidate",
+      "source": "right-controller/positive-holder/out-v2/nrf-holder-native-positioned.stl",
+      "source_sha256": "4174a439d123c3ffc77366c7d3e0cbd897964edc290523304aaa687dc95d7502",
+      "mesh": "right-controller/positive-holder/out-v2/nrf-holder-native-positioned.stl",
+      "rgb": [
+        126,
+        198,
+        180
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        29,
+        0,
+        -57
+      ],
+      "scope": "native holder, purchased PCB absent",
+      "stage": "hardware"
+    },
+    {
+      "label": "Illustrative nRF PCB envelope",
+      "source": "right-controller/positive-holder/out-v2/nrf-board-envelope.stl",
+      "source_sha256": "3f3516c92405ee987884aacff4b6e29ccff0bbfe5c17a04dfe6c89243f753ae3",
+      "mesh": "right-controller/positive-holder/out-v2/nrf-board-envelope.stl",
+      "rgb": [
+        175,
+        139,
+        210
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        29,
+        0,
+        -45
+      ],
+      "scope": "cavity-constrained inferred PCB envelope 17.8\u00d733.8\u00d71.6; no purchased OEM board",
+      "stage": "hardware"
+    },
+    {
+      "label": "Illustrative USB connector envelope",
+      "source": "right-controller/positive-holder/out-v2/usb-connector-envelope.stl",
+      "source_sha256": "ce0945a69e34676dcb87b1ad064fb946a7de976686de18af74a7d1fcd3d0ba5a",
+      "mesh": "right-controller/positive-holder/out-v2/usb-connector-envelope.stl",
+      "rgb": [
+        185,
+        190,
+        212
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        29,
+        0,
+        -45
+      ],
+      "scope": "cavity-constrained inferred USB envelope, not measured connector",
+      "stage": "hardware"
+    },
+    {
+      "label": "left front m4x8-socket-head",
+      "source": "configurator/full-native-exploded/hardware/left-front-m4x8-socket-head.stl",
+      "source_sha256": "a6f4c097166258ce66393bff5655609d1a9a5bcad3e77c9eff2a810976ab44ae",
+      "mesh": "configurator/full-native-exploded/hardware/left-front-m4x8-socket-head.stl",
+      "rgb": [
+        211,
+        217,
+        225
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        -40,
+        0,
+        -57
+      ],
+      "scope": "native screw/insert envelope at exact direct station; full installed fit requires report",
+      "stage": "hardware"
+    },
+    {
+      "label": "left front insert-envelope",
+      "source": "configurator/full-native-exploded/hardware/left-front-insert-envelope.stl",
+      "source_sha256": "0b10cfbb0957b9279ffa0185db2c7459dd6358cb864ede3c5b3806e85138bd5e",
+      "mesh": "configurator/full-native-exploded/hardware/left-front-insert-envelope.stl",
+      "rgb": [
+        225,
+        164,
+        74
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        -40,
+        0,
+        -43
+      ],
+      "scope": "native screw/insert envelope at exact direct station; full installed fit requires report",
+      "stage": "hardware"
+    },
+    {
+      "label": "left rear m4x8-socket-head",
+      "source": "configurator/full-native-exploded/hardware/left-rear-m4x8-socket-head.stl",
+      "source_sha256": "219e3efa484a609c41afb20873b8b704c811246f613404876400868d7ed7b019",
+      "mesh": "configurator/full-native-exploded/hardware/left-rear-m4x8-socket-head.stl",
+      "rgb": [
+        211,
+        217,
+        225
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        -40,
+        0,
+        -57
+      ],
+      "scope": "native screw/insert envelope at exact direct station; full installed fit requires report",
+      "stage": "hardware"
+    },
+    {
+      "label": "left rear insert-envelope",
+      "source": "configurator/full-native-exploded/hardware/left-rear-insert-envelope.stl",
+      "source_sha256": "26c20df6a702cdf8ece7e1a257af0d8b7c4c9223821d91950cbc55da9b4b1092",
+      "mesh": "configurator/full-native-exploded/hardware/left-rear-insert-envelope.stl",
+      "rgb": [
+        225,
+        164,
+        74
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        -40,
+        0,
+        -43
+      ],
+      "scope": "native screw/insert envelope at exact direct station; full installed fit requires report",
+      "stage": "hardware"
+    },
+    {
+      "label": "right front m4x8-socket-head",
+      "source": "configurator/full-native-exploded/hardware/right-front-m4x8-socket-head.stl",
+      "source_sha256": "3babb2c5eb621d9b9b7b54f7df0144ea5ddf6131e92bdc66fc25b1bd9deb1667",
+      "mesh": "configurator/full-native-exploded/hardware/right-front-m4x8-socket-head.stl",
+      "rgb": [
+        211,
+        217,
+        225
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        40,
+        0,
+        -57
+      ],
+      "scope": "native screw/insert envelope at exact direct station; full installed fit requires report",
+      "stage": "hardware"
+    },
+    {
+      "label": "right front insert-envelope",
+      "source": "configurator/full-native-exploded/hardware/right-front-insert-envelope.stl",
+      "source_sha256": "c80f063200b0b9efae62b0ac78cb141d9459da2263da3935c441284ae43c9432",
+      "mesh": "configurator/full-native-exploded/hardware/right-front-insert-envelope.stl",
+      "rgb": [
+        225,
+        164,
+        74
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        40,
+        0,
+        -43
+      ],
+      "scope": "native screw/insert envelope at exact direct station; full installed fit requires report",
+      "stage": "hardware"
+    },
+    {
+      "label": "right rear m4x8-socket-head",
+      "source": "configurator/full-native-exploded/hardware/right-rear-m4x8-socket-head.stl",
+      "source_sha256": "d560e526e3081e0f9e51c9471b48e1077052bf99cf2bf9a74d22c177d69ee23a",
+      "mesh": "configurator/full-native-exploded/hardware/right-rear-m4x8-socket-head.stl",
+      "rgb": [
+        211,
+        217,
+        225
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        40,
+        0,
+        -57
+      ],
+      "scope": "native screw/insert envelope at exact direct station; full installed fit requires report",
+      "stage": "hardware"
+    },
+    {
+      "label": "right rear insert-envelope",
+      "source": "configurator/full-native-exploded/hardware/right-rear-insert-envelope.stl",
+      "source_sha256": "1f8016a4aa8762059d76ce0bb90c869e7d8e958bd39642b0b6ed29619f844fe3",
+      "mesh": "configurator/full-native-exploded/hardware/right-rear-insert-envelope.stl",
+      "rgb": [
+        225,
+        164,
+        74
+      ],
+      "pose": [
+        0,
+        0,
+        0
+      ],
+      "yaw": 0,
+      "explode": [
+        40,
+        0,
+        -43
+      ],
+      "scope": "native screw/insert envelope at exact direct station; full installed fit requires report",
+      "stage": "hardware"
+    }
+  ],
+  "assembly_warning": "Exploded displacements visual only; no physical assembly/travel/clearance or print-ready claim. MX switches, wiring, and exact purchased nRF PCB not supplied. Any PCB/tactile or USB hardware shown is explicitly illustrative constrained envelope. Image uses native geometry; no original CAD imported."
+}

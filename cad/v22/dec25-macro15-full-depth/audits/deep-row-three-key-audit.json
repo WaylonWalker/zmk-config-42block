@@ -1,0 +1,136 @@
+{
+  "status": "bounded actual three-key native side trunk, column trunk and nRF access prototype; not whole keyboard/physical fit",
+  "params": {
+    "depth": 14.4,
+    "body": 18,
+    "horizontal_width": 8,
+    "x0": -52,
+    "x1": 52,
+    "y": -30.4,
+    "end_radius": 5,
+    "col_x_offset": -6.9,
+    "col_width": 2.4,
+    "col_depth": 1.8,
+    "row_y_offset": 14,
+    "row_branch_x": 6.9,
+    "row_trace_radius": 1,
+    "row_trace_z": 0.9,
+    "row_branch_z": 0.8,
+    "row_side_x": -51.3,
+    "row_side_width": 4.5,
+    "row_side_depth": 14.4,
+    "row_turn_radius": 4,
+    "crossing_x_shift": 0.6,
+    "crossing_width": 3.2,
+    "crossing_depth": 2.3,
+    "wire_assumed_diameter": 0.8
+  },
+  "cuts": [
+    {
+      "stage": "native exact MX 1",
+      "removed_mm3": 1847.1631639948027,
+      "valid": true
+    },
+    {
+      "stage": "native exact MX 2",
+      "removed_mm3": 1787.4729342003993,
+      "valid": true
+    },
+    {
+      "stage": "native exact MX 3",
+      "removed_mm3": 1787.4729349238623,
+      "valid": true
+    },
+    {
+      "stage": "deep dedicated side row trunk",
+      "removed_mm3": 6352.052100096596,
+      "valid": true
+    },
+    {
+      "stage": "deep horizontal column trunk (partial crop)",
+      "removed_mm3": 3849.6902186210937,
+      "valid": true
+    },
+    {
+      "stage": "actual source-native nRF access, partial crop",
+      "removed_mm3": 9770.90470273413,
+      "valid": true
+    },
+    {
+      "stage": "leftmost column guide",
+      "removed_mm3": 168.54245868019643,
+      "valid": true
+    },
+    {
+      "stage": "row trace R1",
+      "removed_mm3": 90.77402033515682,
+      "valid": true
+    },
+    {
+      "stage": "row branch 1",
+      "removed_mm3": 19.752870064832678,
+      "valid": true
+    },
+    {
+      "stage": "native crossover 1",
+      "removed_mm3": 3.5026972857813234,
+      "valid": true
+    },
+    {
+      "stage": "row trace R2",
+      "removed_mm3": 90.7740049191707,
+      "valid": true
+    },
+    {
+      "stage": "row branch 2",
+      "removed_mm3": 19.752983799255162,
+      "valid": true
+    },
+    {
+      "stage": "native crossover 2",
+      "removed_mm3": 3.5026790812116815,
+      "valid": true
+    },
+    {
+      "stage": "row trace R3",
+      "removed_mm3": 99.96205725192704,
+      "valid": true
+    },
+    {
+      "stage": "row branch 3",
+      "removed_mm3": 19.753090352431173,
+      "valid": true
+    },
+    {
+      "stage": "native crossover 3",
+      "removed_mm3": 6.883683046566148,
+      "valid": true
+    }
+  ],
+  "markers_mm3": [
+    0.0009817477042468174,
+    0.0009817477042468159,
+    0.0009817477042468054
+  ],
+  "expected_marker_mm3": 0.0009817477042468104,
+  "side_vs_col_overlap": 0.0,
+  "row_side_links_mm3": [
+    8.63937979737193,
+    8.639379797371928,
+    4.3196898986859775
+  ],
+  "side_vs_nrf_overlap_mm3": 138.20192512704895,
+  "col_vs_nrf_overlap_mm3": 286.5114134774185,
+  "solid_count": 1,
+  "topology_valid": true,
+  "raw_mesh": {
+    "triangles": 128164,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 65148.80102724924,
+    "topology_pass": true
+  }
+}

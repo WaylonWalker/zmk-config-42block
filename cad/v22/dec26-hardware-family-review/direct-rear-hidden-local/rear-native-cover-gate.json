@@ -1,0 +1,49 @@
+{
+  "status": "native base plate coverage for preliminary rear tunnel; joint geometry guard pending independent review",
+  "rear_stations": [
+    {
+      "sign": 1,
+      "station": [
+        108.58782748387053,
+        72.5,
+        0.0
+      ],
+      "mouth_slab_volume_mm3": 6.500267277491571,
+      "plate_mouth_coverage_pct": 100.0,
+      "screw_plate_overlap_mm3": 0.0
+    },
+    {
+      "sign": -1,
+      "station": [
+        108.58782748387053,
+        72.5,
+        0.0
+      ],
+      "mouth_slab_volume_mm3": 6.500267277552819,
+      "plate_mouth_coverage_pct": 100.0,
+      "screw_plate_overlap_mm3": 0.0
+    },
+    {
+      "sign": 1,
+      "station": [
+        108.58782748387053,
+        72,
+        2.0
+      ],
+      "mouth_slab_volume_mm3": 6.500267277665252,
+      "plate_mouth_coverage_pct": 99.09348704081472,
+      "screw_plate_overlap_mm3": 0.0
+    },
+    {
+      "sign": -1,
+      "station": [
+        108.58782748387053,
+        72,
+        2.0
+      ],
+      "mouth_slab_volume_mm3": 6.500267277366238,
+      "plate_mouth_coverage_pct": 99.09348678180207,
+      "screw_plate_overlap_mm3": 0.0
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "samples": [
+    {
+      "z_mm": 10.2,
+      "tool_volume_mm3": 502.9100313858943,
+      "outside_stock_mm3": 0.0,
+      "outside_stock_area_approx_mm2": 0.0
+    },
+    {
+      "z_mm": 21.9,
+      "tool_volume_mm3": 502.9100313858943,
+      "outside_stock_mm3": 0.0,
+      "outside_stock_area_approx_mm2": 0.0
+    },
+    {
+      "z_mm": 22.1,
+      "tool_volume_mm3": 505.9646513822417,
+      "outside_stock_mm3": 0.0,
+      "outside_stock_area_approx_mm2": 0.0
+    },
+    {
+      "z_mm": 22.9,
+      "tool_volume_mm3": 525.630248847437,
+      "outside_stock_mm3": 0.0,
+      "outside_stock_area_approx_mm2": 0.0
+    },
+    {
+      "z_mm": 22.949,
+      "tool_volume_mm3": 526.8413013619705,
+      "outside_stock_mm3": 0.0,
+      "outside_stock_area_approx_mm2": 0.0
+    }
+  ],
+  "near_top_z_mm": 22.99,
+  "minimum_native_section_land_mm": 2.3813227188044266
+}

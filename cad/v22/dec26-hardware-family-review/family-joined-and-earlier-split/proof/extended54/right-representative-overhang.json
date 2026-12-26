@@ -1,0 +1,27 @@
+{
+  "source": "right-representative.stl",
+  "method": "raw STL triangle normal inclines from original vertical; exclude exact Z=0 floor; no slicing or hardware print",
+  "base_mm2": 21528.89702748244,
+  "downward_above_floor_mm2": 1581.8380851399274,
+  "downward_beyond_45_1_deg_mm2": 311.23589734213317,
+  "downward_near_horizontal_roof_mm2": 207.63276150380577,
+  "maximum_downward_angle_from_vertical_deg": 90.0,
+  "worst_triangle_xyz": [
+    [
+      94.6694564819336,
+      75.73501586914062,
+      2.549999952316284
+    ],
+    [
+      94.65110778808594,
+      75.68096160888672,
+      2.549999952316284
+    ],
+    [
+      94.65584564208984,
+      75.69824981689453,
+      2.549999952316284
+    ]
+  ],
+  "slicer": "not available in environment"
+}

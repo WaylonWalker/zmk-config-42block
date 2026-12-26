@@ -1,0 +1,103 @@
+{
+  "status": "native DEEP row trunk actual source-generated placement, not assembly or physical fit",
+  "params": {
+    "depth": 14.4,
+    "body": 18,
+    "horizontal_width": 8,
+    "x0": -52,
+    "x1": 52,
+    "y": -30.4,
+    "end_radius": 5,
+    "col_x_offset": -6.9,
+    "col_width": 2.4,
+    "col_depth": 1.8,
+    "row_y_offset": 14,
+    "row_branch_x": 6.9,
+    "row_trace_radius": 1,
+    "row_trace_z": 0.9,
+    "row_branch_z": 0.8,
+    "row_side_x": -51.3,
+    "row_side_width": 4.5,
+    "row_side_depth": 14.4,
+    "row_turn_radius": 4,
+    "crossing_x_shift": 0.6,
+    "crossing_width": 3.2,
+    "crossing_depth": 2.3,
+    "wire_assumed_diameter": 0.8
+  },
+  "side_volume_mm3": 6399.901862703486,
+  "side_bbox_mm": [
+    -64.25,
+    -46.75,
+    -45.5,
+    44.0,
+    -0.1,
+    14.4
+  ],
+  "top_skin_mm": 3.5999999999999996,
+  "outer_side_web_mm": 2.75,
+  "column_trunk_to_hardware": {
+    "battery": 0.0,
+    "battery_M4": 0.0,
+    "nRF": 286.5114134774185,
+    "power": 0.0,
+    "reset": 0.0,
+    "battery_latch": 0.0
+  },
+  "row_side_to_hardware": {
+    "battery": 0.0,
+    "battery_M4": 0.0,
+    "nRF": 138.20192512704895,
+    "power": 0.0,
+    "reset": 0.0,
+    "battery_latch": 0.0
+  },
+  "row_column_trunk_overlap": 0.0,
+  "row_side_post_overlap": [
+    0.0,
+    0.0
+  ],
+  "row_side_post_min_distance": [
+    0.5249999999999986,
+    19.139143181146064
+  ],
+  "guards": [
+    {
+      "xy": [
+        -60,
+        -83
+      ],
+      "column_trunk": 0.0,
+      "row_side": 0.0
+    },
+    {
+      "xy": [
+        -60,
+        43
+      ],
+      "column_trunk": 0.0,
+      "row_side": 0.0
+    },
+    {
+      "xy": [
+        60,
+        -83
+      ],
+      "column_trunk": 0.0,
+      "row_side": 0.0
+    },
+    {
+      "xy": [
+        60,
+        43
+      ],
+      "column_trunk": 0.0,
+      "row_side": 0.0
+    }
+  ],
+  "row_connections": [
+    8.63937979737193,
+    8.639379797371928,
+    4.3196898986859775
+  ]
+}

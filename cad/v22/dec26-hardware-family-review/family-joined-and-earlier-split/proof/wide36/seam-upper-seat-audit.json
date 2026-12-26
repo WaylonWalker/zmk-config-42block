@@ -1,0 +1,98 @@
+{
+  "preset": "wide36",
+  "method": "actual native seam tool vs native upper switch seat below z10.1; no cap clearance",
+  "rows": [
+    {
+      "id": "r2c2",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r2c3",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r2c1",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r2c0",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r2c4",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r1c2",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r1c3",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r1c1",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r1c0",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r1c4",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r0c2",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r0c3",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r0c1",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r0c0",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "r0c4",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "thumb1",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "thumb2",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    },
+    {
+      "id": "thumb3",
+      "right_overlap_mm3": 0.0,
+      "left_overlap_mm3": 0.0
+    }
+  ],
+  "nonzero_overlap_count": 0,
+  "max_overlap_mm3": 0.0
+}

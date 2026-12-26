@@ -1,0 +1,178 @@
+{
+  "False": {
+    "reference": {
+      "valid_brep": true,
+      "solids": 1,
+      "bbox_mm": [
+        -62.1000001,
+        -17.100000100000003,
+        -3.000000000000003,
+        -7.105427357601002e-15,
+        17.100000100000003,
+        14.000000100000001
+      ],
+      "default_volume_mm3": 26065.90599230639,
+      "adaptive_volume_mm3": 26065.90586622704,
+      "triangulated_signed_volume_mm3": 26065.403473735772,
+      "triangle_count": 27072,
+      "boundary_or_nonmanifold_edges": 0,
+      "zero_area_triangles": 6
+    },
+    "candidate": {
+      "valid_brep": true,
+      "solids": 1,
+      "bbox_mm": [
+        -62.1,
+        -17.100000100000003,
+        -3.0000001,
+        0.0,
+        17.100000100000003,
+        14.000000100000184
+      ],
+      "default_volume_mm3": 26058.551978577652,
+      "adaptive_volume_mm3": 26058.551880436728,
+      "triangulated_signed_volume_mm3": 26058.62354423902,
+      "triangle_count": 7007,
+      "boundary_or_nonmanifold_edges": 41,
+      "zero_area_triangles": 0
+    },
+    "reference_to_candidate": {
+      "p95_mm": 0.0016353549281471354,
+      "max_sample_mm": 0.5878865190031778,
+      "mean_mm": 0.0038927427604255375,
+      "worst_point_mm": [
+        -48.43991281428158,
+        15.739517954522642,
+        7.120902229234263
+      ],
+      "nearest_point_mm": [
+        -48.06780363858632,
+        15.477449104881051,
+        6.748793053539006
+      ],
+      "samples": 100000
+    },
+    "candidate_to_reference": {
+      "p95_mm": 0.0031263118185739683,
+      "max_sample_mm": 0.7060899527474955,
+      "mean_mm": 0.004974101964681306,
+      "worst_point_mm": [
+        -37.10143801256912,
+        -2.169340586937495,
+        9.0
+      ],
+      "nearest_point_mm": [
+        -37.600719006284564,
+        -2.169340586937495,
+        8.500719006284559
+      ],
+      "samples": 100000
+    },
+    "voxels": [
+      {
+        "spacing": 0.1,
+        "reference_mm3": 26088.519000000008,
+        "candidate_mm3": 26083.487000000005,
+        "missing_mm3": 17.022000000000006,
+        "extra_mm3": 11.990000000000002,
+        "unsigned_pct": 0.11120600598293832
+      },
+      {
+        "spacing": 0.05,
+        "reference_mm3": 26074.808375000008,
+        "candidate_mm3": 26069.647500000006,
+        "missing_mm3": 17.224875000000004,
+        "extra_mm3": 12.064000000000004,
+        "unsigned_pct": 0.11232632884114148
+      }
+    ]
+  },
+  "True": {
+    "reference": {
+      "valid_brep": true,
+      "solids": 1,
+      "bbox_mm": [
+        -62.1000001,
+        -17.100000100000003,
+        -3.000000000000003,
+        -7.105427357601002e-15,
+        17.100000100000003,
+        14.000000100000001
+      ],
+      "default_volume_mm3": 26065.90599230639,
+      "adaptive_volume_mm3": 26065.90586622704,
+      "triangulated_signed_volume_mm3": 26065.403473735772,
+      "triangle_count": 27072,
+      "boundary_or_nonmanifold_edges": 0,
+      "zero_area_triangles": 6
+    },
+    "candidate": {
+      "valid_brep": true,
+      "solids": 1,
+      "bbox_mm": [
+        -62.1000001,
+        -17.100000100000006,
+        -3.0000001,
+        0.0,
+        17.10000010000001,
+        14.0000001
+      ],
+      "default_volume_mm3": 26055.439829136798,
+      "adaptive_volume_mm3": 26055.43954889699,
+      "triangulated_signed_volume_mm3": 26054.768236652922,
+      "triangle_count": 22768,
+      "boundary_or_nonmanifold_edges": 0,
+      "zero_area_triangles": 2
+    },
+    "reference_to_candidate": {
+      "p95_mm": 0.0007568033629116493,
+      "max_sample_mm": 0.5879144512562238,
+      "mean_mm": 0.003651569404703404,
+      "worst_point_mm": [
+        -48.43991281428158,
+        15.739517954522642,
+        7.120902229234263
+      ],
+      "nearest_point_mm": [
+        -48.07066896782127,
+        15.468745205995285,
+        6.752141463286955
+      ],
+      "samples": 100000
+    },
+    "candidate_to_reference": {
+      "p95_mm": 0.0008711366956346896,
+      "max_sample_mm": 0.705225111038012,
+      "mean_mm": 0.005678477149586372,
+      "worst_point_mm": [
+        -37.10266108344398,
+        0.22031070462340985,
+        9.0
+      ],
+      "nearest_point_mm": [
+        -37.60133054172199,
+        0.22031070462340985,
+        8.501330541721988
+      ],
+      "samples": 100000
+    },
+    "voxels": [
+      {
+        "spacing": 0.1,
+        "reference_mm3": 26088.519000000008,
+        "candidate_mm3": 26078.540000000005,
+        "missing_mm3": 18.543000000000003,
+        "extra_mm3": 8.564000000000002,
+        "unsigned_pct": 0.10390394333998032
+      },
+      {
+        "spacing": 0.05,
+        "reference_mm3": 26074.808375000008,
+        "candidate_mm3": 26064.827750000008,
+        "missing_mm3": 18.604500000000005,
+        "extra_mm3": 8.623875000000002,
+        "unsigned_pct": 0.10442406559008892
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "preset": "wide36",
+  "mode": "joined",
+  "minimum_surface_area_mm2": 1720,
+  "stock_top_coverage_mm2": 1720.0000000000243,
+  "cap_well_overlap_mm2": 0.0,
+  "candidate_center_xy_mm": [
+    0,
+    0
+  ],
+  "surface_clear_screen": true,
+  "note": "active surface ONLY; all depth/controller/battery/wiring/actual module dimensions and holder unresolved; no cuts performed"
+}

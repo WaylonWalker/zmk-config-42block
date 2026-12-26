@@ -1,0 +1,90 @@
+[
+  {
+    "path": "split-proof/extended54/left-representative-rim-strict.log",
+    "triangles": 101360,
+    "vertices": 50652,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 445404.9653795448
+  },
+  {
+    "path": "split-proof/extended54/right-representative-rim-strict.log",
+    "triangles": 101446,
+    "vertices": 50695,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 445404.9649909542
+  },
+  {
+    "path": "split-proof/narrow36/left-representative-rim-strict.log",
+    "triangles": 101374,
+    "vertices": 50659,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 369236.886321936
+  },
+  {
+    "path": "split-proof/narrow36/right-representative-rim-strict.log",
+    "triangles": 101444,
+    "vertices": 50694,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 369236.8880074791
+  },
+  {
+    "path": "split-proof/original42/left-representative-rim-strict.log",
+    "triangles": 101386,
+    "vertices": 50665,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 409316.48910808127
+  },
+  {
+    "path": "split-proof/original42/right-representative-rim-strict.log",
+    "triangles": 101452,
+    "vertices": 50698,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 409316.4894838372
+  },
+  {
+    "path": "split-proof/wide36/left-representative-rim-strict.log",
+    "triangles": 101166,
+    "vertices": 50555,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 423551.2209361211
+  },
+  {
+    "path": "split-proof/wide36/right-representative-rim-strict.log",
+    "triangles": 101240,
+    "vertices": 50592,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 423551.2236505228
+  }
+]

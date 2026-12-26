@@ -1,0 +1,51 @@
+{
+  "status": "actual bounded native five MX keys and FULL-DEPTH column trunk; no complete row/column assembly or physical print claimed",
+  "params": {
+    "depth": 14.4,
+    "body": 18,
+    "horizontal_width": 8,
+    "x0": -52,
+    "x1": 52,
+    "y": -30.4,
+    "end_radius": 5,
+    "col_x_offset": -6.9,
+    "col_width": 2.4,
+    "col_depth": 1.8,
+    "row_y_offset": 14,
+    "row_branch_x": 6.9,
+    "row_trace_radius": 1,
+    "row_trace_z": 0.9,
+    "row_branch_z": 0.8,
+    "row_side_x": -51.5,
+    "row_side_width": 4,
+    "row_side_depth": 5,
+    "row_turn_radius": 4,
+    "crossing_width": 3.2,
+    "crossing_depth": 2.3,
+    "wire_assumed_diameter": 0.8
+  },
+  "native_trunk_volume_mm3": 11362.45191345504,
+  "top_skin_mm": 3.5999999999999996,
+  "side_web_mm": 10,
+  "marker_volume_mm3": [
+    0.0009817477042468135,
+    0.0009817477042468072,
+    0.0009817477042468113,
+    0.0009817477042468072,
+    0.0009817477042468135
+  ],
+  "expected_marker_volume_mm3": 0.0009817477042468104,
+  "solid_count": 1,
+  "valid": true,
+  "case_volume_mm3": 83122.23735634367,
+  "raw_mesh": {
+    "triangles": 193830,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 83127.61060203434,
+    "topology_pass": true
+  }
+}

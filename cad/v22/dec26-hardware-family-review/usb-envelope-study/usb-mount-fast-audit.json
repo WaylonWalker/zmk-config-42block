@@ -1,0 +1,231 @@
+{
+  "status": "native stock and center exact BRep common; key conservative bbox only; no electrical or physical fit certification",
+  "rows": [
+    {
+      "name": "original-right",
+      "edge": "right",
+      "side": "right",
+      "translation_mm": [
+        180,
+        -60,
+        0
+      ],
+      "required_z0_23_volume_mm3": 21305.959689981217,
+      "material_inside_native_stock_mm3": 21305.959689981217,
+      "required_outside_stock_mm3": 0.0,
+      "key_bbox_overlaps": [],
+      "center_hardware_overlaps_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "left-rotated",
+      "edge": "left",
+      "side": "left",
+      "translation_mm": [
+        -180,
+        -60,
+        0
+      ],
+      "required_z0_23_volume_mm3": 21305.95969140112,
+      "material_inside_native_stock_mm3": 21305.95969140112,
+      "required_outside_stock_mm3": 0.0,
+      "key_bbox_overlaps": [],
+      "center_hardware_overlaps_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rear-right",
+      "edge": "rear",
+      "side": "right",
+      "translation_mm": [
+        135,
+        77,
+        0
+      ],
+      "required_z0_23_volume_mm3": 21305.95969071203,
+      "material_inside_native_stock_mm3": 21305.95969071203,
+      "required_outside_stock_mm3": 0.0,
+      "key_bbox_overlaps": [
+        [
+          "right",
+          2
+        ],
+        [
+          "right",
+          5
+        ],
+        [
+          "right",
+          6
+        ],
+        [
+          "right",
+          8
+        ],
+        [
+          "right",
+          11
+        ],
+        [
+          "right",
+          12
+        ],
+        [
+          "right",
+          13
+        ],
+        [
+          "right",
+          14
+        ],
+        [
+          "right",
+          18
+        ]
+      ],
+      "center_hardware_overlaps_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rear-left",
+      "edge": "rear",
+      "side": "left",
+      "translation_mm": [
+        -135,
+        77,
+        0
+      ],
+      "required_z0_23_volume_mm3": 21305.959690091844,
+      "material_inside_native_stock_mm3": 21305.959690091844,
+      "required_outside_stock_mm3": 0.0,
+      "key_bbox_overlaps": [
+        [
+          "left",
+          2
+        ],
+        [
+          "left",
+          5
+        ],
+        [
+          "left",
+          6
+        ],
+        [
+          "left",
+          8
+        ],
+        [
+          "left",
+          11
+        ],
+        [
+          "left",
+          12
+        ],
+        [
+          "left",
+          13
+        ],
+        [
+          "left",
+          14
+        ],
+        [
+          "left",
+          18
+        ]
+      ],
+      "center_hardware_overlaps_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "rear-center",
+      "edge": "rear",
+      "side": "center",
+      "translation_mm": [
+        0,
+        77,
+        0
+      ],
+      "required_z0_23_volume_mm3": 21305.95968982269,
+      "material_inside_native_stock_mm3": 21305.95968982269,
+      "required_outside_stock_mm3": 0.0,
+      "key_bbox_overlaps": [],
+      "center_hardware_overlaps_mm3": [
+        4536.257296676127,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "front-right-palm",
+      "edge": "front",
+      "side": "right",
+      "translation_mm": [
+        135,
+        -108,
+        0
+      ],
+      "required_z0_23_volume_mm3": 21305.959691456203,
+      "material_inside_native_stock_mm3": 21305.959691456203,
+      "required_outside_stock_mm3": 0.0,
+      "key_bbox_overlaps": [],
+      "center_hardware_overlaps_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "front-left-palm",
+      "edge": "front",
+      "side": "left",
+      "translation_mm": [
+        -135,
+        -108,
+        0
+      ],
+      "required_z0_23_volume_mm3": 21305.95980763078,
+      "material_inside_native_stock_mm3": 21305.95980763078,
+      "required_outside_stock_mm3": 0.0,
+      "key_bbox_overlaps": [],
+      "center_hardware_overlaps_mm3": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "front-center",
+      "edge": "front",
+      "side": "center",
+      "translation_mm": [
+        0,
+        -48,
+        0
+      ],
+      "required_z0_23_volume_mm3": 21305.95967321031,
+      "material_inside_native_stock_mm3": 21305.95967321031,
+      "required_outside_stock_mm3": 0.0,
+      "key_bbox_overlaps": [],
+      "center_hardware_overlaps_mm3": [
+        204.75992792212475,
+        1062.215177425662,
+        1529.4871547756595
+      ]
+    }
+  ]
+}

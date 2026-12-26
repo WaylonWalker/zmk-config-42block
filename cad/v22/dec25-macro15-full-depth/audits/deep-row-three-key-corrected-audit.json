@@ -1,0 +1,22 @@
+{
+  "status": "corrected bounded actual deep row prototype; 2 crossings (only front and middle rows), no physical verification",
+  "restored_native_material_mm3": 6.849498281349952,
+  "marker_volume_mm3": [
+    0.0009817477042468135,
+    0.0009817477042468113,
+    0.0009817477042468096
+  ],
+  "expected_marker_mm3": 0.0009817477042468104,
+  "valid": true,
+  "solid_count": 1,
+  "raw_mesh": {
+    "triangles": 125124,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 65155.68432429145,
+    "topology_pass": true
+  }
+}
