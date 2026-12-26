@@ -1,0 +1,366 @@
+{
+  "status": "valid BRep raw GATE FAIL",
+  "original_native_center_volume_mm3": 334006.25870052294,
+  "source_chronology": "Original pre-seam cuts cross actual center; source lower z10.1, collective rounded cap well z10.1..28.35, rim chamfer z22..23",
+  "rows": [
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 1,
+      "positive_intersection_mm3": 18.78243410526599,
+      "status": "valid native cut",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 18.77668461902067,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 2,
+      "status": "conservative disjoint analytic bbox"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 3,
+      "positive_intersection_mm3": 9.6710931493148,
+      "status": "valid native cut",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 9.670120761322323,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 4,
+      "positive_intersection_mm3": 18.7824341052725,
+      "status": "valid native cut",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 18.784391935681924,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 5,
+      "status": "conservative disjoint analytic bbox"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 6,
+      "status": "conservative disjoint analytic bbox"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 7,
+      "positive_intersection_mm3": 0.0,
+      "status": "no positive material overlap"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 8,
+      "status": "conservative disjoint analytic bbox"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 9,
+      "positive_intersection_mm3": 0.0,
+      "status": "no positive material overlap"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 10,
+      "positive_intersection_mm3": 0.0,
+      "status": "no positive material overlap"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 11,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 12,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 13,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 14,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 15,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 16,
+      "positive_intersection_mm3": 0.0,
+      "status": "no positive material overlap"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 17,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 18,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 19,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 20,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "right",
+      "key": 21,
+      "positive_intersection_mm3": 76.02273110227519,
+      "status": "valid native cut",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 76.00821062322939,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 1,
+      "positive_intersection_mm3": 5.0215478753461875,
+      "status": "valid native cut",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 5.025321761961095,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 2,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 3,
+      "positive_intersection_mm3": 5.021533853885132,
+      "status": "valid native cut",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 5.0211169314570725,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 4,
+      "positive_intersection_mm3": 9.671087909527394,
+      "status": "valid native cut",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 9.6827789771487,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 5,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 6,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 7,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 8,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 9,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 10,
+      "positive_intersection_mm3": 0.0,
+      "status": "no positive material overlap"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 11,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 12,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 13,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 14,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 15,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 16,
+      "positive_intersection_mm3": 0.0,
+      "status": "no positive material overlap"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 17,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 18,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 19,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 20,
+      "status": "conservative disjoint analytic bbox or source seam edge bounds"
+    },
+    {
+      "feature": "v9a-lower",
+      "side": "left",
+      "key": 21,
+      "positive_intersection_mm3": 5.02153385525025,
+      "status": "valid native cut",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 5.02099885197822,
+      "marker_before_mm3": 0.0,
+      "marker_after_mm3": 0.0
+    },
+    {
+      "feature": "cap-rounded",
+      "side": "right",
+      "key": null,
+      "positive_intersection_mm3": 0.0,
+      "status": "no positive material overlap"
+    },
+    {
+      "feature": "cap-rim",
+      "side": "right",
+      "key": null,
+      "positive_intersection_mm3": 68.716883709449,
+      "status": "valid native cut",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 68.71757567854365,
+      "marker_before_mm3": 0,
+      "marker_after_mm3": null
+    },
+    {
+      "feature": "cap-rounded",
+      "side": "left",
+      "key": null,
+      "positive_intersection_mm3": 0.0,
+      "status": "no positive material overlap"
+    },
+    {
+      "feature": "cap-rim",
+      "side": "left",
+      "key": null,
+      "positive_intersection_mm3": 68.71687597239531,
+      "status": "valid native cut",
+      "valid": true,
+      "solids": 1,
+      "removed_mm3": 68.71206346404506,
+      "marker_before_mm3": 0,
+      "marker_after_mm3": null
+    }
+  ],
+  "prefilter": "native seam edge analytic AABBs intersecting key Y range; .1mm conservative full gap margin; original native center only cut, so bound applies",
+  "final_volume_mm3": 333720.83942422486,
+  "material_removed_mm3": 285.41927629808197,
+  "raw_mesh": {
+    "triangles": 227746,
+    "degenerate": 2,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 333722.8146072726,
+    "topology_pass": false,
+    "tolerance": 0.015,
+    "angular_tolerance": 0.08
+  }
+}

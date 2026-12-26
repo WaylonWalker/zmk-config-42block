@@ -1,0 +1,34 @@
+[
+  {
+    "name": "right source native side stock overlap",
+    "overlap_mm3": 0.0
+  },
+  {
+    "name": "left source native side stock overlap",
+    "overlap_mm3": 0.0
+  },
+  {
+    "name": "front center M4 insert material guard 1",
+    "old_material_mm3": 179.95311213891947,
+    "new_material_mm3": 179.95311213891947,
+    "removed_from_guard_mm3": 0.0
+  },
+  {
+    "name": "front center M4 insert material guard -1",
+    "old_material_mm3": 179.95311213881348,
+    "new_material_mm3": 179.95311213881348,
+    "removed_from_guard_mm3": 0.0
+  },
+  {
+    "name": "rear-yaw0 center M4 insert material guard 1",
+    "old_material_mm3": 197.93518755755755,
+    "new_material_mm3": 197.93518755755858,
+    "removed_from_guard_mm3": -1.0231815394945443e-12
+  },
+  {
+    "name": "rear-yaw0 center M4 insert material guard -1",
+    "old_material_mm3": 197.93518756983877,
+    "new_material_mm3": 197.93518756984133,
+    "removed_from_guard_mm3": -2.5579538487363607e-12
+  }
+]

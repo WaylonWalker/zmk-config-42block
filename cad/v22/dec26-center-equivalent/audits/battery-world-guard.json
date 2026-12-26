@@ -1,0 +1,14 @@
+{
+  "status": "actual WORLD positioned battery cavity wall bounding guard",
+  "bbox": [
+    -29.5,
+    39.75,
+    5.0,
+    43.5,
+    -9.0,
+    16.0
+  ],
+  "old_material_mm3": 29156.90425418816,
+  "new_material_mm3": 29156.904254188223,
+  "removed_from_guard_mm3": -6.184563972055912e-11
+}

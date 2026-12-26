@@ -1,0 +1,90 @@
+[
+  {
+    "name": "original42",
+    "keys_per_hand": 21,
+    "pairwise_distances": 210,
+    "max_pair_distance_error_mm": 2.842170943040401e-14,
+    "max_pair_yaw_error_deg": 0,
+    "finger_yaw": 0,
+    "thumb_yaw": [
+      -8,
+      0,
+      8
+    ],
+    "normalized_hand_datum_mm": [
+      70,
+      0
+    ],
+    "inner_negative_margin_mm": 8.0,
+    "outer_negative_margin_mm": 8.0,
+    "rear_negative_margin_mm": 8.000000000000007,
+    "half_width_mm": 147.83655151374165,
+    "stock_depth_mm": 173.78
+  },
+  {
+    "name": "wide36",
+    "keys_per_hand": 18,
+    "pairwise_distances": 153,
+    "max_pair_distance_error_mm": 2.842170943040401e-14,
+    "max_pair_yaw_error_deg": 0,
+    "finger_yaw": 0,
+    "thumb_yaw": [
+      -8,
+      0,
+      8
+    ],
+    "normalized_hand_datum_mm": [
+      70,
+      0
+    ],
+    "inner_negative_margin_mm": 8.0,
+    "outer_negative_margin_mm": 8.0,
+    "rear_negative_margin_mm": 8.000000000000007,
+    "half_width_mm": 128.83655151374163,
+    "stock_depth_mm": 173.78
+  },
+  {
+    "name": "narrow36",
+    "keys_per_hand": 18,
+    "pairwise_distances": 153,
+    "max_pair_distance_error_mm": 2.842170943040401e-14,
+    "max_pair_yaw_error_deg": 0,
+    "finger_yaw": 0,
+    "thumb_yaw": [
+      -8,
+      0,
+      8
+    ],
+    "normalized_hand_datum_mm": [
+      70,
+      0
+    ],
+    "inner_negative_margin_mm": 8.0,
+    "outer_negative_margin_mm": 8.0,
+    "rear_negative_margin_mm": 8.000000000000007,
+    "half_width_mm": 128.83655151374165,
+    "stock_depth_mm": 173.78
+  },
+  {
+    "name": "extended54",
+    "keys_per_hand": 27,
+    "pairwise_distances": 351,
+    "max_pair_distance_error_mm": 2.842170943040401e-14,
+    "max_pair_yaw_error_deg": 0,
+    "finger_yaw": 0,
+    "thumb_yaw": [
+      -8,
+      0,
+      8
+    ],
+    "normalized_hand_datum_mm": [
+      70,
+      0
+    ],
+    "inner_negative_margin_mm": 8.0,
+    "outer_negative_margin_mm": 8.0,
+    "rear_negative_margin_mm": 8.0,
+    "half_width_mm": 147.83655151374165,
+    "stock_depth_mm": 192.78
+  }
+]

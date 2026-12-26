@@ -1,0 +1,373 @@
+{
+  "durock-socket": {
+    "components": [
+      {
+        "label": "molded-socket",
+        "material": "socket",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 88.14576381587563,
+        "bbox": [
+          -6.0817304350800825,
+          4.820101610906831,
+          0.5358247245546555,
+          6.53,
+          -1.8,
+          1.25
+        ]
+      },
+      {
+        "label": "solder-tab-0",
+        "material": "metal",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 1.2709332235435469,
+        "bbox": [
+          -7.88,
+          -4.0600000000000005,
+          1.6400000000000001,
+          3.44,
+          -1.78,
+          -0.8300000000000001
+        ]
+      },
+      {
+        "label": "solder-tab-1",
+        "material": "metal",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 1.2728052235435474,
+        "bbox": [
+          2.79,
+          6.620000000000002,
+          4.18,
+          5.98,
+          -1.78,
+          -0.8300000000000001
+        ]
+      },
+      {
+        "label": "contact-leaf-0",
+        "material": "gold",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 0.3932999999999998,
+        "bbox": [
+          -4.76,
+          -2.86,
+          1.9800000000000002,
+          2.16,
+          -1.55,
+          -0.40000000000000013
+        ]
+      },
+      {
+        "label": "contact-leaf-1",
+        "material": "gold",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 0.39329999999999965,
+        "bbox": [
+          -4.76,
+          -2.86,
+          2.92,
+          3.1,
+          -1.55,
+          -0.40000000000000013
+        ]
+      },
+      {
+        "label": "contact-leaf-2",
+        "material": "gold",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 0.39329999999999976,
+        "bbox": [
+          1.59,
+          3.49,
+          4.5200000000000005,
+          4.7,
+          -1.55,
+          -0.40000000000000013
+        ]
+      },
+      {
+        "label": "contact-leaf-3",
+        "material": "gold",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 0.39329999999999976,
+        "bbox": [
+          1.59,
+          3.49,
+          5.46,
+          5.64,
+          -1.55,
+          -0.40000000000000013
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "file": "durock-socket-material-socket.stl",
+        "material": "socket",
+        "rgb": [
+          49,
+          53,
+          59
+        ],
+        "solids": 1
+      },
+      {
+        "file": "durock-socket-material-metal.stl",
+        "material": "metal",
+        "rgb": [
+          194,
+          199,
+          205
+        ],
+        "solids": 2
+      },
+      {
+        "file": "durock-socket-material-gold.stl",
+        "material": "gold",
+        "rgb": [
+          208,
+          169,
+          80
+        ],
+        "solids": 4
+      }
+    ],
+    "solids": 7,
+    "valid": true
+  },
+  "mx-switch": {
+    "components": [
+      {
+        "label": "lower-housing",
+        "material": "socket",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 930.9188625617596,
+        "bbox": [
+          -6.9,
+          6.9,
+          -6.9,
+          6.9,
+          3.3499999999999996,
+          8.35
+        ]
+      },
+      {
+        "label": "flange",
+        "material": "clear",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 209.65132741228715,
+        "bbox": [
+          -7.8,
+          7.8,
+          -7.8,
+          7.8,
+          8.35,
+          9.35
+        ]
+      },
+      {
+        "label": "upper-shell",
+        "material": "clear",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 658.8936659317349,
+        "bbox": [
+          -7.3500001,
+          7.3500001,
+          -7.3500001,
+          7.3500001,
+          9.3499999,
+          14.950000099999999
+        ]
+      },
+      {
+        "label": "stem-guide",
+        "material": "clear",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 6.55582300164687,
+        "bbox": [
+          -3.65,
+          3.65,
+          -3.65,
+          3.65,
+          14.650000000000002,
+          14.950000000000001
+        ]
+      },
+      {
+        "label": "stem",
+        "material": "stem",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 67.60712931187399,
+        "bbox": [
+          -2.6,
+          2.6,
+          -2.6,
+          2.6,
+          13.45,
+          18.55
+        ]
+      },
+      {
+        "label": "clip-0",
+        "material": "clear",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 10.114999999999995,
+        "bbox": [
+          -7.375,
+          -6.525,
+          -1.4,
+          1.4,
+          5.35,
+          9.6
+        ]
+      },
+      {
+        "label": "clip-1",
+        "material": "clear",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 10.114999999999995,
+        "bbox": [
+          6.525,
+          7.375,
+          -1.4,
+          1.4,
+          5.35,
+          9.6
+        ]
+      },
+      {
+        "label": "locator-0",
+        "material": "socket",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 6.294308639568397,
+        "bbox": [
+          -5.93,
+          -4.2299999999999995,
+          -0.85,
+          0.85,
+          0.45,
+          3.3499999999999996
+        ]
+      },
+      {
+        "label": "locator-1",
+        "material": "socket",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 39.87393171740261,
+        "bbox": [
+          -2.0,
+          2.0,
+          -2.0,
+          2.0,
+          0.05,
+          3.3500000000000005
+        ]
+      },
+      {
+        "label": "locator-2",
+        "material": "socket",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 6.294308639568396,
+        "bbox": [
+          4.23,
+          5.930000000000001,
+          -0.85,
+          0.85,
+          0.45,
+          3.3499999999999996
+        ]
+      },
+      {
+        "label": "pin-0",
+        "material": "gold",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 1.0274716518530518,
+        "bbox": [
+          -4.3350001,
+          -3.2849999000000003,
+          2.3799999,
+          2.7000001,
+          0.0499999,
+          3.35
+        ]
+      },
+      {
+        "label": "pin-1",
+        "material": "gold",
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 0.8722136864332553,
+        "bbox": [
+          2.1649999,
+          2.9150001,
+          4.889999899999999,
+          5.270000100000001,
+          0.0499999,
+          3.35
+        ]
+      }
+    ],
+    "assets": [
+      {
+        "file": "mx-switch-material-socket.stl",
+        "material": "socket",
+        "rgb": [
+          49,
+          53,
+          59
+        ],
+        "solids": 4
+      },
+      {
+        "file": "mx-switch-material-clear.stl",
+        "material": "clear",
+        "rgb": [
+          150,
+          165,
+          180
+        ],
+        "solids": 5
+      },
+      {
+        "file": "mx-switch-material-stem.stl",
+        "material": "stem",
+        "rgb": [
+          62,
+          153,
+          154
+        ],
+        "solids": 1
+      },
+      {
+        "file": "mx-switch-material-gold.stl",
+        "material": "gold",
+        "rgb": [
+          208,
+          169,
+          80
+        ],
+        "solids": 2
+      }
+    ],
+    "solids": 12,
+    "valid": true
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "path": "split-proof/narrow36/left-representative-rim-strict.log",
+    "canonical_preset": "split36",
+    "triangles": 102494,
+    "vertices": 51219,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 309778.6914782185
+  },
+  {
+    "path": "split-proof/narrow36/right-representative-rim-strict.log",
+    "canonical_preset": "split36",
+    "triangles": 102496,
+    "vertices": 51220,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 309778.6926251198
+  },
+  {
+    "path": "split-proof/original42/left-representative-rim-strict.log",
+    "canonical_preset": "original42",
+    "triangles": 102530,
+    "vertices": 51237,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 340101.3106165072
+  },
+  {
+    "path": "split-proof/original42/right-representative-rim-strict.log",
+    "canonical_preset": "original42",
+    "triangles": 102532,
+    "vertices": 51238,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 340101.31189879007
+  },
+  {
+    "path": "split-proof/extended54/left-representative-rim-strict.log",
+    "canonical_preset": "extended54",
+    "triangles": 102552,
+    "vertices": 51248,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 368832.21656564367
+  },
+  {
+    "path": "split-proof/extended54/right-representative-rim-strict.log",
+    "canonical_preset": "extended54",
+    "triangles": 102436,
+    "vertices": 51190,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding_conflicts": 0,
+    "components": 1,
+    "signed_volume_mm3": 368832.21248250076
+  }
+]

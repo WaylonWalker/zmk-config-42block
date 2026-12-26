@@ -1,0 +1,90 @@
+{
+  "core_removal_diagnostic_mm3": 742.4218225824734,
+  "rows": [
+    {
+      "version": "archive-v17",
+      "part": "durock-socket-contact-leaf-0",
+      "as_printed_overlap_mm3": 0.3933000000000003,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "archive-v17",
+      "part": "durock-socket-contact-leaf-1",
+      "as_printed_overlap_mm3": 0.3933000000000003,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "archive-v17",
+      "part": "durock-socket-contact-leaf-2",
+      "as_printed_overlap_mm3": 0.3933000000000013,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "archive-v17",
+      "part": "durock-socket-contact-leaf-3",
+      "as_printed_overlap_mm3": 0.3932999999999994,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "archive-v17",
+      "part": "durock-socket-molded-socket",
+      "as_printed_overlap_mm3": 71.35346180288158,
+      "hypothetical_post_core_removal_overlap_mm3": 1.2531132468485406
+    },
+    {
+      "version": "archive-v17",
+      "part": "durock-socket-solder-tab-0",
+      "as_printed_overlap_mm3": 1.270933223543597,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "archive-v17",
+      "part": "durock-socket-solder-tab-1",
+      "as_printed_overlap_mm3": 1.2728052235435978,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "refined-positive",
+      "part": "contact-leaf-0",
+      "as_printed_overlap_mm3": 0.3933000000000003,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "refined-positive",
+      "part": "contact-leaf-1",
+      "as_printed_overlap_mm3": 0.3933000000000003,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "refined-positive",
+      "part": "contact-leaf-2",
+      "as_printed_overlap_mm3": 0.3933000000000013,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "refined-positive",
+      "part": "contact-leaf-3",
+      "as_printed_overlap_mm3": 0.3932999999999994,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "refined-positive",
+      "part": "molded-socket",
+      "as_printed_overlap_mm3": 69.99560974260723,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "refined-positive",
+      "part": "solder-tab-0",
+      "as_printed_overlap_mm3": 1.270933223543597,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    },
+    {
+      "version": "refined-positive",
+      "part": "solder-tab-1",
+      "as_printed_overlap_mm3": 1.2728052235435978,
+      "hypothetical_post_core_removal_overlap_mm3": 0
+    }
+  ],
+  "warning": "hypothetical core removal only; no owner approval, no modifying canonical V9a cutter, no physical fit claim"
+}

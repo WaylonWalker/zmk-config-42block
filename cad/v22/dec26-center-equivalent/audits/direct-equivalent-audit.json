@@ -1,0 +1,27 @@
+{
+  "status": "native direct chamfer on matching seam edges, actual benchmark guard",
+  "old_volume_mm3": 333720.83942422486,
+  "new_volume_mm3": 333657.96478503564,
+  "local_exact_difference": [
+    {
+      "x": 88.4625,
+      "missing": 0.0,
+      "extra": 0.0
+    },
+    {
+      "x": -88.4625,
+      "missing": 0.0,
+      "extra": 0.0
+    }
+  ],
+  "raw": {
+    "triangles": 125840,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 333723.84298228886,
+    "topology_pass": true
+  }
+}

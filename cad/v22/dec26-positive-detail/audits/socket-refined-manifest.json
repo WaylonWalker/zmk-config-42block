@@ -1,0 +1,57 @@
+{
+  "params": {
+    "body_left": -6.08,
+    "body_right": 4.82,
+    "body_front_left": 0.96,
+    "body_front_right": 2.75,
+    "body_back": 6.43,
+    "diagonal_start_x": -1.83,
+    "diagonal_end_x": 0.52,
+    "thickness": 1.8,
+    "post_radius": 1.4,
+    "post_height": 1.25,
+    "contact_a": [
+      -3.81,
+      2.54
+    ],
+    "contact_b": [
+      2.54,
+      5.08
+    ],
+    "installed_z": 1.8,
+    "side_clearance": 0.15
+  },
+  "assets": [
+    {
+      "file": "durock-refined-material-socket.stl",
+      "material": "socket",
+      "rgb": [
+        49,
+        53,
+        59
+      ],
+      "solids": 1
+    },
+    {
+      "file": "durock-refined-material-metal.stl",
+      "material": "metal",
+      "rgb": [
+        194,
+        199,
+        205
+      ],
+      "solids": 2
+    },
+    {
+      "file": "durock-refined-material-gold.stl",
+      "material": "gold",
+      "rgb": [
+        208,
+        169,
+        80
+      ],
+      "solids": 4
+    }
+  ],
+  "scope": "Native independent positive review model; source cutter relief dimensions used for clearance; retained support/knockout intent unresolved"
+}

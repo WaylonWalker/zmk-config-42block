@@ -1,0 +1,98 @@
+[
+  {
+    "triangles": 48,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 4,
+    "mesh_signed_volume_mm3": 1.5731990755558085,
+    "topology_pass": false,
+    "file": "out/socket-refined/durock-refined-material-gold.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 848,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 2,
+    "mesh_signed_volume_mm3": 2.5432943969039514,
+    "topology_pass": false,
+    "file": "out/socket-refined/durock-refined-material-metal.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 10342,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 82.85850518908344,
+    "topology_pass": true,
+    "file": "out/socket-refined/durock-refined-material-socket.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 1272,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 22,
+    "mesh_signed_volume_mm3": 62.035059214860254,
+    "topology_pass": false,
+    "file": "out/nrf-v2-refined/nrf-v2-material-chip.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 816,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 12,
+    "mesh_signed_volume_mm3": 3.3227292700967546,
+    "topology_pass": false,
+    "file": "out/nrf-v2-refined/nrf-v2-material-cream.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 40008,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 86,
+    "mesh_signed_volume_mm3": 7.617127726644173,
+    "topology_pass": false,
+    "file": "out/nrf-v2-refined/nrf-v2-material-gold.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 4036,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 111,
+    "mesh_signed_volume_mm3": 114.80185005562588,
+    "topology_pass": false,
+    "file": "out/nrf-v2-refined/nrf-v2-material-metal.stl",
+    "raw_closed_topology_no_faults": true
+  },
+  {
+    "triangles": 9884,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 820.8552748863515,
+    "topology_pass": true,
+    "file": "out/nrf-v2-refined/nrf-v2-material-pcb.stl",
+    "raw_closed_topology_no_faults": true
+  }
+]

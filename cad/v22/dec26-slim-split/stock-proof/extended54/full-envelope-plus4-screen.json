@@ -1,0 +1,17 @@
+[
+  {
+    "z_mm": 0.1,
+    "whole_envelope_volume_mm3": 675.0829346779241,
+    "outside_stock_mm3": 0.0
+  },
+  {
+    "z_mm": 5,
+    "whole_envelope_volume_mm3": 675.0829346779232,
+    "outside_stock_mm3": 0.0
+  },
+  {
+    "z_mm": 10.05,
+    "whole_envelope_volume_mm3": 675.0829346779271,
+    "outside_stock_mm3": 0.0
+  }
+]

@@ -1,0 +1,445 @@
+{
+  "coupon_scope": "Native V9a cutter coupon only, old provisional nominal seating, no real component fit certification",
+  "coupon_bbox": [
+    -15.0000001,
+    15.0000001,
+    -16.0000001,
+    16.0000001,
+    -6.640000100000015,
+    10.100000099999999
+  ],
+  "coupon_parts": [
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-clip-0",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 1.574999999999999
+    },
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-clip-1",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 1.5749999999999993
+    },
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-flange",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 0
+    },
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-locator-0",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 0
+    },
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-locator-1",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 25.111903441221884
+    },
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-locator-2",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 0
+    },
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-lower-housing",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 0
+    },
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-pin-0",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 0.6914716520062578
+    },
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-pin-1",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 0.5872136865805413
+    },
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-stem-guide",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 0
+    },
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-stem",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 0
+    },
+    {
+      "model": "mx-switch",
+      "part": "mx-switch-upper-shell",
+      "source_z": 0,
+      "overlap_native_coupon_mm3": 0
+    },
+    {
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-0",
+      "source_z": 1.8,
+      "overlap_native_coupon_mm3": 0.3933000000000003
+    },
+    {
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-1",
+      "source_z": 1.8,
+      "overlap_native_coupon_mm3": 0.3933000000000003
+    },
+    {
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-2",
+      "source_z": 1.8,
+      "overlap_native_coupon_mm3": 0.3933000000000013
+    },
+    {
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-3",
+      "source_z": 1.8,
+      "overlap_native_coupon_mm3": 0.3932999999999994
+    },
+    {
+      "model": "durock-socket",
+      "part": "durock-socket-molded-socket",
+      "source_z": 1.8,
+      "overlap_native_coupon_mm3": 71.35346180288158
+    },
+    {
+      "model": "durock-socket",
+      "part": "durock-socket-solder-tab-0",
+      "source_z": 1.8,
+      "overlap_native_coupon_mm3": 1.270933223543597
+    },
+    {
+      "model": "durock-socket",
+      "part": "durock-socket-solder-tab-1",
+      "source_z": 1.8,
+      "overlap_native_coupon_mm3": 1.2728052235435978
+    }
+  ],
+  "actual_right_case_parts": [
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-clip-0",
+      "body_overlap_mm3": 1.5749999999427047
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-clip-1",
+      "body_overlap_mm3": 1.5750000000703177
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-flange",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-locator-0",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-locator-1",
+      "body_overlap_mm3": 25.11190344133669
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-locator-2",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-lower-housing",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-pin-0",
+      "body_overlap_mm3": 0.6914716520062684
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-pin-1",
+      "body_overlap_mm3": 0.5872136865805435
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-stem-guide",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-stem",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "mx-switch",
+      "part": "mx-switch-upper-shell",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-0",
+      "body_overlap_mm3": 0.3933000000000012
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-1",
+      "body_overlap_mm3": 0.3933000000000003
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-2",
+      "body_overlap_mm3": 0.3933000000000001
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-3",
+      "body_overlap_mm3": 0.3932999999999986
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "durock-socket",
+      "part": "durock-socket-molded-socket",
+      "body_overlap_mm3": 71.35346180278607
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "durock-socket",
+      "part": "durock-socket-solder-tab-0",
+      "body_overlap_mm3": 1.2709332235436004
+    },
+    {
+      "key": 2,
+      "profile": "standard",
+      "model": "durock-socket",
+      "part": "durock-socket-solder-tab-1",
+      "body_overlap_mm3": 1.2728052235435956
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-clip-0",
+      "body_overlap_mm3": 1.574999999997371
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-clip-1",
+      "body_overlap_mm3": 1.5750000000468165
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-flange",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-locator-0",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-locator-1",
+      "body_overlap_mm3": 25.11190344155442
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-locator-2",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-lower-housing",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-pin-0",
+      "body_overlap_mm3": 0.6914716520062607
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-pin-1",
+      "body_overlap_mm3": 0.5872136865805403
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-stem-guide",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-stem",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "mx-switch",
+      "part": "mx-switch-upper-shell",
+      "body_overlap_mm3": 0
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-0",
+      "body_overlap_mm3": 0.3932999999999986
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-1",
+      "body_overlap_mm3": 0.39330000000000176
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-2",
+      "body_overlap_mm3": 0.3933000000000005
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "durock-socket",
+      "part": "durock-socket-contact-leaf-3",
+      "body_overlap_mm3": 0.3933000000000006
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "durock-socket",
+      "part": "durock-socket-molded-socket",
+      "body_overlap_mm3": 71.35346180286612
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "durock-socket",
+      "part": "durock-socket-solder-tab-0",
+      "body_overlap_mm3": 1.2709332235435973
+    },
+    {
+      "key": 19,
+      "profile": "saddle",
+      "model": "durock-socket",
+      "part": "durock-socket-solder-tab-1",
+      "body_overlap_mm3": 1.2728052235435987
+    }
+  ],
+  "nrf_material_fit": [
+    {
+      "pose": "historical",
+      "material": "nrf-historical-chip",
+      "holder_overlap_mm3": 66.14999999999998,
+      "outside_actual_tool_mm3": 0
+    },
+    {
+      "pose": "historical",
+      "material": "nrf-historical-gold",
+      "holder_overlap_mm3": 0.34559999999999974,
+      "outside_actual_tool_mm3": 0
+    },
+    {
+      "pose": "historical",
+      "material": "nrf-historical-metal",
+      "holder_overlap_mm3": 94.22390250522375,
+      "outside_actual_tool_mm3": 0
+    },
+    {
+      "pose": "historical",
+      "material": "nrf-historical-pcb",
+      "holder_overlap_mm3": 675.8400000000007,
+      "outside_actual_tool_mm3": 0
+    },
+    {
+      "pose": "holder-aligned",
+      "material": "nrf-holder-aligned-chip",
+      "holder_overlap_mm3": 0,
+      "outside_actual_tool_mm3": 0
+    },
+    {
+      "pose": "holder-aligned",
+      "material": "nrf-holder-aligned-gold",
+      "holder_overlap_mm3": 0,
+      "outside_actual_tool_mm3": 0
+    },
+    {
+      "pose": "holder-aligned",
+      "material": "nrf-holder-aligned-metal",
+      "holder_overlap_mm3": 0,
+      "outside_actual_tool_mm3": 0
+    },
+    {
+      "pose": "holder-aligned",
+      "material": "nrf-holder-aligned-pcb",
+      "holder_overlap_mm3": 0,
+      "outside_actual_tool_mm3": 0
+    }
+  ]
+}

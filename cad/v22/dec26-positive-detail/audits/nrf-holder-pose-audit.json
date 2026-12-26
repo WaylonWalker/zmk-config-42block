@@ -1,0 +1,50 @@
+[
+  {
+    "pose": "historical",
+    "material": "nrf-historical-chip",
+    "holder_overlap_mm3": 66.14999999999998,
+    "outside_actual_tool_mm3": 0
+  },
+  {
+    "pose": "historical",
+    "material": "nrf-historical-gold",
+    "holder_overlap_mm3": 0.34559999999999974,
+    "outside_actual_tool_mm3": 0
+  },
+  {
+    "pose": "historical",
+    "material": "nrf-historical-metal",
+    "holder_overlap_mm3": 94.22390250522375,
+    "outside_actual_tool_mm3": 0
+  },
+  {
+    "pose": "historical",
+    "material": "nrf-historical-pcb",
+    "holder_overlap_mm3": 675.8400000000007,
+    "outside_actual_tool_mm3": 0
+  },
+  {
+    "pose": "holder-aligned",
+    "material": "nrf-holder-aligned-chip",
+    "holder_overlap_mm3": 0,
+    "outside_actual_tool_mm3": 0
+  },
+  {
+    "pose": "holder-aligned",
+    "material": "nrf-holder-aligned-gold",
+    "holder_overlap_mm3": 0,
+    "outside_actual_tool_mm3": 0
+  },
+  {
+    "pose": "holder-aligned",
+    "material": "nrf-holder-aligned-metal",
+    "holder_overlap_mm3": 0,
+    "outside_actual_tool_mm3": 0
+  },
+  {
+    "pose": "holder-aligned",
+    "material": "nrf-holder-aligned-pcb",
+    "holder_overlap_mm3": 0,
+    "outside_actual_tool_mm3": 0
+  }
+]

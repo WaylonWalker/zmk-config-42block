@@ -1,0 +1,65 @@
+{
+  "status": "actual lower center only; upper cuts z>=10.1 cannot change rail center z4",
+  "rows": [
+    {
+      "side": "right",
+      "column": 1,
+      "actual_center_material_intrusion_mm3": 0.0
+    },
+    {
+      "side": "right",
+      "column": 2,
+      "actual_center_material_intrusion_mm3": 0.0
+    },
+    {
+      "side": "right",
+      "column": 3,
+      "actual_center_material_intrusion_mm3": 0.0
+    },
+    {
+      "side": "right",
+      "column": 4,
+      "actual_center_material_intrusion_mm3": 0.0
+    },
+    {
+      "side": "right",
+      "column": 5,
+      "actual_center_material_intrusion_mm3": 0.0
+    },
+    {
+      "side": "right",
+      "column": 6,
+      "actual_center_material_intrusion_mm3": 0.0
+    },
+    {
+      "side": "left",
+      "column": 1,
+      "actual_center_material_intrusion_mm3": 0.0
+    },
+    {
+      "side": "left",
+      "column": 2,
+      "actual_center_material_intrusion_mm3": 0.0
+    },
+    {
+      "side": "left",
+      "column": 3,
+      "actual_center_material_intrusion_mm3": 0.0
+    },
+    {
+      "side": "left",
+      "column": 4,
+      "actual_center_material_intrusion_mm3": 0.0
+    },
+    {
+      "side": "left",
+      "column": 5,
+      "actual_center_material_intrusion_mm3": 0.0
+    },
+    {
+      "side": "left",
+      "column": 6,
+      "actual_center_material_intrusion_mm3": 0.0
+    }
+  ]
+}

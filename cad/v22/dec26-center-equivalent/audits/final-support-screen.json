@@ -1,0 +1,326 @@
+{
+  "status": "GEOMETRIC SCREEN ONLY \u2013 NO SLICER OR PHYSICAL PRINT",
+  "mesh": "out/center-native-equivalent-rim-RAW-REVIEW.stl",
+  "sampling": {
+    "layer_mm": 0.2,
+    "pixel_mm": 0.1,
+    "45deg_guard_mm": 0.25
+  },
+  "layers": 115,
+  "layers_with_steeper_overhang": 34,
+  "max_bounded_bridge_span_mm": 37.0,
+  "max_unbounded_patch_mm2": 0.06,
+  "layers_detail": [
+    {
+      "z_mm": 1.1001,
+      "overhang_area_mm2": 373.56,
+      "two_sided_bridge_area_mm2": 373.56,
+      "max_two_sided_bridge_span_mm": 37.0,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 9.749358953285082
+    },
+    {
+      "z_mm": 1.3001,
+      "overhang_area_mm2": 0.01,
+      "two_sided_bridge_area_mm2": 0.01,
+      "max_two_sided_bridge_span_mm": 6.7,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.28284271247461906
+    },
+    {
+      "z_mm": 1.5001,
+      "overhang_area_mm2": 0.05,
+      "two_sided_bridge_area_mm2": 0.05,
+      "max_two_sided_bridge_span_mm": 5.9,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.4
+    },
+    {
+      "z_mm": 1.7001,
+      "overhang_area_mm2": 0.04,
+      "two_sided_bridge_area_mm2": 0.04,
+      "max_two_sided_bridge_span_mm": 5.300000000000001,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.4
+    },
+    {
+      "z_mm": 2.1001,
+      "overhang_area_mm2": 0.24,
+      "two_sided_bridge_area_mm2": 0.23,
+      "max_two_sided_bridge_span_mm": 24.3,
+      "unbounded_xy_area_mm2": 0.01,
+      "largest_unbounded_xy_patch_mm2": 0.01,
+      "max_dist_to_previous_material_mm": 0.30000000000000004
+    },
+    {
+      "z_mm": 2.3001,
+      "overhang_area_mm2": 0.14,
+      "two_sided_bridge_area_mm2": 0.04,
+      "max_two_sided_bridge_span_mm": 26.200000000000003,
+      "unbounded_xy_area_mm2": 0.1,
+      "largest_unbounded_xy_patch_mm2": 0.03,
+      "max_dist_to_previous_material_mm": 0.30000000000000004
+    },
+    {
+      "z_mm": 2.5001,
+      "overhang_area_mm2": 0.03,
+      "two_sided_bridge_area_mm2": 0.03,
+      "max_two_sided_bridge_span_mm": 3.5,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.316227766016838
+    },
+    {
+      "z_mm": 2.7001,
+      "overhang_area_mm2": 6.71,
+      "two_sided_bridge_area_mm2": 6.71,
+      "max_two_sided_bridge_span_mm": 4.7,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 1.4317821063276355
+    },
+    {
+      "z_mm": 4.5001,
+      "overhang_area_mm2": 52.92,
+      "two_sided_bridge_area_mm2": 52.92,
+      "max_two_sided_bridge_span_mm": 29.8,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 2.0
+    },
+    {
+      "z_mm": 4.7001,
+      "overhang_area_mm2": 5.78,
+      "two_sided_bridge_area_mm2": 5.78,
+      "max_two_sided_bridge_span_mm": 29.6,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.4
+    },
+    {
+      "z_mm": 5.5001,
+      "overhang_area_mm2": 20.68,
+      "two_sided_bridge_area_mm2": 20.68,
+      "max_two_sided_bridge_span_mm": 7.1000000000000005,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 1.2041594578792296
+    },
+    {
+      "z_mm": 5.7001,
+      "overhang_area_mm2": 0.01,
+      "two_sided_bridge_area_mm2": 0.0,
+      "max_two_sided_bridge_span_mm": 0,
+      "unbounded_xy_area_mm2": 0.01,
+      "largest_unbounded_xy_patch_mm2": 0.01,
+      "max_dist_to_previous_material_mm": 0.28284271247461906
+    },
+    {
+      "z_mm": 5.9001,
+      "overhang_area_mm2": 0.11,
+      "two_sided_bridge_area_mm2": 0.09,
+      "max_two_sided_bridge_span_mm": 23.1,
+      "unbounded_xy_area_mm2": 0.02,
+      "largest_unbounded_xy_patch_mm2": 0.01,
+      "max_dist_to_previous_material_mm": 0.36055512754639896
+    },
+    {
+      "z_mm": 6.1001,
+      "overhang_area_mm2": 2.84,
+      "two_sided_bridge_area_mm2": 2.75,
+      "max_two_sided_bridge_span_mm": 21.0,
+      "unbounded_xy_area_mm2": 0.09,
+      "largest_unbounded_xy_patch_mm2": 0.06,
+      "max_dist_to_previous_material_mm": 0.4
+    },
+    {
+      "z_mm": 6.5001,
+      "overhang_area_mm2": 26.26,
+      "two_sided_bridge_area_mm2": 26.26,
+      "max_two_sided_bridge_span_mm": 7.1000000000000005,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 1.5
+    },
+    {
+      "z_mm": 7.1001,
+      "overhang_area_mm2": 0.57,
+      "two_sided_bridge_area_mm2": 0.57,
+      "max_two_sided_bridge_span_mm": 33.4,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.7000000000000001
+    },
+    {
+      "z_mm": 8.1001,
+      "overhang_area_mm2": 19.52,
+      "two_sided_bridge_area_mm2": 19.52,
+      "max_two_sided_bridge_span_mm": 8.3,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.9219544457292888
+    },
+    {
+      "z_mm": 8.7001,
+      "overhang_area_mm2": 0.28,
+      "two_sided_bridge_area_mm2": 0.28,
+      "max_two_sided_bridge_span_mm": 10.700000000000001,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.30000000000000004
+    },
+    {
+      "z_mm": 8.9001,
+      "overhang_area_mm2": 0.58,
+      "two_sided_bridge_area_mm2": 0.58,
+      "max_two_sided_bridge_span_mm": 10.3,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.4
+    },
+    {
+      "z_mm": 9.1001,
+      "overhang_area_mm2": 14.34,
+      "two_sided_bridge_area_mm2": 14.34,
+      "max_two_sided_bridge_span_mm": 12.0,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 1.7000000000000002
+    },
+    {
+      "z_mm": 9.3001,
+      "overhang_area_mm2": 117.04,
+      "two_sided_bridge_area_mm2": 117.04,
+      "max_two_sided_bridge_span_mm": 11.8,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 5.800000000000001
+    },
+    {
+      "z_mm": 10.1001,
+      "overhang_area_mm2": 8.13,
+      "two_sided_bridge_area_mm2": 8.13,
+      "max_two_sided_bridge_span_mm": 33.6,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.30000000000000004
+    },
+    {
+      "z_mm": 10.3001,
+      "overhang_area_mm2": 6.89,
+      "two_sided_bridge_area_mm2": 6.89,
+      "max_two_sided_bridge_span_mm": 33.0,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.4
+    },
+    {
+      "z_mm": 10.5001,
+      "overhang_area_mm2": 23.92,
+      "two_sided_bridge_area_mm2": 23.92,
+      "max_two_sided_bridge_span_mm": 32.6,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.5
+    },
+    {
+      "z_mm": 10.7001,
+      "overhang_area_mm2": 53.11,
+      "two_sided_bridge_area_mm2": 53.11,
+      "max_two_sided_bridge_span_mm": 31.8,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 2.3000000000000003
+    },
+    {
+      "z_mm": 10.9001,
+      "overhang_area_mm2": 63.49,
+      "two_sided_bridge_area_mm2": 63.49,
+      "max_two_sided_bridge_span_mm": 31.0,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.7000000000000001
+    },
+    {
+      "z_mm": 11.1001,
+      "overhang_area_mm2": 1226.88,
+      "two_sided_bridge_area_mm2": 1226.88,
+      "max_two_sided_bridge_span_mm": 29.8,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 14.9
+    },
+    {
+      "z_mm": 12.5001,
+      "overhang_area_mm2": 1.58,
+      "two_sided_bridge_area_mm2": 1.58,
+      "max_two_sided_bridge_span_mm": 3.9000000000000004,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.4
+    },
+    {
+      "z_mm": 13.1001,
+      "overhang_area_mm2": 12.6,
+      "two_sided_bridge_area_mm2": 12.6,
+      "max_two_sided_bridge_span_mm": 4.4,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 2.1840329667841556
+    },
+    {
+      "z_mm": 13.5001,
+      "overhang_area_mm2": 1.56,
+      "two_sided_bridge_area_mm2": 1.56,
+      "max_two_sided_bridge_span_mm": 3.9000000000000004,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.4
+    },
+    {
+      "z_mm": 14.9001,
+      "overhang_area_mm2": 0.66,
+      "two_sided_bridge_area_mm2": 0.66,
+      "max_two_sided_bridge_span_mm": 1.8,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.4
+    },
+    {
+      "z_mm": 15.1001,
+      "overhang_area_mm2": 0.72,
+      "two_sided_bridge_area_mm2": 0.72,
+      "max_two_sided_bridge_span_mm": 1.4000000000000001,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.670820393249937
+    },
+    {
+      "z_mm": 15.9001,
+      "overhang_area_mm2": 0.66,
+      "two_sided_bridge_area_mm2": 0.66,
+      "max_two_sided_bridge_span_mm": 1.8,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.4
+    },
+    {
+      "z_mm": 16.1001,
+      "overhang_area_mm2": 0.72,
+      "two_sided_bridge_area_mm2": 0.72,
+      "max_two_sided_bridge_span_mm": 1.4000000000000001,
+      "unbounded_xy_area_mm2": 0.0,
+      "largest_unbounded_xy_patch_mm2": 0,
+      "max_dist_to_previous_material_mm": 0.670820393249937
+    }
+  ],
+  "limitations": [
+    "Only X and Y straight bridge spans; no flow, material or actual slicer toolpaths",
+    "45 degree rule compares raster cross-sections, half-pixel tolerance; tiny false positives possible",
+    "Native battery and reset junctions geometrically experimental; preserve original support-free intent but physical validation pending"
+  ]
+}

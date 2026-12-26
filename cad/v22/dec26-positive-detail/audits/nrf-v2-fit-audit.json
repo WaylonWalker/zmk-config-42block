@@ -1,0 +1,27 @@
+[
+  {
+    "part": "nrf-v2-installed-chip",
+    "holder_overlap_mm3": 0,
+    "outside_native_cavity_mm3": 0
+  },
+  {
+    "part": "nrf-v2-installed-cream",
+    "holder_overlap_mm3": 0,
+    "outside_native_cavity_mm3": 0
+  },
+  {
+    "part": "nrf-v2-installed-gold",
+    "holder_overlap_mm3": 0,
+    "outside_native_cavity_mm3": 0
+  },
+  {
+    "part": "nrf-v2-installed-metal",
+    "holder_overlap_mm3": 0,
+    "outside_native_cavity_mm3": 0
+  },
+  {
+    "part": "nrf-v2-installed-pcb",
+    "holder_overlap_mm3": 0,
+    "outside_native_cavity_mm3": 0
+  }
+]
