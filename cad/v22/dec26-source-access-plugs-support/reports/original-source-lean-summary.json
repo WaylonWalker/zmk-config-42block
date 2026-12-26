@@ -1,0 +1,64 @@
+{
+  "original_owner_note": "individual exact read-only source face ray diagnostic; full original owner right and left BReps invalid, no original operand",
+  "positive_plug_signed_boolean": "separate original positive parts valid, exact material differences0/0 all4",
+  "source_cavity_summary": [
+    {
+      "source": "sketch57",
+      "sections": 32,
+      "wall_samples": 64,
+      "nearest_le_0_005_count": 24,
+      "lower_z0_5_to_2_wall_samples": 24,
+      "lower_z0_5_to_2_le_0_005": 24,
+      "pre_mouth_z0_1_samples": 8,
+      "pre_mouth_0_1_expected_chamfer_difference_count": 8,
+      "caveat": "other upper original voids merge with this cavity, nearest distinct original wall not always same source face; pre-mouth comparison at z.1 intentionally lacks final source Chamfer24"
+    },
+    {
+      "source": "sketch66",
+      "sections": 32,
+      "wall_samples": 64,
+      "nearest_le_0_005_count": 24,
+      "lower_z0_5_to_2_wall_samples": 24,
+      "lower_z0_5_to_2_le_0_005": 24,
+      "pre_mouth_z0_1_samples": 8,
+      "pre_mouth_0_1_expected_chamfer_difference_count": 8,
+      "caveat": "other upper original voids merge with this cavity, nearest distinct original wall not always same source face; pre-mouth comparison at z.1 intentionally lacks final source Chamfer24"
+    },
+    {
+      "source": "sketch68",
+      "sections": 32,
+      "wall_samples": 64,
+      "nearest_le_0_005_count": 50,
+      "lower_z0_5_to_2_wall_samples": 24,
+      "lower_z0_5_to_2_le_0_005": 22,
+      "pre_mouth_z0_1_samples": 8,
+      "pre_mouth_0_1_expected_chamfer_difference_count": 8,
+      "caveat": "other upper original voids merge with this cavity, nearest distinct original wall not always same source face; pre-mouth comparison at z.1 intentionally lacks final source Chamfer24"
+    },
+    {
+      "source": "sketch73",
+      "sections": 32,
+      "wall_samples": 64,
+      "nearest_le_0_005_count": 48,
+      "lower_z0_5_to_2_wall_samples": 24,
+      "lower_z0_5_to_2_le_0_005": 24,
+      "pre_mouth_z0_1_samples": 8,
+      "pre_mouth_0_1_expected_chamfer_difference_count": 8,
+      "caveat": "other upper original voids merge with this cavity, nearest distinct original wall not always same source face; pre-mouth comparison at z.1 intentionally lacks final source Chamfer24"
+    }
+  ],
+  "source90_core_wall_diagnostic": {
+    "count": 64,
+    "max_error_mm": 0.0
+  },
+  "private_full_report_sha256": {
+    "source-access-parallel-original-ray-qc.json": "380e911e3cd88d778bf4160f8ba4a71ce35e9a0bbe5e27107a7c64b4b3707970",
+    "sketch90-core-original-wall-qc.json": "7d9ab358edf9e7398b27cc1ccbda571438c7356a3017969c5bf2b09aa72d17cc",
+    "original-positive-access-part-readonly-audit.json": "ae50bc397d143cc12efc7ac889a87fcb8ede7e8eff9290d6cb4950004134a3aa",
+    "sketch84-core-exact-original-wall-qc.json": "b44e1513684b863c516a08c7a1d92b724d961f0fe9a961674c0327f8502de2c9"
+  },
+  "source84_core_wall_diagnostic": {
+    "count": 56,
+    "max_error_mm": 0.0
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "parameters": {
+    "xlo": -54.0,
+    "xhi": -24.0,
+    "ylo": -44.3,
+    "yhi": -26.8,
+    "corner": 2.0,
+    "ridge_lo": -38.0,
+    "ridge_hi": -30.4,
+    "top": 14.4,
+    "tail_center": -36.0,
+    "tail_half": 6.5,
+    "tail_ylo": -54.0,
+    "tail_yhi": -42.3,
+    "tail_z": 11.5
+  },
+  "roof_top": 14.4,
+  "top_web": 3.5999999999999996,
+  "outer_left_wall": 5.0,
+  "hardware": {
+    "battery_M4": 0.0,
+    "power": 0.0,
+    "reset": 0.0,
+    "battery_cavity": 0.0,
+    "battery_rim": 0.0,
+    "battery_latch": 0.0
+  },
+  "post_overlap": [
+    0.0,
+    0.0
+  ],
+  "post_clearance": [
+    1.625000000000007,
+    1.624999999999993
+  ],
+  "mx_overlap": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "marker_overlap": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "M4_overlap": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "crop_removed": 465.6402232260516,
+  "crop_added": 0.0,
+  "old-crop_raw": {
+    "triangles": 16598,
+    "vertices": 8299,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 14666.657453066473,
+    "topology_pass": true
+  },
+  "new-crop_raw": {
+    "triangles": 15498,
+    "vertices": 7751,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 14200.82608994739,
+    "topology_pass": true
+  },
+  "tool_raw": {
+    "triangles": 1018,
+    "vertices": 511,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 8376.612860407402,
+    "topology_pass": true
+  }
+}

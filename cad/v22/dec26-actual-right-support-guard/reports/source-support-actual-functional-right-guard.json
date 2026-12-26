@@ -1,0 +1,22 @@
+[
+  {
+    "source": "84",
+    "actual_case_local_crop_valid": true,
+    "actual_case_local_crop_solids": 1,
+    "core_case_positive_overlap_mm3": 0.0,
+    "continuous_above_bed_swept_guard_case_overlap_mm3": 0.0,
+    "pin_actual_case_positive_overlap_mm3": 0.0,
+    "pin_own_core_positive_overlap_mm3": 0.10838494654884555,
+    "note": "exact unchanged source functional native right case, native local crop plus2mm margin contains whole support and guard; source pin positive contact may be zero because source roof face touch, optional co-print support attachment requires slicer"
+  },
+  {
+    "source": "90",
+    "actual_case_local_crop_valid": true,
+    "actual_case_local_crop_solids": 2,
+    "core_case_positive_overlap_mm3": 0.0,
+    "continuous_above_bed_swept_guard_case_overlap_mm3": 0.0,
+    "pin_actual_case_positive_overlap_mm3": 0.0,
+    "pin_own_core_positive_overlap_mm3": 0.07853981633975163,
+    "note": "exact unchanged source functional native right case, native local crop plus2mm margin contains whole support and guard; source pin positive contact may be zero because source roof face touch, optional co-print support attachment requires slicer"
+  }
+]

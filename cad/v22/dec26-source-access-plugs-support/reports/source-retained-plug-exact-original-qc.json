@@ -1,0 +1,46 @@
+[
+  {
+    "name": "sketch57",
+    "original_idx": 0,
+    "native_volume": 589.1629785732337,
+    "original_volume": 589.1629785729754,
+    "native_faces": 27,
+    "original_faces": 26,
+    "native_minus_original_mm3": 0.0,
+    "original_minus_native_mm3": 0.0,
+    "valid_diffs": true
+  },
+  {
+    "name": "sketch66",
+    "original_idx": 2,
+    "native_volume": 538.1629785724103,
+    "original_volume": 538.1629785729846,
+    "native_faces": 27,
+    "original_faces": 26,
+    "native_minus_original_mm3": 0.0,
+    "original_minus_native_mm3": 0.0,
+    "valid_diffs": true
+  },
+  {
+    "name": "sketch68",
+    "original_idx": 9,
+    "native_volume": 1015.1517048641199,
+    "original_volume": 1015.1517048645268,
+    "native_faces": 27,
+    "original_faces": 26,
+    "native_minus_original_mm3": 0.0,
+    "original_minus_native_mm3": 0.0,
+    "valid_diffs": true
+  },
+  {
+    "name": "sketch73",
+    "original_idx": 7,
+    "native_volume": 439.66297857297184,
+    "original_volume": 439.6629785729699,
+    "native_faces": 27,
+    "original_faces": 26,
+    "native_minus_original_mm3": 0.0,
+    "original_minus_native_mm3": 0.0,
+    "valid_diffs": true
+  }
+]

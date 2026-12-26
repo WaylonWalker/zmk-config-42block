@@ -1,0 +1,242 @@
+[
+  {
+    "name": "sketch57",
+    "source": "native exact normal offset section equivalent, source Boolean24 offsetAll +.2 reFillet=false, sharp station intersections",
+    "stations": [
+      [
+        -0.2,
+        1.7
+      ],
+      [
+        0.582842712474619,
+        1.7
+      ],
+      [
+        1.082842712474619,
+        1.2
+      ],
+      [
+        1.917157287525381,
+        1.2
+      ],
+      [
+        3.917157287525381,
+        3.2
+      ],
+      [
+        6.082842712474619,
+        3.2
+      ],
+      [
+        8.2,
+        1.082842712474619
+      ]
+    ],
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 3444.1863465186425,
+    "marker_overlaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "name": "sketch66",
+    "source": "native exact normal offset section equivalent, source Boolean24 offsetAll +.2 reFillet=false, sharp station intersections",
+    "stations": [
+      [
+        -0.2,
+        1.7
+      ],
+      [
+        0.582842712474619,
+        1.7
+      ],
+      [
+        1.082842712474619,
+        1.2
+      ],
+      [
+        1.917157287525381,
+        1.2
+      ],
+      [
+        3.917157287525381,
+        3.2
+      ],
+      [
+        6.082842712474619,
+        3.2
+      ],
+      [
+        8.2,
+        1.082842712474619
+      ]
+    ],
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 3158.418912189633,
+    "marker_overlaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "name": "sketch68",
+    "source": "native exact normal offset section equivalent, source Boolean24 offsetAll +.2 reFillet=false, sharp station intersections",
+    "stations": [
+      [
+        -0.2,
+        1.7
+      ],
+      [
+        0.582842712474619,
+        1.7
+      ],
+      [
+        1.082842712474619,
+        1.2
+      ],
+      [
+        1.917157287525381,
+        1.2
+      ],
+      [
+        3.917157287525381,
+        3.2
+      ],
+      [
+        8.08284271247462,
+        3.2
+      ],
+      [
+        10.2,
+        1.082842712474619
+      ]
+    ],
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 7114.719541432348,
+    "marker_overlaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "name": "sketch73",
+    "source": "native exact normal offset section equivalent, source Boolean24 offsetAll +.2 reFillet=false, sharp station intersections",
+    "stations": [
+      [
+        -0.2,
+        1.7
+      ],
+      [
+        0.582842712474619,
+        1.7
+      ],
+      [
+        1.082842712474619,
+        1.2
+      ],
+      [
+        1.917157287525381,
+        1.2
+      ],
+      [
+        3.917157287525381,
+        3.2
+      ],
+      [
+        12.08284271247462,
+        3.2
+      ],
+      [
+        14.2,
+        1.082842712474619
+      ]
+    ],
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 4703.2523446746745,
+    "marker_overlaps": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "source": "actual native source front access67/68/73/74, source outboard bus, native controller v3, fresh thumb last; support cores optional separate, later original connector junction R1/R2 unresolved",
+  "valid": true,
+  "solids": 1,
+  "removed_mm3": 33545.08117724961,
+  "native_before_fresh_thumb_mm3": 250193.16850872443,
+  "components": [
+    {
+      "volume": 250193.16850872443,
+      "center": [
+        130.5676142016202,
+        -20.6597372802992,
+        10.876491327545182
+      ]
+    }
+  ],
+  "tool_common_with_thumb": [
+    {
+      "name": "sketch67-final-source-case-tool",
+      "mm3": 0.0
+    },
+    {
+      "name": "sketch68-final-access-source-tool",
+      "mm3": 0.0
+    },
+    {
+      "name": "sketch73-final-access-source-tool",
+      "mm3": 0.0
+    },
+    {
+      "name": "sketch74-controller-access-connector-tool",
+      "mm3": 0.0
+    },
+    {
+      "name": "source-right-outboard-bus-combined-tool",
+      "mm3": 0.0
+    },
+    {
+      "name": "controller-positioned",
+      "mm3": 0.0
+    }
+  ]
+}

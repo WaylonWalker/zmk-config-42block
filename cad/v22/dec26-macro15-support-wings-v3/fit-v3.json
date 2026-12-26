@@ -1,0 +1,69 @@
+{
+  "scope": "exact full V2 base proof plus all new pad-only material within native exact local cleaned crop; no worsening existing support roof fit or production body",
+  "params": {
+    "roof_gap": 0.2,
+    "battery_roof": 10.0,
+    "nrf_roof": 14.0,
+    "rail_width": 4.8,
+    "battery_span": 41.0,
+    "battery_center_x": 12.0,
+    "battery_y_lo": -60.5,
+    "battery_y_hi": -46.5,
+    "nrf_span": 26.0,
+    "nrf_center_y": -70.5,
+    "nrf_x_lo": -43.0,
+    "nrf_x_hi": -29.0,
+    "corner": 0.65,
+    "wing_roof": 8.0,
+    "wing_x_lo": -47.0,
+    "wing_x_hi": -25.0,
+    "wing_y": -49.0,
+    "wing_width": 9.5,
+    "wing_depth": 9.5,
+    "tie_width": 3.2,
+    "tie_height": 2.0
+  },
+  "new_material_mm3": 644.7312244892021,
+  "removed_from_V2_mm3": 0,
+  "new_material_outside_expanded_native_pads_mm3": 0,
+  "pad_checks": [
+    {
+      "crop_xy_margin_mm": 7.25,
+      "actual_crop_distance_mm": 0.20000000000000018,
+      "actual_crop_overlap_mm3": 0,
+      "full_downward_sweep_actual_crop_overlap_mm3": 0,
+      "contact_plus_0p3_mm3": 5.348418944847117
+    },
+    {
+      "crop_xy_margin_mm": 0.25,
+      "actual_crop_distance_mm": 0.20000000000000018,
+      "actual_crop_overlap_mm3": 0,
+      "full_downward_sweep_actual_crop_overlap_mm3": 0,
+      "contact_plus_0p3_mm3": 5.983918337163715
+    }
+  ],
+  "native_one_solid": true,
+  "battery_raw": {
+    "triangles": 1068,
+    "vertices": 536,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 4282.931329057698,
+    "topology_pass": true
+  },
+  "nrf_raw": {
+    "triangles": 2156,
+    "vertices": 1080,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 5498.993077425148,
+    "topology_pass": true
+  },
+  "between_supports_overlap": 0
+}

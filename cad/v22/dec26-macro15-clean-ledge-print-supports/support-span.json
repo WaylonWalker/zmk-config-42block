@@ -1,0 +1,33 @@
+{
+  "status": "geometric contact projection above real support top, gap .2 deliberately not fused or prior connected layer; no slicer or physical filament proof",
+  "pixel": 0.2,
+  "directions": 16,
+  "rows": [
+    {
+      "roof": "battery",
+      "layer_z_mm": 10.10013,
+      "gap_mm": 0.2,
+      "source_risk_pixels": 30253,
+      "source_risk_area_mm2": 1210.1200000000001,
+      "source_max_shortest_span_mm": 30.000000000000004,
+      "source_p95_shortest_span_mm": 30.000000000000004,
+      "source_unbounded_pixels": 0,
+      "with_support_projected_max_shortest_span_mm": 9.200000000000001,
+      "with_support_projected_p95_shortest_span_mm": 9.200000000000001,
+      "with_support_projected_unbounded_pixels": 0
+    },
+    {
+      "roof": "nrf",
+      "layer_z_mm": 14.10013,
+      "gap_mm": 0.2,
+      "source_risk_pixels": 20612,
+      "source_risk_area_mm2": 824.4800000000001,
+      "source_max_shortest_span_mm": 26.200000000000003,
+      "source_p95_shortest_span_mm": 26.200000000000003,
+      "source_unbounded_pixels": 0,
+      "with_support_projected_max_shortest_span_mm": 13.200000000000001,
+      "with_support_projected_p95_shortest_span_mm": 10.8,
+      "with_support_projected_unbounded_pixels": 0
+    }
+  ]
+}

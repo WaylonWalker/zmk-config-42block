@@ -1,6 +1,6 @@
 # Native CAD gallery and downloads
 
-The gallery is a review surface, not a parts release. Each image and archive names the exact source commit, variant, and verified geometry scope.
+The main gallery shows only models with every lower switch position cut from actual native source. The other layouts are listed as pending full population, with their genuinely generated six-cut representative models available below in a separate engineering proof section. Each image and archive names its exact source commit, variant and verified scope. No model is a parts release.
 
 - **Full lower population**: each switch position was cut from native source; a three-piece or split fit and print is not implied.
 - **Representative**: actual native stock and keywell with three complete switch cuts per hand. A joined center is raw stock unless the proof explicitly says otherwise. Do not print this as a full keyboard.

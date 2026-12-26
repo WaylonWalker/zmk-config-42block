@@ -1,0 +1,34 @@
+{
+  "scope": "three disjoint source-native parts preserving coordinates and triangle bytes; expected disconnected components; not a mesh repair or permanent CAD body",
+  "parts": [
+    {
+      "name": "case-RAW-REVIEW.stl",
+      "triangles": 644066,
+      "sha256": "5811bbfcc7e7fdced5645e0aa5f99b7d35eed91ba41dad09d2810881fa72a6e2"
+    },
+    {
+      "name": "support-battery.stl",
+      "triangles": 1068,
+      "sha256": "ca3f9d761de1925c85125e8037583b6f5155b56049a075d1b2b6da32296afa1d"
+    },
+    {
+      "name": "support-nrf.stl",
+      "triangles": 1068,
+      "sha256": "a13c343fbd7c180986e1d1a4e345b95a5c47c17d6e02c1b97776c8e053b17138"
+    }
+  ],
+  "combined_raw": {
+    "triangles": 646202,
+    "vertices": 322933,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 3,
+    "mesh_signed_volume_mm3": 178392.8616264022,
+    "topology_pass": false
+  },
+  "expected_components": 3,
+  "multipart_topology_pass": true,
+  "single_solid_raw_helper_flag_explanation": "False only because helper requires one component; three deliberately separate valid shells here."
+}

@@ -1,0 +1,7 @@
+8cf4b3d2e099421665ec8c3a7e7364c42a42901d7437ce8dd33a22855b63d1d0  ./README.md
+d3c82e4609c3254e5abd0ce3a702ba444ce5d8a86584bad8b8a402375b7958a3  ./audit_raw_stl.py
+c913148c8c250ed25e657d0d0808a9381a2533dfb7511aa3cfa467fd9f5bf5fa  ./build_actual_left_access.py
+7b51f62f44368a1e5a1939ed137794ca999e2e759bd47d4cbd669e7d33edf699  ./print_geometry.py
+fe2af9238b618ac29cffa48366e4632fd11fd423e020bebd4251d1af81a15376  ./reports/left-source-access-actual-cut-proof.json
+5ae89d103d53184ae53a560c8c0f7da47b814a6c5dc7d1546d258bf4223888d2  ./reports/left-source-front-access-actual-topology.json
+7902d397ab6a370462175da2233661e47d678d0392b70bb849fbddf9f1fc33dc  ./test_actual.py

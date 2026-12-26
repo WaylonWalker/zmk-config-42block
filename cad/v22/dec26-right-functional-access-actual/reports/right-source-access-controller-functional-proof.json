@@ -1,0 +1,138 @@
+{
+  "source": "actual native source front access67/68/73/74, source outboard bus, native controller v3, fresh thumb last; support cores optional separate, later original connector junction R1/R2 unresolved",
+  "valid": true,
+  "solids": 1,
+  "removed_mm3": 33545.08117724961,
+  "native_before_fresh_thumb_mm3": 250193.16850872443,
+  "components": [
+    {
+      "volume": 250193.16850872443,
+      "center": [
+        130.5676142016202,
+        -20.6597372802992,
+        10.876491327545182
+      ]
+    }
+  ],
+  "tool_common_with_thumb": [
+    {
+      "name": "sketch67-final-source-case-tool",
+      "mm3": 0.0
+    },
+    {
+      "name": "sketch68-final-access-source-tool",
+      "mm3": 0.0
+    },
+    {
+      "name": "sketch73-final-access-source-tool",
+      "mm3": 0.0
+    },
+    {
+      "name": "sketch74-controller-access-connector-tool",
+      "mm3": 0.0
+    },
+    {
+      "name": "source-right-outboard-bus-combined-tool",
+      "mm3": 0.0
+    },
+    {
+      "name": "controller-positioned",
+      "mm3": 0.0
+    }
+  ],
+  "actual_valid": true,
+  "actual_solids": 1,
+  "actual_final_mm3": 249711.53721720664,
+  "source_thumb_guard": {
+    "tool_zmin": -1.1,
+    "tool_zmax": 2.9000000999999997,
+    "switch_seat_guard_zmin": 3.0,
+    "switch_seat_tool_overlap_mm3": 0.0,
+    "marker_tool_overlaps": [
+      {
+        "key": 1,
+        "mm3": 0.0
+      },
+      {
+        "key": 2,
+        "mm3": 0.0
+      },
+      {
+        "key": 3,
+        "mm3": 0.0
+      },
+      {
+        "key": 4,
+        "mm3": 0.0
+      },
+      {
+        "key": 5,
+        "mm3": 0.0
+      },
+      {
+        "key": 6,
+        "mm3": 0.0
+      },
+      {
+        "key": 7,
+        "mm3": 0.0
+      },
+      {
+        "key": 8,
+        "mm3": 0.0
+      },
+      {
+        "key": 9,
+        "mm3": 0.0
+      },
+      {
+        "key": 10,
+        "mm3": 0.0
+      },
+      {
+        "key": 11,
+        "mm3": 0.0
+      },
+      {
+        "key": 12,
+        "mm3": 0.0
+      },
+      {
+        "key": 13,
+        "mm3": 0.0
+      },
+      {
+        "key": 14,
+        "mm3": 0.0
+      },
+      {
+        "key": 15,
+        "mm3": 0.0
+      },
+      {
+        "key": 16,
+        "mm3": 0.0
+      },
+      {
+        "key": 17,
+        "mm3": 0.0
+      },
+      {
+        "key": 18,
+        "mm3": 0.0
+      },
+      {
+        "key": 19,
+        "mm3": 0.0
+      },
+      {
+        "key": 20,
+        "mm3": 0.0
+      },
+      {
+        "key": 21,
+        "mm3": 0.0
+      }
+    ]
+  }
+}

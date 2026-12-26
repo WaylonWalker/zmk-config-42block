@@ -20,7 +20,14 @@ A family of handwired, 3D-printed ergonomic keyboards with MX hot-swap seats and
 
 Standalone splits come in 36, 42 and 54 keys. They share the same thumb geometry, have no built-in hand angle, and use slim individual cases. Choose spacing and angle at your desk.
 
-The gallery identifies exactly which lower switch cuts and parts are present. Representative previews are not complete keyboards; even full-population CAD needs final fastening, wiring and physical fit tests.
+### Macropads
+
+- **3 × 5 (15 keys):** full-height MX, native switch pockets, concealed M4 fasteners and a battery/controller compartment. Latest wiring and removable-support proofs are in development; CI gallery and downloads will follow the combined source verification.
+- **3 × 3 (9 keys):** smaller sibling using the same shared native MX construction. Native geometry and hardware clearance checks are in progress.
+
+The main gallery shows only fully populated native CAD; representative engineering previews are listed separately. Even full-population CAD needs final fastening, wiring and physical fit tests.
+
+A wire-by-wire assembly guide is in development: rows, columns, controller pins, reset, battery and power switch, with native routed-wire diagrams and continuity checks.
 
 ## Build and firmware
 

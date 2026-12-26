@@ -3,7 +3,9 @@ No GitHub writes here. Workflow publishes the tree only after this passes.
 """
 from pathlib import Path
 from variants import VARIANTS
-import argparse,hashlib,json,math,re,shutil,zipfile,importlib.util
+# A requested family entry without executable source proof is text-only.
+PENDING_NATIVE={"macro15":"Macro15 (3 × 5)","macro9":"Macro9 (3 × 3)"}
+import argparse,hashlib,json,math,re,shutil,zipfile,importlib.util,textwrap
 from datetime import datetime,timezone
 from PIL import Image,ImageDraw,ImageFont
 
@@ -117,17 +119,36 @@ def collect(incoming,dest,sha,run):
  return rows,bad
 
 def present(dest,rows,sha,repo,releases,bad,artifacts=None):
- ordered=[(k,rows[k]) for k in VARIANTS if k in rows];w=700;h=460;cols=2;img=Image.new('RGB',(cols*w,100+math.ceil(len(ordered)/cols)*h),'#101b27');d=ImageDraw.Draw(img)
+ ordered=[(k,rows[k]) for k in VARIANTS if k in rows]
+ full=[(k,m) for k,m in ordered if m['scope']=='full-lower' and m['lower_cuts']==m['key_count']]
+ reps=[(k,m) for k,m in ordered if (k,m) not in full]
+ full_ids=[k for k,m in full];rep_ids=[k for k,m in reps];pending=[k for k in VARIANTS if k not in full_ids]+[k for k in PENDING_NATIVE if k not in VARIANTS]
+ title=lambda k: VARIANTS[k].title if k in VARIANTS else PENDING_NATIVE[k]
+ # The main embedded picture must never pretend a representative proof is
+ # a fully populated keyboard. If no full proof exists, leave any prior gallery
+ # branch untouched; the bootstrap source README has no promised image.
+ if not full:raise RuntimeError('no verified fully populated variant; refuse main gallery replacement')
+ cols=1 if len(full)==1 else 2;w=1100 if cols==1 else 700;h=720 if cols==1 else 460
+ pending_text=', '.join(title(k) for k in pending)
+ pending_lines=textwrap.wrap(pending_text,width=95 if cols==1 else 120) if pending else []
+ footer=45+32*len(pending_lines) if pending else 20
+ img=Image.new('RGB',(cols*w,100+math.ceil(len(full)/cols)*h+footer),'#101b27');d=ImageDraw.Draw(img)
  font=lambda n,b=False:ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans'+('-Bold' if b else '')+'.ttf',n)
- d.text((25,16),'PORTA JOHN · native CAD gallery',font=font(33,True),fill='#8de7d1');d.text((25,61),f'{len(ordered)}/{len(VARIANTS)} variants have verified renders · last evaluated {sha[:12]} · engineering previews',font=font(19),fill='#edf6fa')
- downloads={}
- md=['# Porta John native gallery','','Actual source-generated CAD. Engineering previews, not released print kits.','',f'Last evaluated source: [`{sha[:12]}`](https://github.com/{repo}/commit/{sha}). Each image names its own last successful source commit.','']
- for i,(k,m) in enumerate(ordered):
+ d.text((25,16),'PORTA JOHN · fully populated native CAD',font=font(33,True),fill='#8de7d1')
+ d.text((25,61),f'{len(full)}/{len(set(VARIANTS)|set(PENDING_NATIVE))} layouts have every lower cut · engineering previews · evaluated {sha[:12]}',font=font(19),fill='#edf6fa')
+ for i,(k,m) in enumerate(full):
   x=(i%cols)*w;y=100+(i//cols)*h;v=VARIANTS[k];p=dest/k
-  d.rectangle((x+9,y+8,x+w-9,y+h-8),fill='#182837');d.text((x+22,y+18),v.title,font=font(23,True),fill='#8de7d1');d.text((x+22,y+48),f'{v.lower_cuts}/{v.keys} lower cuts · {m["source_sha"][:12]}'+(' · retained' if m['source_sha']!=sha else ''),font=font(17),fill='#edf6fa')
+  d.rectangle((x+9,y+8,x+w-9,y+h-8),fill='#182837');d.text((x+22,y+18),v.title,font=font(25,True),fill='#8de7d1');d.text((x+22,y+51),f'{v.lower_cuts}/{v.keys} lower cuts · {m["source_sha"][:12]}'+(' · retained last verified' if m['source_sha']!=sha else ''),font=font(18),fill='#edf6fa')
   with Image.open(p/'iso.png') as im:
-   im.thumbnail((w-36,h-90));img.paste(im,(x+(w-im.width)//2,y+80))
-  md.extend([f'## {v.title}',f'![Actual native {v.title}](./{k}/iso.png)','','[Top](./'+k+'/top.png) · [Underside](./'+k+'/bottom.png) · [Proof manifest](./'+k+'/manifest.json)','',f'{v.size}. {v.caption}. Source [`{m["source_sha"][:12]}`](https://github.com/{repo}/commit/{m["source_sha"]})'+(' (retained last successful proof).' if m['source_sha']!=sha else '.'),''])
+   im.thumbnail((w-36,h-100));img.paste(im,(x+(w-im.width)//2,y+85))
+ if pending_lines:
+  y=100+math.ceil(len(full)/cols)*h+10;d.text((25,y),'FULL POPULATION PENDING',font=font(21,True),fill='#efc078')
+  for j,line in enumerate(pending_lines):d.text((25,y+32+j*32),line,font=font(18),fill='#b9cdd9')
+ downloads={}
+ md=['# Porta John native gallery','','Actual source-generated CAD. Engineering previews, not released print kits.','',f'Last evaluated source: [`{sha[:12]}`](https://github.com/{repo}/commit/{sha}). Each image names its own last successful source commit.','','## Fully populated native variants','','Every lower switch position is cut. Final fastening, full electrical routing, physical fit and support-free printing are still separate gates.','']
+ def card(k,m):
+  v=VARIANTS[k]
+  md.extend([f'### {v.title}',f'![Actual native {v.title}](./{k}/iso.png)','','[Top](./'+k+'/top.png) · [Underside](./'+k+'/bottom.png) · [Proof manifest](./'+k+'/manifest.json)','',f'{v.size}. {v.caption}. Source [`{m["source_sha"][:12]}`](https://github.com/{repo}/commit/{m["source_sha"]})'+(' (retained last successful proof).' if m['source_sha']!=sha else '.'),''])
   url=public_asset_url(m,releases,repo)
   if url:
    md.append(f'[Download engineering proof STEP/STL ZIP]({url})');downloads[k]=dict(kind='published-prerelease',url=url)
@@ -138,10 +159,15 @@ def present(dest,rows,sha,repo,releases,bad,artifacts=None):
    else:
     md.append(f'[Actions run](https://github.com/{repo}/actions/runs/{m["run_id"]}) — no current verified nonexpired download link or published durable proof asset.');downloads[k]=dict(kind='none')
   md.append('')
+ for k,m in full:card(k,m)
+ if pending:md.extend(['## Full population pending','',' · '.join(title(k) for k in pending),''])
+ if reps:
+  md.extend(['## Representative engineering proofs','','**Not complete layouts.** These native stock and rim models have three lower switch cuts per hand; joined centers are unpopulated stock. Missing pockets are intentional proof scope, not the finished design. These images and ZIPs are for engineering review only.',''])
+  for k,m in reps:card(k,m)
  missing=[VARIANTS[k].title for k in VARIANTS if k not in rows]
  if missing:md.extend(['## No verified image yet',', '.join(missing)+'.',''])
  md.extend(['Proof geometry, wiring and firmware are separate. A representative part must not be printed as a full keyboard.'])
- img.save(dest/'gallery.png',optimize=True);(dest/'README.md').write_text('\n'.join(md)+'\n');(dest/'index.json').write_text(json.dumps(dict(schema=1,last_evaluated_source_sha=sha,available=list(rows),variants=rows,failed_current=bad,downloads=downloads),indent=2))
+ img.save(dest/'gallery.png',optimize=True);(dest/'README.md').write_text('\n'.join(md)+'\n');(dest/'index.json').write_text(json.dumps(dict(schema=1,last_evaluated_source_sha=sha,available=list(rows),full_available=full_ids,representative_available=rep_ids,pending_full=pending,variants=rows,failed_current=bad,downloads=downloads),indent=2))
 
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--incoming',type=Path,required=True);ap.add_argument('--dest',type=Path,required=True);ap.add_argument('--sha',required=True);ap.add_argument('--run-id',required=True);ap.add_argument('--repo',required=True);ap.add_argument('--release-json-dir',type=Path);ap.add_argument('--artifact-json-dir',type=Path);a=ap.parse_args();rows,bad=collect(a.incoming,a.dest,a.sha,a.run_id);present(a.dest,rows,a.sha,a.repo,a.release_json_dir,bad,a.artifact_json_dir)

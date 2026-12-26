@@ -1,0 +1,140 @@
+{
+  "scope": "actual unmodified native production body; optional separate co-print accessories, remove before installing hardware, support-off physical fit pending",
+  "params": {
+    "roof_gap": 0.2,
+    "battery_roof": 10.0,
+    "nrf_roof": 14.0,
+    "rail_width": 4.8,
+    "battery_span": 41.0,
+    "battery_center_x": 12.0,
+    "battery_y_lo": -60.5,
+    "battery_y_hi": -46.5,
+    "nrf_span": 26.0,
+    "nrf_center_y": -70.5,
+    "nrf_x_lo": -43.0,
+    "nrf_x_hi": -29.0,
+    "corner": 0.65
+  },
+  "blocks": {
+    "battery": {
+      "volume_mm3": 4282.9395287643765,
+      "case_overlap_mm3": 0,
+      "minimum_case_distance_mm": 0.1999999999999993,
+      "roof_sweep_at_gap_plus_0p1_overlap_mm3": 43.70346457922894,
+      "downward_extraction_sweep_case_overlap_mm3": 0,
+      "raw": {
+        "triangles": 1068,
+        "vertices": 536,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 1,
+        "mesh_signed_volume_mm3": 4282.931329057698,
+        "topology_pass": true
+      }
+    },
+    "nrf": {
+      "volume_mm3": 4043.87811193351,
+      "case_overlap_mm3": 0,
+      "minimum_case_distance_mm": 0.1999999999999993,
+      "roof_sweep_at_gap_plus_0p1_overlap_mm3": 29.30346457922876,
+      "downward_extraction_sweep_case_overlap_mm3": 0,
+      "raw": {
+        "triangles": 1068,
+        "vertices": 536,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 1,
+        "mesh_signed_volume_mm3": 4043.86455799045,
+        "topology_pass": true
+      }
+    }
+  },
+  "between_supports_overlap": 0,
+  "coupons": [
+    {
+      "gap_mm": 0.15,
+      "distance_mm": 0.15000000000000036,
+      "overlap_mm3": 0,
+      "body_raw": {
+        "triangles": 28,
+        "vertices": 16,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 1,
+        "mesh_signed_volume_mm3": 1560.0,
+        "topology_pass": true
+      },
+      "support_raw": {
+        "triangles": 524,
+        "vertices": 264,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 1,
+        "mesh_signed_volume_mm3": 611.06242654047,
+        "topology_pass": true
+      }
+    },
+    {
+      "gap_mm": 0.2,
+      "distance_mm": 0.1999999999999993,
+      "overlap_mm3": 0,
+      "body_raw": {
+        "triangles": 28,
+        "vertices": 16,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 1,
+        "mesh_signed_volume_mm3": 1560.0,
+        "topology_pass": true
+      },
+      "support_raw": {
+        "triangles": 524,
+        "vertices": 264,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 1,
+        "mesh_signed_volume_mm3": 607.9605750993869,
+        "topology_pass": true
+      }
+    },
+    {
+      "gap_mm": 0.25,
+      "distance_mm": 0.25,
+      "overlap_mm3": 0,
+      "body_raw": {
+        "triangles": 28,
+        "vertices": 16,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 1,
+        "mesh_signed_volume_mm3": 1560.0,
+        "topology_pass": true
+      },
+      "support_raw": {
+        "triangles": 524,
+        "vertices": 264,
+        "degenerate": 0,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "winding_conflict_edges": 0,
+        "connected_components": 1,
+        "mesh_signed_volume_mm3": 604.8587236583038,
+        "topology_pass": true
+      }
+    }
+  ]
+}

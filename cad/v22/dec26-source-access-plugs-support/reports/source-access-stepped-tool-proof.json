@@ -1,0 +1,62 @@
+[
+  {
+    "name": "sketch57",
+    "side": "left",
+    "metadata": {
+      "shoulder": "native analytic source-section 45degree ruled loft, true double edge chamfer OCC failure",
+      "exception": "StdFail_NotDone('BRep_API: command not done')"
+    },
+    "valid": true,
+    "solid_count": 1,
+    "volume_mm3": 3100.165918999811,
+    "plug_valid": true,
+    "plug_volume_mm3": 589.1629785729699,
+    "offset_valid": false,
+    "offset_failure": "AssertionError()"
+  },
+  {
+    "name": "sketch66",
+    "side": "left",
+    "metadata": {
+      "shoulder": "native analytic source-section 45degree ruled loft, true double edge chamfer OCC failure",
+      "exception": "StdFail_NotDone('BRep_API: command not done')"
+    },
+    "valid": true,
+    "solid_count": 1,
+    "volume_mm3": 2841.165918999807,
+    "plug_valid": true,
+    "plug_volume_mm3": 538.1629785729699,
+    "offset_valid": false,
+    "offset_failure": "AssertionError()"
+  },
+  {
+    "name": "sketch68",
+    "side": "right",
+    "metadata": {
+      "shoulder": "native analytic source-section 45degree ruled loft, true double edge chamfer OCC failure",
+      "exception": "StdFail_NotDone('BRep_API: command not done')"
+    },
+    "valid": true,
+    "solid_count": 1,
+    "volume_mm3": 6558.415084578512,
+    "plug_valid": true,
+    "plug_volume_mm3": 1015.151704864483,
+    "offset_valid": false,
+    "offset_failure": "AssertionError()"
+  },
+  {
+    "name": "sketch73",
+    "side": "right",
+    "metadata": {
+      "shoulder": "native analytic source-section 45degree ruled loft, true double edge chamfer OCC failure",
+      "exception": "StdFail_NotDone('BRep_API: command not done')"
+    },
+    "valid": true,
+    "solid_count": 1,
+    "volume_mm3": 4368.311922293658,
+    "plug_valid": true,
+    "plug_volume_mm3": 439.6629785729698,
+    "offset_valid": false,
+    "offset_failure": "AssertionError()"
+  }
+]

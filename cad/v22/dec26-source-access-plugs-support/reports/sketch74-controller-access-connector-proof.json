@@ -1,0 +1,32 @@
+{
+  "source": "Sketch74/Extrude47 actual native four-edge chamfered cavity equivalent source Chamfer10, later junction R1/R2 source pending",
+  "native_valid": true,
+  "solids": 1,
+  "volume_mm3": 403.48876559999974,
+  "source73_overlap_mm3": 0.0,
+  "source68_overlap_mm3": 198.6836221773717,
+  "source_broad_overlap_mm3": 2.5486945665238845,
+  "marker_overlap": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

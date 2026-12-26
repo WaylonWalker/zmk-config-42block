@@ -1,0 +1,22 @@
+[
+  {
+    "source": "84",
+    "core_subset_prism_mm3": 0.0,
+    "max_continuous_above_bed_swept_prism_mm3": 2823.0159144781564,
+    "actual_native_swept_guard_outside_source_cavity_mm3": 0.0,
+    "outside_valid": true,
+    "source_core_valid": true,
+    "cavity_valid": true,
+    "method": "max profile prism over full core height, translated downward continuously, above-bed portion is subset; sacrificial pins must be broken, cover plates removed; no print friction proof"
+  },
+  {
+    "source": "90",
+    "core_subset_prism_mm3": 0.0,
+    "max_continuous_above_bed_swept_prism_mm3": 3573.3199732428952,
+    "actual_native_swept_guard_outside_source_cavity_mm3": 0.0,
+    "outside_valid": true,
+    "source_core_valid": true,
+    "cavity_valid": true,
+    "method": "max profile prism over full core height, translated downward continuously, above-bed portion is subset; sacrificial pins must be broken, cover plates removed; no print friction proof"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "parts": [
+    {
+      "name": "case-RAW-REVIEW.stl",
+      "triangles": 644066,
+      "sha256": "5811bbfcc7e7fdced5645e0aa5f99b7d35eed91ba41dad09d2810881fa72a6e2"
+    },
+    {
+      "name": "support-battery.stl",
+      "triangles": 1068,
+      "sha256": "ca3f9d761de1925c85125e8037583b6f5155b56049a075d1b2b6da32296afa1d"
+    },
+    {
+      "name": "support-nrf-v3.stl",
+      "triangles": 2156,
+      "sha256": "bdfd2421655cab25a53de3a7492190e8a4c5aa11fa6b07bea5d27a2e65d708c7"
+    }
+  ],
+  "expected_components": 3,
+  "multipart_topology_pass": true,
+  "raw": {
+    "triangles": 647290,
+    "vertices": 323477,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 3,
+    "mesh_signed_volume_mm3": 179847.990145837,
+    "topology_pass": false
+  },
+  "scope": "exact three separate bodies; raw helper topology_pass false only because it expects one connected component"
+}

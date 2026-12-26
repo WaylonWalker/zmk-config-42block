@@ -1,0 +1,135 @@
+name: Experimental full native CAD
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Source-native full population geometry target
+        type: choice
+        options: [compact289, narrow322, wide36, joined54, split36, split42, split54, compact-and-narrow]
+        default: compact-and-narrow
+  push:
+    branches: [feat/portajohn-v22-native]
+    paths:
+      - '.github/workflows/native-cad-full-experimental.yml'
+      - 'cad/v22/dec26-compact-full-source-ci/**'
+      - 'cad/v22/dec26-joined-family-full-source-ci/**'
+      - 'cad/v22/dec26-split-full-source-ci/**'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: native-cad-full-experimental-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  select:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      prep: ${{ steps.matrix.outputs.prep }}
+      parts: ${{ steps.matrix.outputs.parts }}
+    steps:
+      - id: matrix
+        env:
+          TARGET: ${{ inputs.target || 'compact-and-narrow' }}
+        run: |
+          python - <<'PY'
+          import os,json
+          models={
+              'compact289':('compact-full-source-ci','compact_full_ci.py','',3),
+              'narrow322':('joined-family-full-source-ci','joined_full_ci.py','narrow36',3),
+              'wide36':('joined-family-full-source-ci','joined_full_ci.py','wide36',3),
+              'joined54':('joined-family-full-source-ci','joined_full_ci.py','extended54',3),
+              'split36':('split-full-source-ci','split_full_ci.py','split36',2),
+              'split42':('split-full-source-ci','split_full_ci.py','original42',2),
+              'split54':('split-full-source-ci','split_full_ci.py','extended54',2),
+          }
+          target=os.environ['TARGET']
+          selected=['compact289','narrow322'] if target=='compact-and-narrow' else [target]
+          prep=[];parts=[]
+          for name in selected:
+              folder,script,preset,count=models[name]
+              model=dict(name=name,folder=folder,script=script,preset=preset)
+              prep.append(model)
+              parts.extend(dict(model,part=p) for p in (['left','right','center'] if count==3 else ['left','right']))
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              print('prep='+json.dumps(dict(include=prep),separators=(',',':')),file=f)
+              print('parts='+json.dumps(dict(include=parts),separators=(',',':')),file=f)
+          PY
+  prepare:
+    needs: select
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix: ${{ fromJSON(needs.select.outputs.prep) }}
+    env:
+      SCRIPT: cad/v22/dec26-${{ matrix.folder }}/${{ matrix.script }}
+      PRESET: ${{ matrix.preset }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r cad/v22/native-proof-ci/requirements.txt
+      - shell: bash
+        run: |
+          set -euo pipefail
+          set -- prepare
+          if [[ -n "$PRESET" ]]; then set -- "$@" "$PRESET"; fi
+          python "$SCRIPT" "$@" --output proof
+      - uses: actions/upload-artifact@v4
+        with:
+          name: experimental-prep-${{ matrix.name }}
+          path: proof/prepare/
+          if-no-files-found: error
+          retention-days: 5
+  build-components:
+    needs: [select, prepare]
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix: ${{ fromJSON(needs.select.outputs.parts) }}
+    env:
+      SCRIPT: cad/v22/dec26-${{ matrix.folder }}/${{ matrix.script }}
+      PRESET: ${{ matrix.preset }}
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r cad/v22/native-proof-ci/requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          name: experimental-prep-${{ matrix.name }}
+          path: proof/prepare/
+      - shell: bash
+        run: |
+          set -euo pipefail
+          set -- "$PART"
+          if [[ -n "$PRESET" ]]; then set -- "$@" "$PRESET"; fi
+          python "$SCRIPT" "$@" --output proof | tee "component-$PART.log"
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: experimental-${{ matrix.name }}-${{ matrix.part }}
+          path: |
+            proof/${{ matrix.part }}/${{ matrix.part }}.step
+            proof/${{ matrix.part }}/${{ matrix.part }}.stl
+            proof/${{ matrix.part }}/proof.json
+            proof/${{ matrix.part }}/raw-audit-run.log
+          if-no-files-found: error
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: experimental-diagnostics-${{ matrix.name }}-${{ matrix.part }}
+          path: |
+            component-${{ matrix.part }}.log
+            proof/${{ matrix.part }}/proof.json
+            proof/${{ matrix.part }}/raw-audit-run.log
+          if-no-files-found: warn
+          retention-days: 5

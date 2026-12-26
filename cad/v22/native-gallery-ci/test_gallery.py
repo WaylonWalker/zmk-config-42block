@@ -18,13 +18,18 @@ def fixture(root,k,sha=A,run='1'):
   (p/f'{stem}.stl').write_bytes(blob);raw=audit_actual_raw(p/f'{stem}.stl');assert raw['topology_pass']
   j=p/f'{h}-raw.json';j.write_text(json.dumps(raw))
   meshes[h]=dict(mesh=meta(p/f'{stem}.stl'),step=meta(p/f'{stem}.step'),audit=meta(j),triangles=4)
- for n in ('top','bottom','iso'):Image.new('RGB',(800,400),'#123456').save(p/f'{n}.png')
+ extras=[]
+ if k=='joined42':
+  for n in ('power-holder-installed.stl','power-grip-installed.stl'):
+   (p/n).write_bytes((p/meshes['left']['mesh']['name']).read_bytes());extras.append(meta(p/n))
+ for n in ('top','bottom','iso'):Image.new('RGB',(800,400),'#123456' if v.scope=='full-lower' else '#aa0033').save(p/f'{n}.png')
  a=p/f'portajohn-{k}-{v.scope}-{sha[:12]}-engineering-proof.zip'
  with zipfile.ZipFile(a,'w') as z:
   for h,d in meshes.items():
    for x in ('mesh','step','audit'):z.write(p/d[x]['name'],d[x]['name'])
+  for d in extras:z.write(p/d['name'],d['name'])
   z.writestr('READ-FIRST.txt','TEST FIXTURE ONLY')
- m=dict(schema=1,variant=k,title=v.title,size=v.size,source_sha=sha,run_id=run,artifact_name='gallery-'+k,scope=v.scope,key_count=v.keys,lower_cuts=v.lower_cuts,caption=v.caption,source_only=True,raw_topology_pass=True,engineering_preview_only=True,meshes=meshes,render_inputs=[meshes[h]['mesh'] for h in v.parts],images={n:meta(p/f'{n}.png') for n in ('top','bottom','iso')},archive=meta(a));(p/'manifest.json').write_text(json.dumps(m));return p,m
+ m=dict(schema=1,variant=k,title=v.title,size=v.size,source_sha=sha,run_id=run,artifact_name='gallery-'+k,scope=v.scope,key_count=v.keys,lower_cuts=v.lower_cuts,caption=v.caption,source_only=True,raw_topology_pass=True,engineering_preview_only=True,meshes=meshes,render_inputs=[meshes[h]['mesh'] for h in v.parts]+extras,images={n:meta(p/f'{n}.png') for n in ('top','bottom','iso')},archive=meta(a));(p/'manifest.json').write_text(json.dumps(m));return p,m
 class GateTest(unittest.TestCase):
  def setUp(self):self.t=tempfile.TemporaryDirectory();self.r=Path(self.t.name);self.inp=self.r/'incoming';self.dest=self.r/'gallery'
  def tearDown(self):self.t.cleanup()
@@ -38,11 +43,17 @@ class GateTest(unittest.TestCase):
   with self.assertRaises(ValueError):validate_artifact(p,A,'1')
  def test_retain_only_actual_success_no_placeholder(self):
   p,m=fixture(self.inp,'split36');rows,bad=collect(self.inp,self.dest,A,'1');self.assertEqual(list(rows),['split36']);self.assertEqual(bad,{})
+  with self.assertRaises(RuntimeError):present(self.dest,rows,A,REPO,None,bad)
+  self.assertFalse((self.dest/'gallery.png').exists())
   self.assertFalse(list(self.dest.rglob('*.stl')));self.assertFalse(list(self.dest.rglob('*.zip')))
-  shutil.rmtree(self.inp);p,m=fixture(self.inp,'split42',B,'2');pbad,mbad=fixture(self.inp,'split36',B,'2');(pbad/'iso.png').write_bytes(b'tampered')
+  shutil.rmtree(self.inp);p,m=fixture(self.inp,'split42',B,'2');pbad,mbad=fixture(self.inp,'split36',B,'2');(pbad/'iso.png').write_bytes(b'tampered');fixture(self.inp,'joined42',B,'2')
   rows,bad=collect(self.inp,self.dest,B,'2');self.assertEqual(rows['split36']['source_sha'],A);self.assertEqual(rows['split42']['source_sha'],B);self.assertIn('split36',bad)
-  present(self.dest,rows,B,REPO,None,bad);doc=(self.dest/'README.md').read_text();self.assertIn('retained last successful proof',doc);self.assertIn('No verified image yet',doc);self.assertNotIn('./joined42/iso.png',doc);self.assertTrue((self.dest/'gallery.png').is_file())
+  present(self.dest,rows,B,REPO,None,bad);doc=(self.dest/'README.md').read_text();self.assertIn('retained last successful proof',doc);self.assertIn('No verified image yet',doc);self.assertTrue((self.dest/'gallery.png').is_file());self.assertIn('## Fully populated native variants',doc);self.assertIn('## Full population pending',doc);self.assertIn('## Representative engineering proofs',doc)
+  self.assertLess(doc.index('./joined42/iso.png'),doc.index('## Representative engineering proofs'));self.assertGreater(doc.index('./split36/iso.png'),doc.index('## Representative engineering proofs'))
+  index=json.loads((self.dest/'index.json').read_text());self.assertEqual(index['full_available'],['joined42']);self.assertEqual(index['representative_available'],['split36','split42']);self.assertIn('split36',index['pending_full']);self.assertIn('macro15',index['pending_full']);self.assertIn('macro9',index['pending_full']);self.assertIn('Macro15 (3 × 5)',doc);self.assertIn('Macro9 (3 × 3)',doc)
+  with Image.open(self.dest/'gallery.png') as img:self.assertNotIn((170,0,51),set(img.convert('RGB').getdata()));self.assertIn((18,52,86),set(img.convert('RGB').getdata()))
   with self.assertRaises(RuntimeError):collect(self.r/'missing',self.dest,'c'*40,'3')
+
  def test_release_only_actual_published_digest(self):
   p,m=fixture(self.inp,'split36');rel=self.r/'release';rel.mkdir();tag='cad-proof-'+A;fn=m['archive']['name'];url=f'https://github.com/{REPO}/releases/download/{tag}/{fn}'
   r=dict(tag_name=tag,draft=True,prerelease=True,assets=[dict(name=fn,browser_download_url=url,state='uploaded',size=m['archive']['bytes'],digest='sha256:'+m['archive']['sha256'])]);f=rel/(A+'.json');f.write_text(json.dumps(r));self.assertIsNone(public_asset_url(m,rel,REPO));r['draft']=False;f.write_text(json.dumps(r));self.assertEqual(public_asset_url(m,rel,REPO),url);r['assets'][0]['digest']='sha256:'+'0'*64;f.write_text(json.dumps(r));self.assertIsNone(public_asset_url(m,rel,REPO))

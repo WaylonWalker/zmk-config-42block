@@ -1,0 +1,17 @@
+{
+  "source": "native source-equivalent final .2 normal offset and mouth Chamfer24 source tools57/66 on accepted actual left broad groove",
+  "native_valid": true,
+  "solids": 1,
+  "removed_mm3": 1264.626202454907,
+  "final_native_mm3": 276724.9329353066,
+  "components": [
+    {
+      "volume": 276724.9329353066,
+      "center": [
+        -132.41975211085114,
+        -24.82824449429145,
+        10.448070129343721
+      ]
+    }
+  ]
+}
