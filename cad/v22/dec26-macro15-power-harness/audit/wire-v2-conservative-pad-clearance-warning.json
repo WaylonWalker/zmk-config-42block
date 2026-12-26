@@ -1,0 +1,350 @@
+{
+  "scope": "actual native mechanical 3-conductor routing witness; no electrical mapping or physical connector claimed",
+  "wire_od_mm": 0.7,
+  "guard_od_mm": 0.8,
+  "switch_joints_guard_od_mm": 1.25,
+  "representative_board_pad_joint_guard_od_mm": 0.9,
+  "paths": {
+    "battery-positive-feed": {
+      "control_points": [
+        [
+          -10.45,
+          -65.5,
+          1.2
+        ],
+        [
+          -10.45,
+          -71.2,
+          1.2
+        ],
+        [
+          -7.5,
+          -73.0,
+          0.55
+        ],
+        [
+          1.5,
+          -73.0,
+          0.55
+        ],
+        [
+          5.5,
+          -74.9,
+          0.55
+        ],
+        [
+          23.5,
+          -74.9,
+          0.55
+        ],
+        [
+          27.5,
+          -75.0,
+          2.35
+        ],
+        [
+          28.6,
+          -76.0,
+          4.7
+        ],
+        [
+          27.46,
+          -78.2,
+          6
+        ],
+        [
+          27.46,
+          -80.0,
+          6
+        ]
+      ],
+      "length_mm": 51.60225191090797,
+      "actual_arc_radii_mm": [
+        2.784902441298963,
+        3.0,
+        3.0000000000000004,
+        3.0000000000000004,
+        2.9999999999999996,
+        2.9999999999999996,
+        2.209225493992695,
+        2.341461859637966
+      ],
+      "minimum_arc_radius_mm": 2.209225493992695
+    },
+    "switch-positive-return": {
+      "control_points": [
+        [
+          -30.7,
+          -86.95,
+          1.9
+        ],
+        [
+          -30.7,
+          -82,
+          0.55
+        ],
+        [
+          -30.7,
+          -76.1,
+          0.55
+        ],
+        [
+          -14,
+          -76.1,
+          0.55
+        ],
+        [
+          -10,
+          -74.0,
+          0.55
+        ],
+        [
+          1.5,
+          -74.0,
+          0.55
+        ],
+        [
+          5.5,
+          -76.1,
+          0.55
+        ],
+        [
+          24.5,
+          -76.1,
+          0.55
+        ],
+        [
+          30.6,
+          -76.8,
+          1.6
+        ],
+        [
+          30.6,
+          -77.0,
+          4.6
+        ],
+        [
+          30,
+          -78.2,
+          6
+        ],
+        [
+          30,
+          -80,
+          6
+        ]
+      ],
+      "length_mm": 78.34118949577888,
+      "actual_arc_radii_mm": [
+        3.0,
+        2.655000000000003,
+        3.0,
+        3.0,
+        3.0,
+        3.0,
+        3.0000000000000004,
+        1.6157941651596566,
+        2.3717389289779915,
+        1.6693303742499426
+      ],
+      "minimum_arc_radius_mm": 1.6157941651596566
+    },
+    "battery-negative-direct": {
+      "control_points": [
+        [
+          -11.25,
+          -65.5,
+          1.2
+        ],
+        [
+          -11.25,
+          -70.6,
+          1.2
+        ],
+        [
+          -16.5,
+          -70.6,
+          0.55
+        ],
+        [
+          -25,
+          -70.6,
+          0.5
+        ],
+        [
+          -41.3,
+          -70.6,
+          0.5
+        ],
+        [
+          -41.3,
+          -83.0,
+          0.55
+        ],
+        [
+          -41.3,
+          -86.95,
+          1.9
+        ]
+      ],
+      "length_mm": 49.482924289400515,
+      "actual_arc_radii_mm": [
+        2.294999999999998,
+        2.9999999999999996,
+        3.0,
+        3.0,
+        3.0
+      ],
+      "minimum_arc_radius_mm": 2.294999999999998
+    }
+  },
+  "wire_guard_mutual": {
+    "battery-positive-feed / switch-positive-return": 0.0,
+    "battery-positive-feed / battery-negative-direct": 0.0,
+    "switch-positive-return / battery-negative-direct": 0.0
+  },
+  "positive_guard_overlaps": {
+    "battery-positive-feed": {
+      "cover": 0.0,
+      "door": 0.0,
+      "M4": 0.0,
+      "pack": 0.0,
+      "nrf-holder": 0.0,
+      "nrf-PCB": 0.0,
+      "reset-holder": 0.0,
+      "power-holder": 0.0,
+      "switch-body-envelope": 0.0,
+      "switch-pin-envelope-1": 0.0,
+      "switch-pin-envelope-2": 0.0,
+      "switch-pin-envelope-3": 0.0,
+      "switch-stem-envelope": 0.0,
+      "nrf-gold": 0.0,
+      "nrf-metal": 0.0,
+      "nrf-chip": 0.0,
+      "nrf-cream": 0.0
+    },
+    "switch-positive-return": {
+      "cover": 0.0,
+      "door": 0.0,
+      "M4": 0.0,
+      "pack": 0.0,
+      "nrf-holder": 0.0,
+      "nrf-PCB": 0.0,
+      "reset-holder": 0.0,
+      "power-holder": 0.0,
+      "switch-body-envelope": 0.0,
+      "switch-pin-envelope-1": 0.0,
+      "switch-pin-envelope-2": 0.0,
+      "switch-pin-envelope-3": 0.0,
+      "switch-stem-envelope": 0.0,
+      "nrf-gold": 0.0,
+      "nrf-metal": 0.0,
+      "nrf-chip": 0.0,
+      "nrf-cream": 0.0
+    },
+    "battery-negative-direct": {
+      "cover": 0.0,
+      "door": 0.0,
+      "M4": 0.0,
+      "pack": 0.0,
+      "nrf-holder": 0.0,
+      "nrf-PCB": 0.0,
+      "reset-holder": 0.0,
+      "power-holder": 0.0,
+      "switch-body-envelope": 0.0,
+      "switch-pin-envelope-1": 0.0,
+      "switch-pin-envelope-2": 0.0,
+      "switch-pin-envelope-3": 0.0,
+      "switch-stem-envelope": 0.0,
+      "nrf-gold": 0.0,
+      "nrf-metal": 0.0,
+      "nrf-chip": 0.0,
+      "nrf-cream": 0.0
+    },
+    "feed-switch": {
+      "cover": 0.0,
+      "door": 0.0,
+      "M4": 0.0,
+      "pack": 0.0,
+      "nrf-holder": 0.0,
+      "nrf-PCB": 0.0,
+      "reset-holder": 0.0,
+      "power-holder": 0.0,
+      "switch-body-envelope": 0.0,
+      "switch-pin-envelope-1": 0.05399999999999679,
+      "switch-pin-envelope-2": 0.0,
+      "switch-pin-envelope-3": 0.0,
+      "switch-stem-envelope": 0.0,
+      "nrf-gold": 0.0,
+      "nrf-metal": 0.0,
+      "nrf-chip": 0.0,
+      "nrf-cream": 0.0
+    },
+    "return-switch": {
+      "cover": 0.0,
+      "door": 0.0,
+      "M4": 0.0,
+      "pack": 0.0,
+      "nrf-holder": 0.0,
+      "nrf-PCB": 0.0,
+      "reset-holder": 0.0,
+      "power-holder": 0.0,
+      "switch-body-envelope": 0.0,
+      "switch-pin-envelope-1": 0.0,
+      "switch-pin-envelope-2": 0.05399999999999698,
+      "switch-pin-envelope-3": 0.0,
+      "switch-stem-envelope": 0.0,
+      "nrf-gold": 0.0,
+      "nrf-metal": 0.0,
+      "nrf-chip": 0.0,
+      "nrf-cream": 0.0
+    },
+    "return-board": {
+      "cover": 0.0,
+      "door": 0.0,
+      "M4": 0.0,
+      "pack": 0.0,
+      "nrf-holder": 0.0,
+      "nrf-PCB": 0.0,
+      "reset-holder": 0.0,
+      "power-holder": 0.0,
+      "switch-body-envelope": 0.0,
+      "switch-pin-envelope-1": 0.0,
+      "switch-pin-envelope-2": 0.0,
+      "switch-pin-envelope-3": 0.0,
+      "switch-stem-envelope": 0.0,
+      "nrf-gold": 0.012723450247038682,
+      "nrf-metal": 0.04243689310862833,
+      "nrf-chip": 0.0,
+      "nrf-cream": 0.0
+    },
+    "negative-board": {
+      "cover": 0.0,
+      "door": 0.0,
+      "M4": 0.0,
+      "pack": 0.0,
+      "nrf-holder": 0.0,
+      "nrf-PCB": 0.0,
+      "reset-holder": 0.0,
+      "power-holder": 0.0,
+      "switch-body-envelope": 0.0,
+      "switch-pin-envelope-1": 0.0,
+      "switch-pin-envelope-2": 0.0,
+      "switch-pin-envelope-3": 0.0,
+      "switch-stem-envelope": 0.0,
+      "nrf-gold": 0.012723450247038689,
+      "nrf-metal": 0.04243689310869275,
+      "nrf-chip": 0.0,
+      "nrf-cream": 0.0
+    }
+  },
+  "actual_body_case_overlap": {
+    "battery-positive-feed": 7.069647592434058,
+    "switch-positive-return": 3.0778941167856924,
+    "battery-negative-direct": 0.0,
+    "feed-switch": 0.0,
+    "return-switch": 0.0,
+    "return-board": 0.0,
+    "negative-board": 0.0
+  }
+}

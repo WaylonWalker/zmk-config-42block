@@ -23,15 +23,18 @@ Standalone splits come in 36, 42 and 54 keys. They share the same thumb geometry
 ### Macropads
 
 - **3 × 5 (15 keys):** full-height MX, native switch pockets, concealed M4 fasteners and a battery/controller compartment. Latest wiring and removable-support proofs are in development; CI gallery and downloads will follow the combined source verification.
-- **3 × 3 (9 keys):** smaller sibling using the same shared native MX construction. Native geometry and hardware clearance checks are in progress.
+- **3 × 3 (9 keys):** 111 × 148 mm tapered case, 82 mm upper keyfield, with all nine native lower cuts, 2 mm cover and separate battery door. [Source and digital proof](cad/v22/dec26-macro9-tapered/README.md). The final controller mount and wiring are in progress.
 
 The main gallery shows only fully populated native CAD; representative engineering previews are listed separately. Even full-population CAD needs final fastening, wiring and physical fit tests.
 
 A wire-by-wire assembly guide is in development: rows, columns, controller pins, reset, battery and power switch, with native routed-wire diagrams and continuity checks.
 
+The new removable controller sled is being designed around two round-pin male header strips on the controller and two matching female socket strips on the sled. The wiring stays with the keyboard when the controller is removed.
+
 ## Build and firmware
 
 - [Native CAD source and reproducible proof](cad/v22/native-proof-ci/README.md)
+- [Print and evaluate the physical fit coupons](cad/v22/dec26-physical-calibration-kit/PRINT-AND-TEST.md)
 - [Gallery and download policy](docs/cad-gallery.md)
 - [CAD overview](cad/README.md)
 - [Porta John keymap layout](config/portajohn.json)

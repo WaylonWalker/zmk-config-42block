@@ -1,0 +1,28 @@
+native positive center_scarf 52.29701495693155 stock clip 3.2555779155056066 source hits []
+native positive side_scarf 66.40890788181781 stock clip 0.0 source hits []
+native positive locator 14.291999999999959 stock clip 0.0 source hits []
+native positive insert_guard 216.42431790580096 stock clip 0.0 source hits []
+native positive bearing_guard 42.24813800547564 stock clip 0.0 source hits []
+native hardware cut pilot source hits []
+native hardware cut entry source hits []
+native hardware cut access source hits []
+native hardware cut shaft source hits []
+native hardware cut side_boss_relief source hits []
+latest center loaded
+latest right loaded
+source local 2556.0087473380418 1 6087.068131661003 1
+center receiving scarf clearance cut 2556.0087425327793 60.56814828272288 2495.4405942492476 adaptive error -8.085407898761332e-10 default -1.984695290957461e-05 remaining 0.0 solids 1 valid True
+side receiving scarf clearance cut 6087.06821406725 45.096122190327904 6041.972092598638 adaptive error 7.217158781713806e-07 default 0.00031983512690203497 remaining 0.0 solids 1 valid True
+side floating locator pocket cut 6041.972092598638 17.579000969638017 6024.393091589808 adaptive error -3.919103619409725e-08 default 4.982576683687512e-06 remaining 0.0 solids 1 valid True
+side integral boss clearance cut 6024.393091589808 0.4592613806103275 6023.933830317372 adaptive error 1.0817439033417031e-07 default -2.3305859031097498e-05 remaining 0.0 solids 1 valid True
+native integral center center_scarf union 2495.4405942492476 49.04143699100172 13.932935321483178 2530.5490958676683 adaptive error -5.109814082970843e-08 default -0.00011062632302127895 solids 1 valid True
+native integral center locator union 2530.5490958676683 14.291999999999955 5.498892045096535 2539.342203830901 adaptive error 8.329152478836477e-09 default -0.00010050162927655037 solids 1 valid True
+native integral center insert_guard union 2539.342203830901 216.42431790580088 215.9604938018072 2539.8060287621015 adaptive error 8.272072591353208e-07 default 4.4219988922122866e-05 solids 1 valid True
+native integral side side_scarf union 6023.933830317372 66.40890788181781 19.522561413847423 6070.820176816316 adaptive error 3.0973751563578844e-08 default -6.893823683640221e-05 solids 1 valid True
+native integral side bearing_guard union 6070.820176816316 42.24813800547563 42.24813800547563 6070.820176816316 adaptive error 0.0 default 0.0 solids 1 valid True
+pre-drill gate True 1 True 1 guard missing 0.0 0.0 mating 0.0
+center pilot cut 2539.8060287621015 151.08808565070626 2388.7179431287373 adaptive error 1.734179022605531e-08 default 2.1495525288628414e-06 remaining 0.0 solids 1 valid True
+center insert entry cut 2388.7179431287373 1.240991428221732 2387.4769518728554 adaptive error 1.7233969629160129e-07 default 1.846039140218636e-05 remaining 0.0 solids 1 valid True
+side access cut 6070.820176816316 1376.1989208381342 4694.621256072994 adaptive error 9.481209417572245e-08 default -6.171633049234515e-05 remaining 0.0 solids 1 valid True
+side shaft cut 4694.621256072994 64.18026722431155 4630.440988757447 adaptive error -9.12359610083513e-08 default -7.268748049682472e-06 remaining 0.0 solids 1 valid True
+ACTUAL LOCAL FIT {'screw': [0.0, 0.0], 'driver': [0.0, 0.0], 'heater': 0.0, 'mating': 0.0}

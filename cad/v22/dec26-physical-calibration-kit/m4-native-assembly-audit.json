@@ -1,0 +1,55 @@
+{
+  "scope": "actual common native M4 production recess/pilot and boss registration. Reduced stock footprint, no structural rating. Fit hardware physical pending.",
+  "footprint_mm": [
+    18,
+    18
+  ],
+  "body_height_mm": 18.0,
+  "plate_exterior_thickness_mm": 2.0,
+  "plate_boss_d_mm": 10.5,
+  "case_boss_recess_d_mm": 11.0,
+  "radial_registration_clearance_mm": 0.25,
+  "head_d_mm": 7.0,
+  "head_h_mm": 4,
+  "head_recess_mm": 0.4500000000000002,
+  "head_radial_clearance_mm": 0.25,
+  "profile": {
+    "plate_bottom": -2,
+    "seat_z": 2.45,
+    "boss_top": 3.5,
+    "head_bore_d": 7.5,
+    "entry_chamfer": 0.4,
+    "shaft_bore_d": 4.5,
+    "overcut": 0.1
+  },
+  "pilot_d_mm": 5.6,
+  "pilot_depth_mm": 4.5,
+  "nominal_insert_d_mm": 6.3,
+  "nominal_insert_length_mm": 4,
+  "nominal_thread_engagement_mm": 4.0,
+  "case_plate_overlap": 0.0,
+  "screw_case_overlap": 0.0,
+  "screw_plate_overlap": 0.0,
+  "m4-native-case-pilot_raw": {
+    "triangles": 2918,
+    "vertices": 1461,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 5152.638077048952,
+    "topology_pass": true
+  },
+  "m4-native-plate-seat_raw": {
+    "triangles": 2418,
+    "vertices": 1209,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 731.922258049614,
+    "topology_pass": true
+  }
+}

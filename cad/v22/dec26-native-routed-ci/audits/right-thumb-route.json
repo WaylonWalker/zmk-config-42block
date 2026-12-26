@@ -1,0 +1,107 @@
+{
+  "side": "right",
+  "valid": true,
+  "solids": 1,
+  "actual_removed_mm3": 481.62486164917937,
+  "native_final_volume_mm3": 291262.4763403244,
+  "tool_guard": {
+    "tool_zmin": -1.1,
+    "tool_zmax": 2.9000000999999997,
+    "switch_seat_guard_zmin": 3.0,
+    "switch_seat_tool_overlap_mm3": 0.0,
+    "marker_tool_overlaps": [
+      {
+        "key": 1,
+        "mm3": 0.0
+      },
+      {
+        "key": 2,
+        "mm3": 0.0
+      },
+      {
+        "key": 3,
+        "mm3": 0.0
+      },
+      {
+        "key": 4,
+        "mm3": 0.0
+      },
+      {
+        "key": 5,
+        "mm3": 0.0
+      },
+      {
+        "key": 6,
+        "mm3": 0.0
+      },
+      {
+        "key": 7,
+        "mm3": 0.0
+      },
+      {
+        "key": 8,
+        "mm3": 0.0
+      },
+      {
+        "key": 9,
+        "mm3": 0.0
+      },
+      {
+        "key": 10,
+        "mm3": 0.0
+      },
+      {
+        "key": 11,
+        "mm3": 0.0
+      },
+      {
+        "key": 12,
+        "mm3": 0.0
+      },
+      {
+        "key": 13,
+        "mm3": 0.0
+      },
+      {
+        "key": 14,
+        "mm3": 0.0
+      },
+      {
+        "key": 15,
+        "mm3": 0.0
+      },
+      {
+        "key": 16,
+        "mm3": 0.0
+      },
+      {
+        "key": 17,
+        "mm3": 0.0
+      },
+      {
+        "key": 18,
+        "mm3": 0.0
+      },
+      {
+        "key": 19,
+        "mm3": 0.0
+      },
+      {
+        "key": 20,
+        "mm3": 0.0
+      },
+      {
+        "key": 21,
+        "mm3": 0.0
+      }
+    ]
+  },
+  "actual_seat_guard_z": [
+    3.0,
+    3.15
+  ],
+  "actual_seat_before_mm3": 190.30362854527468,
+  "actual_seat_after_mm3": 190.30362854527692,
+  "actual_seat_delta_mm3": 2.2453150450019166e-12,
+  "caveat": "source-axis sharp miter interim; physical electrical/terminal/installation not certified"
+}

@@ -57,6 +57,26 @@ def main():
             copy_file(rim/f'{side}-rim-chamfer-v1.stl',out/f'{side}.stl')
             copy_file(lower/f'{side}-lower-{count}-proof.json',out/f'{side}-cut-proof.json')
             copy_file(rim/f'{side}-chamfer-proof.json',out/f'{side}-rim-proof.json')
+            # Full source-native regular and stacked thumb routes on both hands.
+            if a.scope=='full':
+                route=work/f'{side}-regular'; stage=ROOT/f'dec26-{side}-rows'
+                entry='build_regular_rows.py' if side=='right' else 'build_left_regular_rows.py'
+                run(stage,[entry,'--input-native-case',out/f'{side}.step','--out',route],log)
+                rproof=jread(route/'build-report.json')
+                assert rproof['valid'] and rproof['solids']==1
+                stem='right-all-regular-miter' if side=='right' else 'left-all-regular-miter-all-source-floor'
+                copy_file(route/f'{stem}.step',out/f'{side}.step')
+                copy_file(route/f'{stem}.stl',out/f'{side}.stl')
+                copy_file(route/'build-report.json',out/f'{side}-regular-routing-proof.json')
+                thumb=work/f'{side}-thumb'
+                run(ROOT/'dec26-thumb-stacked-right',['build_thumb_stacked.py','--side',side,'--input-native-case',out/f'{side}.step','--out',thumb],log)
+                tp=jread(thumb/'build-report.json')
+                assert tp['valid'] and tp['solids']==1 and abs(tp['actual_seat_delta_mm3'])<1e-5
+                assert tp['tool_guard']['switch_seat_tool_overlap_mm3']==0
+                assert all(g['mm3']==0 for g in tp['tool_guard']['marker_tool_overlaps'])
+                copy_file(thumb/f'{side}-regular-thumb-stacked-miter.step',out/f'{side}.step')
+                copy_file(thumb/f'{side}-regular-thumb-stacked-miter.stl',out/f'{side}.stl')
+                copy_file(thumb/'build-report.json',out/f'{side}-thumb-routing-proof.json')
         else:
             b=work/'center-battery-door';p=work/'center-power';t=work/'center-roof-orientation'
             shutil.copytree(BASE/'center-battery-door',b)
@@ -114,6 +134,7 @@ def main():
     (out/f'{a.part}-build-metadata.json').write_text(json.dumps(dict(
         source_commit=os.environ.get('GITHUB_SHA','local source snapshot'),design='canonical joined Porta John 42',
         part=a.part,scope=a.scope,lower_keys_per_side=count,source_only=True,
+        routing_stage=('regular and stacked thumb' if a.part in ('left','right') else 'center crossover') if a.scope=='full' else 'smoke baseline',
         status='native engineering proof, NOT manufacturing release',
         limitations='wire routing, controller, fasteners, covers, physical printing and fit not fully integrated; topology is not an exhaustive self-intersection test',
         artifacts=[metadata_file(p) for p in sorted(out.iterdir()) if p.is_file() and p!=log]),indent=2))

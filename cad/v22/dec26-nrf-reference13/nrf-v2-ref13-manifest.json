@@ -1,0 +1,97 @@
+{
+  "status": "official reference nice!nano v2 13-position pinout native representative mechanical variant; not OEM or actual owner-measured board",
+  "parameters": {
+    "board_width": 18.0,
+    "board_length": 33.0,
+    "board_thickness": 1.6,
+    "corner_radius": 0.85,
+    "header_pitch": 2.54,
+    "header_x": 7.62,
+    "pin_diameter": 1.0,
+    "usb_width": 8.9,
+    "usb_length": 7.4,
+    "usb_height": 3.2,
+    "usb_center_y": 13.1,
+    "usb_center_z": 0.8,
+    "usb_notch_width": 9.05,
+    "usb_notch_depth": 6.45,
+    "seated_local_z": 3.8
+  },
+  "assets": [
+    {
+      "file": "nrf-v2-ref13-material-pcb.stl",
+      "installed_file": "nrf-v2-ref13-installed-pcb.stl",
+      "material": "pcb",
+      "rgb": [
+        38,
+        42,
+        43
+      ],
+      "solids": 1
+    },
+    {
+      "file": "nrf-v2-ref13-material-gold.stl",
+      "installed_file": "nrf-v2-ref13-installed-gold.stl",
+      "material": "gold",
+      "rgb": [
+        208,
+        164,
+        66
+      ],
+      "solids": 88
+    },
+    {
+      "file": "nrf-v2-ref13-material-metal.stl",
+      "installed_file": "nrf-v2-ref13-installed-metal.stl",
+      "material": "metal",
+      "rgb": [
+        181,
+        187,
+        191
+      ],
+      "solids": 111
+    },
+    {
+      "file": "nrf-v2-ref13-material-chip.stl",
+      "installed_file": "nrf-v2-ref13-installed-chip.stl",
+      "material": "chip",
+      "rgb": [
+        55,
+        58,
+        61
+      ],
+      "solids": 22
+    },
+    {
+      "file": "nrf-v2-ref13-material-cream.stl",
+      "installed_file": "nrf-v2-ref13-installed-cream.stl",
+      "material": "cream",
+      "rgb": [
+        185,
+        175,
+        153
+      ],
+      "solids": 12
+    }
+  ],
+  "solids": 234,
+  "bbox": [
+    -9.000594500929864,
+    9.000594500929864,
+    -16.500594500929864,
+    16.800279818084643,
+    -0.8002798180846414,
+    2.4002798180846416
+  ],
+  "thickness": 3.200559636169283,
+  "source": [
+    "https://nicekeyboards.com/nice-nano/",
+    "https://nicekeyboards.com/docs/nice-nano/pinout-schematic/"
+  ],
+  "limitations": [
+    "source 18\u00d733mm board estimate retained, exact purchased board unknown",
+    "photo-informed visible component positions not actual PCB layout/Netlist",
+    "antenna traces inside PCB not reconstructed",
+    "actual holder alignment fit to be audited"
+  ]
+}

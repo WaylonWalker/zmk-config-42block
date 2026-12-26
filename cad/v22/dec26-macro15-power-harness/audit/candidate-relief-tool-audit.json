@@ -1,0 +1,38 @@
+{
+  "scope": "separate native candidate tool geometry, body not mutated",
+  "tool_volumes": {
+    "reset-bypass": 95.86449232588825,
+    "battery-positive-exit": 40.438692503789454,
+    "switch-rise": 120.1599999999996
+  },
+  "full_tool_hardware_overlaps": {
+    "pack": 0.024400823339828872,
+    "pack-guard": 0.37476046138035146,
+    "door": 0.6893880516443756,
+    "cover": 2.880000013986934,
+    "M4": 0.0,
+    "reset-holder": 0.7030903152680035,
+    "power-holder": 0.0,
+    "nrf-holder": 0.0
+  },
+  "actual_removed_volume": {
+    "reset-bypass": 29.933459341152503,
+    "battery-positive-exit": 8.541087478214425,
+    "switch-rise": 34.96188255892641
+  },
+  "actual_removed_hardware_guard_overlap": {
+    "pack": 0.0,
+    "pack-guard": 0.0,
+    "door": 0.0,
+    "cover": 0.0,
+    "M4": 0.0,
+    "reset-holder": 0.0,
+    "power-holder": 0.0,
+    "nrf-holder": 0.0
+  },
+  "residual_wire_actual_material_after_proposed_cut": {
+    "battery-positive-feed": 0.0,
+    "switch-positive-return": 0.0,
+    "battery-negative-direct": 0.0
+  }
+}

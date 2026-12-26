@@ -1,0 +1,85 @@
+{
+  "primary": {
+    "expected_solid_count": 5,
+    "native_valid": true,
+    "pairwise_overlap_mm3": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "parts": [
+      {
+        "name": "mx-native-V9a-production-coupon.step",
+        "translation_mm": [
+          13,
+          21,
+          0
+        ]
+      },
+      {
+        "name": "m4-native-case-pilot.step",
+        "translation_mm": [
+          41,
+          9,
+          0
+        ]
+      },
+      {
+        "name": "m4-native-plate-seat.step",
+        "translation_mm": [
+          64,
+          9,
+          2
+        ]
+      },
+      {
+        "name": "gap-0p2-body.step",
+        "translation_mm": [
+          48,
+          31.5,
+          0
+        ]
+      },
+      {
+        "name": "gap-0p2-support.step",
+        "translation_mm": [
+          48,
+          31.5,
+          0
+        ]
+      }
+    ]
+  },
+  "secondary": {
+    "expected_solid_count": 2,
+    "native_valid": true,
+    "pairwise_overlap_mm3": [
+      0
+    ],
+    "parts": [
+      {
+        "name": "front-lap-center.step",
+        "translation_mm": [
+          15,
+          10,
+          0
+        ]
+      },
+      {
+        "name": "front-lap-side.step",
+        "translation_mm": [
+          43,
+          10,
+          0
+        ]
+      }
+    ]
+  }
+}

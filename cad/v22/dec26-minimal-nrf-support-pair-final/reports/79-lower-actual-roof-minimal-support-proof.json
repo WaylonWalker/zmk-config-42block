@@ -1,0 +1,19 @@
+{
+  "source": "optional lower support rebuilt only inside actual native case roof band footprint",
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 710.0542346059317,
+  "source_envelope_outside_mm3": 0.0,
+  "prior_continuous_prism_outside_mm3": 0.0,
+  "roof_footprint_area_mm2": 183.70944081517536,
+  "x_rib_stations": [
+    135.5,
+    138.7729490168751,
+    142.04589803375018
+  ],
+  "nominal_pitch_mm": 3.2729490168750885,
+  "nominal_internal_bridge_mm": 2.0729490168750884,
+  "nominal_outer_edge_overhang_mm": 0.9,
+  "roof_top_skin_mm": 0.8,
+  "rib_width_mm": 1.2
+}

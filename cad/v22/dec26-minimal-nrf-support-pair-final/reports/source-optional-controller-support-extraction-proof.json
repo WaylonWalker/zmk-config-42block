@@ -1,0 +1,16 @@
+[
+  {
+    "name": "76-main",
+    "source_optional_core_prism_subset_mm3": 0.0,
+    "continuous_downward_extraction_source_controller_cavity_outside_mm3": 0.0,
+    "source_cavity_valid": true,
+    "prism_valid": true
+  },
+  {
+    "name": "79-lower-extension",
+    "source_optional_core_prism_subset_mm3": 0.0,
+    "continuous_downward_extraction_source_controller_cavity_outside_mm3": 0.0,
+    "source_cavity_valid": true,
+    "prism_valid": true
+  }
+]

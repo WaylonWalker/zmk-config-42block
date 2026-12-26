@@ -1,0 +1,97 @@
+{
+  "expected_components": 5,
+  "raw": {
+    "triangles": 43558,
+    "vertices": 21777,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 5,
+    "mesh_signed_volume_mm3": 15134.64733640104,
+    "topology_pass": false
+  },
+  "parts": [
+    {
+      "part": "mx-native-V9a-production-coupon.stl",
+      "translation_mm": [
+        13.0,
+        21.0,
+        2.220446049250313e-16
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          26.0,
+          34.0,
+          10.100000381469727
+        ]
+      ]
+    },
+    {
+      "part": "m4-native-case-pilot.stl",
+      "translation_mm": [
+        41.0,
+        9.0,
+        -0.0
+      ],
+      "bounds_mm": [
+        [
+          32.0,
+          0.0,
+          0.0
+        ],
+        [
+          50.0,
+          18.0,
+          18.0
+        ]
+      ]
+    },
+    {
+      "part": "m4-native-plate-seat.stl",
+      "translation_mm": [
+        64.0,
+        9.0,
+        -0.0
+      ],
+      "bounds_mm": [
+        [
+          55.0,
+          0.0,
+          0.0
+        ],
+        [
+          73.0,
+          18.0,
+          5.5
+        ]
+      ]
+    },
+    {
+      "part": "gap-0p2-coprint.stl",
+      "translation_mm": [
+        48.0,
+        31.5,
+        -0.0
+      ],
+      "bounds_mm": [
+        [
+          32.0,
+          24.0,
+          0.0
+        ],
+        [
+          64.0,
+          39.0,
+          12.0
+        ]
+      ]
+    }
+  ],
+  "multipart_topology_pass": true
+}

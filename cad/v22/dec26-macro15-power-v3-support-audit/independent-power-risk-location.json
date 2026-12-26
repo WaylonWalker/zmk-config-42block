@@ -1,0 +1,18 @@
+{
+  "scope": "actual newly introduced local risk at Z1.3 with complete full-body anchor geometry",
+  "bbox_xy": [
+    -8.575000000000493,
+    3.4249999999994003,
+    -74.4749999999993,
+    -73.57499999999926
+  ],
+  "max_xy": [
+    -1.6750000000005585,
+    -74.4749999999993
+  ],
+  "max_span": 20.849999999999998,
+  "max_previous_distance_xy": [
+    -4.975000000000527,
+    -74.32499999999929
+  ]
+}

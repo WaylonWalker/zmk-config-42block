@@ -1,0 +1,10 @@
+{
+  "main_valid": true,
+  "lower_valid": true,
+  "main_solids": 1,
+  "lower_solids": 1,
+  "pair_positive_overlap_mm3": 0.0,
+  "source_exact_case_proof": "main no-hole subset actual-prism0 and pad/gap signed0/0 old actual roof100%; lower trimmed subset actual-prism and old gap band0 actual roof100%",
+  "main_material_mm3": 2771.157923687311,
+  "lower_material_mm3": 710.0542346057973
+}

@@ -1,0 +1,57 @@
+{
+  "expected_components": 2,
+  "raw": {
+    "triangles": 3022,
+    "vertices": 1513,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 2,
+    "mesh_signed_volume_mm3": 13113.133031834403,
+    "topology_pass": false
+  },
+  "parts": [
+    {
+      "part": "front-lap-center.stl",
+      "translation_mm": [
+        15.0,
+        10.0,
+        -7.216449660063518e-16
+      ],
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          14.949999809265137,
+          20.0,
+          23.0
+        ]
+      ]
+    },
+    {
+      "part": "front-lap-side.stl",
+      "translation_mm": [
+        43.0,
+        10.0,
+        -7.216449660063518e-16
+      ],
+      "bounds_mm": [
+        [
+          34.0,
+          0.0,
+          0.0
+        ],
+        [
+          58.0,
+          20.0,
+          23.0
+        ]
+      ]
+    }
+  ],
+  "multipart_topology_pass": true
+}

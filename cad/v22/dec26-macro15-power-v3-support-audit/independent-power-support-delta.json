@@ -1,0 +1,65 @@
+{
+  "scope": "actual native full-body raw comparison, local new power cuts; 16-direction both-side anchor geometry; no slicer/physical proof",
+  "pixel_mm": 0.15,
+  "layer_mm": 0.2,
+  "directions": 16,
+  "added_risk_max_span_mm": 20.849999999999998,
+  "added_risk_max_unbounded_mm2": 0.0,
+  "rows": [
+    {
+      "z_mm": 1.3001300000000002,
+      "old_risk_mm2": 5.692499999999999,
+      "new_risk_mm2": 7.9875,
+      "new_added_mm2": 3.105,
+      "old_removed_mm2": 0.8099999999999999,
+      "new_max_16dir_span_mm": 20.849999999999998,
+      "new_p95_span_mm": 20.122500000000002,
+      "new_unbounded_mm2": 0.0,
+      "new_max_previous_distance_mm": 4.968148548503758
+    },
+    {
+      "z_mm": 1.5001300000000002,
+      "old_risk_mm2": 7.0874999999999995,
+      "new_risk_mm2": 7.0424999999999995,
+      "new_added_mm2": 1.6424999999999998,
+      "old_removed_mm2": 1.6875,
+      "new_max_16dir_span_mm": 14.55,
+      "new_p95_span_mm": 14.549999999999999,
+      "new_unbounded_mm2": 0.0,
+      "new_max_previous_distance_mm": 0.7648529270389176
+    },
+    {
+      "z_mm": 1.7001300000000001,
+      "old_risk_mm2": 0.2925,
+      "new_risk_mm2": 0.63,
+      "new_added_mm2": 0.33749999999999997,
+      "old_removed_mm2": 0.0,
+      "new_max_16dir_span_mm": 12.299999999999999,
+      "new_p95_span_mm": 5.579999999999989,
+      "new_unbounded_mm2": 0.0,
+      "new_max_previous_distance_mm": 0.7648529270389176
+    },
+    {
+      "z_mm": 1.90013,
+      "old_risk_mm2": 6.007499999999999,
+      "new_risk_mm2": 5.5125,
+      "new_added_mm2": 0.315,
+      "old_removed_mm2": 0.8099999999999999,
+      "new_max_16dir_span_mm": 11.399999999999999,
+      "new_p95_span_mm": 5.939999999999996,
+      "new_unbounded_mm2": 0.0,
+      "new_max_previous_distance_mm": 0.5408326913195983
+    },
+    {
+      "z_mm": 2.10013,
+      "old_risk_mm2": 7.3125,
+      "new_risk_mm2": 6.232499999999999,
+      "new_added_mm2": 0.0225,
+      "old_removed_mm2": 1.1024999999999998,
+      "new_max_16dir_span_mm": 0.8999999999999999,
+      "new_p95_span_mm": 0.8999999999999999,
+      "new_unbounded_mm2": 0.0,
+      "new_max_previous_distance_mm": 0.3
+    }
+  ]
+}

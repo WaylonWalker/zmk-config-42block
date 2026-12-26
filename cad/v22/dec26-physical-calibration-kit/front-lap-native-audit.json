@@ -1,0 +1,103 @@
+{
+  "params": {
+    "x": -4.6089047,
+    "seat": 5.5,
+    "grip": 4.0,
+    "insert_od": 6.3,
+    "insert_len": 4.0,
+    "wall": 1.0,
+    "side_reach": 9.0,
+    "body_height": 23.0,
+    "center_gap": 0.4,
+    "inner_rail": 4.35,
+    "outer_rail": 6.4,
+    "clearance": 0.25,
+    "stock_half_x": 15.0,
+    "stock_half_y": 10.0,
+    "head_r": 3.5,
+    "head_h": 4.0,
+    "shaft_r": 2.5,
+    "pilot_r": 2.8
+  },
+  "interface": 9.5,
+  "upper_return_start": 13.5,
+  "rail_slope_deg": 44.08089521628576,
+  "upper_return_deg": 44.08089521628576,
+  "designed_central_bridge_span_mm": 8.7,
+  "bearing_radial_bridge_mm": 1.25,
+  "engagement_mm": 4.0,
+  "guard_missing": [
+    0.0,
+    0.0
+  ],
+  "fit": {
+    "screw": [
+      0.0,
+      0.0
+    ],
+    "driver": 0.0,
+    "heater": 0.0,
+    "mating": 0.0
+  },
+  "separation": [
+    [
+      0.1,
+      0.0
+    ],
+    [
+      0.5,
+      0.0
+    ],
+    [
+      2,
+      0.0
+    ],
+    [
+      5,
+      0.0
+    ],
+    [
+      10,
+      0.0
+    ],
+    [
+      20,
+      0.0
+    ]
+  ],
+  "cover_pct": 100.0,
+  "scope": "current chosen front native vertical stepped lap nominal registration and same common M4 geometry, local generic coupon stock only; complete actual case seam/ownership/physical fit not asserted",
+  "front-lap-center_raw": {
+    "triangles": 1466,
+    "vertices": 733,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 5215.314951095661,
+    "topology_pass": true
+  },
+  "front-lap-side_raw": {
+    "triangles": 1556,
+    "vertices": 780,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 7897.8184297543185,
+    "topology_pass": true
+  },
+  "front-lap-optional-cover_raw": {
+    "triangles": 12,
+    "vertices": 8,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 1800.0,
+    "topology_pass": true
+  }
+}

@@ -9,6 +9,7 @@ def main():
  meta=[json.loads((inp/f'{x}-build-metadata.json').read_text()) for x in ('left','center','right')]
  assert len({m['scope'] for m in meta})==1 and len({m['source_commit'] for m in meta})==1
  scope=meta[0]['scope'];commit=meta[0]['source_commit'];n=meta[0]['lower_keys_per_side']
+ routes=scope=='full' and all(m.get('routing_stage')=='regular and stacked thumb' for m in (meta[0],meta[2]))
  counts={x:json.loads((inp/f'{x}-raw-mesh.json').read_text())['triangles'] for x in ('left','center','right')}
  with tempfile.TemporaryDirectory(prefix='native-proof-render-') as tmp:
   w=Path(tmp);eng=w/'engineering';eng.mkdir()
@@ -24,7 +25,7 @@ def main():
    d=ImageDraw.Draw(banner);f=lambda n,b=False:ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans'+('-Bold' if b else '')+'.ttf',n)
    d.text((32,14),f'PORTA JOHN · {title} · NATIVE SOURCE PROOF',font=f(28,True),fill='#8de7d1')
    d.text((32,54),f'{42} upper seats / {2*n} full lower cuts / native crossover center · {scope.upper()} · {commit[:12]}',font=f(23),fill='#edf6fa')
-   d.text((32,88),'Actual unmodified STL · no manufacturing certification · not all hardware/wires integrated',font=f(21),fill='#b9cdd9')
+   d.text((32,88),('Actual STL · native regular + thumb route cuts · hardware/assembly not complete' if routes else 'Actual unmodified STL · no manufacturing certification · not all hardware/wires integrated'),font=f(21),fill='#b9cdd9')
    banner.paste(im,(0,126));banner.save(out/f'{view}.png',optimize=True);views.append(banner)
   # True diagnostic section through right key one, not an exported CAD cut.
   shutil.copy2(inp/'right.stl',w/'right-native-v9a.stl')
@@ -40,5 +41,5 @@ def main():
   sheet=Image.new('RGB',(1632,top.height+iso.height+52),'#101b27')
   sheet.paste(top,(8,8));sheet.paste(bottom,(824,8));sheet.paste(iso,(216,top.height+36))
   sheet.save(out/'proof-sheet.png',optimize=True)
-  (out/'render-metadata.json').write_text(json.dumps(dict(source_commit=commit,scope=scope,counts=counts,actual_stl_inputs=[p.name for p in files],standard_views=['top','bottom','iso','switch-section'],limitations='native proof only; full crossing/slicer/assembly fit not certified'),indent=2))
+  (out/'render-metadata.json').write_text(json.dumps(dict(source_commit=commit,scope=scope,routing_stage='both regular and thumb' if routes else 'baseline',counts=counts,actual_stl_inputs=[p.name for p in files],standard_views=['top','bottom','iso','switch-section'],limitations='native proof only; full crossing/slicer/assembly fit not certified'),indent=2))
 if __name__=='__main__':main()

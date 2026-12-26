@@ -1,0 +1,5 @@
+# Source-native both-hand regular and stacked thumb CI proof
+
+Fresh source-only canonical join42 hand builds regenerated stock, seams, all 21 own-source V9a lower cuts, 1 mm inner rim, regular row source routing, and both hand-specific stacked thumb sources. The latest left raw is 775,898 triangles and the right 757,622; exact raw topology all zero, one connected component each. Actual protected seat plane volume differences under 3e-12 mm³; marker tool overlaps zero. These are editable source CAD route cavities, not physical conductor or terminal installation. Later front source access, original controller and screw/cover fit are separate work; this is a bounded native engineering proof, not final release.
+
+CI source entrypoint `../native-proof-ci/build_component.py` uses the matched source-only stages already committed, with identical independent both-hand routes. No original reference, no imported generated mesh, no mesh repair. The source audit files record actual local direct native proof.

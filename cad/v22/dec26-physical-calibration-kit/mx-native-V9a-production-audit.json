@@ -1,0 +1,31 @@
+{
+  "scope": "native source V9a full production-depth seat coupon, real switch/hotswap physical fit not certified. No donor imported; original marker unchanged.",
+  "footprint_mm": [
+    26,
+    34,
+    10.1
+  ],
+  "cut_volume_mm3": 1847.1632685301074,
+  "material_volume_mm3": 7081.23673146989,
+  "native_one_valid": true,
+  "marker_volume_mm3": 0.0009817477042468096,
+  "source_cutter_bbox": [
+    -10.019205351976149,
+    10.000000100000005,
+    -17.729205409040084,
+    11.780000099999999,
+    -6.75,
+    28.35
+  ],
+  "raw": {
+    "triangles": 37670,
+    "vertices": 18827,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 7082.126115789557,
+    "topology_pass": true
+  }
+}

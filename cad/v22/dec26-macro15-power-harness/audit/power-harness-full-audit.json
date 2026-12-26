@@ -1,0 +1,116 @@
+{
+  "scope": "actual clean-ledge native CAD power raceway successor; mechanical guard only, actual battery connector/board pads/charging not verified",
+  "native_tools": {
+    "reset-bypass": {
+      "volume": 95.86449232588359,
+      "bbox": [
+        -15.0,
+        10.0,
+        -76.75,
+        -72.25,
+        -0.1,
+        2.0000000000031886
+      ]
+    },
+    "battery-positive-exit": {
+      "volume": 40.43869250375217,
+      "bbox": [
+        -11.45,
+        -4.499999999999983,
+        -74.0,
+        -67.8,
+        -0.10000000000000009,
+        2.5000000000017533
+      ]
+    },
+    "switch-rise": {
+      "volume": 120.1600000000003,
+      "bbox": [
+        22.4999999,
+        31.5000001,
+        -78.10000009999999,
+        -73.7999999,
+        -0.10000010000000001,
+        5.900000100000005
+      ]
+    }
+  },
+  "native_method": "simultaneous native cut",
+  "valid": true,
+  "solids": 1,
+  "nominal_removed_mm3": 66.08493331310456,
+  "raw": {
+    "triangles": 638868,
+    "vertices": 319262,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 170000.83753727647,
+    "topology_pass": true
+  },
+  "adaptive_crop_before": [
+    5949.324147971976,
+    6.6652971802237494e-09
+  ],
+  "adaptive_crop_after": [
+    5883.248656722319,
+    7.519475653950866e-09
+  ],
+  "adaptive_crop_removed_mm3": 66.07549124965772,
+  "adaptive_actual_common": [
+    66.07549661967069,
+    7.351090265721414e-09
+  ],
+  "delta_mm3": -5.370012971184224e-06,
+  "actual_marker_volumes": [
+    0.000981747704246803,
+    0.000981747704246803,
+    0.0009817477042468048,
+    0.0009817477042468048,
+    0.0009817477042468072,
+    0.0009817477042468072,
+    0.0009817477042468074,
+    0.0009817477042468091,
+    0.0009817477042468096,
+    0.0009817477042468096,
+    0.0009817477042468113,
+    0.0009817477042468113,
+    0.0009817477042468113,
+    0.0009817477042468135,
+    0.0009817477042468135
+  ],
+  "actual_wire_body_overlap": {
+    "battery-positive-feed": 0.0,
+    "switch-positive-return": 0.0,
+    "battery-negative-direct": 0.0,
+    "feed-switch": 0.0,
+    "return-switch": 0.0,
+    "return-board": 0.0,
+    "negative-board": 0.0
+  },
+  "actual_removed_positive_overlap": {
+    "pack": 0.0,
+    "pack-clearance": 0.0,
+    "door": 0.0,
+    "cover": 0.0,
+    "M4": 0.0,
+    "reset-holder": 0.0,
+    "power-holder": 0.0,
+    "nrf-holder": 0.0,
+    "nrf-PCB": 0.0
+  },
+  "M4_mount_guard_overlap": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "final_mating": {
+    "body_cover": 0.0,
+    "body_door": 0.0,
+    "body_screws": 0.0
+  }
+}

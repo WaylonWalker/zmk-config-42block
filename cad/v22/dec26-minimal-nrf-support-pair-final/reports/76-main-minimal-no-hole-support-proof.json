@@ -1,0 +1,28 @@
+{
+  "status": "recommended minimal optional support; blind removal grip holes omitted from support envelope only, open ribs already graspable. Original source structural case unchanged.",
+  "native_valid": true,
+  "solids": 1,
+  "material_mm3": 2771.1579236872312,
+  "old_holed_minimal_mm3": 2517.7927263141128,
+  "source_full_holed_support_mm3": 8780.163026803888,
+  "material_fraction_of_source_full": 0.3156157710543075,
+  "material_added_for_bed_continuous_ribs_mm3": 253.36519737311846,
+  "outside_prior_actual_case_zero_continuous_prism_mm3": 0.0,
+  "new_gap_band_minus_old_actual_zero_gap_band_mm3": 0.0,
+  "old_gap_band_minus_new_mm3": 0.0,
+  "new_top_pad_area_mm2": 692.5663706143591,
+  "old_actual_verified_pad_area_mm2": 692.5663706143591,
+  "source_old_actual_roof_contact": "same pad and gap band exact signed0/0; old actual proof roof100%; new all bed-continuous ribs without blind holes",
+  "x_rib_stations": [
+    147.5,
+    154.0,
+    160.5,
+    167.0,
+    173.5
+  ],
+  "actual_pitch": 6.5,
+  "maximum_nominal_internal_bridge_mm": 5.3,
+  "nominal_x_edge_overhang_mm": 0.9,
+  "top_skin_mm": 0.8,
+  "rib_width_mm": 1.2
+}
