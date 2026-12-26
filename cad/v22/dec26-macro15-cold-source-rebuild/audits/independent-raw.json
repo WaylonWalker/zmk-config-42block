@@ -1,0 +1,35 @@
+{
+  "battery-door": {
+    "triangles": 3760,
+    "vertices": 1880,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 4299.450443185671,
+    "topology_pass": true
+  },
+  "bottom-cover": {
+    "triangles": 8040,
+    "vertices": 4010,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 29775.838328860656,
+    "topology_pass": true
+  },
+  "case": {
+    "triangles": 644464,
+    "vertices": 322058,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 172669.84099798804,
+    "topology_pass": true
+  }
+}

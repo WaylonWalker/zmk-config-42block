@@ -1,0 +1,33 @@
+{
+  "source_params": {
+    "length": 48,
+    "width": 10,
+    "depth": 8,
+    "corner": 3,
+    "top_chamfer": 2,
+    "trim": 3,
+    "neck_inset": 2,
+    "transition": 1,
+    "lip_expand": 0.5,
+    "lip_height": 1,
+    "lip_chamfer": 0.5,
+    "boolean_offset": 0.2,
+    "final_entry_chamfer": 0.2,
+    "originx": 45,
+    "originy": -30,
+    "yaw": -8
+  },
+  "native_true_chamfer": "BLOCKED StdFail_NotDone('BRep_API: command not done')",
+  "native_OCP_parallel_offset": "BLOCKED AssertionError((False, 0))",
+  "final_source_Chamfer24": "native analytically equivalent .2mm exterior entry widening, source actual original owner compressed query explicitly targets Sketch99/Extrude76/Boolean24 offset body",
+  "final_chamfered_cut_volume": 3309.58416319919,
+  "nominal_volume": 2970.6659189998095,
+  "actual_offset_volume": 3301.3026293541366,
+  "analytic_section_offset_volume": 3301.3026293541366,
+  "both_valid": [
+    true,
+    true,
+    true
+  ],
+  "below_stock_extension": "linear analytic .2 chamfer extension continued to z\u2212.2; native stock clips at z>=0; no physical geometry effect below stock"
+}

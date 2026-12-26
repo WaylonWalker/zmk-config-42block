@@ -1,0 +1,100 @@
+{
+  "source": "same disjoint native tool geometry, exact source operation order switched solely to avoid STEP roundtrip triangulation artifacts; no geometry changes",
+  "source_tool_overlap_mm3": 0.0,
+  "valid": true,
+  "solids": 1,
+  "native_final_mm3": 283256.64409597404,
+  "native_thumb_removed_mm3": 481.6253014499089,
+  "source_guard": {
+    "tool_zmin": -1.1,
+    "tool_zmax": 2.9000000999999997,
+    "switch_seat_guard_zmin": 3.0,
+    "switch_seat_tool_overlap_mm3": 0.0,
+    "marker_tool_overlaps": [
+      {
+        "key": 1,
+        "mm3": 0.0
+      },
+      {
+        "key": 2,
+        "mm3": 0.0
+      },
+      {
+        "key": 3,
+        "mm3": 0.0
+      },
+      {
+        "key": 4,
+        "mm3": 0.0
+      },
+      {
+        "key": 5,
+        "mm3": 0.0
+      },
+      {
+        "key": 6,
+        "mm3": 0.0
+      },
+      {
+        "key": 7,
+        "mm3": 0.0
+      },
+      {
+        "key": 8,
+        "mm3": 0.0
+      },
+      {
+        "key": 9,
+        "mm3": 0.0
+      },
+      {
+        "key": 10,
+        "mm3": 0.0
+      },
+      {
+        "key": 11,
+        "mm3": 0.0
+      },
+      {
+        "key": 12,
+        "mm3": 0.0
+      },
+      {
+        "key": 13,
+        "mm3": 0.0
+      },
+      {
+        "key": 14,
+        "mm3": 0.0
+      },
+      {
+        "key": 15,
+        "mm3": 0.0
+      },
+      {
+        "key": 16,
+        "mm3": 0.0
+      },
+      {
+        "key": 17,
+        "mm3": 0.0
+      },
+      {
+        "key": 18,
+        "mm3": 0.0
+      },
+      {
+        "key": 19,
+        "mm3": 0.0
+      },
+      {
+        "key": 20,
+        "mm3": 0.0
+      },
+      {
+        "key": 21,
+        "mm3": 0.0
+      }
+    ]
+  }
+}

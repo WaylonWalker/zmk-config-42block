@@ -43,6 +43,37 @@
       "route_hits": [],
       "direct_M4_hits": [],
       "below_floor_plate_root_guard_overlap": []
+    },
+    {
+      "station": [
+        136.5,
+        63.0
+      ],
+      "part": "right",
+      "marker_hits": [],
+      "key_negative_hits": [],
+      "hardware_hits": [],
+      "route_hits": [],
+      "direct_M4_hits": [],
+      "below_floor_plate_root_guard_overlap": [
+        [
+          "right-row2",
+          0.03283667248004327
+        ]
+      ]
+    },
+    {
+      "station": [
+        0.0,
+        -4.0
+      ],
+      "part": "center",
+      "marker_hits": [],
+      "key_negative_hits": [],
+      "hardware_hits": [],
+      "route_hits": [],
+      "direct_M4_hits": [],
+      "below_floor_plate_root_guard_overlap": []
     }
   ],
   "all_pass": true,

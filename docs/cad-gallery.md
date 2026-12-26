@@ -7,7 +7,7 @@ The gallery is a review surface, not a parts release. Each image and archive nam
 
 Every image is rendered from the current run's native STL outputs. Exact raw topology must pass before a model appears in the gallery. Failed variants do not replace their last successful image; retained previews show the original source SHA. No placeholders or reuse of another model's hardware.
 
-The [CAD workflow](https://github.com/WaylonWalker/zmk-config-42block/actions/workflows/native-cad-proof.yml) makes engineering proof ZIPs containing STEP/STL, proof metadata, and raw audits. Actions artifacts expire; download from the linked successful run while available. File names include the geometry scope, not just the keyboard model.
+The [CAD workflow](https://github.com/WaylonWalker/zmk-config-42block/actions/workflows/native-cad-proof.yml) makes engineering proof ZIPs containing STEP/STL, proof metadata, and raw audits. Actions artifacts expire. A direct ZIP link is shown only when GitHub reports the exact source run, commit, artifact name/ID and a future expiry. The link says when it expires; GitHub sign-in may be required. Otherwise the gallery links the run details, not an unverified download. File names include the geometry scope, not just the keyboard model.
 
 Durable files are only linked once an actual commit-addressed prerelease is published. The draft-release workflow is manual and creates a draft only; it does not automatically publish anything. An engineering preview is not a production keyboard kit. Firmware artifacts remain separate.
 

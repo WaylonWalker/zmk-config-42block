@@ -1,0 +1,9 @@
+{
+  "status": "actual primary vs optional native raw STL geometric raster; newly introduced risk only, no slicer/physical proof",
+  "sampled_z_to_mm": 1.5,
+  "pixel_mm": 0.15,
+  "directions": 16,
+  "new_max_shortest_span_mm": 0,
+  "new_max_unbounded_area_mm2": 0,
+  "rows": []
+}

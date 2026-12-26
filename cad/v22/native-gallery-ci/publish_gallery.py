@@ -4,6 +4,7 @@ No GitHub writes here. Workflow publishes the tree only after this passes.
 from pathlib import Path
 from variants import VARIANTS
 import argparse,hashlib,json,math,re,shutil,zipfile,importlib.util
+from datetime import datetime,timezone
 from PIL import Image,ImageDraw,ImageFont
 
 def read(p):return json.loads(p.read_text())
@@ -67,6 +68,32 @@ def public_asset_url(m,releases,repo):
   if a.get('name')==name and a.get('browser_download_url')==expected and a.get('state')=='uploaded' and a.get('size')==m['archive']['bytes'] and a.get('digest')=='sha256:'+m['archive']['sha256']:return expected
  return None
 
+def actions_artifact_link(m,artifacts,repo,now=None):
+ # Only actual GitHub REST metadata from the exact proof run authorizes a
+ # temporary web artifact link. Never infer an artifact ID or publish one.
+ if artifacts is None or not str(m.get('run_id','')).isdigit() or not sha_ok(m.get('source_sha')):return None
+ p=artifacts/(m['run_id']+'.json')
+ if not p.is_file():return None
+ try:listing=read(p)
+ except (ValueError,OSError):return None
+ rows=listing.get('artifacts')
+ if not isinstance(rows,list):return None
+ # API page must be complete if total_count is supplied; duplicate artifact
+ # names from retries are ambiguous and intentionally fail closed.
+ if 'total_count' in listing and listing['total_count']!=len(rows):return None
+ found=[a for a in rows if a.get('name')==m['artifact_name']]
+ if len(found)!=1:return None
+ a=found[0];r=a.get('workflow_run',{});aid=a.get('id');rid=m['run_id']
+ if not isinstance(aid,int) or aid<=0 or a.get('expired') is not False or not isinstance(a.get('size_in_bytes'),int) or a['size_in_bytes']<=0:return None
+ if str(r.get('id'))!=rid or r.get('head_sha')!=m['source_sha'] or r.get('head_branch')!='feat/portajohn-v22-native':return None
+ if r.get('repository_id') is None or r.get('head_repository_id')!=r['repository_id']:return None
+ expected=f'https://api.github.com/repos/{repo}/actions/artifacts/{aid}'
+ if a.get('url')!=expected or a.get('archive_download_url')!=expected+'/zip':return None
+ try:expires=datetime.fromisoformat(a['expires_at'].replace('Z','+00:00'))
+ except (KeyError,ValueError,AttributeError):return None
+ if expires.tzinfo is None or expires<=(now or datetime.now(timezone.utc)):return None
+ return dict(url=f'https://github.com/{repo}/actions/runs/{rid}/artifacts/{aid}',artifact_id=aid,expires_at=expires.isoformat(),source_run=rid,source_sha=m['source_sha'],artifact_name=m['artifact_name'])
+
 def collect(incoming,dest,sha,run):
  dest.mkdir(parents=True,exist_ok=True);rows={};bad={}
  # Keep only previously validated gallery PNGs; never infer a build from a missing artifact.
@@ -89,10 +116,11 @@ def collect(incoming,dest,sha,run):
  if not rows or not any(m['source_sha']==sha and m['run_id']==run for m in rows.values()):raise RuntimeError('no current successful variant; refuse gallery update')
  return rows,bad
 
-def present(dest,rows,sha,repo,releases,bad):
+def present(dest,rows,sha,repo,releases,bad,artifacts=None):
  ordered=[(k,rows[k]) for k in VARIANTS if k in rows];w=700;h=460;cols=2;img=Image.new('RGB',(cols*w,100+math.ceil(len(ordered)/cols)*h),'#101b27');d=ImageDraw.Draw(img)
  font=lambda n,b=False:ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans'+('-Bold' if b else '')+'.ttf',n)
  d.text((25,16),'PORTA JOHN · native CAD gallery',font=font(33,True),fill='#8de7d1');d.text((25,61),f'{len(ordered)}/{len(VARIANTS)} variants have verified renders · last evaluated {sha[:12]} · engineering previews',font=font(19),fill='#edf6fa')
+ downloads={}
  md=['# Porta John native gallery','','Actual source-generated CAD. Engineering previews, not released print kits.','',f'Last evaluated source: [`{sha[:12]}`](https://github.com/{repo}/commit/{sha}). Each image names its own last successful source commit.','']
  for i,(k,m) in enumerate(ordered):
   x=(i%cols)*w;y=100+(i//cols)*h;v=VARIANTS[k];p=dest/k
@@ -101,15 +129,21 @@ def present(dest,rows,sha,repo,releases,bad):
    im.thumbnail((w-36,h-90));img.paste(im,(x+(w-im.width)//2,y+80))
   md.extend([f'## {v.title}',f'![Actual native {v.title}](./{k}/iso.png)','','[Top](./'+k+'/top.png) · [Underside](./'+k+'/bottom.png) · [Proof manifest](./'+k+'/manifest.json)','',f'{v.size}. {v.caption}. Source [`{m["source_sha"][:12]}`](https://github.com/{repo}/commit/{m["source_sha"]})'+(' (retained last successful proof).' if m['source_sha']!=sha else '.'),''])
   url=public_asset_url(m,releases,repo)
-  if url:md.append(f'[Download engineering proof STEP/STL ZIP]({url})')
-  else:md.append(f'[Actions run](https://github.com/{repo}/actions/runs/{m["run_id"]}) — artifact `{m["artifact_name"]}` (temporary; may expire). No published durable proof asset yet.')
+  if url:
+   md.append(f'[Download engineering proof STEP/STL ZIP]({url})');downloads[k]=dict(kind='published-prerelease',url=url)
+  else:
+   link=actions_artifact_link(m,artifacts,repo)
+   if link:
+    md.append(f'[Download engineering proof STEP/STL ZIP]({link["url"]}) — temporary Actions artifact; expires {link["expires_at"][:10]} UTC, GitHub sign-in may be required. [Run details](https://github.com/{repo}/actions/runs/{m["run_id"]}).');downloads[k]=dict(kind='temporary-actions-artifact',**link)
+   else:
+    md.append(f'[Actions run](https://github.com/{repo}/actions/runs/{m["run_id"]}) — no current verified nonexpired download link or published durable proof asset.');downloads[k]=dict(kind='none')
   md.append('')
  missing=[VARIANTS[k].title for k in VARIANTS if k not in rows]
  if missing:md.extend(['## No verified image yet',', '.join(missing)+'.',''])
  md.extend(['Proof geometry, wiring and firmware are separate. A representative part must not be printed as a full keyboard.'])
- img.save(dest/'gallery.png',optimize=True);(dest/'README.md').write_text('\n'.join(md)+'\n');(dest/'index.json').write_text(json.dumps(dict(schema=1,last_evaluated_source_sha=sha,available=list(rows),variants=rows,failed_current=bad),indent=2))
+ img.save(dest/'gallery.png',optimize=True);(dest/'README.md').write_text('\n'.join(md)+'\n');(dest/'index.json').write_text(json.dumps(dict(schema=1,last_evaluated_source_sha=sha,available=list(rows),variants=rows,failed_current=bad,downloads=downloads),indent=2))
 
 def main():
- ap=argparse.ArgumentParser();ap.add_argument('--incoming',type=Path,required=True);ap.add_argument('--dest',type=Path,required=True);ap.add_argument('--sha',required=True);ap.add_argument('--run-id',required=True);ap.add_argument('--repo',required=True);ap.add_argument('--release-json-dir',type=Path);a=ap.parse_args();rows,bad=collect(a.incoming,a.dest,a.sha,a.run_id);present(a.dest,rows,a.sha,a.repo,a.release_json_dir,bad)
+ ap=argparse.ArgumentParser();ap.add_argument('--incoming',type=Path,required=True);ap.add_argument('--dest',type=Path,required=True);ap.add_argument('--sha',required=True);ap.add_argument('--run-id',required=True);ap.add_argument('--repo',required=True);ap.add_argument('--release-json-dir',type=Path);ap.add_argument('--artifact-json-dir',type=Path);a=ap.parse_args();rows,bad=collect(a.incoming,a.dest,a.sha,a.run_id);present(a.dest,rows,a.sha,a.repo,a.release_json_dir,bad,a.artifact_json_dir)
  print('verified gallery',len(rows),'failed',bad,flush=True)
 if __name__=='__main__':main()

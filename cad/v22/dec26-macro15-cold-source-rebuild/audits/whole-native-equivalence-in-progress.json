@@ -1,0 +1,18 @@
+{
+  "battery-door": {
+    "cold_adaptive_mm3": 4299.54031196092,
+    "warm_adaptive_mm3": 4299.54031196092,
+    "cold_minus_warm_valid": true,
+    "cold_minus_warm_mm3": 0.0,
+    "warm_minus_cold_valid": true,
+    "warm_minus_cold_mm3": 0.0
+  },
+  "bottom-cover": {
+    "cold_adaptive_mm3": 29775.78639645622,
+    "warm_adaptive_mm3": 29775.78639645622,
+    "cold_minus_warm_valid": true,
+    "cold_minus_warm_mm3": 0.0,
+    "warm_minus_cold_valid": true,
+    "warm_minus_cold_mm3": 0.0
+  }
+}

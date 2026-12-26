@@ -1,0 +1,28 @@
+{
+  "triangles": 235604,
+  "vertices_exact_float32": 120816,
+  "zero_area_triangles": 0,
+  "duplicate_triangles": 0,
+  "boundary_edges": 6098,
+  "nonmanifold_edges": 0,
+  "inconsistent_winding_edges": 0,
+  "components": 5,
+  "signed_volume_mm3": 94664.699780201,
+  "large_target_triangles": 1517,
+  "large_target_grid_mm": 4.0,
+  "directed_strict_intersections": 0,
+  "directed_aabb_candidate_pairs": 961563,
+  "scope_bbox_mm": [
+    [
+      -180.0,
+      -60.0,
+      1.99
+    ],
+    [
+      -35.0,
+      2.0,
+      11.1
+    ]
+  ],
+  "limitations": "Only triangles with AABB intersecting this box. Boundary edges expected on subset, global topology separately audited. Excludes shared-vertex pairs and coplanar overlaps; not a comprehensive strict certificate."
+}

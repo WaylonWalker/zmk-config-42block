@@ -1,0 +1,222 @@
+[
+  {
+    "file": "ivory-legend-0.stl",
+    "pixel_mm": 0.02,
+    "actual_raw_components": 4,
+    "components": [
+      {
+        "raw_component": 0,
+        "triangles": 60,
+        "bounds_xy": [
+          -4.430005073547363,
+          0.8500000238418579,
+          -2.180004835128784,
+          4.349999904632568
+        ],
+        "screens": [
+          {
+            "nozzle_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.47410907658988,
+            "nonempty": true,
+            "component_preserved": true
+          },
+          {
+            "nozzle_mm": 0.2,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.5077771214806,
+            "nonempty": true,
+            "component_preserved": true
+          }
+        ]
+      },
+      {
+        "raw_component": 1,
+        "triangles": 52,
+        "bounds_xy": [
+          -2.1649982929229736,
+          0.8500000238418579,
+          1.519995093345642,
+          4.570003032684326
+        ],
+        "screens": [
+          {
+            "nozzle_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.21941815632667,
+            "nonempty": true,
+            "component_preserved": true
+          },
+          {
+            "nozzle_mm": 0.2,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.48124780932352,
+            "nonempty": true,
+            "component_preserved": true
+          }
+        ]
+      },
+      {
+        "raw_component": 2,
+        "triangles": 28,
+        "bounds_xy": [
+          1.8100016117095947,
+          0.8500000238418579,
+          2.569995164871216,
+          4.75
+        ],
+        "screens": [
+          {
+            "nozzle_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.37781266352695,
+            "nonempty": true,
+            "component_preserved": true
+          },
+          {
+            "nozzle_mm": 0.2,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.47671376242805,
+            "nonempty": true,
+            "component_preserved": true
+          }
+        ]
+      },
+      {
+        "raw_component": 3,
+        "triangles": 108,
+        "bounds_xy": [
+          2.889998435974121,
+          0.8500000238418579,
+          4.430005073547363,
+          3.950000047683716
+        ],
+        "screens": [
+          {
+            "nozzle_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 96.53534506845487,
+            "nonempty": true,
+            "component_preserved": true
+          },
+          {
+            "nozzle_mm": 0.2,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 98.88236937692093,
+            "nonempty": true,
+            "component_preserved": true
+          }
+        ]
+      }
+    ],
+    "limits": "Individual native glyph projection screen, not a slicer or print certification. Whole-color raster screen remains unchanged.",
+    "pass_each": {
+      "0.4": true,
+      "0.2": true
+    }
+  },
+  {
+    "file": "teal-legend-1.stl",
+    "pixel_mm": 0.02,
+    "actual_raw_components": 3,
+    "components": [
+      {
+        "raw_component": 0,
+        "triangles": 96,
+        "bounds_xy": [
+          -5.069849014282227,
+          -4.624499797821045,
+          -3.0200464725494385,
+          -2.0344998836517334
+        ],
+        "screens": [
+          {
+            "nozzle_mm": 0.4,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 97.009165460685,
+            "nonempty": true,
+            "component_preserved": true
+          },
+          {
+            "nozzle_mm": 0.2,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.0352146647371,
+            "nonempty": true,
+            "component_preserved": true
+          }
+        ]
+      },
+      {
+        "raw_component": 1,
+        "triangles": 1496,
+        "bounds_xy": [
+          -2.9201512336730957,
+          -4.661499977111816,
+          -1.2144536972045898,
+          -2.8743951320648193
+        ],
+        "screens": [
+          {
+            "nozzle_mm": 0.4,
+            "before_components": 1,
+            "after_components": 2,
+            "retained_percent": 87.51315327955103,
+            "nonempty": true,
+            "component_preserved": false
+          },
+          {
+            "nozzle_mm": 0.2,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.14065240266574,
+            "nonempty": true,
+            "component_preserved": true
+          }
+        ]
+      },
+      {
+        "raw_component": 2,
+        "triangles": 1182,
+        "bounds_xy": [
+          -0.800046443939209,
+          -4.661499977111816,
+          1.1498486995697021,
+          -1.7384999990463257
+        ],
+        "screens": [
+          {
+            "nozzle_mm": 0.4,
+            "before_components": 1,
+            "after_components": 2,
+            "retained_percent": 96.57651072124756,
+            "nonempty": true,
+            "component_preserved": false
+          },
+          {
+            "nozzle_mm": 0.2,
+            "before_components": 1,
+            "after_components": 1,
+            "retained_percent": 99.51267056530214,
+            "nonempty": true,
+            "component_preserved": true
+          }
+        ]
+      }
+    ],
+    "limits": "Individual native glyph projection screen, not a slicer or print certification. Whole-color raster screen remains unchanged.",
+    "pass_each": {
+      "0.4": false,
+      "0.2": true
+    }
+  }
+]

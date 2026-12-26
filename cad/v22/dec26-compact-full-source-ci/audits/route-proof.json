@@ -1,0 +1,121 @@
+{
+  "params": {
+    "inward_per_hand": 16.5,
+    "shared_x": 44.0,
+    "crossbar_y": 48.5,
+    "shared_z": 0.25,
+    "shared_radius": 1.75,
+    "branch_z": 0.9,
+    "branch_radius": 1.0,
+    "wall_guard": 0.4,
+    "wire_od": 1.0,
+    "wire_lane": 1.1,
+    "wire_z": 0.5
+  },
+  "hardware": [
+    {
+      "hardware": "battery",
+      "route_overlap_mm3": 0.0,
+      "guard_overlap_mm3": 0.0
+    },
+    {
+      "hardware": "reset",
+      "route_overlap_mm3": 0.0,
+      "guard_overlap_mm3": 0.0
+    },
+    {
+      "hardware": "power",
+      "route_overlap_mm3": 0.0,
+      "guard_overlap_mm3": 0.0
+    },
+    {
+      "hardware": "front_insert",
+      "route_overlap_mm3": 0.0,
+      "guard_overlap_mm3": 0.0
+    },
+    {
+      "hardware": "measured_pack_noncompression",
+      "route_overlap_mm3": 0.0,
+      "guard_overlap_mm3": 0.0
+    }
+  ],
+  "wire_witness": [
+    {
+      "name": "crossbar-lane0",
+      "missing_mm3": 0.0
+    },
+    {
+      "name": "leg-1-lane0",
+      "missing_mm3": 0.0
+    },
+    {
+      "name": "leg1-lane0",
+      "missing_mm3": 0.0
+    },
+    {
+      "name": "crossbar-lane1",
+      "missing_mm3": 0.0
+    },
+    {
+      "name": "leg-1-lane1",
+      "missing_mm3": 0.0
+    },
+    {
+      "name": "leg1-lane1",
+      "missing_mm3": 0.0
+    },
+    {
+      "name": "crossbar-lane2",
+      "missing_mm3": 0.0
+    },
+    {
+      "name": "leg-1-lane2",
+      "missing_mm3": 0.0
+    },
+    {
+      "name": "leg1-lane2",
+      "missing_mm3": 0.0
+    }
+  ],
+  "mouth_join": [
+    {
+      "hand": "right",
+      "row": 0,
+      "join_mm3": 13.884993382545485
+    },
+    {
+      "hand": "left",
+      "row": 0,
+      "join_mm3": 5.048885736643757
+    },
+    {
+      "hand": "right",
+      "row": 1,
+      "join_mm3": 19.2177010049152
+    },
+    {
+      "hand": "left",
+      "row": 1,
+      "join_mm3": 11.667122792517985
+    },
+    {
+      "hand": "right",
+      "row": 2,
+      "join_mm3": 18.406788303230794
+    },
+    {
+      "hand": "left",
+      "row": 2,
+      "join_mm3": 13.722345529866235
+    }
+  ],
+  "above_floor_guard_missing_mm3": 0.0,
+  "marker_z_bounds_mm": [
+    2.35,
+    2.6
+  ],
+  "route_z_bounds_mm": [
+    -1.5000001,
+    2.0000001
+  ]
+}

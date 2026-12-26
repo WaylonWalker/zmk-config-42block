@@ -1,0 +1,50 @@
+{
+  "source_only": true,
+  "flat_delta": {
+    "old_minus_new_mm3": 0.00013089969391002037,
+    "new_minus_old_mm3": 0.0,
+    "expected_mm3": 0.00013089969389957473,
+    "terminal_diameter_mm": 0.1
+  },
+  "power_native_features": {
+    "successful_round_stations_mm": [
+      0.7,
+      1.2,
+      3.275,
+      4.625,
+      15.25,
+      15.5,
+      17,
+      18
+    ],
+    "failed_round_stations": [],
+    "transition_type": "native ruled loft and offset-cone intersection then native R0.2 fillets; complex transition residual audited"
+  },
+  "tools": {
+    "battery": {
+      "volume_mm3": 26374.45468059605,
+      "valid": true,
+      "solids": 1
+    },
+    "reset": {
+      "volume_mm3": 1140.7549929893382,
+      "valid": true,
+      "solids": 1
+    },
+    "front_insert": {
+      "volume_mm3": 2057.437141150826,
+      "valid": true,
+      "solids": 1
+    },
+    "power": {
+      "volume_mm3": 1633.3258112436579,
+      "valid": true,
+      "solids": 1
+    },
+    "measured_pack_noncompression": {
+      "volume_mm3": 9584.692780233978,
+      "valid": true,
+      "solids": 1
+    }
+  }
+}

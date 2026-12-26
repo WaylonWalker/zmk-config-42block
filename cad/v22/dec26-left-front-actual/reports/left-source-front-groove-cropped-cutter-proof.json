@@ -1,0 +1,18 @@
+{
+  "side": "left",
+  "valid": true,
+  "solids": 1,
+  "removed_mm3": 13241.166389468359,
+  "final_mm3": 277989.5682341095,
+  "components": [
+    {
+      "volume": 277989.5682341095,
+      "center": [
+        -132.3628151053359,
+        -24.81560811280254,
+        10.405550261560721
+      ]
+    }
+  ],
+  "method": "exact native source tool clipped by side native case bbox+2mm outward margins only; no change to operative overlap"
+}

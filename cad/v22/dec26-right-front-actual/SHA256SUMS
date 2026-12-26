@@ -1,0 +1,7 @@
+69de4f658954eb6886d481c075100e1e52df16d28167259178ddc4440fa9f578  ./README.md
+d3c82e4609c3254e5abd0ce3a702ba444ce5d8a86584bad8b8a402375b7958a3  ./audit_raw_stl.py
+f3fc0568fe1d892136b33b56f8b45e91255081802dbc8ee8000aa1834c7fcb8f  ./build_actual_right.py
+7b51f62f44368a1e5a1939ed137794ca999e2e759bd47d4cbd669e7d33edf699  ./print_geometry.py
+8643e278e796949110c43f80551e82449a8ab345dbdccec4f4265a42b511e9a0  ./reports/right-source-front-before-fresh-thumb-proof.json
+1cce3454fcd5a3e0dbf34ff4df281d78ddd38015adf64c4dcb742e532c2db40c  ./reports/right-source-front-before-fresh-thumb-topology.json
+305a9ffab7bd4259724094491f7ae3a8527e4806c9c89e6f590a293ffa3e7e0e  ./test_right_actual.py

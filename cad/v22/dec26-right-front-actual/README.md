@@ -1,0 +1,7 @@
+# Actual right native source front groove / all key wiring accepted
+Prior right all regular rows native source-generated case and exact source front groove tool, native source nominal freshly generated stacked thumb. Exact native source broad/stacked thumb cutter common =0.0mm³, physically commute; replay broad first with native tool clipped only to actual case bbox+2mm margin, then apply fresh native source thumb in same process. Actual native valid one, final283256.64409597404 mm³; earlier thumb then broad native result283256.6440977877 (difference1.8e−6 numeric) but direct CAD tessellation repeatedly failed six existing exact lower thumb endpoint triangles after STEP roundtrip. Before/after native underlying source edge fingerprints identical: 15 edges, min length .1124464mm, no source tiny edge. No geometry altered. Fresh native direct absolute .015/.08 raw 1166206 triangles/582855 exact vertices, all topology flags zero, one component; signed raw283259.359818 mm³. No mesh repair or geometry fudge. Source marker/upper-seat guards exact0. Source actual access windows/controller/M4/support to be integrated separately.
+```
+python -m unittest test_right_actual.py
+python build_actual_right.py --prior-native-regular /path/to/right-all-regular-miter.step --native-front-tool /path/to/source-front-transverse-groove-tool.step --out /tmp/right-front
+python audit_raw_stl.py /tmp/right-front/right-source-front-before-fresh-thumb.stl
+```

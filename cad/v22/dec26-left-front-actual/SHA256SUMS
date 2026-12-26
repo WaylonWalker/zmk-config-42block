@@ -1,0 +1,10 @@
+1d68577fdd5613f078cade41dcae96bdb1304a18b6a1c3d511de4c1a3c345a4f  ./README.md
+d3c82e4609c3254e5abd0ce3a702ba444ce5d8a86584bad8b8a402375b7958a3  ./audit_raw_stl.py
+1d812bf43067c3d257b156323fe1a8f0abfc9143232d41e9562f20b493cc9183  ./build_actual_left.py
+c2f4e8c1e5f892668267f2361830f86b297b51c6624f2e1c7ec50e498e2bad40  ./check_stl_local.py
+7b51f62f44368a1e5a1939ed137794ca999e2e759bd47d4cbd669e7d33edf699  ./print_geometry.py
+ace849a910e299f47697b59ec61645767f509adcef3de5df9a43393ab5fe84b6  ./reports/left-source-front-absolute-retess-local-crossings.json
+cf9fc1c8a4264d771248d193328c9c5d9ce2b1b5f1428fd89eca5faa9bd1114d  ./reports/left-source-front-absolute-retess-support.json
+3e3f9cc3c9c1ebe45cf29618fa88039e46c218ab8798bc97894ef05345c8b5af  ./reports/left-source-front-absolute-retess-topology.json
+15039ddb223bc051e93da648a7bdc367e09f15c93046729b81c3aed4084dc71d  ./reports/left-source-front-groove-cropped-cutter-proof.json
+75ceab02959db88cc32cc9cb72ca16397373f736f2f9931f94e504040310dc27  ./test_left_actual.py

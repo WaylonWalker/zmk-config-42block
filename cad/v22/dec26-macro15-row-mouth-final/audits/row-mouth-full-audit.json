@@ -1,0 +1,69 @@
+{
+  "status": "separate actual native full body lower-only row access improvement, no cutter change, physical fit pending",
+  "stages": [
+    {
+      "stage": "3 straight rows",
+      "removed_mm3": 22.73138910412672,
+      "method": "native simultaneous"
+    },
+    {
+      "stage": "5 local branch mouths row1",
+      "removed_mm3": 1.2382723098271526,
+      "method": "native simultaneous"
+    },
+    {
+      "stage": "5 local branch mouths row2",
+      "removed_mm3": 1.2382409147685394,
+      "method": "native simultaneous"
+    },
+    {
+      "stage": "5 local branch mouths row3",
+      "removed_mm3": 0.8761521430860739,
+      "method": "native simultaneous"
+    }
+  ],
+  "full_raw": {
+    "triangles": 640748,
+    "vertices": 320200,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 170532.7376660107,
+    "topology_pass": true
+  },
+  "total_removed_mm3": 26.084054471808486,
+  "added_material_mm3": 0.0,
+  "actual_removed_material_bbox": [
+    -53.250000100000044,
+    45.700000100000075,
+    -2.0000001000000553,
+    42.80000010000007,
+    -1.1218388578916524e-07,
+    0.3000001422493795
+  ],
+  "marker_volumes": [
+    0.000981747704246803,
+    0.000981747704246803,
+    0.0009817477042468048,
+    0.0009817477042468048,
+    0.0009817477042468072,
+    0.0009817477042468072,
+    0.0009817477042468074,
+    0.0009817477042468091,
+    0.0009817477042468096,
+    0.0009817477042468096,
+    0.0009817477042468113,
+    0.0009817477042468113,
+    0.0009817477042468113,
+    0.0009817477042468135,
+    0.0009817477042468135
+  ],
+  "body_cover": 0.0,
+  "body_door": 0.0,
+  "cover_door": 0.0,
+  "screw_body": 0.0,
+  "screw_cover": 0.0,
+  "screw_door": 0.0
+}

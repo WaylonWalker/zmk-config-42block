@@ -1,0 +1,449 @@
+{
+  "scope": "read-only original owner center source exact analytic face line intersections (u=5,10 only; other hand excluded). No original CAD used for modeling. Full source broad groove may merge visible boundaries.",
+  "matched_count": 28,
+  "max_matched_abs_delta_mm": 0.005681,
+  "rows": [
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 0.05,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.15,
+        8.85
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.15,
+        8.85
+      ],
+      "corresponding_boundary_delta_mm": [
+        0.0,
+        0.0
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 0.05,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.155681,
+        8.85
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.15,
+        8.85
+      ],
+      "corresponding_boundary_delta_mm": [
+        -0.005681,
+        0.0
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 0.2,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.3,
+        8.7
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.3,
+        8.7
+      ],
+      "corresponding_boundary_delta_mm": [
+        0.0,
+        0.0
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 0.2,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.155681,
+        1.3,
+        8.7
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.3,
+        8.7
+      ],
+      "corresponding_boundary_delta_mm": [
+        0.0,
+        0.0
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 0.5,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.3,
+        8.7
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.3,
+        8.7
+      ],
+      "corresponding_boundary_delta_mm": [
+        0.0,
+        0.0
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 0.5,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.155681,
+        1.3,
+        8.7
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.3,
+        8.7
+      ],
+      "corresponding_boundary_delta_mm": [
+        0.0,
+        0.0
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 0.8,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.517157,
+        8.482843
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.517157288,
+        8.482842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        2.88e-07,
+        -2.88e-07
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 0.8,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.155681,
+        1.517157,
+        8.482843
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.517157288,
+        8.482842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        2.88e-07,
+        -2.88e-07
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 1.05,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.767157,
+        8.232843
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.767157288,
+        8.232842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        2.88e-07,
+        -2.88e-07
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 1.05,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.155681,
+        1.767157,
+        8.232843
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.767157288,
+        8.232842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        2.88e-07,
+        -2.88e-07
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 1.5,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.8,
+        8.2
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.8,
+        8.2
+      ],
+      "corresponding_boundary_delta_mm": [
+        0.0,
+        0.0
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 1.5,
+      "source_owner_center_analytic_crossings_v_mm": [
+        1.155681,
+        1.8,
+        8.2
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.8,
+        8.2
+      ],
+      "corresponding_boundary_delta_mm": [
+        0.0,
+        0.0
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 2.05,
+      "source_owner_center_analytic_crossings_v_mm": [
+        9.05983
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.667157288,
+        8.332842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        null
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 2.05,
+      "source_owner_center_analytic_crossings_v_mm": [
+        8.849374
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.667157288,
+        8.332842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        null
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 2.5,
+      "source_owner_center_analytic_crossings_v_mm": [
+        9.614304
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.217157288,
+        8.782842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        null
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 2.5,
+      "source_owner_center_analytic_crossings_v_mm": [
+        9.403482
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.217157288,
+        8.782842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        null
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 2.95,
+      "source_owner_center_analytic_crossings_v_mm": [
+        9.747195
+      ],
+      "native_source_analytic_profile_v_mm": [
+        0.767157288,
+        9.232842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        null
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 2.95,
+      "source_owner_center_analytic_crossings_v_mm": [
+        9.536286
+      ],
+      "native_source_analytic_profile_v_mm": [
+        0.767157288,
+        9.232842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        null
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 3.1,
+      "source_owner_center_analytic_crossings_v_mm": [
+        9.750818
+      ],
+      "native_source_analytic_profile_v_mm": [
+        0.617157288,
+        9.382842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        null
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 3.1,
+      "source_owner_center_analytic_crossings_v_mm": [
+        9.538195
+      ],
+      "native_source_analytic_profile_v_mm": [
+        0.617157288,
+        9.382842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        null
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 3.5,
+      "source_owner_center_analytic_crossings_v_mm": [
+        9.782843
+      ],
+      "native_source_analytic_profile_v_mm": [
+        0.217157288,
+        9.782842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        -2.88e-07
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 3.5,
+      "source_owner_center_analytic_crossings_v_mm": [
+        9.782843
+      ],
+      "native_source_analytic_profile_v_mm": [
+        0.217157288,
+        9.782842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        -2.88e-07
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 5,
+      "source_owner_center_analytic_crossings_v_mm": [
+        10.2
+      ],
+      "native_source_analytic_profile_v_mm": [
+        -0.2,
+        10.2
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        0.0
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 5,
+      "source_owner_center_analytic_crossings_v_mm": [
+        10.2
+      ],
+      "native_source_analytic_profile_v_mm": [
+        -0.2,
+        10.2
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        0.0
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 5,
+      "world_z_mm": 7.7,
+      "source_owner_center_analytic_crossings_v_mm": [
+        9.048383
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.417157288,
+        8.582842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        null
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    },
+    {
+      "source_local_u_mm": 10,
+      "world_z_mm": 7.7,
+      "source_owner_center_analytic_crossings_v_mm": [
+        8.83729
+      ],
+      "native_source_analytic_profile_v_mm": [
+        1.417157288,
+        8.582842712
+      ],
+      "corresponding_boundary_delta_mm": [
+        null,
+        null
+      ],
+      "source_tool_boundary_visibility": "native tool may merge into other original cavities; unmatched boundary does not imply discrepancy if actual original union is clear"
+    }
+  ],
+  "seam_masked_crossing": {
+    "source_local_u_mm": 10,
+    "world_z_mm": 0.05,
+    "seam_local_v_mm": 1.155681,
+    "expected_cut_v_mm": 1.15,
+    "note": "actual original center source seam masks north access boundary; neighboring u5 same z matches exact expected"
+  },
+  "visible_unmasked_source_walls_count": 27,
+  "max_visible_unmasked_delta_mm": 2.88e-07
+}

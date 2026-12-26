@@ -139,6 +139,7 @@ jobs:
     timeout-minutes: 12
     permissions:
       contents: write
+      actions: read
     concurrency:
       group: native-cad-gallery-publish
       cancel-in-progress: false
@@ -182,7 +183,7 @@ jobs:
           if git -C "$gallery" ls-files | grep -Ev '^(README\.md|gallery\.png|index\.json|(joined42|joined36-wide|joined36-narrow|joined36-compact|joined54|split36|split42|split54)/(manifest\.json|top\.png|bottom\.png|iso\.png))$'; then
             echo 'Unexpected tracked gallery files; stop for review'; exit 1
           fi
-          mkdir -p "$RUNNER_TEMP/release-json"
+          mkdir -p "$RUNNER_TEMP/release-json" "$RUNNER_TEMP/artifact-json"
           python - "$GITHUB_WORKSPACE/incoming" "$gallery" <<'PY' > "$RUNNER_TEMP/shas-to-check"
           import pathlib,json,re,sys
           paths=[*pathlib.Path(sys.argv[1]).glob('gallery-*/manifest.json'),*pathlib.Path(sys.argv[2]).glob('*/manifest.json')]
@@ -198,7 +199,24 @@ jobs:
             [ -n "$sha" ] || continue
             gh api "repos/$GITHUB_REPOSITORY/releases/tags/cad-proof-$sha" > "$RUNNER_TEMP/release-json/$sha.json" 2>/dev/null || rm -f "$RUNNER_TEMP/release-json/$sha.json"
           done < "$RUNNER_TEMP/shas-to-check"
-          python "$src/cad/v22/native-gallery-ci/publish_gallery.py" --incoming "$GITHUB_WORKSPACE/incoming" --dest "$gallery" --sha "$GITHUB_SHA" --run-id "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --release-json-dir "$RUNNER_TEMP/release-json"
+          # Obtain current REST metadata for each exact source proof run,
+          # including retained last-successful gallery rows. Never infer IDs.
+          python - "$GITHUB_WORKSPACE/incoming" "$gallery" <<'PY' > "$RUNNER_TEMP/runs-to-check"
+          import pathlib,json,re,sys
+          paths=[*pathlib.Path(sys.argv[1]).glob('gallery-*/manifest.json'),*pathlib.Path(sys.argv[2]).glob('*/manifest.json')]
+          values=set()
+          for p in paths:
+              try:
+                  r=json.loads(p.read_text())['run_id']
+                  if re.fullmatch('[0-9]+',r):values.add(r)
+              except Exception:continue
+          print('\n'.join(sorted(values)))
+          PY
+          while read -r run_id; do
+            [ -n "$run_id" ] || continue
+            gh api "repos/$GITHUB_REPOSITORY/actions/runs/$run_id/artifacts?per_page=100" > "$RUNNER_TEMP/artifact-json/$run_id.json" 2>/dev/null || rm -f "$RUNNER_TEMP/artifact-json/$run_id.json"
+          done < "$RUNNER_TEMP/runs-to-check"
+          python "$src/cad/v22/native-gallery-ci/publish_gallery.py" --incoming "$GITHUB_WORKSPACE/incoming" --dest "$gallery" --sha "$GITHUB_SHA" --run-id "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY" --release-json-dir "$RUNNER_TEMP/release-json" --artifact-json-dir "$RUNNER_TEMP/artifact-json"
           git -C "$gallery" config user.name 'github-actions[bot]'
           git -C "$gallery" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git -C "$gallery" add -- README.md gallery.png index.json

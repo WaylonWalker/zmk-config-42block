@@ -1,0 +1,103 @@
+{
+  "params": {
+    "x": -5.0,
+    "seat": 5.5,
+    "grip": 4.0,
+    "insert_od": 6.3,
+    "insert_len": 4.0,
+    "wall": 1.0,
+    "side_reach": 9.2,
+    "body_height": 23.0,
+    "center_gap": 0.4,
+    "inner_rail": 4.35,
+    "outer_rail": 6.4,
+    "clearance": 0.25,
+    "stock_half_x": 15.0,
+    "stock_half_y": 10.0,
+    "head_r": 3.5,
+    "head_h": 4.0,
+    "shaft_r": 2.5,
+    "pilot_r": 2.8
+  },
+  "interface": 9.5,
+  "upper_return_start": 13.5,
+  "rail_slope_deg": 44.696850556285874,
+  "upper_return_deg": 44.696850556285874,
+  "designed_central_bridge_span_mm": 8.7,
+  "bearing_radial_bridge_mm": 1.25,
+  "engagement_mm": 4.0,
+  "guard_missing": [
+    0.0,
+    0.0
+  ],
+  "fit": {
+    "screw": [
+      0.0,
+      0.0
+    ],
+    "driver": 0.0,
+    "heater": 0.0,
+    "mating": 0.0
+  },
+  "separation": [
+    [
+      0.1,
+      0.0
+    ],
+    [
+      0.5,
+      0.0
+    ],
+    [
+      2,
+      0.0
+    ],
+    [
+      5,
+      0.0
+    ],
+    [
+      10,
+      0.0
+    ],
+    [
+      20,
+      0.0
+    ]
+  ],
+  "cover_pct": 100.0,
+  "center_mesh": {
+    "triangles": 2060,
+    "boundary_or_nonmanifold_edges": 0,
+    "components": 1,
+    "degenerate_triangles": 0,
+    "signed_volume_mm3": 5185.99365234375,
+    "raw_degenerate_triangles": 0,
+    "max_nonflat_downward_mesh_angle_deg": 45.34267718414099,
+    "flat_tip_triangle_count": 360,
+    "max_flat_roof_y_span_mm": 1.2545604705810547
+  },
+  "side_mesh": {
+    "triangles": 2384,
+    "boundary_or_nonmanifold_edges": 0,
+    "components": 1,
+    "degenerate_triangles": 0,
+    "signed_volume_mm3": 7924.326171875,
+    "raw_degenerate_triangles": 0,
+    "max_nonflat_downward_mesh_angle_deg": 45.124449556856575,
+    "flat_tip_triangle_count": 362,
+    "max_flat_roof_y_span_mm": 8.699999809265137
+  },
+  "sample-cover_mesh": {
+    "triangles": 12,
+    "boundary_or_nonmanifold_edges": 0,
+    "components": 1,
+    "degenerate_triangles": 0,
+    "signed_volume_mm3": 1800.0,
+    "raw_degenerate_triangles": 0,
+    "max_nonflat_downward_mesh_angle_deg": 0,
+    "flat_tip_triangle_count": 0,
+    "max_flat_roof_y_span_mm": 0
+  },
+  "status": "Generic CAD hardware/assembly/mesh proof; purposeful 8.7mm transverse bridge needs slicing/physical print, actual source station/stock not certified."
+}

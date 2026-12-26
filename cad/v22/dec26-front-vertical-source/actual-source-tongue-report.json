@@ -1,0 +1,27 @@
+{
+  "station": [
+    42.449247031073476,
+    -18.5,
+    14
+  ],
+  "source_preservation": [
+    {
+      "source": "key-21",
+      "removed": 34.100361298736665,
+      "conservation": 2.2737367544323206e-13,
+      "solids": 1,
+      "valid": true
+    },
+    {
+      "source": "source-front-transverse-groove-tool.step reflected-left",
+      "removed": 0.07444711030903692,
+      "conservation": 1.3390808817348443e-06,
+      "solids": 1,
+      "valid": true
+    }
+  ],
+  "insert_guard_missing": 0.0,
+  "valid": true,
+  "solids": 1,
+  "status": "native actual rooted side tongue source void/support proof, not complete case"
+}

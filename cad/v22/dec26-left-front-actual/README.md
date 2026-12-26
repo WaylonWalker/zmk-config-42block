@@ -1,0 +1,9 @@
+# Actual left native broad front groove successor — accepted bounded step
+Use prior actual source-generated left regular + stacked thumb native STEP and exact source-native front groove tool from sibling dec26-front-transverse. Genuine native CAD cut with tool clipped only to current native bbox plus2mm outside margins; not original mesh/CAD operand. Actual native result valid one, removed13241.166389mm³, native final277989.568234, STEP readback277989.5591. Initial relative direct STL failed with coarse planar floor omission and six source thumb tessellation collapses, **same unchanged native STEP direct absolute CAD tessellation** .015/.08 passed1193982 triangles/596743 exact vertices, all raw defects zero, one component, signed volume277990.5093. No mesh cleanup/repair or geometric modifications. Changed region independent scoped noncoplanar directed crossing 235604 tris/961563 directed AABB pairs, zero crossings (excludes shared vertex / coplanar, scoped subset boundary expected). Near-horizontal raw roof2089.2378mm² geometry screen, no slicer or physical support/fit certificate. Source actual right absolute raw still unresolved independently, not claimed here. Additional original access pockets/M4/controller/plate not integrated in this step.
+```
+python -m unittest test_left_actual.py
+python build_actual_left.py --native-case /path/to/left-regular-thumb-stacked-miter.step --native-tool /path/to/source-front-transverse-groove-tool.step --out /tmp/left-front
+python audit_raw_stl.py /tmp/left-front/left-source-front-absolute-retess.stl
+python print_geometry.py /tmp/left-front/left-source-front-absolute-retess.stl /tmp/left-front/support.json
+python check_stl_local.py /tmp/left-front/left-source-front-absolute-retess.stl /tmp/left-front/crossings.json -180 -60 1.99 -35 2 11.1
+```

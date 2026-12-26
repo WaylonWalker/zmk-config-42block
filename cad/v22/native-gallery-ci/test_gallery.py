@@ -2,7 +2,8 @@
 import json,tempfile,unittest,zipfile,hashlib,copy,shutil,struct
 from pathlib import Path
 from PIL import Image
-from publish_gallery import collect,validate_artifact,public_asset_url,present,audit_actual_raw
+from publish_gallery import collect,validate_artifact,public_asset_url,present,audit_actual_raw,actions_artifact_link
+from datetime import datetime,timezone
 from variants import VARIANTS
 A='a'*40;B='b'*40;REPO='owner/repo'
 def meta(p):return dict(name=p.name,bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest())
@@ -45,6 +46,16 @@ class GateTest(unittest.TestCase):
  def test_release_only_actual_published_digest(self):
   p,m=fixture(self.inp,'split36');rel=self.r/'release';rel.mkdir();tag='cad-proof-'+A;fn=m['archive']['name'];url=f'https://github.com/{REPO}/releases/download/{tag}/{fn}'
   r=dict(tag_name=tag,draft=True,prerelease=True,assets=[dict(name=fn,browser_download_url=url,state='uploaded',size=m['archive']['bytes'],digest='sha256:'+m['archive']['sha256'])]);f=rel/(A+'.json');f.write_text(json.dumps(r));self.assertIsNone(public_asset_url(m,rel,REPO));r['draft']=False;f.write_text(json.dumps(r));self.assertEqual(public_asset_url(m,rel,REPO),url);r['assets'][0]['digest']='sha256:'+'0'*64;f.write_text(json.dumps(r));self.assertIsNone(public_asset_url(m,rel,REPO))
+ def test_temporary_artifact_requires_exact_source_nonexpired_metadata(self):
+  p,m=fixture(self.inp,'split36');a=self.r/'artifacts';a.mkdir();f=a/'1.json';repo=REPO
+  r=dict(id=123, name=m['artifact_name'],expired=False,size_in_bytes=100,expires_at='2030-01-01T00:00:00Z',url=f'https://api.github.com/repos/{repo}/actions/artifacts/123',archive_download_url=f'https://api.github.com/repos/{repo}/actions/artifacts/123/zip',workflow_run=dict(id=1,head_sha=A,head_branch='feat/portajohn-v22-native',repository_id=42,head_repository_id=42));now=datetime(2029,1,1,tzinfo=timezone.utc)
+  def write(rows):f.write_text(json.dumps(dict(total_count=len(rows),artifacts=rows)))
+  write([r]);self.assertEqual(actions_artifact_link(m,a,repo,now)['url'],f'https://github.com/{repo}/actions/runs/1/artifacts/123')
+  for key,value in [('expired',True),('expires_at','2028-12-31T00:00:00Z'),('name','wrong-artifact'),('url','https://example.com/invalid')]:
+   bad=copy.deepcopy(r);bad[key]=value;write([bad]);self.assertIsNone(actions_artifact_link(m,a,repo,now))
+  for key,value in [('head_sha',B),('id',2),('head_repository_id',99),('head_branch','main')]:
+   bad=copy.deepcopy(r);bad['workflow_run'][key]=value;write([bad]);self.assertIsNone(actions_artifact_link(m,a,repo,now))
+  write([r,r]);self.assertIsNone(actions_artifact_link(m,a,repo,now));write([]);self.assertIsNone(actions_artifact_link(m,a,repo,now))
  def test_raw_mismatch_rejected_even_with_hashes(self):
   p,m=fixture(self.inp,'split36');j=p/m['meshes']['left']['audit']['name'];r=json.loads(j.read_text());r['degenerate']=1;j.write_text(json.dumps(r));m['meshes']['left']['audit']=meta(j);(p/'manifest.json').write_text(json.dumps(m));
   with self.assertRaises(ValueError):validate_artifact(p,A,'1')

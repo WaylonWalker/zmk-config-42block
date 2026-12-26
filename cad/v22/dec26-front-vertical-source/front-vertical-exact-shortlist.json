@@ -1,0 +1,18 @@
+[
+  {
+    "x": 42.449247031073476,
+    "y": -18.5,
+    "seat": 5.5,
+    "source_seam_x": 47.199247031073476,
+    "yaw": 14.000000000804357,
+    "d": 4.75,
+    "required_reach": 8.75890469979485,
+    "rail_z": 9.5,
+    "upper_return": 9.5,
+    "score": 0,
+    "key_exact": [],
+    "stock_missing": 0.0,
+    "plate_coverage": 100.0,
+    "wire_guard_exact": []
+  }
+]
