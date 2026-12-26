@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "variant": "split42",
+  "title": "Standalone split 42",
+  "size": "147.84 \u00d7 173.78 mm each",
+  "source_sha": "2b819a3afb917279a5e0da134ede81de63389e53",
+  "run_id": "51891543962",
+  "artifact_name": "gallery-split42",
+  "scope": "representative",
+  "key_count": 42,
+  "lower_cuts": 6,
+  "caption": "6/42 native lower cuts; representative seats and rim",
+  "source_only": true,
+  "raw_topology_pass": true,
+  "engineering_preview_only": true,
+  "meshes": {
+    "left": {
+      "mesh": {
+        "name": "left-representative.stl",
+        "sha256": "8202a655acef25b6634560eaada7b5745b1189a69360ad10c866e3be263ab462",
+        "bytes": 5126584
+      },
+      "step": {
+        "name": "left-representative.step",
+        "sha256": "ddac1542b6a990a140ee6b3946700eb6113583897da71192c7ba69ebb4c271fd",
+        "bytes": 3804950
+      },
+      "audit": {
+        "name": "left-raw.json",
+        "sha256": "fc679b008d0f9ef05b798c12a56ce601fef61dccee24b358ab4c86fe39599692",
+        "bytes": 429
+      },
+      "triangles": 102530
+    },
+    "right": {
+      "mesh": {
+        "name": "right-representative.stl",
+        "sha256": "199a959bafc6360dd8c753ff25408c1bf0ccc6aa345663b6f9d08eec1da8f159",
+        "bytes": 5126684
+      },
+      "step": {
+        "name": "right-representative.step",
+        "sha256": "4b1bc140dd3787f41626c38f3bd53ab57daaf6e5713602ce8577f0bb0753cc6c",
+        "bytes": 3813214
+      },
+      "audit": {
+        "name": "right-raw.json",
+        "sha256": "ac8e74211dcb91fb7c34ebb4974a7da91902ec2a1b6bdf0d5f77caf3b0f86579",
+        "bytes": 428
+      },
+      "triangles": 102532
+    }
+  },
+  "render_inputs": [
+    {
+      "name": "left-representative.stl",
+      "sha256": "8202a655acef25b6634560eaada7b5745b1189a69360ad10c866e3be263ab462",
+      "bytes": 5126584
+    },
+    {
+      "name": "right-representative.stl",
+      "sha256": "199a959bafc6360dd8c753ff25408c1bf0ccc6aa345663b6f9d08eec1da8f159",
+      "bytes": 5126684
+    }
+  ],
+  "images": {
+    "top": {
+      "name": "top.png",
+      "sha256": "e438af810f71e9689034e81cec9259e7851db8ec22774649f5eed06bec83af27",
+      "bytes": 131881
+    },
+    "bottom": {
+      "name": "bottom.png",
+      "sha256": "f8eb19fa7be6f1e1f9fe0395ac775346318f4beedf2b5885e16fff4d7a1e2e03",
+      "bytes": 38297
+    },
+    "iso": {
+      "name": "iso.png",
+      "sha256": "6099e0530ccde63965e05bdf17fe0b6869d55fc50f1cdfc92f036d680497d973",
+      "bytes": 131526
+    }
+  },
+  "archive": {
+    "name": "portajohn-split42-representative-2b819a3afb91-engineering-proof.zip",
+    "sha256": "17e0e89eddb2e3da273c9cce3955a8eae8a237f74b30fb28c86920f2a763330c",
+    "bytes": 5556159
+  }
+}

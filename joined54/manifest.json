@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "variant": "joined54",
+  "title": "Monoblock 54",
+  "size": "360 \u00d7 204 mm",
+  "source_sha": "2b819a3afb917279a5e0da134ede81de63389e53",
+  "run_id": "51891543962",
+  "artifact_name": "gallery-joined54",
+  "scope": "representative",
+  "key_count": 54,
+  "lower_cuts": 6,
+  "caption": "6/54 native lower cuts; representative seats and rim; center stock only",
+  "source_only": true,
+  "raw_topology_pass": true,
+  "engineering_preview_only": true,
+  "meshes": {
+    "left": {
+      "mesh": {
+        "name": "left-representative.stl",
+        "sha256": "976389d8d994f8389d147f3bbc76990c81ba1ec03969aa97f87014df76f873fd",
+        "bytes": 4684784
+      },
+      "step": {
+        "name": "left-representative.step",
+        "sha256": "a1385521d1795b286631e136adfbf5f8e6dff9a9d8480dc16b88c3c0b8d62253",
+        "bytes": 3803701
+      },
+      "audit": {
+        "name": "left-raw.json",
+        "sha256": "8f240c65d8ceb5b68c4428acdbe5bdf6bf0f13ac56f54bcfcceffa3bf78ddb63",
+        "bytes": 427
+      },
+      "triangles": 93694
+    },
+    "right": {
+      "mesh": {
+        "name": "right-representative.stl",
+        "sha256": "41791a036c9ad28d770f3431a849d1a9c2874cd570a0b3daa98587eb9720f7c4",
+        "bytes": 4450484
+      },
+      "step": {
+        "name": "right-representative.step",
+        "sha256": "edfbaa7236a0a7699f968a451e40d44cbf17a9fc7ca39402d2a8564ed6518cbd",
+        "bytes": 3903276
+      },
+      "audit": {
+        "name": "right-raw.json",
+        "sha256": "094a3a69a2fb40cbb4c825f4a160c44e34abe7c81a754ba56b06e866876eeb8b",
+        "bytes": 427
+      },
+      "triangles": 89008
+    },
+    "center": {
+      "mesh": {
+        "name": "center-unpopulated-stock.stl",
+        "sha256": "93ee62e87094721dea0a8eb10a179d9cc10eae020f21e747f296e2edf01f85a0",
+        "bytes": 96484
+      },
+      "step": {
+        "name": "center-unpopulated-stock.step",
+        "sha256": "a597ab686f763c63e018ff0de4cb2f89b53df90af7f07ad08d0da933b42287cc",
+        "bytes": 196926
+      },
+      "audit": {
+        "name": "center-raw.json",
+        "sha256": "05a5751d8246cbca812ddd864e5be52bb02fe5c27e6062f72a14393c62387a6a",
+        "bytes": 395
+      },
+      "triangles": 1928
+    }
+  },
+  "render_inputs": [
+    {
+      "name": "left-representative.stl",
+      "sha256": "976389d8d994f8389d147f3bbc76990c81ba1ec03969aa97f87014df76f873fd",
+      "bytes": 4684784
+    },
+    {
+      "name": "right-representative.stl",
+      "sha256": "41791a036c9ad28d770f3431a849d1a9c2874cd570a0b3daa98587eb9720f7c4",
+      "bytes": 4450484
+    },
+    {
+      "name": "center-unpopulated-stock.stl",
+      "sha256": "93ee62e87094721dea0a8eb10a179d9cc10eae020f21e747f296e2edf01f85a0",
+      "bytes": 96484
+    }
+  ],
+  "images": {
+    "top": {
+      "name": "top.png",
+      "sha256": "d7ea471504c0a6fbd7c3fb97ffa56c8f0b43711fd355a1ab94118b784fad2570",
+      "bytes": 108987
+    },
+    "bottom": {
+      "name": "bottom.png",
+      "sha256": "142b28ad0dec3770be506bb6dce1740b03a3981593d25cb34266ff5c04586283",
+      "bytes": 39098
+    },
+    "iso": {
+      "name": "iso.png",
+      "sha256": "94b6347104efdc8901e672a394905c5c0a75d53e8f097fe3708077bda53a557f",
+      "bytes": 118713
+    }
+  },
+  "archive": {
+    "name": "portajohn-joined54-representative-2b819a3afb91-engineering-proof.zip",
+    "sha256": "e1a0ff6637d58191046377092ec0820941c00ba1ec19116723139f1b8c7022e4",
+    "bytes": 5401982
+  }
+}
