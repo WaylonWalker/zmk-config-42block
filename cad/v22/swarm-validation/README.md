@@ -15,7 +15,7 @@ Each check emits one JSON report with a `passed` boolean. Exit 0 means pass, 1 m
 
 ## STEP
 
-The validator transfers all OpenCascade STEP roots in millimeters, checks the imported BRep, and requires solid-only parts, closed shells, finite bounds and positive signed solid volumes. Pass `--expected-solids` when the design count is known. The report includes aggregate and per-solid bounds in `[xmin, ymin, zmin, xmax, ymax, zmax]` order and volumes in mm³. OpenCascade evaluates the bounds and numerically integrates the BRep surfaces without using triangulation.
+The validator transfers all OpenCascade STEP roots in millimeters, checks the imported BRep, and requires solid-only parts, closed shells, finite bounds and positive signed solid volumes. Pass `--expected-solids` when the design count is known. The report includes aggregate and per-solid bounds in `[xmin, ymin, zmin, xmax, ymax, zmax]` order and volumes in mm³. OpenCascade evaluates the bounds and adaptively integrates the BRep surfaces without triangulation. The volume is required to converge at the reported relative integration error of at most 1e−8. This numerical integration gate is separate from the before/after volume tolerance.
 
 The roundtrip writes the imported BRep as STEP, reimports it and repeats the same checks. It requires the same solid count and matches individual solids regardless of order. The default bound tolerance is 0.0001 mm for each of the six coordinates. The default volume limit is the greater of 0.001 mm³ or one millionth of the original imported volume, applied to each solid and the total. Override these with `--bounds-tol-mm`, `--volume-abs-tol-mm3` and `--volume-rel-tol` when a proof has its own documented tolerances.
 

@@ -93,6 +93,29 @@ def verify_independent(folder, manifest, product):
     return calculated
 
 
+def render_inputs(folder, manifest):
+    proof = folder / "validation/producer/native-render-manifest.json"
+    paths = manifest.get("render_inputs", [])
+    hashes = {name: manifest["sha256"].get(name) for name in paths}
+    if not paths and not proof.is_file():
+        return hashes
+    if len(paths) != len(hashes) or any(digest is None for digest in hashes.values()):
+        raise ValueError("Rendered geometry does not match the product checksum manifest")
+    by_name = {Path(name).name: digest for name, digest in hashes.items()}
+    report = load(proof)
+    parts = {part["file"]: part["sha256"] for part in report["input_parts"]}
+    if (report["source_revision"] != manifest["source_revision"]
+            or report["input_hashes_verified"] is not True
+            or len(by_name) != len(paths) or len(parts) != len(report["input_parts"])
+            or parts != by_name):
+        raise ValueError("Render provenance does not match the exact world STL inputs")
+    for name, digest in report["images"].items():
+        export_name = "isometric.png" if name == "iso.png" else name
+        if manifest["sha256"].get("renders/" + export_name) != digest:
+            raise ValueError(f"Render pixels differ from recorded native view: {name}")
+    return hashes
+
+
 def verify(folder, revision, run_id, expected_product):
     # Independently check every regular-file payload, including unexpected or
     # missing files and manifest. No symlinks or duplicate inventory records.
@@ -184,6 +207,7 @@ def process(incoming, review, gallery, remote_artifacts, docs, expected, revisio
         try:
             manifest, checksums, package, independent = verify(folder, revision, run_id, product)
             record = api_record(remote, name, revision, run_id)
+            native_render_inputs = render_inputs(folder, manifest)
         except (ValueError, KeyError, TypeError, OSError) as error:
             row.update(state="invalid", validation="invalid or incomplete artifact; no pass claim",
                        physical="pending", reason=str(error))
@@ -194,7 +218,8 @@ def process(incoming, review, gallery, remote_artifacts, docs, expected, revisio
                    physical=manifest["physical_validation"], blockers=manifest["blockers"],
                    artifact_url=f"{run_url}/artifacts/{record['id']}", artifact_name=name,
                    expires_at=record["expires_at"], sha256sums=checksums,
-                   independent_validation=independent, package_closure_passed=True)
+                   independent_validation=independent, package_closure_passed=True,
+                   render_input_sha256=native_render_inputs)
         results[product] = row
         review_product = review / "products" / product
         review_product.mkdir(parents=True)

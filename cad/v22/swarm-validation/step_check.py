@@ -59,6 +59,9 @@ def solid_leaves(shape):
             children.Next()
 
 
+VOLUME_INTEGRATION_EPS = 1e-8
+
+
 def measure_solid(solid):
     shells = TopExp_Explorer(solid, TopAbs_SHELL)
     count, open_shells = 0, 0
@@ -74,20 +77,25 @@ def measure_solid(solid):
     if bounds is not None and not all(map(math.isfinite, bounds)):
         bounds = None
 
-    volume = None
+    volume = integration_error = None
     if count and not open_shells:
         props = GProp_GProps()
-        BRepGProp.VolumeProperties_s(
-            solid, props, OnlyClosed=True, SkipShared=False, UseTriangulation=False
+        # The fixed-order overload changed the reported mass of reparameterized
+        # joined36 faces. Integrate the analytic faces adaptively on both imports.
+        estimated = BRepGProp.VolumeProperties_s(
+            solid, props, VOLUME_INTEGRATION_EPS, True, False
         )
-        if math.isfinite(props.Mass()):
-            volume = props.Mass()
+        if math.isfinite(estimated):
+            integration_error = estimated
+            if 0 <= estimated <= VOLUME_INTEGRATION_EPS and math.isfinite(props.Mass()):
+                volume = props.Mass()
 
     return {
         "shells": count,
         "nonclosed_shells": open_shells,
         "bounds_mm": bounds,
         "volume_mm3": volume,
+        "volume_integration_estimated_relative_error": integration_error,
     }
 
 
@@ -109,7 +117,7 @@ def inspect(shape, roots, expected):
         issues.append("STEP contains no solids")
     elif any(item["bounds_mm"] is None or item["volume_mm3"] is None
              or item["volume_mm3"] <= 0 for item in solids):
-        issues.append("each solid must have closed shells, finite bounds and positive volume")
+        issues.append("each solid needs closed shells, finite bounds and positive, converged BRep volume")
     if expected is not None and len(solids) != expected:
         issues.append(f"expected {expected} solids, found {len(solids)}")
 
@@ -190,7 +198,10 @@ def audit(path: Path, expected, tolerances):
     shape, roots = read_step(path)
     original = inspect(shape, roots, expected)
     result = {"ocp_version": version("cadquery-ocp"), "original": original,
-              "roundtrip": None, "comparison": None, "tolerances": tolerances, "passed": False}
+              "roundtrip": None, "comparison": None, "tolerances": tolerances,
+              "volume_integration": {"method": "OCCT adaptive BRep Gauss integration",
+                                     "requested_relative_error": VOLUME_INTEGRATION_EPS},
+              "passed": False}
     if not original["passed"]:
         return result
 

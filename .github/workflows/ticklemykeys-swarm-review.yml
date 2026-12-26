@@ -7,6 +7,9 @@ on:
       - '.github/workflows/ticklemykeys-swarm-review.yml'
       - 'cad/v22/swarm-review/**'
       - 'cad/v22/swarm-validation/**'
+      - 'cad/v22/swarm-products/**'
+      - 'cad/v22/swarm-render/**'
+      - 'cad/v22/swarm-mechanical/**'
       - 'cad/v22/overnight-mesh-qa/**'
       - 'cad/v22/overnight-component-contract/**'
       - 'cad/v22/native-gallery-ci/**'
@@ -15,7 +18,7 @@ on:
       target:
         description: Native source-only product review
         type: choice
-        options: [all, smoke, joined42, joined36-compact, joined36-narrow, macro15, calibration]
+        options: [all, smoke, joined42, joined36-compact, joined36-narrow, macro15, calibration, macro9-usb, macro9-wireless-modular, battery-exit]
         default: all
 
 permissions:
@@ -106,6 +109,7 @@ jobs:
           python -m pip install -r cad/v22/swarm-review/requirements-linux-py312.txt 2>&1 | tee validation-test-logs/dependencies.log
           python -m pip check | tee validation-test-logs/pip-check.log
           python -B -m unittest discover -s cad/v22/swarm-validation -v 2>&1 | tee validation-test-logs/independent-validation.log
+          python -B -m unittest discover -s cad/v22/swarm-render -v 2>&1 | tee validation-test-logs/native-render.log
           python -B -m unittest discover -s cad/v22/swarm-review -p 'test_*.py' -v 2>&1 | tee validation-test-logs/review-contract.log
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()

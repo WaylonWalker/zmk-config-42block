@@ -12,8 +12,6 @@ import shutil
 import subprocess
 import sys
 
-from PIL import Image
-
 ROOT = Path(__file__).resolve().parents[3]
 CAD = ROOT / "cad/v22"
 sys.path.insert(0, str(CAD / "native-gallery-ci"))
@@ -21,7 +19,8 @@ from build_full_native_gallery import validate as validate_family
 from build_variant import verify_canonical_payload
 sys.path.insert(0, str(CAD / "native-proof-ci"))
 from raw_audit import audit as raw_audit
-from review_contract import (TARGETS, GAP_TAGS, Model, expected_geometry,
+from review_contract import (TARGETS, GAP_TAGS, MACRO9_PARTS, BATTERY_EXIT_MODELS,
+                             BATTERY_EXIT_LEADS, Model, expected_geometry,
                              validate_geometry_inventory, VERIFIED_STATUS, PARTIAL_STATUS, review_code_identity)
 from validation_policy import audit_model, supplemental_pass, summary as independent_summary, closure
 
@@ -56,6 +55,18 @@ PRODUCTS = {
     "macro15": Product(
         "Direct-board 15-cut case, bottom cover and battery door",
         15, "Full installed wiring and print validation. Removable sled is a separate configuration.",
+    ),
+    "macro9-usb": Product(
+        "Nine native USB cuts and nominal case/cover mechanical housing assembly",
+        9, "Controller capture, plug insertion, reset, wiring and physical fit.",
+    ),
+    "macro9-wireless-modular": Product(
+        "Nine native cuts and nominal four-body wireless mechanical housing assembly",
+        9, "Installed controller, retention, battery clearance, insulation and physical fit.",
+    ),
+    "battery-exit": Product(
+        "Source-only Macro15 battery exit clearance fixture",
+        None, "Nominal jacket clearance is 0.10 mm. Actual jacket OD, assembly and service remain open.",
     ),
     "calibration": Product(
         "Native MX, M4, removable support and front-lap calibration coupons",
@@ -95,6 +106,7 @@ class Build:
         self.tracked_dirty = tracked_dirty
         self.commands = []
         self.models = {}
+        self.step_only = {}
         self.renders = []
         self.producer_report = output / "validation" / "producer"
         self.producer_report.mkdir(parents=True)
@@ -141,13 +153,16 @@ class Build:
             copy_file(merged / installed, destination)
             self.models[destination] = 1
             self.renders.append(destination)
+        self.run("delivered-v9a-markers", [
+            "python", "cad/v22/swarm-review/check_joined42_markers.py",
+            "--cad", self.output / "cad", "--output", self.output / "validation/delivered-markers.json",
+        ])
         self.run("canonical-section-and-views", [
             "python", "cad/v22/native-proof-ci/render_proof.py",
             "--input", merged, "--output", self.scratch / "section-views",
         ])
-        for name, out_name in (("top.png", "top.png"), ("bottom.png", "underside.png"),
-                               ("iso.png", "isometric.png"), ("proof-sheet.png", "proof-sheet.png")):
-            copy_file(self.scratch / "section-views" / name, self.output / "renders" / out_name)
+        self.render_world_parts()
+        copy_file(self.scratch / "section-views/proof-sheet.png", self.output / "renders/proof-sheet.png")
         copy_file(self.scratch / "section-views/switch-section.png",
                   self.output / "renders/sections/v9a-switch.png")
         for name in ("switch-section.json", "render-metadata.json"):
@@ -193,6 +208,78 @@ class Build:
             "guard_overlap_mm3": proof["actual_native_mating_mm3"],
             "five_column_guard_overlap_mm3": proof["actual_five_full_column_guard_overlap_mm3"],
         })
+        self.render_world_parts({
+            "matching_evidence": "Same-run Macro15 producer static mating guards for the world case, cover and battery door.",
+            "offsets": {"case.stl": [0, 0, 52], "bottom-cover.stl": [0, 0, 0],
+                        "battery-door.stl": [0, 0, -42]},
+        })
+
+    def macro9(self):
+        source = self.scratch / "macro9"
+        self.run("macro9-native", ["python", "cad/v22/swarm-products/build.py", self.target, "--output", source])
+        proof = read_json(source / "audit.json")
+        parts = MACRO9_PARTS[self.target]
+        if (proof["status"] != "passed" or proof["source_only"] is not True
+                or proof["target"] != self.target or set(proof["parts"]) != set(parts)):
+            raise ValueError("Macro9 source and model inventory mismatch")
+        key_part = "case" if self.target == "macro9-usb" else "upper-key-module"
+        if len(proof["parts"][key_part]["retained_v9a_markers"]) != 9:
+            raise ValueError("Macro9 producer marker count differs from the 3×3 layout")
+        for name in parts:
+            row = proof["parts"][name]
+            for field in ("step", "raw_stl", "world_raw_stl"):
+                if sha256(source / row[field]) != row[field + "_sha256"]:
+                    raise ValueError(f"Macro9 producer hash differs: {name}/{field}")
+            folder = "components" if name == "barrier-envelope" else "cad"
+            step = self.output / folder / (name + ".step")
+            world = step.with_suffix(".stl")
+            copy_file(source / row["step"], step)
+            copy_file(source / row["world_raw_stl"], world)
+            self.models[world] = 1
+            if folder == "cad":
+                self.renders.append(world)
+                print_stl = self.output / "print" / (name + "-PRINT.stl")
+                copy_file(source / row["raw_stl"], print_stl)
+                self.models[print_stl] = 1
+        assembly = proof["mechanical_housing_assembly"]
+        count = 2 if self.target == "macro9-usb" else 4
+        source_step = source / assembly["step"]
+        if assembly["reopened_solids"] != count or sha256(source_step) != assembly["step_sha256"]:
+            raise ValueError("Macro9 mechanical assembly evidence differs")
+        step = self.output / "cad/mechanical-housing-assembly.step"
+        copy_file(source_step, step)
+        self.step_only[step] = count
+        copy_file(source / "audit.json", self.producer_report / "macro9.json")
+        write_json(self.output / "validation/interference-audit.json", {
+            k: proof[k] for k in ("static_overlap_mm3", "service_screw_overlap_mm3",
+                                  "door_downward_samples", "terminal_to_barrier_vertical_gap_mm")
+            if k in proof
+        })
+        self.render_world_parts({
+            "matching_evidence": "Same-run Macro9 assembly-world STEP and nominal mating producer audit.",
+            "offsets": {path.name: [0, 0, -20 * i] for i, path in enumerate(self.renders)},
+        })
+
+    def battery_exit(self):
+        source = self.scratch / "battery-exit"
+        self.run("battery-exit", ["python", "cad/v22/swarm-mechanical/battery_exit.py", "--output", source])
+        proof = read_json(source / "battery-exit.json")
+        for model in BATTERY_EXIT_MODELS:
+            name = f"battery-exit-{model}.step"
+            step = self.output / "cad" / name
+            copy_file(source / name, step)
+            self.step_only[step] = 2
+            for lead in BATTERY_EXIT_LEADS:
+                name = f"battery-exit-{model}-{lead}-RAW.stl"
+                stl = self.output / "cad" / name
+                copy_file(source / name, stl)
+                self.models[stl] = 1
+                if model == "nominal":
+                    self.renders.append(stl)
+        for name, digest in proof["outputs_sha256"].items():
+            if sha256(self.output / "cad" / name) != digest:
+                raise ValueError(f"Battery-exit producer hash differs: {name}")
+        copy_file(source / "battery-exit.json", self.producer_report / "battery-exit.json")
         self.render_world_parts()
 
     def calibration(self):
@@ -202,7 +289,9 @@ class Build:
             "--output", calibration,
         ])
         for name, count in (("START-HERE-native-fit-plate", 5), ("SECOND-front-lap-fit-plate", 2)):
-            self.add_model(calibration, name, components=count, folder="print/calibration")
+            stl = self.add_model(calibration, name, components=count, folder="print/calibration")
+            if count == 5:
+                self.renders.append(stl)
             copy_file(calibration / f"{name}-audit.json", self.producer_report / f"{name}-audit.json")
         for tag in GAP_TAGS:
             path = calibration / f"gap-{tag}-coprint.stl"
@@ -212,31 +301,43 @@ class Build:
         copy_file(CAD / "dec26-physical-calibration-kit/PRINT-AND-TEST.md",
                   self.output / "print/print-instructions.md")
 
-    def render_world_parts(self):
-        work = self.scratch / "render"
-        work.mkdir()
-        self.run("compile-native-raster", [
-            "g++", "-O3", "-std=c++17", "cad/v22/native-gallery-ci/raster.cpp", "-o", work / "raster",
+        self.render_world_parts()
+
+    def render_world_parts(self, exploded=None):
+        scene_dir = self.scratch / "scene"
+        scene_dir.mkdir()
+        hashes = {}
+        for stl in self.renders:
+            copy_file(stl, scene_dir / stl.name)
+            hashes[stl.name] = sha256(stl)
+        scene_file = self.producer_report / "render-scene.json"
+        scene = {"source_revision": self.revision, "stls": hashes}
+        if exploded is not None:
+            scene["exploded"] = exploded
+        write_json(scene_file, scene)
+        rendered = self.scratch / "native-views"
+        self.run("native-stl-views", [
+            "python", "cad/v22/swarm-render/render.py", "--input", scene_dir,
+            "--scene", scene_file, "--output", rendered,
         ])
-        self.run("native-raster", [work / "raster", *self.renders], cwd=work)
-        out = self.output / "renders"
-        out.mkdir()
-        for source, target in (("top", "top"), ("bottom", "underside"), ("iso", "isometric")):
-            with Image.open(work / f"proof-{source}.ppm") as frame:
-                frame.save(out / (target + ".png"))
+        for path in sorted(rendered.glob("*.png")):
+            name = "isometric.png" if path.name == "iso.png" else path.name
+            copy_file(path, self.output / "renders" / name)
+        copy_file(rendered / "render-manifest.json", self.producer_report / "native-render-manifest.json")
 
     def validate_models(self):
         """Check every intended delivered model with the independent CLI."""
         val = self.output / "validation"
         intended = expected_geometry(self.target)
         tracked = {p.relative_to(self.output).as_posix(): n for p, n in self.models.items()}
+        separate = {p.relative_to(self.output).as_posix(): n for p, n in self.step_only.items()}
         actual = {}
         for p in sorted(self.output.rglob("*")):
             if p.is_file() and p.suffix.lower() in (".step", ".stl"):
                 rel = p.relative_to(self.output).as_posix()
                 kind = p.suffix.lower().lstrip(".")
                 paired_stl = p.with_suffix(".stl").relative_to(self.output).as_posix()
-                actual[rel] = Model(kind, tracked.get(paired_stl, -1))
+                actual[rel] = Model(kind, separate.get(rel, tracked.get(paired_stl, -1)))
         try:
             validate_geometry_inventory(self.target, actual)
             if set(tracked) != {k for k, v in intended.items() if v.kind == "stl"}:
@@ -352,8 +453,10 @@ def main():
     build = Build(args.target, args.scratch.resolve(), args.output.resolve(), revision, run_id, bool(dirty))
     if build.spec.family_script:
         build.family()
+    elif args.target in MACRO9_PARTS:
+        build.macro9()
     else:
-        getattr(build, args.target)()
+        getattr(build, args.target.replace("-", "_"))()
     build.finish()
 
 
