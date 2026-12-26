@@ -1,0 +1,47 @@
+{
+  "added_material": {
+    "adaptive_volume_mm3": 0,
+    "edges": 0,
+    "faces": 0,
+    "solids": 0,
+    "valid": true,
+    "vertices": 0
+  },
+  "bounds_mm": [
+    -136.5,
+    -96.5,
+    -2,
+    -117.5,
+    -77.5,
+    25
+  ],
+  "cell": "X02Y01",
+  "clip_after": {
+    "adaptive_volume_mm3": 8125.960144175476,
+    "edges": 18,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "vertices": 12
+  },
+  "clip_before": {
+    "adaptive_volume_mm3": 8125.960144175591,
+    "edges": 18,
+    "faces": 8,
+    "solids": 1,
+    "valid": true,
+    "vertices": 12
+  },
+  "missing_material": {
+    "adaptive_volume_mm3": 0,
+    "edges": 0,
+    "faces": 0,
+    "solids": 0,
+    "valid": true,
+    "vertices": 0
+  },
+  "plan_sha256": "06e2861aa9dc176c91dc4ef17c1fcc50029a5334da5eb9865de88278974b2351",
+  "scope": "one exact native spatial cell only; no whole-body equivalence or old gate override",
+  "source_pair_sha256": "09301dbf1abeb473e7d0d97b80b516af4d3eb9a6a82f0defe44f55540d4049c5",
+  "status": "partition_pass"
+}

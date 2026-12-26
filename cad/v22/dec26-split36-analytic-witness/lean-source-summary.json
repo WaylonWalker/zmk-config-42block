@@ -1,0 +1,199 @@
+{
+  "actual_cell_paired_hits": 162,
+  "actual_total_intersection_events": {
+    "after": 340,
+    "before": 340
+  },
+  "audited_rays": 47,
+  "counts": {
+    "witness_agrees": 47
+  },
+  "expected_rays": 47,
+  "finite_witness_complete": true,
+  "full_actual_witness_json_sha256": "0439bcf90f44df7924a78d1f5527b33d0eae7d687eee522f23e7759b0856547d",
+  "marker_control_intervals": [
+    {
+      "after": [
+        [
+          0.0,
+          3.3499999999999996
+        ]
+      ],
+      "before": [
+        [
+          0.0,
+          3.3499999999999996
+        ]
+      ],
+      "ray_id": "z_marker_+0.000_+0.000"
+    },
+    {
+      "after": [
+        [
+          0.0,
+          3.3499999999999996
+        ]
+      ],
+      "before": [
+        [
+          0.0,
+          3.3499999999999996
+        ]
+      ],
+      "ray_id": "z_marker_+0.015_+0.000"
+    },
+    {
+      "after": [
+        [
+          0.0,
+          3.3499999999999996
+        ]
+      ],
+      "before": [
+        [
+          0.0,
+          3.3499999999999996
+        ]
+      ],
+      "ray_id": "z_marker_-0.015_+0.000"
+    },
+    {
+      "after": [
+        [
+          0.0,
+          2.3499999999999996
+        ],
+        [
+          2.55,
+          3.3499999999999996
+        ]
+      ],
+      "before": [
+        [
+          0.0,
+          2.3499999999999996
+        ],
+        [
+          2.55,
+          3.3499999999999996
+        ]
+      ],
+      "ray_id": "z_marker_+0.030_+0.000"
+    },
+    {
+      "after": [
+        [
+          0.0,
+          2.3499999999999996
+        ],
+        [
+          2.55,
+          3.3499999999999996
+        ]
+      ],
+      "before": [
+        [
+          0.0,
+          2.3499999999999996
+        ],
+        [
+          2.55,
+          3.3499999999999996
+        ]
+      ],
+      "ray_id": "z_marker_-0.030_+0.000"
+    },
+    {
+      "after": [
+        [
+          0.0,
+          3.3499999999999996
+        ]
+      ],
+      "before": [
+        [
+          0.0,
+          3.3499999999999996
+        ]
+      ],
+      "ray_id": "z_marker_+0.000_+0.015"
+    },
+    {
+      "after": [
+        [
+          0.0,
+          3.3499999999999996
+        ]
+      ],
+      "before": [
+        [
+          0.0,
+          3.3499999999999996
+        ]
+      ],
+      "ray_id": "z_marker_+0.000_-0.015"
+    },
+    {
+      "after": [
+        [
+          0.0,
+          2.3499999999999996
+        ],
+        [
+          2.55,
+          3.3499999999999996
+        ]
+      ],
+      "before": [
+        [
+          0.0,
+          2.3499999999999996
+        ],
+        [
+          2.55,
+          3.3499999999999996
+        ]
+      ],
+      "ray_id": "z_marker_+0.000_+0.030"
+    },
+    {
+      "after": [
+        [
+          0.0,
+          2.3499999999999996
+        ],
+        [
+          2.55,
+          3.3499999999999996
+        ]
+      ],
+      "before": [
+        [
+          0.0,
+          2.3499999999999996
+        ],
+        [
+          2.55,
+          3.3499999999999996
+        ]
+      ],
+      "ray_id": "z_marker_+0.000_-0.030"
+    }
+  ],
+  "max_agree_endpoint_delta_mm": 6.397371521416062e-11,
+  "max_normal_vector_delta": 7.896323729566848e-11,
+  "native_face_counts": [
+    1077,
+    1077
+  ],
+  "original_strict_gate_failed": true,
+  "partition_plan_sha256": "06e2861aa9dc176c91dc4ef17c1fcc50029a5334da5eb9865de88278974b2351",
+  "raw_triangle_independent_diagnostic": "not run",
+  "sampled_face_signatures_after": 100,
+  "sampled_face_signatures_before": 100,
+  "scope": "actual direct analytic face/ray/trim witnesses at failed source cavity X03Y08; finite sample only; original strict Boolean failure preserved",
+  "source_pair_sha256": "09301dbf1abeb473e7d0d97b80b516af4d3eb9a6a82f0defe44f55540d4049c5",
+  "synthetic_unit_controls_passed": 5,
+  "trim_inventory_changed_clear_rays": 0,
+  "whole_material_accepted": false
+}

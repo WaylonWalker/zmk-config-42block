@@ -1,0 +1,12 @@
+test_duplicate_json_rejected (__main__.Tests.test_duplicate_json_rejected) ... ok
+test_fit_delta_mismatch (__main__.Tests.test_fit_delta_mismatch) ... ok
+test_fit_members_and_value_rejected (__main__.Tests.test_fit_members_and_value_rejected) ... ok
+test_lying_booleans_with_bytes (__main__.Tests.test_lying_booleans_with_bytes) ... ok
+test_missing_current_manifest_actual_report (__main__.Tests.test_missing_current_manifest_actual_report) ... ok
+test_signed_catalog_stale (__main__.Tests.test_signed_catalog_stale) ... ok
+test_wrong_revision_and_boolean (__main__.Tests.test_wrong_revision_and_boolean) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.281s
+
+OK

@@ -1,0 +1,1429 @@
+{
+  "budget": {
+    "address_space_gib_max": 3,
+    "cpu_seconds_max": 75,
+    "one_cell_per_invocation": true,
+    "parallel": false,
+    "wall_seconds_max": 90
+  },
+  "cells": [
+    {
+      "bounds_mm": [
+        -166,
+        -110,
+        -2,
+        -155.5,
+        -96.5,
+        25
+      ],
+      "id": "X00Y00",
+      "index": [
+        0,
+        0
+      ]
+    },
+    {
+      "bounds_mm": [
+        -166,
+        -96.5,
+        -2,
+        -155.5,
+        -77.5,
+        25
+      ],
+      "id": "X00Y01",
+      "index": [
+        0,
+        1
+      ]
+    },
+    {
+      "bounds_mm": [
+        -166,
+        -77.5,
+        -2,
+        -155.5,
+        -58.5,
+        25
+      ],
+      "id": "X00Y02",
+      "index": [
+        0,
+        2
+      ]
+    },
+    {
+      "bounds_mm": [
+        -166,
+        -58.5,
+        -2,
+        -155.5,
+        -39.5,
+        25
+      ],
+      "id": "X00Y03",
+      "index": [
+        0,
+        3
+      ]
+    },
+    {
+      "bounds_mm": [
+        -166,
+        -39.5,
+        -2,
+        -155.5,
+        -20.5,
+        25
+      ],
+      "id": "X00Y04",
+      "index": [
+        0,
+        4
+      ]
+    },
+    {
+      "bounds_mm": [
+        -166,
+        -20.5,
+        -2,
+        -155.5,
+        -1.5,
+        25
+      ],
+      "id": "X00Y05",
+      "index": [
+        0,
+        5
+      ]
+    },
+    {
+      "bounds_mm": [
+        -166,
+        -1.5,
+        -2,
+        -155.5,
+        17.5,
+        25
+      ],
+      "id": "X00Y06",
+      "index": [
+        0,
+        6
+      ]
+    },
+    {
+      "bounds_mm": [
+        -166,
+        17.5,
+        -2,
+        -155.5,
+        36.5,
+        25
+      ],
+      "id": "X00Y07",
+      "index": [
+        0,
+        7
+      ]
+    },
+    {
+      "bounds_mm": [
+        -166,
+        36.5,
+        -2,
+        -155.5,
+        55.5,
+        25
+      ],
+      "id": "X00Y08",
+      "index": [
+        0,
+        8
+      ]
+    },
+    {
+      "bounds_mm": [
+        -166,
+        55.5,
+        -2,
+        -155.5,
+        67,
+        25
+      ],
+      "id": "X00Y09",
+      "index": [
+        0,
+        9
+      ]
+    },
+    {
+      "bounds_mm": [
+        -155.5,
+        -110,
+        -2,
+        -136.5,
+        -96.5,
+        25
+      ],
+      "id": "X01Y00",
+      "index": [
+        1,
+        0
+      ]
+    },
+    {
+      "bounds_mm": [
+        -155.5,
+        -96.5,
+        -2,
+        -136.5,
+        -77.5,
+        25
+      ],
+      "id": "X01Y01",
+      "index": [
+        1,
+        1
+      ]
+    },
+    {
+      "bounds_mm": [
+        -155.5,
+        -77.5,
+        -2,
+        -136.5,
+        -58.5,
+        25
+      ],
+      "id": "X01Y02",
+      "index": [
+        1,
+        2
+      ]
+    },
+    {
+      "bounds_mm": [
+        -155.5,
+        -58.5,
+        -2,
+        -136.5,
+        -39.5,
+        25
+      ],
+      "id": "X01Y03",
+      "index": [
+        1,
+        3
+      ]
+    },
+    {
+      "bounds_mm": [
+        -155.5,
+        -39.5,
+        -2,
+        -136.5,
+        -20.5,
+        25
+      ],
+      "id": "X01Y04",
+      "index": [
+        1,
+        4
+      ]
+    },
+    {
+      "bounds_mm": [
+        -155.5,
+        -20.5,
+        -2,
+        -136.5,
+        -1.5,
+        25
+      ],
+      "id": "X01Y05",
+      "index": [
+        1,
+        5
+      ]
+    },
+    {
+      "bounds_mm": [
+        -155.5,
+        -1.5,
+        -2,
+        -136.5,
+        17.5,
+        25
+      ],
+      "id": "X01Y06",
+      "index": [
+        1,
+        6
+      ]
+    },
+    {
+      "bounds_mm": [
+        -155.5,
+        17.5,
+        -2,
+        -136.5,
+        36.5,
+        25
+      ],
+      "id": "X01Y07",
+      "index": [
+        1,
+        7
+      ]
+    },
+    {
+      "bounds_mm": [
+        -155.5,
+        36.5,
+        -2,
+        -136.5,
+        55.5,
+        25
+      ],
+      "id": "X01Y08",
+      "index": [
+        1,
+        8
+      ]
+    },
+    {
+      "bounds_mm": [
+        -155.5,
+        55.5,
+        -2,
+        -136.5,
+        67,
+        25
+      ],
+      "id": "X01Y09",
+      "index": [
+        1,
+        9
+      ]
+    },
+    {
+      "bounds_mm": [
+        -136.5,
+        -110,
+        -2,
+        -117.5,
+        -96.5,
+        25
+      ],
+      "id": "X02Y00",
+      "index": [
+        2,
+        0
+      ]
+    },
+    {
+      "bounds_mm": [
+        -136.5,
+        -96.5,
+        -2,
+        -117.5,
+        -77.5,
+        25
+      ],
+      "id": "X02Y01",
+      "index": [
+        2,
+        1
+      ]
+    },
+    {
+      "bounds_mm": [
+        -136.5,
+        -77.5,
+        -2,
+        -117.5,
+        -58.5,
+        25
+      ],
+      "id": "X02Y02",
+      "index": [
+        2,
+        2
+      ]
+    },
+    {
+      "bounds_mm": [
+        -136.5,
+        -58.5,
+        -2,
+        -117.5,
+        -39.5,
+        25
+      ],
+      "id": "X02Y03",
+      "index": [
+        2,
+        3
+      ]
+    },
+    {
+      "bounds_mm": [
+        -136.5,
+        -39.5,
+        -2,
+        -117.5,
+        -20.5,
+        25
+      ],
+      "id": "X02Y04",
+      "index": [
+        2,
+        4
+      ]
+    },
+    {
+      "bounds_mm": [
+        -136.5,
+        -20.5,
+        -2,
+        -117.5,
+        -1.5,
+        25
+      ],
+      "id": "X02Y05",
+      "index": [
+        2,
+        5
+      ]
+    },
+    {
+      "bounds_mm": [
+        -136.5,
+        -1.5,
+        -2,
+        -117.5,
+        17.5,
+        25
+      ],
+      "id": "X02Y06",
+      "index": [
+        2,
+        6
+      ]
+    },
+    {
+      "bounds_mm": [
+        -136.5,
+        17.5,
+        -2,
+        -117.5,
+        36.5,
+        25
+      ],
+      "id": "X02Y07",
+      "index": [
+        2,
+        7
+      ]
+    },
+    {
+      "bounds_mm": [
+        -136.5,
+        36.5,
+        -2,
+        -117.5,
+        55.5,
+        25
+      ],
+      "id": "X02Y08",
+      "index": [
+        2,
+        8
+      ]
+    },
+    {
+      "bounds_mm": [
+        -136.5,
+        55.5,
+        -2,
+        -117.5,
+        67,
+        25
+      ],
+      "id": "X02Y09",
+      "index": [
+        2,
+        9
+      ]
+    },
+    {
+      "bounds_mm": [
+        -117.5,
+        -110,
+        -2,
+        -98.5,
+        -96.5,
+        25
+      ],
+      "id": "X03Y00",
+      "index": [
+        3,
+        0
+      ]
+    },
+    {
+      "bounds_mm": [
+        -117.5,
+        -96.5,
+        -2,
+        -98.5,
+        -77.5,
+        25
+      ],
+      "id": "X03Y01",
+      "index": [
+        3,
+        1
+      ]
+    },
+    {
+      "bounds_mm": [
+        -117.5,
+        -77.5,
+        -2,
+        -98.5,
+        -58.5,
+        25
+      ],
+      "id": "X03Y02",
+      "index": [
+        3,
+        2
+      ]
+    },
+    {
+      "bounds_mm": [
+        -117.5,
+        -58.5,
+        -2,
+        -98.5,
+        -39.5,
+        25
+      ],
+      "id": "X03Y03",
+      "index": [
+        3,
+        3
+      ]
+    },
+    {
+      "bounds_mm": [
+        -117.5,
+        -39.5,
+        -2,
+        -98.5,
+        -20.5,
+        25
+      ],
+      "id": "X03Y04",
+      "index": [
+        3,
+        4
+      ]
+    },
+    {
+      "bounds_mm": [
+        -117.5,
+        -20.5,
+        -2,
+        -98.5,
+        -1.5,
+        25
+      ],
+      "id": "X03Y05",
+      "index": [
+        3,
+        5
+      ]
+    },
+    {
+      "bounds_mm": [
+        -117.5,
+        -1.5,
+        -2,
+        -98.5,
+        17.5,
+        25
+      ],
+      "id": "X03Y06",
+      "index": [
+        3,
+        6
+      ]
+    },
+    {
+      "bounds_mm": [
+        -117.5,
+        17.5,
+        -2,
+        -98.5,
+        36.5,
+        25
+      ],
+      "id": "X03Y07",
+      "index": [
+        3,
+        7
+      ]
+    },
+    {
+      "bounds_mm": [
+        -117.5,
+        36.5,
+        -2,
+        -98.5,
+        55.5,
+        25
+      ],
+      "id": "X03Y08",
+      "index": [
+        3,
+        8
+      ]
+    },
+    {
+      "bounds_mm": [
+        -117.5,
+        55.5,
+        -2,
+        -98.5,
+        67,
+        25
+      ],
+      "id": "X03Y09",
+      "index": [
+        3,
+        9
+      ]
+    },
+    {
+      "bounds_mm": [
+        -98.5,
+        -110,
+        -2,
+        -79.5,
+        -96.5,
+        25
+      ],
+      "id": "X04Y00",
+      "index": [
+        4,
+        0
+      ]
+    },
+    {
+      "bounds_mm": [
+        -98.5,
+        -96.5,
+        -2,
+        -79.5,
+        -77.5,
+        25
+      ],
+      "id": "X04Y01",
+      "index": [
+        4,
+        1
+      ]
+    },
+    {
+      "bounds_mm": [
+        -98.5,
+        -77.5,
+        -2,
+        -79.5,
+        -58.5,
+        25
+      ],
+      "id": "X04Y02",
+      "index": [
+        4,
+        2
+      ]
+    },
+    {
+      "bounds_mm": [
+        -98.5,
+        -58.5,
+        -2,
+        -79.5,
+        -39.5,
+        25
+      ],
+      "id": "X04Y03",
+      "index": [
+        4,
+        3
+      ]
+    },
+    {
+      "bounds_mm": [
+        -98.5,
+        -39.5,
+        -2,
+        -79.5,
+        -20.5,
+        25
+      ],
+      "id": "X04Y04",
+      "index": [
+        4,
+        4
+      ]
+    },
+    {
+      "bounds_mm": [
+        -98.5,
+        -20.5,
+        -2,
+        -79.5,
+        -1.5,
+        25
+      ],
+      "id": "X04Y05",
+      "index": [
+        4,
+        5
+      ]
+    },
+    {
+      "bounds_mm": [
+        -98.5,
+        -1.5,
+        -2,
+        -79.5,
+        17.5,
+        25
+      ],
+      "id": "X04Y06",
+      "index": [
+        4,
+        6
+      ]
+    },
+    {
+      "bounds_mm": [
+        -98.5,
+        17.5,
+        -2,
+        -79.5,
+        36.5,
+        25
+      ],
+      "id": "X04Y07",
+      "index": [
+        4,
+        7
+      ]
+    },
+    {
+      "bounds_mm": [
+        -98.5,
+        36.5,
+        -2,
+        -79.5,
+        55.5,
+        25
+      ],
+      "id": "X04Y08",
+      "index": [
+        4,
+        8
+      ]
+    },
+    {
+      "bounds_mm": [
+        -98.5,
+        55.5,
+        -2,
+        -79.5,
+        67,
+        25
+      ],
+      "id": "X04Y09",
+      "index": [
+        4,
+        9
+      ]
+    },
+    {
+      "bounds_mm": [
+        -79.5,
+        -110,
+        -2,
+        -60.5,
+        -96.5,
+        25
+      ],
+      "id": "X05Y00",
+      "index": [
+        5,
+        0
+      ]
+    },
+    {
+      "bounds_mm": [
+        -79.5,
+        -96.5,
+        -2,
+        -60.5,
+        -77.5,
+        25
+      ],
+      "id": "X05Y01",
+      "index": [
+        5,
+        1
+      ]
+    },
+    {
+      "bounds_mm": [
+        -79.5,
+        -77.5,
+        -2,
+        -60.5,
+        -58.5,
+        25
+      ],
+      "id": "X05Y02",
+      "index": [
+        5,
+        2
+      ]
+    },
+    {
+      "bounds_mm": [
+        -79.5,
+        -58.5,
+        -2,
+        -60.5,
+        -39.5,
+        25
+      ],
+      "id": "X05Y03",
+      "index": [
+        5,
+        3
+      ]
+    },
+    {
+      "bounds_mm": [
+        -79.5,
+        -39.5,
+        -2,
+        -60.5,
+        -20.5,
+        25
+      ],
+      "id": "X05Y04",
+      "index": [
+        5,
+        4
+      ]
+    },
+    {
+      "bounds_mm": [
+        -79.5,
+        -20.5,
+        -2,
+        -60.5,
+        -1.5,
+        25
+      ],
+      "id": "X05Y05",
+      "index": [
+        5,
+        5
+      ]
+    },
+    {
+      "bounds_mm": [
+        -79.5,
+        -1.5,
+        -2,
+        -60.5,
+        17.5,
+        25
+      ],
+      "id": "X05Y06",
+      "index": [
+        5,
+        6
+      ]
+    },
+    {
+      "bounds_mm": [
+        -79.5,
+        17.5,
+        -2,
+        -60.5,
+        36.5,
+        25
+      ],
+      "id": "X05Y07",
+      "index": [
+        5,
+        7
+      ]
+    },
+    {
+      "bounds_mm": [
+        -79.5,
+        36.5,
+        -2,
+        -60.5,
+        55.5,
+        25
+      ],
+      "id": "X05Y08",
+      "index": [
+        5,
+        8
+      ]
+    },
+    {
+      "bounds_mm": [
+        -79.5,
+        55.5,
+        -2,
+        -60.5,
+        67,
+        25
+      ],
+      "id": "X05Y09",
+      "index": [
+        5,
+        9
+      ]
+    },
+    {
+      "bounds_mm": [
+        -60.5,
+        -110,
+        -2,
+        -41.5,
+        -96.5,
+        25
+      ],
+      "id": "X06Y00",
+      "index": [
+        6,
+        0
+      ]
+    },
+    {
+      "bounds_mm": [
+        -60.5,
+        -96.5,
+        -2,
+        -41.5,
+        -77.5,
+        25
+      ],
+      "id": "X06Y01",
+      "index": [
+        6,
+        1
+      ]
+    },
+    {
+      "bounds_mm": [
+        -60.5,
+        -77.5,
+        -2,
+        -41.5,
+        -58.5,
+        25
+      ],
+      "id": "X06Y02",
+      "index": [
+        6,
+        2
+      ]
+    },
+    {
+      "bounds_mm": [
+        -60.5,
+        -58.5,
+        -2,
+        -41.5,
+        -39.5,
+        25
+      ],
+      "id": "X06Y03",
+      "index": [
+        6,
+        3
+      ]
+    },
+    {
+      "bounds_mm": [
+        -60.5,
+        -39.5,
+        -2,
+        -41.5,
+        -20.5,
+        25
+      ],
+      "id": "X06Y04",
+      "index": [
+        6,
+        4
+      ]
+    },
+    {
+      "bounds_mm": [
+        -60.5,
+        -20.5,
+        -2,
+        -41.5,
+        -1.5,
+        25
+      ],
+      "id": "X06Y05",
+      "index": [
+        6,
+        5
+      ]
+    },
+    {
+      "bounds_mm": [
+        -60.5,
+        -1.5,
+        -2,
+        -41.5,
+        17.5,
+        25
+      ],
+      "id": "X06Y06",
+      "index": [
+        6,
+        6
+      ]
+    },
+    {
+      "bounds_mm": [
+        -60.5,
+        17.5,
+        -2,
+        -41.5,
+        36.5,
+        25
+      ],
+      "id": "X06Y07",
+      "index": [
+        6,
+        7
+      ]
+    },
+    {
+      "bounds_mm": [
+        -60.5,
+        36.5,
+        -2,
+        -41.5,
+        55.5,
+        25
+      ],
+      "id": "X06Y08",
+      "index": [
+        6,
+        8
+      ]
+    },
+    {
+      "bounds_mm": [
+        -60.5,
+        55.5,
+        -2,
+        -41.5,
+        67,
+        25
+      ],
+      "id": "X06Y09",
+      "index": [
+        6,
+        9
+      ]
+    },
+    {
+      "bounds_mm": [
+        -41.5,
+        -110,
+        -2,
+        -34,
+        -96.5,
+        25
+      ],
+      "id": "X07Y00",
+      "index": [
+        7,
+        0
+      ]
+    },
+    {
+      "bounds_mm": [
+        -41.5,
+        -96.5,
+        -2,
+        -34,
+        -77.5,
+        25
+      ],
+      "id": "X07Y01",
+      "index": [
+        7,
+        1
+      ]
+    },
+    {
+      "bounds_mm": [
+        -41.5,
+        -77.5,
+        -2,
+        -34,
+        -58.5,
+        25
+      ],
+      "id": "X07Y02",
+      "index": [
+        7,
+        2
+      ]
+    },
+    {
+      "bounds_mm": [
+        -41.5,
+        -58.5,
+        -2,
+        -34,
+        -39.5,
+        25
+      ],
+      "id": "X07Y03",
+      "index": [
+        7,
+        3
+      ]
+    },
+    {
+      "bounds_mm": [
+        -41.5,
+        -39.5,
+        -2,
+        -34,
+        -20.5,
+        25
+      ],
+      "id": "X07Y04",
+      "index": [
+        7,
+        4
+      ]
+    },
+    {
+      "bounds_mm": [
+        -41.5,
+        -20.5,
+        -2,
+        -34,
+        -1.5,
+        25
+      ],
+      "id": "X07Y05",
+      "index": [
+        7,
+        5
+      ]
+    },
+    {
+      "bounds_mm": [
+        -41.5,
+        -1.5,
+        -2,
+        -34,
+        17.5,
+        25
+      ],
+      "id": "X07Y06",
+      "index": [
+        7,
+        6
+      ]
+    },
+    {
+      "bounds_mm": [
+        -41.5,
+        17.5,
+        -2,
+        -34,
+        36.5,
+        25
+      ],
+      "id": "X07Y07",
+      "index": [
+        7,
+        7
+      ]
+    },
+    {
+      "bounds_mm": [
+        -41.5,
+        36.5,
+        -2,
+        -34,
+        55.5,
+        25
+      ],
+      "id": "X07Y08",
+      "index": [
+        7,
+        8
+      ]
+    },
+    {
+      "bounds_mm": [
+        -41.5,
+        55.5,
+        -2,
+        -34,
+        67,
+        25
+      ],
+      "id": "X07Y09",
+      "index": [
+        7,
+        9
+      ]
+    }
+  ],
+  "complete": false,
+  "cover_bounds_mm": [
+    -166,
+    -110,
+    -2,
+    -34,
+    67,
+    25
+  ],
+  "first_bounded_control_cell": "X02Y01",
+  "gate": {
+    "aggregate_adaptive_abs_limit_mm3": 0.001,
+    "bounds_limit_mm": 0.0001,
+    "fixed_adaptive_tolerance": 1e-08,
+    "native_directional_material": "valid exact empty solids/faces/edges both directions in every cell",
+    "no_old_gate_override": true
+  },
+  "grid": {
+    "pitch_mm": 19,
+    "source_anchor_key": "r0c2",
+    "x_planes_mm": [
+      -166,
+      -155.5,
+      -136.5,
+      -117.5,
+      -98.5,
+      -79.5,
+      -60.5,
+      -41.5,
+      -34
+    ],
+    "y_planes_mm": [
+      -110,
+      -96.5,
+      -77.5,
+      -58.5,
+      -39.5,
+      -20.5,
+      -1.5,
+      17.5,
+      36.5,
+      55.5,
+      67
+    ],
+    "z_planes_mm": [
+      -2,
+      25
+    ]
+  },
+  "guard_plan": {
+    "native_source_cavity": "for each of six exact posed V9a negative: intersect both actual bodies with clipped native tool, exact directional material difference; do not use guessed proxy cavity or roof",
+    "retained_source_markers": [
+      {
+        "expected_mm3": 0.0004908738521234632,
+        "index": 1,
+        "marker_radius_mm": 0.025,
+        "marker_world_xy": [
+          -108.63499999999999,
+          49.809999999999995
+        ],
+        "marker_z_mm": [
+          2.35,
+          2.6
+        ],
+        "pose": [
+          -107.99999999999999,
+          45.99999999999999,
+          0
+        ],
+        "source_id": "r2c2",
+        "source_tool": "actual committed lower-native-clipped.step at exact independent left pose"
+      },
+      {
+        "expected_mm3": 0.0004908738521234632,
+        "index": 2,
+        "marker_radius_mm": 0.025,
+        "marker_world_xy": [
+          -127.63499999999999,
+          45.81
+        ],
+        "marker_z_mm": [
+          2.35,
+          2.6
+        ],
+        "pose": [
+          -126.99999999999999,
+          42.0,
+          0
+        ],
+        "source_id": "r2c3",
+        "source_tool": "actual committed lower-native-clipped.step at exact independent left pose"
+      },
+      {
+        "expected_mm3": 0.0004908738521234632,
+        "index": 3,
+        "marker_radius_mm": 0.025,
+        "marker_world_xy": [
+          -89.635,
+          41.809999999999995
+        ],
+        "marker_z_mm": [
+          2.35,
+          2.6
+        ],
+        "pose": [
+          -89.0,
+          37.99999999999999,
+          0
+        ],
+        "source_id": "r2c1",
+        "source_tool": "actual committed lower-native-clipped.step at exact independent left pose"
+      },
+      {
+        "expected_mm3": 0.0004908738521234632,
+        "index": 4,
+        "marker_radius_mm": 0.025,
+        "marker_world_xy": [
+          -70.635,
+          41.81
+        ],
+        "marker_z_mm": [
+          2.35,
+          2.6
+        ],
+        "pose": [
+          -70.0,
+          38.0,
+          0
+        ],
+        "source_id": "r2c0",
+        "source_tool": "actual committed lower-native-clipped.step at exact independent left pose"
+      },
+      {
+        "expected_mm3": 0.0004908738521235286,
+        "index": 5,
+        "marker_radius_mm": 0.025,
+        "marker_world_xy": [
+          -146.635,
+          31.80999999999999
+        ],
+        "marker_z_mm": [
+          2.35,
+          2.6
+        ],
+        "pose": [
+          -146.0,
+          27.999999999999993,
+          0
+        ],
+        "source_id": "r2c4",
+        "source_tool": "actual committed lower-native-clipped.step at exact independent left pose"
+      },
+      {
+        "expected_mm3": 0.0004908738521234733,
+        "index": 6,
+        "marker_radius_mm": 0.025,
+        "marker_world_xy": [
+          -108.635,
+          30.80999999999999
+        ],
+        "marker_z_mm": [
+          2.35,
+          2.6
+        ],
+        "pose": [
+          -108.0,
+          26.999999999999993,
+          0
+        ],
+        "source_id": "r1c2",
+        "source_tool": "actual committed lower-native-clipped.step at exact independent left pose"
+      }
+    ],
+    "source_complete_inner_strip": "committed guard_tool with actual split layout parameters; compare exact directional native material, no invented geometry",
+    "source_rounded_upper_well_and_rim": "exact prep well-tool/rim-tool mapped to source left hand. Compare material both ways, include existing original roof/top transition as represented by actual source-negative volume, not missing future electronics roof"
+  },
+  "observed_native_bounds": {
+    "after": [
+      -164.0000001000001,
+      -108.00000010000004,
+      -1.0004092903793662e-07,
+      -35.16344838624999,
+      65.7800001,
+      23.000000100000474
+    ],
+    "before": [
+      -164.0000001000001,
+      -108.00000010000004,
+      -1.0000000266453525e-07,
+      -35.16344838624999,
+      65.7800001,
+      23.000000100000474
+    ]
+  },
+  "original_failed_default_volume_gate_preserved": true,
+  "original_volumes": {
+    "after": {
+      "adaptive_1e-6": 304516.59824846813,
+      "adaptive_1e-8": 304516.605559778,
+      "default": 304516.32902825315
+    },
+    "before": {
+      "adaptive_1e-6": 304516.5982617235,
+      "adaptive_1e-8": 304516.60553283215,
+      "default": 304516.1589169748
+    }
+  },
+  "pair_archive_sha256": "09301dbf1abeb473e7d0d97b80b516af4d3eb9a6a82f0defe44f55540d4049c5",
+  "prep_archive_sha256": "2eebc32c109e94f247f602aa25176e5afcf01f93566443d2fbcfb2be266e5932",
+  "schema_version": 1,
+  "scope": "complete spatial cover of actual six-cut preexport BREP + delivered STEP; no final physical or whole-material claim until all partition/guard gates pass",
+  "source_commit": "292068269377e65fe2867020d0273df28f8c79d2",
+  "source_digest": "0114ef866fce02d0d7aff636c6b6ff380fb9fa4ac74318eff362749de0c2260c",
+  "source_files": {
+    "six-before-export.brep": "bd180f7c965e83eb7fafd186802d6edbb8ec30e09f03d9eae1d04e324fff62c0",
+    "six-delivered.step": "11a1c306885e6433eb2cc29ad68f4083d37e8e231b972dd525b7300712de6041"
+  },
+  "source_prep_manifest_sha256": "2c08124be369ecfd977a87079ce8e15e87997a3b1940cd66b7e8328eb16a24dd"
+}
