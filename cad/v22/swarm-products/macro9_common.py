@@ -129,37 +129,97 @@ def screw_envelope(x, y, hardware=HARDWARE):
     return screw(BATTERY_DATUM, hardware).translate((x, y - BATTERY_DATUM.screw_y, 0))
 
 
+def export_raw_stl(path, shape):
+    require(shape.exportStl(str(path), 0.025, 0.1), f"STL export: {path.name}")
+    raw = audit_raw(path)
+    links = audit_vertex_links(path, expected_components=1)
+    require(raw["topology_pass"] and links["passed"], f"Raw mesh failed: {path.name}: {raw}, {links}")
+    links.pop("input")
+    return raw, links
+
+
+def sha256_file(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
 def deliver_part(output, name, shape, marker_offset=None):
-    """Export assembly-world STEP and unmodified kernel STL at print Z0."""
+    """Export assembly-world STEP and direct raw STLs in both poses."""
     print(f"Export and audit {name}", flush=True)
     single_solid(shape, name)
     step = output / f"{name}.step"
     stl = output / f"{name}-RAW.stl"
+    world_stl = output / f"{name}-WORLD-RAW.stl"
     cq.exporters.export(shape, str(step))
     delivered = single_solid(cq.importers.importStep(str(step)).val(), name)
     delta = abs(delivered.Volume() - shape.Volume())
     require(delta < 1e-4, f"{name}: STEP changed volume by {delta} mm³")
     print_shape = shape.translate((0, 0, -shape.BoundingBox().zmin))
-    require(print_shape.exportStl(str(stl), 0.025, 0.1), f"STL export: {name}")
-    raw = audit_raw(stl)
-    links = audit_vertex_links(stl, expected_components=1)
-    require(raw["topology_pass"] and links["passed"], f"Raw mesh failed: {name}: {raw}, {links}")
-    links.pop("input")
-    with step.open("rb") as stream:
-        step_sha256 = hashlib.file_digest(stream, "sha256").hexdigest()
+    raw, links = export_raw_stl(stl, print_shape)
+    world_raw, world_links = export_raw_stl(world_stl, shape)
     report = {
         "step": step.name,
-        "step_sha256": step_sha256,
+        "step_sha256": sha256_file(step),
         "step_bounds_mm": bounds(delivered),
         "step_volume_mm3": delivered.Volume(),
         "step_roundtrip_volume_delta_mm3": delta,
         "raw_stl": stl.name,
+        "raw_stl_sha256": links["sha256"],
         "raw_topology": raw,
         "raw_vertex_links": links,
+        "world_raw_stl": world_stl.name,
+        "world_raw_stl_sha256": world_links["sha256"],
+        "world_raw_topology": world_raw,
+        "world_raw_vertex_links": world_links,
     }
     if marker_offset is not None:
         report["retained_v9a_markers"] = marker_audit(delivered, marker_offset)
     return report
+
+
+def deliver_housing_assembly(output, housing_parts):
+    """Combine audited, named housing STEP parts at their existing world poses."""
+    print("Export and reopen mechanical housing assembly", flush=True)
+    title = "Macro9 mechanical housing assembly"
+    path = output / "mechanical-housing-assembly.step"
+    assembly = cq.Assembly(name=title)
+    for name, evidence in housing_parts.items():
+        shape = cq.importers.importStep(str(output / evidence["step"])).val()
+        assembly.add(single_solid(shape, name), name=name)
+
+    assembly.export(str(path))
+    reopened = cq.Assembly.importStep(str(path))
+    children = {child.name: child for child in reopened.children}
+    require(reopened.name == title, "Housing STEP lost the mechanical assembly name")
+    require(len(reopened.children) == len(housing_parts) and children.keys() == housing_parts.keys(),
+            "Reopened housing STEP has unexpected part names or count")
+    whole = reopened.toCompound()
+    solid_count = len(whole.Solids())
+    require(whole.isValid() and solid_count == len(housing_parts),
+            f"Reopened housing STEP has {solid_count} solids, expected {len(housing_parts)} valid solids")
+
+    reopened_parts = {}
+    for name, evidence in housing_parts.items():
+        actual = single_solid(children[name].toCompound().moved(reopened.loc), name)
+        bbox = bounds(actual)
+        error = max(abs(a - b) for a, b in zip(bbox, evidence["step_bounds_mm"], strict=True))
+        delta = abs(actual.Volume() - evidence["step_volume_mm3"])
+        require(error < 1e-6 and delta < 1e-4, f"{name}: housing STEP changed part bounds or volume")
+        reopened_parts[name] = {
+            "bounds_mm": bbox,
+            "volume_mm3": actual.Volume(),
+            "max_bounds_delta_mm": error,
+            "volume_delta_mm3": delta,
+        }
+    return {
+        "scope": "Mechanical housing subassembly only in nominal installed pose",
+        "excluded": ["controller", "fasteners", "battery", "wiring", "switches", "barrier envelope"],
+        "step": path.name,
+        "step_sha256": sha256_file(path),
+        "expected_solids": len(housing_parts),
+        "reopened_solids": solid_count,
+        "reopened_parts": reopened_parts,
+    }
 
 
 def write_audit(output, report):

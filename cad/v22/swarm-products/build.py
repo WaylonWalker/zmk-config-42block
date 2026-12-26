@@ -40,6 +40,7 @@ def main():
         "cadquery_ocp": version("cadquery-ocp"),
         "step_pose": "assembly-world",
         "raw_stl_pose": "same XY and orientation as STEP, minimum Z normalized to 0",
+        "world_raw_stl_pose": "assembly-world, same pose as the part STEP",
         "raw_stl_tessellation": {"linear_deflection": 0.025, "angular_deflection_rad": 0.1, "relative": True},
         **report,
     })
