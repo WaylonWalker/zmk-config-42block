@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Compact label historical engineering diagnostic only",
+  "type": "object",
+  "required": ["schema_version","scope","inspection_snapshot","source_hashes","archive_sha256","parts","current_native_parts_added","current_fit_assemblies_added","released_parts_added","unresolved"],
+  "properties": {
+    "schema_version": {"const":1},
+    "scope": {"const":"historical_compact_engineering_diagnostic_only"},
+    "inspection_snapshot": {"const":"88043f6b2a4048cebbdfbab2e7b7a0cf70fe7db2"},
+    "archive_sha256": {"const":"d19458d94628a40b77865fde3fde39495d38c1a93f1fbfaf4675ebaeecbe5248"},
+    "source_hashes": {"type":"object","additionalProperties":{"type":"string","pattern":"^[0-9a-f]{64}$"}},
+    "current_native_parts_added":{"const":0},
+    "current_fit_assemblies_added":{"const":0},
+    "released_parts_added":{"const":0},
+    "unresolved":{"type":"array","minItems":1,"items":{"type":"string"}},
+    "parts":{
+      "type":"object",
+      "required":["TMK-9005-R02","TMK-9006-R04"],
+      "additionalProperties":false,
+      "properties":{
+        "TMK-9005-R02":{"allOf":[{"$ref":"#/$defs/historicalPart"},{"properties":{"part_number":{"const":"TMK-9005"},"revision":{"const":"R02"},"actual_printed_lines":{"const":["9005","R02","N25"]},"fit_semantics":{"required":["absolute_mm","signed_delta_mm","unit_on_part"],"properties":{"absolute_mm":{"const":0.25},"signed_delta_mm":{"const":0},"unit_on_part":{"const":false}}}}}]},
+        "TMK-9006-R04":{"allOf":[{"$ref":"#/$defs/historicalPart"},{"properties":{"part_number":{"const":"TMK-9006"},"revision":{"const":"R04"},"actual_printed_lines":{"const":["9006","R04"]},"fit_semantics":{"required":["absolute_mm","signed_delta_mm","printed_token"],"properties":{"absolute_mm":{"type":"null"},"signed_delta_mm":{"type":"null"},"printed_token":{"type":"null"}}}}}]}
+      }
+    }
+  },
+  "additionalProperties":false,
+  "$defs":{
+    "artifact":{"type":"object","required":["path","sha256","bytes"],"properties":{"path":{"type":"string","pattern":"^proof/TMK-900[56]-R0[24]-compact\\.(step|stl)$"},"sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},"bytes":{"type":"integer","minimum":1}},"additionalProperties":false},
+    "historicalPart":{
+      "type":"object",
+      "required":["part_number","revision","actual_printed_lines","fit_semantics","native_artifacts","original_label_audit_sha256","archive_source_sha256","independent_raw","native_section","original_guard_audit","historical_compact_mark_verified","current_catalog_build","producer_commit","release","general_label_gate_rejection","general_signed_gate_rejection","scope"],
+      "properties":{
+        "historical_compact_mark_verified":{"const":true},
+        "current_catalog_build":{"const":false},
+        "producer_commit":{"type":"null"},
+        "release":{"const":false},
+        "general_label_gate_rejection":{"type":"string","minLength":1},
+        "general_signed_gate_rejection":{"type":["string","null"]},
+        "native_artifacts":{"type":"object","required":["step","stl"],"properties":{"step":{"$ref":"#/$defs/artifact"},"stl":{"$ref":"#/$defs/artifact"}},"additionalProperties":false},
+        "original_label_audit_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "archive_source_sha256":{"type":"string","pattern":"^[0-9a-f]{64}$"},
+        "fit_semantics":{"type":"object"},
+        "independent_raw":{"type":"object","required":["topology_pass"],"properties":{"topology_pass":{"const":true}}},
+        "native_section":{"type":"object","required":["glyph_count","layers"],"properties":{"glyph_count":{"type":"integer","minimum":7},"layers":{"type":"array","minItems":4,"maxItems":4}}},
+        "original_guard_audit":{"type":"object"},
+        "scope":{"type":"string"}
+      }
+    }
+  }
+}

@@ -1,0 +1,813 @@
+{
+  "scope": "exact lower native replay; upper and V9a marker geometry unchanged, not re-certified; nominal electrical/component fit only",
+  "dimensions_mm": [
+    92,
+    84,
+    11
+  ],
+  "raw": {
+    "lower-capture": {
+      "triangles": 17634,
+      "vertices": 8795,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 51423.94644474789,
+      "topology_pass": true
+    },
+    "bottom-cover": {
+      "triangles": 7282,
+      "vertices": 3635,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 11134.116386230926,
+      "topology_pass": true
+    },
+    "battery-door": {
+      "triangles": 4856,
+      "vertices": 2426,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 4631.030105610774,
+      "topology_pass": true
+    }
+  },
+  "static": {
+    "lower/cover": 0.0,
+    "lower/door": 0.0,
+    "lower/pack_clearance": 0.0,
+    "lower/terminal_guard": 0.0,
+    "lower/barrier": 0.0,
+    "lower/hidden_M4": 0.0,
+    "lower/service_M4": 0.0,
+    "board": {
+      "lower": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "barrier": 0.0,
+      "hidden_M4": 0.0,
+      "service_M4": 0.0
+    },
+    "male-housing": {
+      "lower": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "barrier": 0.0,
+      "hidden_M4": 0.0,
+      "service_M4": 0.0
+    },
+    "female-housing": {
+      "lower": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "barrier": 0.0,
+      "hidden_M4": 0.0,
+      "service_M4": 0.0
+    },
+    "male-metal": {
+      "lower": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "barrier": 0.0,
+      "hidden_M4": 0.0,
+      "service_M4": 0.0
+    },
+    "female-metal": {
+      "lower": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "barrier": 0.0,
+      "hidden_M4": 0.0,
+      "service_M4": 0.0
+    },
+    "core": {
+      "lower": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "barrier": 0.0,
+      "hidden_M4": 0.0,
+      "service_M4": 0.0
+    },
+    "keeper": {
+      "lower": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "barrier": 0.0,
+      "hidden_M4": 0.0,
+      "service_M4": 0.0
+    },
+    "power_holder": {
+      "lower": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "barrier": 0.0,
+      "hidden_M4": 0.0,
+      "service_M4": 0.0
+    },
+    "power_grip": {
+      "lower": 0.0,
+      "cover": 0.0,
+      "door": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "barrier": 0.0,
+      "hidden_M4": 0.0,
+      "service_M4": 0.0
+    }
+  },
+  "withdrawal": [
+    {
+      "dz": 0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -0.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -0.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -0.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -1.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -1.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -1.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -1.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -2.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -2.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -2.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -2.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -3.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -3.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -3.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -3.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -4.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -4.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -4.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -4.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -5.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -5.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -5.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -5.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -6.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -6.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -6.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -6.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -7.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -7.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -7.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -7.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -8.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -8.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -8.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -8.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -9.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -9.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -9.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -9.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -10.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -10.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -10.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -10.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -11.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -11.25,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -11.5,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -11.75,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    },
+    {
+      "dz": -12.0,
+      "base": 0.0,
+      "fixed_sled_frame": 0.0,
+      "pack_clearance": 0.0,
+      "terminal_guard": 0.0,
+      "hidden_join": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0
+    }
+  ],
+  "frame_insertion": [
+    {
+      "dz": 0,
+      "lower": 0.0
+    },
+    {
+      "dz": 0.25,
+      "lower": 0.0
+    },
+    {
+      "dz": 0.5,
+      "lower": 0.0
+    },
+    {
+      "dz": 1,
+      "lower": 0.0
+    },
+    {
+      "dz": 2,
+      "lower": 0.0
+    },
+    {
+      "dz": 4,
+      "lower": 0.0
+    },
+    {
+      "dz": 6,
+      "lower": 0.0
+    },
+    {
+      "dz": 10,
+      "lower": 0.0
+    },
+    {
+      "dz": 18,
+      "lower": 0.0
+    }
+  ],
+  "hatch_removal": [
+    {
+      "dz": 0,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "dz": -0.25,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "dz": -0.5,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "dz": -1,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "dz": -2,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "dz": -4,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "dz": -8,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    },
+    {
+      "dz": -15,
+      "base": 0.0,
+      "cover": 0.0,
+      "pack": 0.0,
+      "hidden_join": 0.0
+    }
+  ],
+  "pack_removal": [
+    {
+      "dz": 0,
+      "base": 0.0,
+      "cover": 0.0,
+      "hidden_join": 0.0,
+      "remaining_cover_screws": 0.0
+    },
+    {
+      "dz": -0.25,
+      "base": 0.0,
+      "cover": 0.0,
+      "hidden_join": 0.0,
+      "remaining_cover_screws": 0.0
+    },
+    {
+      "dz": -0.5,
+      "base": 0.0,
+      "cover": 0.0,
+      "hidden_join": 0.0,
+      "remaining_cover_screws": 0.0
+    },
+    {
+      "dz": -1,
+      "base": 0.0,
+      "cover": 0.0,
+      "hidden_join": 0.0,
+      "remaining_cover_screws": 0.0
+    },
+    {
+      "dz": -2,
+      "base": 0.0,
+      "cover": 0.0,
+      "hidden_join": 0.0,
+      "remaining_cover_screws": 0.0
+    },
+    {
+      "dz": -4,
+      "base": 0.0,
+      "cover": 0.0,
+      "hidden_join": 0.0,
+      "remaining_cover_screws": 0.0
+    },
+    {
+      "dz": -6,
+      "base": 0.0,
+      "cover": 0.0,
+      "hidden_join": 0.0,
+      "remaining_cover_screws": 0.0
+    },
+    {
+      "dz": -8,
+      "base": 0.0,
+      "cover": 0.0,
+      "hidden_join": 0.0,
+      "remaining_cover_screws": 0.0
+    },
+    {
+      "dz": -10,
+      "base": 0.0,
+      "cover": 0.0,
+      "hidden_join": 0.0,
+      "remaining_cover_screws": 0.0
+    },
+    {
+      "dz": -15,
+      "base": 0.0,
+      "cover": 0.0,
+      "hidden_join": 0.0,
+      "remaining_cover_screws": 0.0
+    }
+  ],
+  "nominal_USB_guard": {
+    "base": 0.0,
+    "cover": 0.0
+  },
+  "limits": [
+    "sampled poses not continuous sweep",
+    "upper not rebuilt",
+    "no wires/physical board/header/pouch/print fit or power qualification",
+    "actual header metal insertion intended contact",
+    "no full-case release"
+  ]
+}

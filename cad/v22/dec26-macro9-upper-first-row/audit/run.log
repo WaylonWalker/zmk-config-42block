@@ -1,0 +1,4 @@
+native cutter volume 9998.614784730413
+stock ready {'sha256': '8ddc6ba9e8241cc38a5ee670de257ee222eaba52110d2cdff1784291d0502acf', 'volume_mm3': 110338.74945644516}
+actual first 3 {'key_xy': [(-10, -19), (9, -19), (28, -19)], 'pre_cut_intersections_mm3': [1847.1632843416785, 1847.1632843416794, 1847.1632843416785], 'post_cut_intersections_mm3': [0.0, 0.0, 0.0], 'marker_expected_mm3': 0.0009817477042468104, 'marker_retained_mm3': [0.0009817477042468104, 0.0009817477042468104, 0.0009817477042468011]}
+raw {'triangles': 113984, 'vertices': 56964, 'degenerate': 0, 'boundary_edges': 0, 'nonmanifold_edges': 0, 'winding_conflict_edges': 0, 'connected_components': 1, 'mesh_signed_volume_mm3': 104799.44928421121, 'topology_pass': True, 'sha256': 'c6573b0f4282d937154aa829103ee26aee9ad97fde4d59e9bdd5f8f91ea3c9e0'}

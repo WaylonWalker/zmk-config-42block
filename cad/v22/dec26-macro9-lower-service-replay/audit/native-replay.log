@@ -1,0 +1,20 @@
+start
+base generated
+four joins complete
+five service stations complete
+capture and power cut complete
+switch modeled
+hardware modeled
+lower-capture {'triangles': 17634, 'vertices': 8795, 'degenerate': 0, 'boundary_edges': 0, 'nonmanifold_edges': 0, 'winding_conflict_edges': 0, 'connected_components': 1, 'mesh_signed_volume_mm3': 51423.94644474789, 'topology_pass': True}
+bottom-cover {'triangles': 7282, 'vertices': 3635, 'degenerate': 0, 'boundary_edges': 0, 'nonmanifold_edges': 0, 'winding_conflict_edges': 0, 'connected_components': 1, 'mesh_signed_volume_mm3': 11134.116386230926, 'topology_pass': True}
+battery-door {'triangles': 4856, 'vertices': 2426, 'degenerate': 0, 'boundary_edges': 0, 'nonmanifold_edges': 0, 'winding_conflict_edges': 0, 'connected_components': 1, 'mesh_signed_volume_mm3': 4631.030105610774, 'topology_pass': True}
+board {'lower': 0.0, 'cover': 0.0, 'door': 0.0, 'pack_clearance': 0.0, 'terminal_guard': 0.0, 'barrier': 0.0, 'hidden_M4': 0.0, 'service_M4': 0.0}
+male-housing {'lower': 0.0, 'cover': 0.0, 'door': 0.0, 'pack_clearance': 0.0, 'terminal_guard': 0.0, 'barrier': 0.0, 'hidden_M4': 0.0, 'service_M4': 0.0}
+female-housing {'lower': 0.0, 'cover': 0.0, 'door': 0.0, 'pack_clearance': 0.0, 'terminal_guard': 0.0, 'barrier': 0.0, 'hidden_M4': 0.0, 'service_M4': 0.0}
+male-metal {'lower': 0.0, 'cover': 0.0, 'door': 0.0, 'pack_clearance': 0.0, 'terminal_guard': 0.0, 'barrier': 0.0, 'hidden_M4': 0.0, 'service_M4': 0.0}
+female-metal {'lower': 0.0, 'cover': 0.0, 'door': 0.0, 'pack_clearance': 0.0, 'terminal_guard': 0.0, 'barrier': 0.0, 'hidden_M4': 0.0, 'service_M4': 0.0}
+core {'lower': 0.0, 'cover': 0.0, 'door': 0.0, 'pack_clearance': 0.0, 'terminal_guard': 0.0, 'barrier': 0.0, 'hidden_M4': 0.0, 'service_M4': 0.0}
+keeper {'lower': 0.0, 'cover': 0.0, 'door': 0.0, 'pack_clearance': 0.0, 'terminal_guard': 0.0, 'barrier': 0.0, 'hidden_M4': 0.0, 'service_M4': 0.0}
+power_holder {'lower': 0.0, 'cover': 0.0, 'door': 0.0, 'pack_clearance': 0.0, 'terminal_guard': 0.0, 'barrier': 0.0, 'hidden_M4': 0.0, 'service_M4': 0.0}
+power_grip {'lower': 0.0, 'cover': 0.0, 'door': 0.0, 'pack_clearance': 0.0, 'terminal_guard': 0.0, 'barrier': 0.0, 'hidden_M4': 0.0, 'service_M4': 0.0}
+withdrawal max 0.0 frame entry max 0.0 hatch max 0.0 pack max 0.0

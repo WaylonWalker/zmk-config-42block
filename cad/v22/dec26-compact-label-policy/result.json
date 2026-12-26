@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "scope": "historical_compact_engineering_diagnostic_only",
+  "inspection_snapshot": "88043f6b2a4048cebbdfbab2e7b7a0cf70fe7db2",
+  "source_hashes": {
+    "canonical": "edd01a49ed586dd423878432e376801df55f85874f758d49f5d71e15aff768b2",
+    "successor": "32319849cc1bec2329a9ecea808109dded0477d104438f60a07766960aeca927",
+    "catalog_tools": "d14057ce317fb0cdbcfab2c51125f26e0df15e6a75990f242f6ff5043c62ca76",
+    "runner": "a66f028874e7200d12ebd4279cde4a10d6aa1f6aacbf40460c5b0ef40fd49a98",
+    "signed": "78561d5f788365bc808edc21ff4e6c6c084d4db6be106d5703063a1bfb6bc284",
+    "raw": "621551d7ecfb20bfc4d2b5018d2a327e981104227518b99d544e6e80d8133c75",
+    "traceability": "8c132d34dde7cd2f39060dfd176c3337d66a3d408125eff7c4768b44f7228297",
+    "source": "ae9ef34220f6d83127cfd931d540ec26a11960abbdc6ffe400eb30ea5ca02dd9",
+    "archive_provenance": "a701dd7141e2d644f3d229e9847c7f26dfffca2f3903299ae97c2bb98011c229"
+  },
+  "archive_sha256": "d19458d94628a40b77865fde3fde39495d38c1a93f1fbfaf4675ebaeecbe5248",
+  "parts": {
+    "TMK-9005-R02": {
+      "part_number": "TMK-9005",
+      "revision": "R02",
+      "actual_printed_lines": [
+        "9005",
+        "R02",
+        "N25"
+      ],
+      "fit_semantics": {
+        "printed_token": "N25",
+        "decoded": "NOM / ABS 0.25 mm",
+        "absolute_mm": 0.25,
+        "signed_delta_mm": 0.0,
+        "dimension": "nominal receiving clearance",
+        "unit_on_part": false,
+        "scope": "only the exact catalog-pinned calibration pair; not broad signed format"
+      },
+      "native_artifacts": {
+        "step": {
+          "path": "proof/TMK-9005-R02-compact.step",
+          "sha256": "10d592063515327d1d1d7f8f755330ef6bc09f49a1ab184b42f53567e59abe50",
+          "bytes": 681106
+        },
+        "stl": {
+          "path": "proof/TMK-9005-R02-compact.stl",
+          "sha256": "0cf9f1ec55df17b9b69099773cb4ebc9964d912c2f29fc718ce712a84238f675",
+          "bytes": 104084
+        }
+      },
+      "original_label_audit_sha256": "5fd8e4ab00ecf6db9ee1f311f3c449447185e034852c79ae17054532dd8b7b87",
+      "archive_source_sha256": "ae9ef34220f6d83127cfd931d540ec26a11960abbdc6ffe400eb30ea5ca02dd9",
+      "independent_raw": {
+        "triangles": 2080,
+        "vertices": 1040,
+        "duplicate": 0,
+        "degenerate": 0,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "winding_conflicts": 0,
+        "components": 1,
+        "signed_volume_mm3": 6877.526583734546,
+        "downward_over_45_mm2": 1.096342000943971,
+        "near_horizontal_roof_mm2": 1.096342000943971,
+        "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+        "topology_pass": true
+      },
+      "native_section": {
+        "scope": "Exact planar BRep section witness on archived part and source-stroke layout at four depths; no regenerated solid, no full volume/guard or STEP roundtrip qualification",
+        "glyph_count": 10,
+        "layers": [
+          {
+            "z_mm": 22.45,
+            "expected_engraved": false,
+            "actual_void_mm2": 0,
+            "extra_void_mm2": 0,
+            "missing_expected_void_mm2": 0
+          },
+          {
+            "z_mm": 22.55,
+            "expected_engraved": true,
+            "actual_void_mm2": 91.95681668545075,
+            "extra_void_mm2": 0,
+            "missing_expected_void_mm2": 0
+          },
+          {
+            "z_mm": 22.75,
+            "expected_engraved": true,
+            "actual_void_mm2": 91.95681668545075,
+            "extra_void_mm2": 0,
+            "missing_expected_void_mm2": 0
+          },
+          {
+            "z_mm": 22.95,
+            "expected_engraved": true,
+            "actual_void_mm2": 91.95681668545075,
+            "extra_void_mm2": 0,
+            "missing_expected_void_mm2": 0
+          }
+        ]
+      },
+      "original_guard_audit": {
+        "overlap_mm3": {
+          "mate": 0,
+          "driver": 0,
+          "heater": 0,
+          "screw": 0,
+          "pilot": 0,
+          "insert_wall": 0,
+          "roof_shell": 0,
+          "head_access": 0,
+          "shaft": 0,
+          "bearing": 0
+        },
+        "outside_safe_removed_mm3": 0,
+        "scope": "hash-bound historical producer audit; not rerun as full native guard differential"
+      },
+      "historical_compact_mark_verified": true,
+      "current_catalog_build": false,
+      "producer_commit": null,
+      "release": false,
+      "general_label_gate_rejection": "not exact native verified label audit",
+      "general_signed_gate_rejection": "native signed nominal fit audit missing or wrong dimension/reference/delta",
+      "scope": "strictly exact historical compact engineering mark only; no same-build render, no full differential or physical qualification"
+    },
+    "TMK-9006-R04": {
+      "part_number": "TMK-9006",
+      "revision": "R04",
+      "actual_printed_lines": [
+        "9006",
+        "R04"
+      ],
+      "fit_semantics": {
+        "printed_token": null,
+        "decoded": "COMMON SIDE by signed catalog context only",
+        "absolute_mm": null,
+        "signed_delta_mm": null,
+        "unit_on_part": false,
+        "scope": "no COMMON text actually engraved; exact R02/R04 nominal pair only, tuning pair not proven"
+      },
+      "native_artifacts": {
+        "step": {
+          "path": "proof/TMK-9006-R04-compact.step",
+          "sha256": "bf7cb5e78a4b3e0651637eb17dda361a1eae8f7e909062008f9d0cba06a42b08",
+          "bytes": 424877
+        },
+        "stl": {
+          "path": "proof/TMK-9006-R04-compact.stl",
+          "sha256": "16662470ff16010ce2d6886fe7fa625be269c24d10f7762237420a17157b1ab9",
+          "bytes": 556584
+        }
+      },
+      "original_label_audit_sha256": "411346d0bb27d3a6463bdb329b84aa7c91af0bde94ba0486349afb7578abfd99",
+      "archive_source_sha256": "ae9ef34220f6d83127cfd931d540ec26a11960abbdc6ffe400eb30ea5ca02dd9",
+      "independent_raw": {
+        "triangles": 11130,
+        "vertices": 5567,
+        "duplicate": 0,
+        "degenerate": 0,
+        "boundary": 0,
+        "nonmanifold": 0,
+        "winding_conflicts": 0,
+        "components": 1,
+        "signed_volume_mm3": 6348.324455254219,
+        "downward_over_45_mm2": 4.23985203181503,
+        "near_horizontal_roof_mm2": 4.23985203181503,
+        "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+        "topology_pass": true
+      },
+      "native_section": {
+        "scope": "Exact planar BRep section witness on archived part and source-stroke layout at four depths; no regenerated solid, no full volume/guard or STEP roundtrip qualification",
+        "glyph_count": 7,
+        "layers": [
+          {
+            "z_mm": 22.45,
+            "expected_engraved": false,
+            "actual_void_mm2": 0,
+            "extra_void_mm2": 0,
+            "missing_expected_void_mm2": 0
+          },
+          {
+            "z_mm": 22.55,
+            "expected_engraved": true,
+            "actual_void_mm2": 63.84577953142348,
+            "extra_void_mm2": 0,
+            "missing_expected_void_mm2": 0
+          },
+          {
+            "z_mm": 22.75,
+            "expected_engraved": true,
+            "actual_void_mm2": 63.84577953142348,
+            "extra_void_mm2": 0,
+            "missing_expected_void_mm2": 0
+          },
+          {
+            "z_mm": 22.95,
+            "expected_engraved": true,
+            "actual_void_mm2": 63.84577953142348,
+            "extra_void_mm2": 0,
+            "missing_expected_void_mm2": 0
+          }
+        ]
+      },
+      "original_guard_audit": {
+        "overlap_mm3": {
+          "mate": 0,
+          "driver": 0,
+          "heater": 0,
+          "screw": 0,
+          "pilot": 0,
+          "insert_wall": 0,
+          "roof_shell": 0,
+          "head_access": 0,
+          "shaft": 0,
+          "bearing": 0
+        },
+        "outside_safe_removed_mm3": 0,
+        "scope": "hash-bound historical producer audit; not rerun as full native guard differential"
+      },
+      "historical_compact_mark_verified": true,
+      "current_catalog_build": false,
+      "producer_commit": null,
+      "release": false,
+      "general_label_gate_rejection": "not exact native verified label audit",
+      "general_signed_gate_rejection": null,
+      "scope": "strictly exact historical compact engineering mark only; no same-build render, no full differential or physical qualification"
+    }
+  },
+  "current_native_parts_added": 0,
+  "current_fit_assemblies_added": 0,
+  "released_parts_added": 0,
+  "unresolved": [
+    "actual producer commit was not recorded; no fabricated pin",
+    "general label native differential and STEP roundtrip contract not replayed",
+    "new same-build iso/label/underside render and fit placement missing",
+    "shared side does not physically say COMMON; contextual paired use only",
+    "N25 conveys nominal 0.25 mm by narrow pinned policy; no generic compact signed label admission",
+    "physical author approval and qualification pending"
+  ]
+}

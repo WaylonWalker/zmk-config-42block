@@ -1,0 +1,13 @@
+{
+  "source_ref": "88043f6b2a4048cebbdfbab2e7b7a0cf70fe7db2",
+  "actual_upper_found": false,
+  "historical_not_current": true,
+  "source_hashes": {
+    "cad/v22/dec25-swarm/switch-negative-v9a/assemble_negative_v9.py": "f196f6a30ad958c89efb6eb2572e8f83e56f44e5a6694e3cddd9534a76d4a882",
+    "cad/v22/dec26-macro9-compact-wireless-modular/source/compact_wireless_modular.py": "fbe78107a90c5b211be4e51b6283bd901277dfb26a50cc2388e89304aedbc445",
+    "cad/v22/dec26-macro9-compact-wireless-M4/source/compact_wireless_m4.py": "f59624012a8c6788d9661ccd7374bc975596a4887767e49e27edfa209199daa8",
+    "cad/v22/dec26-macro9-compact-wireless-service/source/compact_wireless_service_plate.py": "7c79c0fa3bff05302c7a04ebafbf8f8a51258052ee5ab552b112969d88875d36",
+    "cad/v22/dec26-compact-front-recovery/source/compact_front_recovered.py": "f2764d7df2282e6d61b32f0ae1b061da4e42460018d87ae728c102a6188ff234",
+    "cad/v22/dec26-compact-front-recovery/audit/observed-before-reset.json": "1321a38b818d5a795d0c38ae3ee3bbc610c3721362534eaa5165ae66c8b4027b"
+  }
+}

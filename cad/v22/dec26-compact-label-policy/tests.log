@@ -1,0 +1,18 @@
+test_bad_archive_hash_rejected (__main__.Tests.test_bad_archive_hash_rejected) ... ok
+test_exact_pair_context (__main__.Tests.test_exact_pair_context) ... ok
+test_executed_report_schema_and_promotion_rejection (__main__.Tests.test_executed_report_schema_and_promotion_rejection) ... ok
+test_glyph_counter_mutation_rejected (__main__.Tests.test_glyph_counter_mutation_rejected) ... ok
+test_guard_mutation_rejected (__main__.Tests.test_guard_mutation_rejected) ... ok
+test_missing_units_rejected_even_with_matching_baseline (__main__.Tests.test_missing_units_rejected_even_with_matching_baseline) ... ok
+test_new_current_assets_rejected (__main__.Tests.test_new_current_assets_rejected) ... ok
+test_other_revision_rejected (__main__.Tests.test_other_revision_rejected) ... ok
+test_printed_text_substitution_rejected (__main__.Tests.test_printed_text_substitution_rejected) ... ok
+test_producer_pin_fabrication_rejected (__main__.Tests.test_producer_pin_fabrication_rejected) ... ok
+test_release_rejected (__main__.Tests.test_release_rejected) ... ok
+test_shared_numeric_claim_rejected (__main__.Tests.test_shared_numeric_claim_rejected) ... ok
+test_signed_delta_mutation_rejected_even_with_matching_baseline (__main__.Tests.test_signed_delta_mutation_rejected_even_with_matching_baseline) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.098s
+
+OK
