@@ -11,6 +11,7 @@ const modes={
  seam:{name:'Porta John · Split stock',route:'/api/seam',gap:true,shape:true,stock:true,desc:'Three native pieces, original swept seam.',hint:'Uncut stock. Build to inspect the actual seam and exploded pieces.'},
  outer:{name:'Porta John · Uncut stock',route:'/api/outer',shape:true,stock:true,desc:'Source-native outer envelope and wrist contours.',hint:'No switch, seam, hardware or wiring features in this proof.'},
  solid:{name:'Solid · 1×3 fit sample',route:'/api/solid',fixed:'solid',tol:true,desc:'One-piece solid stock, three full native v2 negative cuts.',hint:'Experimental lower negative; geometry checks are not physical print certification.'},
+ coupon:{name:'Rounded upper · Two-key coupon',route:'/api/coupon',desc:'Regenerate two upper seats and R4 cap wells at the selected pitch.',hint:'Pitch 21–24 mm. Flat coupon with two upper seats only.'},
  plate:{name:'Flat · Upper-seat proof',route:'/api/generate',scope:true,both:false,editable:true,tol:true,desc:'Build native upper-seat cuts in one flat plate.',hint:'One hand and common Z only. Editable layout; not full Porta John geometry.'},
  'outer-seats':{name:'Legacy · Pointed upper proof',route:'/api/outer-seats',scope:true,both:true,shape:true,editable:true,tol:true,desc:'Earlier upper-seat proof with manual layout.',hint:'Legacy shape can retain pointed fins. Select corrected Rounded upper for nominal Porta John.'},
  macro:{name:'Legacy · Hollow 2×3',route:'/api/example',fixed:'macro',tol:true,desc:'Earlier hollow macropad experiment.',hint:'Not the preferred solid-body construction. Fixed six-key example.'}
@@ -45,7 +46,7 @@ function handleViewer(s){if(currentView==='cad')$('viewportMeta').textContent=s.
 viewer=new PortaViewer.Viewer($canvas,handleViewer);
 function status(state,title,text,tag){$('statusStrip').dataset.state=state;$('statusIcon').textContent=state==='ready'?'✓':state==='busy'?'◌':state==='error'?'!':'○';$('statusTitle').textContent=title;$('statusText').textContent=text;$('statusTag').textContent=tag;$('announcement').textContent=title+'. '+text}
 const capViewLabel={live:'LIVE LAYOUT · PROXY',cad:'GENERATED CAD · ACTUAL STL',studio:'STUDIO · ACTUAL CAD RENDER'};
-function previewKeys(){const cfg=modes[mode];if(cfg.stock)return [];if(cfg.independent)return PortaFamilies.arrangedSplit(family,family==='wide36'?wideOffset:null,splitSpacing,splitYaw).keys;if(cfg.familyPreview||cfg.familyLayout){const l=PortaFamilies.layout(family,family==='wide36'?wideOffset:null);return cfg.familyLayout||scope==='both'?[...l.left,...l.right]:l[scope]}if(cfg.fixed==='solid')return fixedGrid(1,3);if(cfg.fixed==='macro')return fixedGrid(2,3);const l=mode==='rounded'?nativeLayout(nativeDefaults):layout;return scope==='both'&&cfg.both?[...(l.left??[]),...(l.right??[])]:l[scope==='left'?'left':'right']??[]}
+function previewKeys(){const cfg=modes[mode];if(cfg.stock)return [];if(cfg.independent)return PortaFamilies.arrangedSplit(family,family==='wide36'?wideOffset:null,splitSpacing,splitYaw).keys;if(cfg.familyPreview||cfg.familyLayout){const l=PortaFamilies.layout(family,family==='wide36'?wideOffset:null);return cfg.familyLayout||scope==='both'?[...l.left,...l.right]:l[scope]}if(mode==='coupon')return fixedGrid(1,2,couponPitch()||21);if(cfg.fixed==='solid')return fixedGrid(1,3);if(cfg.fixed==='macro')return fixedGrid(2,3);const l=mode==='rounded'?nativeLayout(nativeDefaults):layout;return scope==='both'&&cfg.both?[...(l.left??[]),...(l.right??[])]:l[scope==='left'?'left':'right']??[]}
 function refreshPreview(fit=false){const ks=previewKeys();previewKeysCount=ks.length;viewMesh=modes[mode].independent?PortaViewer.proxyIndependent(ks,PortaFamilies.arrangedSplit(family,family==='wide36'?wideOffset:null,splitSpacing,splitYaw).outline):modes[mode].stock?PortaViewer.proxyStock(Number($('halfWidth').value)||180):(modes[mode].familyPreview||modes[mode].familyLayout||mode==='rounded')?PortaViewer.proxyFamily(ks,PortaFamilies.spec(family),modes[mode].familyLayout?'both':scope):PortaViewer.proxyKeys(ks);if(currentView==='live'){viewer.setMeshes([viewMesh],fit);if(!modes[mode].independent&&(modes[mode].familyPreview||modes[mode].familyLayout||mode==='rounded')){// Common fit datum makes all four family footprint sizes visually comparable; no geometry edit.
 viewer.bounds=scope==='right'?[0,180,-108,96,0,24]:scope==='left'?[-180,0,-108,96,0,24]:[-180,180,-108,96,0,24];viewer.requestDraw()}}}
 function showView(name,fit=false){
@@ -57,9 +58,14 @@ function showView(name,fit=false){
  if(name==='cad'){viewer.setMeshes(generated.meshes,fit);if(generated.explodable)viewer.setExplosion(Number($('explode').value));$('viewportMeta').textContent=generated.report.solids+' native solid(s)'}
  if(name==='studio'){$('studioImage').src=generated.image;$('viewportMeta').textContent='Blender Cycles · actual mesh'}
 }
+function couponPitch(){
+ const pitch=Number($('couponPitch').value);
+ return pitch>=21&&pitch<=24?pitch:null;
+}
 function setControls(){
  const c=modes[mode];
  $('viewTitle').textContent=c.familyPreview||c.familyLayout?'Porta John · '+PortaFamilies.spec(family).label:c.name;$('modeDescription').textContent=family==='compact36'?'289mm candidate: actual native stock/seam and representative CAD proofs exist; complete integrated hardware still pending.':c.desc;$('hintText').textContent=c.hint+' USB/controller/pointing intent is not built.';
+ $('couponPitchBlock').hidden=mode!=='coupon';
  $('scopeBlock').hidden=!c.scope;$('scopeBoth').hidden=!c.both;
  if(scope==='both'&&!c.both&&c.scope)scope='right';
  for(const b of document.querySelectorAll('[data-scope]')){const active=b.dataset.scope===scope;b.classList.toggle('selected',active);b.setAttribute('aria-pressed',active)}
@@ -94,6 +100,7 @@ function addEvent(id,event,fn){$(id).addEventListener(event,fn)}
 for(const [id,get] of [['splitSpacing',v=>{splitSpacing=Math.max(-20,Math.min(160,v))}],['splitYaw',v=>{splitYaw=Math.max(-15,Math.min(30,v))}]])addEvent(id,'change',()=>{const v=Number($(id).value);if(Number.isFinite(v)){get(v);if(currentView==='live')refreshPreview(true)}});
 addEvent('mode','change',updateMode);addEvent('wideOffset','change',()=>{const v=Number($('wideOffset').value);if(!Number.isFinite(v)||![6,9.5,12].includes(v)){$('wideOffset').value=wideOffset;status('error','Check shoulder offset','Choose source-proven +6, +9.5 or +12 mm per hand.','INPUT');return}wideOffset=v;setControls();clearGenerated()});
 for(const b of document.querySelectorAll('[data-scope]'))b.addEventListener('click',()=>{scope=b.dataset.scope;setControls();clearGenerated()});
+addEvent('couponPitch','input',()=>clearGenerated());
 for(const id of ['seamGap','tolerance','halfWidth','wristRadius','verticalRadius','thumbRadius'])addEvent(id,'change',()=>clearGenerated());
 for(const [id,n] of [['liveTab','live'],['cadTab','cad'],['studioTab','studio']])addEvent(id,'click',()=>showView(n));
 document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{viewer.preset(b.dataset.view);if(b.dataset.view!=='fit')document.querySelectorAll('[data-view]').forEach(t=>t.classList.toggle('selected',t===b))}));
@@ -127,6 +134,7 @@ function outputReport(r,dir){$('outputCard').hidden=false;$('downloads').replace
  if(r.assembly_mode!=='split'&&r.outward_offset_mm!==undefined&&r.family==='wide36')text+='\nRigid outward shift '+r.outward_offset_mm.toFixed(1)+' mm per hand, total opening +'+(2*r.outward_offset_mm).toFixed(1)+'mm. Pitch unchanged.';
  if(r.assembly_mode==='split')text+='\nTwo independently closed native stock halves; straight internal finger rows (0°), thumb relative yaws preserved, slim key-envelope-driven inside/rear/outer walls, no center piece. Hardware and full cuts not integrated.';
  if(r.planned_key_count!==undefined)text+='\nPlanned key positions: '+r.planned_key_count+'; actual seat cuts: '+r.keys+' (uncut native stock).';
+ if(r.mode==='rounded-coupon')text+='\nRegenerated at '+r.pitch_mm+' mm key pitch.';
  if(r.seam_gap_mm!==undefined)text+='\nActual seam gap: '+r.seam_gap_mm.toFixed(2)+' mm (not visual explosion)';
  if(r.well_parameters)text+='\nNative rounded well R'+r.well_parameters.vertical_fillet+' / R'+r.well_parameters.shallow_thumb_fillet+'; original nominal layout';
  if(r.print_orientation)text+='\nOrientation: '+r.print_orientation.orientation+'; downward >45° area '+r.print_orientation.downward_steeper_than_45deg_from_vertical.area_mm2.toFixed(2)+'mm². Not support-free certified.';
@@ -154,9 +162,11 @@ async function poll(localJob,rev,phase){
 }
 addEvent('build','click',async()=>{
  if(offline||busy||modes[mode].familyPreview)return;
+ const pitch=mode==='coupon'?couponPitch():null;
+ if(mode==='coupon'&&pitch===null){status('error','Check key pitch','Enter a pitch from 21 to 24 mm.','INPUT');return}
  const cfg=modes[mode];clearGenerated();busy=true;$('build').disabled=true;$('render').disabled=true;const rev=revision;
  status('busy','Submitting native build','The layout proxy remains visible while native CAD is generated.','RUNNING');
- try{const hand=scope==='left'?'left':'right';const data={family,family_stage:cfg.familyStage,outward_offset_mm:family==='wide36'?wideOffset:0,layout:cfg.fixed?{right:[{x:0,y:0}]}:layout,hand:cfg.fixed?'right':hand,both_hands:scope==='both'&&!!cfg.both,seat_tolerance:Number($('tolerance').value),seam_gap:Number($('seamGap').value),vertical_radius:Number($('verticalRadius').value),thumb_radius:Number($('thumbRadius').value),outer:{half_width:Number($('halfWidth').value),wrist_revolve_radius:Number($('wristRadius').value)}};
+ try{const hand=scope==='left'?'left':'right';const data=mode==='coupon'?{pitch_mm:pitch}:{family,family_stage:cfg.familyStage,outward_offset_mm:family==='wide36'?wideOffset:0,layout:cfg.fixed?{right:[{x:0,y:0}]}:layout,hand:cfg.fixed?'right':hand,both_hands:scope==='both'&&!!cfg.both,seat_tolerance:Number($('tolerance').value),seam_gap:Number($('seamGap').value),vertical_radius:Number($('verticalRadius').value),thumb_radius:Number($('thumbRadius').value),outer:{half_width:Number($('halfWidth').value),wrist_revolve_radius:Number($('wristRadius').value)}};
  const r=await post(cfg.route,data);if(revision!==rev)return;job=r.job;poll(job,rev,'build')
  }catch(e){if(revision!==rev)return;busy=false;$('build').disabled=offline;status('error','Build could not start',e.message,'INPUT')}
 });

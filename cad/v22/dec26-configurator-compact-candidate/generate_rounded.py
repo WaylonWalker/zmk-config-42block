@@ -25,9 +25,10 @@ def validate(raw):
     if not isinstance(both,bool):raise ValueError("both_hands must be boolean")
     return vals,hand,both
 
-def audit_part(label,part,path):
+def audit_part(label,part,path,*,stem=None):
     assert part.isValid() and len(part.Solids())==1
-    sp=path/(label+"-stock.step");stl=path/(label+"-stock.stl")
+    stem=stem if stem is not None else label+"-stock"
+    sp=path/(stem+".step");stl=path/(stem+".stl")
     cq.exporters.export(part,str(sp));cq.exporters.export(part,str(stl),tolerance=.03,angularTolerance=.15)
     rr=cq.importers.importStep(str(sp)).solids().vals();assert len(rr)==1 and rr[0].isValid()
     meshfile=path/(label+"-mesh.json")
