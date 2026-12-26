@@ -1,0 +1,91 @@
+{
+  "status": "actual native BRep inlay sample; conformal original top, nominal .32mm depth, no physical/slicer test",
+  "profile": "standard",
+  "settings": {
+    "depth": 0.32,
+    "floor_z": 3.0,
+    "font": "DejaVu Sans",
+    "font_kind": "bold"
+  },
+  "source": "standard-v22-transverse-direct.step",
+  "legends": [
+    {
+      "legend": {
+        "text": "U",
+        "x": 0,
+        "y": 2.8,
+        "max_width": 12,
+        "size": 5,
+        "color": "ivory"
+      },
+      "actual_font_size_mm": 5,
+      "solids": 1,
+      "volume_mm3": 2.312976994735287,
+      "bbox": [
+        -1.571045021875,
+        1.571045021875,
+        0.94208974375,
+        4.657910185889717,
+        4.494795775315339,
+        5.205478708696578
+      ]
+    },
+    {
+      "legend": {
+        "text": "&",
+        "x": -2.8,
+        "y": -3.2,
+        "max_width": 5.8,
+        "size": 3.7,
+        "color": "teal"
+      },
+      "actual_font_size_mm": 3.7,
+      "solids": 1,
+      "volume_mm3": 1.3530543396691836,
+      "bbox": [
+        -4.224536232812,
+        -1.3754637671858827,
+        -4.599243264062,
+        -1.800756735937,
+        4.626602468465999,
+        5.378447343989719
+      ]
+    },
+    {
+      "legend": {
+        "text": "7",
+        "x": 2.8,
+        "y": -3.2,
+        "max_width": 5.8,
+        "size": 3.7,
+        "color": "amber"
+      },
+      "actual_font_size_mm": 3.7,
+      "solids": 1,
+      "volume_mm3": 0.8059857986466757,
+      "bbox": [
+        1.7837646484379412,
+        3.8162353515621317,
+        -4.548657226563283,
+        -1.8513427734379821,
+        4.590357753659,
+        5.276013794300049
+      ]
+    }
+  ],
+  "base_valid": true,
+  "base_solid_count": 1,
+  "base_legend_overlap_mm3": [
+    0,
+    0,
+    0
+  ],
+  "legend_outside_original_cap_mm3": [
+    0,
+    0,
+    0
+  ],
+  "volume_conservation_residual_mm3": 0.0001642157810906042,
+  "volume_integration_tolerance": 1e-08,
+  "scope": "source actual original native cap shape; color bodies separated, no planar flatten; hold notes not manufactured in first proof"
+}

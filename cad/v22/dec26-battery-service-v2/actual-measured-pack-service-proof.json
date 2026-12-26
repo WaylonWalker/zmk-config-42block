@@ -1,0 +1,878 @@
+{
+  "rows": [
+    {
+      "envelope": "actual_pack",
+      "bbox_mm": [
+        -21.750000000000004,
+        10.039999999999994,
+        1.35,
+        21.750000000000004,
+        39.96000000000001,
+        7.81
+      ],
+      "left_plate_overlap_mm3": 0.0,
+      "right_plate_overlap_mm3": 0.0,
+      "closed_door_overlap_mm3": 0.0,
+      "door_screw_overlap_mm3": 0.0,
+      "compact_shared_route_overlap_mm3": 0.0,
+      "compact_shared_route_guard_overlap_mm3": 0.0,
+      "actual_compact_center_overlap_mm3": 0.0,
+      "max_sampled_door_motion_overlap_mm3": 0.0,
+      "path": [
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -4.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -0.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -0.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -0.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": 0.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.875,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.75,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.625,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.5,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.375,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.25,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.125,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -9.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -9.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -8.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -8.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -7.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -7.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -6.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -6.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -5.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -5.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -4.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -4.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -3.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -3.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -2.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -2.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -1.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -1.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -0.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": 0.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "envelope": "noncompression_clearance",
+      "bbox_mm": [
+        -22.150000000000002,
+        9.639999999999995,
+        1.35,
+        22.150000000000002,
+        40.36000000000001,
+        8.41
+      ],
+      "left_plate_overlap_mm3": 0.0,
+      "right_plate_overlap_mm3": 0.0,
+      "closed_door_overlap_mm3": 0.0,
+      "door_screw_overlap_mm3": 0.0,
+      "compact_shared_route_overlap_mm3": 0.0,
+      "compact_shared_route_guard_overlap_mm3": 0.0,
+      "actual_compact_center_overlap_mm3": 0.0,
+      "max_sampled_door_motion_overlap_mm3": 0.0,
+      "path": [
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -4.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -0.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -0.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -0.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": 0.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.875,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.75,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.625,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.5,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.375,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.25,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.125,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -9.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -9.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -8.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -8.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -7.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -7.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -6.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -6.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -5.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -5.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -4.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -4.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -3.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -3.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -2.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -2.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -1.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -1.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -0.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": 0.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "envelope": "terminal_tape_worst_case",
+      "bbox_mm": [
+        -22.150000000000002,
+        9.639999900000001,
+        1.35,
+        -16.349999999999998,
+        40.36,
+        9.93
+      ],
+      "left_plate_overlap_mm3": 0.0,
+      "right_plate_overlap_mm3": 0.0,
+      "closed_door_overlap_mm3": 0.0,
+      "door_screw_overlap_mm3": 0.0,
+      "compact_shared_route_overlap_mm3": 0.0,
+      "compact_shared_route_guard_overlap_mm3": 0.0,
+      "actual_compact_center_overlap_mm3": 0.9931099198416495,
+      "max_sampled_door_motion_overlap_mm3": 0.0,
+      "path": [
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -4.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -3.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -2.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -1.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -0.75,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -0.5,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": -0.25,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 1,
+          "vertical_mm": 0.0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.875,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.75,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.625,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.5,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.375,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.25,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.125,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -10,
+          "rearward_mm": 0.0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -9.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -9.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -8.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -8.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -7.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -7.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -6.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -6.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -5.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -5.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -4.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -4.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -3.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -3.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -2.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -2.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -1.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -1.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": -0.5,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        },
+        {
+          "angle_deg": 0.0,
+          "rearward_mm": 0,
+          "vertical_mm": 0,
+          "door_pack_overlap_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "note": "Measured pack43.50\u00d729.92\u00d76.46; safe clearance envelope and ambiguous worst tape thickness separately. Plug guard is detached service only; installed lead/connector route not yet proven. All pose checks sampled native BRep."
+}

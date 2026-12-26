@@ -1,0 +1,99 @@
+{
+  "source_key": {
+    "hand": "right",
+    "key": 2,
+    "profile": "standard",
+    "x": 121.91408525452925,
+    "y": 55.04503444045947,
+    "rotation": 6,
+    "z": 17.0
+  },
+  "grid_step_mm": 0.1,
+  "rows": [
+    {
+      "source_z": 1.8,
+      "part": "socket-measured-material-gold",
+      "original_material_overlap_mm3": 1.1970000000000003,
+      "native_material_overlap_mm3": 1.1970000000000003,
+      "difference_samples": 0
+    },
+    {
+      "source_z": 1.8,
+      "part": "socket-measured-material-metal",
+      "original_material_overlap_mm3": 1.6950000000000005,
+      "native_material_overlap_mm3": 1.6950000000000005,
+      "difference_samples": 0
+    },
+    {
+      "source_z": 1.8,
+      "part": "socket-measured-material-socket",
+      "original_material_overlap_mm3": 68.00200000000001,
+      "native_material_overlap_mm3": 68.00200000000001,
+      "difference_samples": 0
+    },
+    {
+      "source_z": 1.0,
+      "part": "socket-measured-material-gold",
+      "original_material_overlap_mm3": 0.7980000000000002,
+      "native_material_overlap_mm3": 0.7980000000000002,
+      "difference_samples": 0
+    },
+    {
+      "source_z": 1.0,
+      "part": "socket-measured-material-metal",
+      "original_material_overlap_mm3": 0.30600000000000005,
+      "native_material_overlap_mm3": 0.30600000000000005,
+      "difference_samples": 0
+    },
+    {
+      "source_z": 1.0,
+      "part": "socket-measured-material-socket",
+      "original_material_overlap_mm3": 54.564000000000014,
+      "native_material_overlap_mm3": 54.564000000000014,
+      "difference_samples": 0
+    },
+    {
+      "source_z": 0.0,
+      "part": "socket-measured-material-gold",
+      "original_material_overlap_mm3": 0.0,
+      "native_material_overlap_mm3": 0.0,
+      "difference_samples": 0
+    },
+    {
+      "source_z": 0.0,
+      "part": "socket-measured-material-metal",
+      "original_material_overlap_mm3": 0.0,
+      "native_material_overlap_mm3": 0.0,
+      "difference_samples": 0
+    },
+    {
+      "source_z": 0.0,
+      "part": "socket-measured-material-socket",
+      "original_material_overlap_mm3": 14.752000000000004,
+      "native_material_overlap_mm3": 14.752000000000004,
+      "difference_samples": 0
+    },
+    {
+      "source_z": -0.6,
+      "part": "socket-measured-material-gold",
+      "original_material_overlap_mm3": 0.0,
+      "native_material_overlap_mm3": 0.0,
+      "difference_samples": 0
+    },
+    {
+      "source_z": -0.6,
+      "part": "socket-measured-material-metal",
+      "original_material_overlap_mm3": 0.0,
+      "native_material_overlap_mm3": 0.0,
+      "difference_samples": 0
+    },
+    {
+      "source_z": -0.6,
+      "part": "socket-measured-material-socket",
+      "original_material_overlap_mm3": 8.410000000000002,
+      "native_material_overlap_mm3": 8.410000000000002,
+      "difference_samples": 0
+    }
+  ],
+  "scope": "actual original/right body sampled mesh; not exact BRep, no geometry modifications"
+}

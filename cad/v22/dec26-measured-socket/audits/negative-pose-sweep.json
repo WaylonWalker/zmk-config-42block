@@ -1,0 +1,406 @@
+{
+  "scope": "actual original and native cutter against true z0 stock plane; no assumed core removal",
+  "rows": [
+    {
+      "z_mm": 1.8,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "stock_overlap_mm3": 0.3146400000000002,
+          "original_uncut_mm3": 0.3146400000000002,
+          "v9a_uncut_mm3": 0.3146400000000002,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-1",
+          "stock_overlap_mm3": 0.3146400000000002,
+          "original_uncut_mm3": 0.3146400000000002,
+          "v9a_uncut_mm3": 0.3146400000000002,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-2",
+          "stock_overlap_mm3": 0.31464000000000103,
+          "original_uncut_mm3": 0.31464000000000103,
+          "v9a_uncut_mm3": 0.31464000000000103,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-3",
+          "stock_overlap_mm3": 0.3146399999999995,
+          "original_uncut_mm3": 0.3146399999999995,
+          "v9a_uncut_mm3": 0.3146399999999995,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "fork-terminal-0",
+          "stock_overlap_mm3": 1.1726083850396294,
+          "original_uncut_mm3": 1.1726083850396294,
+          "v9a_uncut_mm3": 1.1726083850396294,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "fork-terminal-1",
+          "stock_overlap_mm3": 1.2156643850396298,
+          "original_uncut_mm3": 1.2156643850396298,
+          "v9a_uncut_mm3": 1.2156643850396298,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "molded-housing",
+          "stock_overlap_mm3": 81.52546354022131,
+          "original_uncut_mm3": 66.76577945962,
+          "v9a_uncut_mm3": 66.76577945962067,
+          "original_valid": true,
+          "v9a_valid": true
+        }
+      ],
+      "sum_original_uncut_mm3": 70.41261222969926,
+      "sum_v9a_uncut_mm3": 70.41261222969993
+    },
+    {
+      "z_mm": 1.5,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "stock_overlap_mm3": 0.3146400000000003,
+          "original_uncut_mm3": 0.3146400000000003,
+          "v9a_uncut_mm3": 0.3146400000000003,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-1",
+          "stock_overlap_mm3": 0.3146400000000003,
+          "original_uncut_mm3": 0.3146400000000003,
+          "v9a_uncut_mm3": 0.3146400000000003,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-2",
+          "stock_overlap_mm3": 0.3146400000000011,
+          "original_uncut_mm3": 0.3146400000000011,
+          "v9a_uncut_mm3": 0.3146400000000011,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-3",
+          "stock_overlap_mm3": 0.3146399999999996,
+          "original_uncut_mm3": 0.3146399999999996,
+          "v9a_uncut_mm3": 0.3146399999999996,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "fork-terminal-0",
+          "stock_overlap_mm3": 0.9731585972970359,
+          "original_uncut_mm3": 0.9731585972970359,
+          "v9a_uncut_mm3": 0.9731585972970359,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "fork-terminal-1",
+          "stock_overlap_mm3": 1.0042545972970363,
+          "original_uncut_mm3": 1.0042545972970363,
+          "v9a_uncut_mm3": 1.0042545972970363,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "molded-housing",
+          "stock_overlap_mm3": 78.86446357350037,
+          "original_uncut_mm3": 67.55003624961685,
+          "v9a_uncut_mm3": 67.5500362496175,
+          "original_valid": true,
+          "v9a_valid": true
+        }
+      ],
+      "sum_original_uncut_mm3": 70.78600944421092,
+      "sum_v9a_uncut_mm3": 70.78600944421157
+    },
+    {
+      "z_mm": 1.0,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "stock_overlap_mm3": 0.20520000000000005,
+          "original_uncut_mm3": 0.20520000000000005,
+          "v9a_uncut_mm3": 0.20520000000000005,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-1",
+          "stock_overlap_mm3": 0.20520000000000005,
+          "original_uncut_mm3": 0.20520000000000005,
+          "v9a_uncut_mm3": 0.20520000000000005,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-2",
+          "stock_overlap_mm3": 0.20520000000000088,
+          "original_uncut_mm3": 0.20520000000000088,
+          "v9a_uncut_mm3": 0.20520000000000088,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-3",
+          "stock_overlap_mm3": 0.20519999999999972,
+          "original_uncut_mm3": 0.20519999999999972,
+          "v9a_uncut_mm3": 0.20519999999999972,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "fork-terminal-0",
+          "stock_overlap_mm3": 0.16389152542372729,
+          "original_uncut_mm3": 0.16389152542372729,
+          "v9a_uncut_mm3": 0.16389152542372729,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "fork-terminal-1",
+          "stock_overlap_mm3": 0.16389152542372767,
+          "original_uncut_mm3": 0.16389152542372767,
+          "v9a_uncut_mm3": 0.16389152542372767,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "molded-housing",
+          "stock_overlap_mm3": 58.85761895406413,
+          "original_uncut_mm3": 54.534016752960845,
+          "v9a_uncut_mm3": 54.53401675715754,
+          "original_valid": true,
+          "v9a_valid": true
+        }
+      ],
+      "sum_original_uncut_mm3": 55.6825998038083,
+      "sum_v9a_uncut_mm3": 55.682599808004994
+    },
+    {
+      "z_mm": 0.5,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "stock_overlap_mm3": 0.03420000000000001,
+          "original_uncut_mm3": 0.03420000000000001,
+          "v9a_uncut_mm3": 0.03420000000000001,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-1",
+          "stock_overlap_mm3": 0.03420000000000001,
+          "original_uncut_mm3": 0.03420000000000001,
+          "v9a_uncut_mm3": 0.03420000000000001,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-2",
+          "stock_overlap_mm3": 0.03420000000000014,
+          "original_uncut_mm3": 0.03420000000000014,
+          "v9a_uncut_mm3": 0.03420000000000014,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "contact-leaf-3",
+          "stock_overlap_mm3": 0.034199999999999946,
+          "original_uncut_mm3": 0.034199999999999946,
+          "v9a_uncut_mm3": 0.034199999999999946,
+          "original_valid": true,
+          "v9a_valid": true
+        },
+        {
+          "part": "fork-terminal-0",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "fork-terminal-1",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "molded-housing",
+          "stock_overlap_mm3": 38.32006482162152,
+          "original_uncut_mm3": 36.40604460001421,
+          "v9a_uncut_mm3": 36.40604460001407,
+          "original_valid": true,
+          "v9a_valid": true
+        }
+      ],
+      "sum_original_uncut_mm3": 36.54284460001421,
+      "sum_v9a_uncut_mm3": 36.54284460001407
+    },
+    {
+      "z_mm": 0.0,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "contact-leaf-1",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "contact-leaf-2",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "contact-leaf-3",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "fork-terminal-0",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "fork-terminal-1",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "molded-housing",
+          "stock_overlap_mm3": 15.472046469209586,
+          "original_uncut_mm3": 15.207861870561938,
+          "v9a_uncut_mm3": 15.207861870561844,
+          "original_valid": true,
+          "v9a_valid": true
+        }
+      ],
+      "sum_original_uncut_mm3": 15.207861870561938,
+      "sum_v9a_uncut_mm3": 15.207861870561844
+    },
+    {
+      "z_mm": -0.3,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "contact-leaf-1",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "contact-leaf-2",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "contact-leaf-3",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "fork-terminal-0",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "fork-terminal-1",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "molded-housing",
+          "stock_overlap_mm3": 12.200412068902496,
+          "original_uncut_mm3": 11.993582101097223,
+          "v9a_uncut_mm3": 11.993582101097148,
+          "original_valid": true,
+          "v9a_valid": true
+        }
+      ],
+      "sum_original_uncut_mm3": 11.993582101097223,
+      "sum_v9a_uncut_mm3": 11.993582101097148
+    },
+    {
+      "z_mm": -0.6,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "contact-leaf-1",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "contact-leaf-2",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "contact-leaf-3",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "fork-terminal-0",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "fork-terminal-1",
+          "stock_overlap_mm3": 0,
+          "original_uncut_mm3": 0,
+          "v9a_uncut_mm3": 0
+        },
+        {
+          "part": "molded-housing",
+          "stock_overlap_mm3": 8.9287776685954,
+          "original_uncut_mm3": 8.77930233163281,
+          "v9a_uncut_mm3": 8.779302331632756,
+          "original_valid": true,
+          "v9a_valid": true
+        }
+      ],
+      "sum_original_uncut_mm3": 8.77930233163281,
+      "sum_v9a_uncut_mm3": 8.779302331632756
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "source-informed near-floor native parallel mouth continuation center-owned; not independently recovered FS feature",
+  "parameters": {
+    "branch_x": -101.33,
+    "trunk_x": -100.0,
+    "branch_z": 0.8,
+    "trunk_z": 0.9,
+    "radius": 1.0,
+    "source_y_min": 52.6,
+    "source_y_max": 59.6,
+    "zfloor": -0.1,
+    "yaw": -6.0
+  },
+  "analytic_lower_circle_intersection_z_mm": 0.10692964765021462,
+  "center_clip_volume_mm3": 0.5401579259188632,
+  "original_readonly_center_intersection_mm3": 0.0,
+  "original_intersection_valid": true,
+  "actual_fragment_volume_mm3": 0.05433520824568914,
+  "actual_fragment_covered_by_analytic_tool_mm3": 0.05433520824568914,
+  "new_center_valid": true,
+  "new_center_solids": 1,
+  "removed_mm3": 835.1118746592547,
+  "components": [
+    {
+      "volume_mm3": 331768.3178331088,
+      "center": [
+        -0.04827739981936353,
+        21.382744740864094,
+        11.916907177804463
+      ]
+    }
+  ]
+}

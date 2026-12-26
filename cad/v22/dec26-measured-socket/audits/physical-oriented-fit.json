@@ -1,0 +1,365 @@
+{
+  "rows": [
+    {
+      "pin_pair_orientation_deg": 0,
+      "ring_top_mm": 2.55,
+      "source_z_motion_mm": 1.1199999999999999,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "uncut_stock_mm3": {
+            "original": 0.24624000000000001,
+            "native": 0.24624000000000001
+          }
+        },
+        {
+          "part": "contact-leaf-1",
+          "uncut_stock_mm3": {
+            "original": 0.24624000000000001,
+            "native": 0.24624000000000001
+          }
+        },
+        {
+          "part": "contact-leaf-2",
+          "uncut_stock_mm3": {
+            "original": 0.246240000000001,
+            "native": 0.246240000000001
+          }
+        },
+        {
+          "part": "contact-leaf-3",
+          "uncut_stock_mm3": {
+            "original": 0.24623999999999963,
+            "native": 0.24623999999999963
+          }
+        },
+        {
+          "part": "fork-terminal-0",
+          "uncut_stock_mm3": {
+            "original": 0.22924067796610537,
+            "native": 0.22924067796610537
+          }
+        },
+        {
+          "part": "fork-terminal-1",
+          "uncut_stock_mm3": {
+            "original": 0.22924067796610592,
+            "native": 0.22924067796610592
+          }
+        },
+        {
+          "part": "molded-housing",
+          "uncut_stock_mm3": {
+            "original": 57.79372997356072,
+            "native": 57.79372997356122
+          }
+        }
+      ],
+      "total": {
+        "original": 59.23717132949294,
+        "native": 59.237171329493435
+      }
+    },
+    {
+      "pin_pair_orientation_deg": 0,
+      "ring_top_mm": 2.95,
+      "source_z_motion_mm": 1.5200000000000002,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "uncut_stock_mm3": {
+            "original": 0.3146400000000002,
+            "native": 0.3146400000000002
+          }
+        },
+        {
+          "part": "contact-leaf-1",
+          "uncut_stock_mm3": {
+            "original": 0.3146400000000002,
+            "native": 0.3146400000000002
+          }
+        },
+        {
+          "part": "contact-leaf-2",
+          "uncut_stock_mm3": {
+            "original": 0.314640000000001,
+            "native": 0.314640000000001
+          }
+        },
+        {
+          "part": "contact-leaf-3",
+          "uncut_stock_mm3": {
+            "original": 0.3146399999999995,
+            "native": 0.3146399999999995
+          }
+        },
+        {
+          "part": "fork-terminal-0",
+          "uncut_stock_mm3": {
+            "original": 1.0557003357501253,
+            "native": 1.0557003357501253
+          }
+        },
+        {
+          "part": "fork-terminal-1",
+          "uncut_stock_mm3": {
+            "original": 1.0915803357501253,
+            "native": 1.0915803357501253
+          }
+        },
+        {
+          "part": "molded-housing",
+          "uncut_stock_mm3": {
+            "original": 68.03004321151457,
+            "native": 68.0300432115152
+          }
+        }
+      ],
+      "total": {
+        "original": 71.43588388301482,
+        "native": 71.43588388301546
+      }
+    },
+    {
+      "pin_pair_orientation_deg": 0,
+      "ring_top_mm": 3.35,
+      "source_z_motion_mm": 1.9200000000000002,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "uncut_stock_mm3": {
+            "original": 0.3146400000000002,
+            "native": 0.3146400000000002
+          }
+        },
+        {
+          "part": "contact-leaf-1",
+          "uncut_stock_mm3": {
+            "original": 0.3146400000000002,
+            "native": 0.3146400000000002
+          }
+        },
+        {
+          "part": "contact-leaf-2",
+          "uncut_stock_mm3": {
+            "original": 0.31464000000000103,
+            "native": 0.31464000000000103
+          }
+        },
+        {
+          "part": "contact-leaf-3",
+          "uncut_stock_mm3": {
+            "original": 0.3146399999999995,
+            "native": 0.3146399999999995
+          }
+        },
+        {
+          "part": "fork-terminal-0",
+          "uncut_stock_mm3": {
+            "original": 1.1726083850396298,
+            "native": 1.1726083850396298
+          }
+        },
+        {
+          "part": "fork-terminal-1",
+          "uncut_stock_mm3": {
+            "original": 1.2156643850396298,
+            "native": 1.2156643850396298
+          }
+        },
+        {
+          "part": "molded-housing",
+          "uncut_stock_mm3": {
+            "original": 65.48006755180857,
+            "native": 65.4800675518092
+          }
+        }
+      ],
+      "total": {
+        "original": 69.12690032188783,
+        "native": 69.12690032188846
+      }
+    },
+    {
+      "pin_pair_orientation_deg": 180,
+      "ring_top_mm": 2.55,
+      "source_z_motion_mm": 1.1199999999999999,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "uncut_stock_mm3": {
+            "original": 0.24624000000000035,
+            "native": 0.24624000000000035
+          }
+        },
+        {
+          "part": "contact-leaf-1",
+          "uncut_stock_mm3": {
+            "original": 0.24623999999999993,
+            "native": 0.24623999999999993
+          }
+        },
+        {
+          "part": "contact-leaf-2",
+          "uncut_stock_mm3": {
+            "original": 0.2462400000000006,
+            "native": 0.2462400000000006
+          }
+        },
+        {
+          "part": "contact-leaf-3",
+          "uncut_stock_mm3": {
+            "original": 0.2462399999999996,
+            "native": 0.2462399999999996
+          }
+        },
+        {
+          "part": "fork-terminal-0",
+          "uncut_stock_mm3": {
+            "original": 0.2292406779661052,
+            "native": 0.2292406779661052
+          }
+        },
+        {
+          "part": "fork-terminal-1",
+          "uncut_stock_mm3": {
+            "original": 0.2292406779661056,
+            "native": 0.2292406779661056
+          }
+        },
+        {
+          "part": "molded-housing",
+          "uncut_stock_mm3": {
+            "original": 55.92785985626553,
+            "native": 55.927859856265094
+          }
+        }
+      ],
+      "total": {
+        "original": 57.371301212197736,
+        "native": 57.3713012121973
+      }
+    },
+    {
+      "pin_pair_orientation_deg": 180,
+      "ring_top_mm": 2.95,
+      "source_z_motion_mm": 1.5200000000000002,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "uncut_stock_mm3": {
+            "original": 0.3146400000000006,
+            "native": 0.3146400000000006
+          }
+        },
+        {
+          "part": "contact-leaf-1",
+          "uncut_stock_mm3": {
+            "original": 0.31464000000000003,
+            "native": 0.31464000000000003
+          }
+        },
+        {
+          "part": "contact-leaf-2",
+          "uncut_stock_mm3": {
+            "original": 0.314640000000001,
+            "native": 0.314640000000001
+          }
+        },
+        {
+          "part": "contact-leaf-3",
+          "uncut_stock_mm3": {
+            "original": 0.3146399999999995,
+            "native": 0.3146399999999995
+          }
+        },
+        {
+          "part": "fork-terminal-0",
+          "uncut_stock_mm3": {
+            "original": 1.0557003357501253,
+            "native": 1.0557003357501253
+          }
+        },
+        {
+          "part": "fork-terminal-1",
+          "uncut_stock_mm3": {
+            "original": 1.0915803357501255,
+            "native": 1.0915803357501255
+          }
+        },
+        {
+          "part": "molded-housing",
+          "uncut_stock_mm3": {
+            "original": 65.49779090946828,
+            "native": 65.49779090946738
+          }
+        }
+      ],
+      "total": {
+        "original": 68.90363158096854,
+        "native": 68.90363158096764
+      }
+    },
+    {
+      "pin_pair_orientation_deg": 180,
+      "ring_top_mm": 3.35,
+      "source_z_motion_mm": 1.9200000000000002,
+      "parts": [
+        {
+          "part": "contact-leaf-0",
+          "uncut_stock_mm3": {
+            "original": 0.31464000000000053,
+            "native": 0.31464000000000053
+          }
+        },
+        {
+          "part": "contact-leaf-1",
+          "uncut_stock_mm3": {
+            "original": 0.31464000000000003,
+            "native": 0.31464000000000003
+          }
+        },
+        {
+          "part": "contact-leaf-2",
+          "uncut_stock_mm3": {
+            "original": 0.314640000000001,
+            "native": 0.314640000000001
+          }
+        },
+        {
+          "part": "contact-leaf-3",
+          "uncut_stock_mm3": {
+            "original": 0.3146399999999994,
+            "native": 0.3146399999999994
+          }
+        },
+        {
+          "part": "fork-terminal-0",
+          "uncut_stock_mm3": {
+            "original": 1.1726083850396298,
+            "native": 1.1726083850396298
+          }
+        },
+        {
+          "part": "fork-terminal-1",
+          "uncut_stock_mm3": {
+            "original": 1.2156643850396298,
+            "native": 1.2156643850396298
+          }
+        },
+        {
+          "part": "molded-housing",
+          "uncut_stock_mm3": {
+            "original": 62.86451747666787,
+            "native": 62.86451747666613
+          }
+        }
+      ],
+      "total": {
+        "original": 66.51135024674713,
+        "native": 66.5113502467454
+      }
+    }
+  ],
+  "scope": "Both ring-up physical pin-pair aligned orientations (identity and A/B swap), ring top at lower/mid/upper contact relief Z2.55..3.35; reference and native unaltered, no core assumption."
+}

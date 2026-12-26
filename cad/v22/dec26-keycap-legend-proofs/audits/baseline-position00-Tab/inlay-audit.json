@@ -1,0 +1,46 @@
+{
+  "status": "actual native BRep inlay sample; conformal original top, nominal .32mm depth, no physical/slicer test",
+  "profile": "standard",
+  "settings": {
+    "depth": 0.32,
+    "floor_z": 3.0,
+    "font": "DejaVu Sans",
+    "font_kind": "bold"
+  },
+  "source": "standard-v22-transverse-direct.step",
+  "legends": [
+    {
+      "legend": {
+        "text": "Tab",
+        "x": 0,
+        "y": 2.8,
+        "max_width": 12,
+        "size": 5,
+        "color": "ivory"
+      },
+      "actual_font_size_mm": 5,
+      "solids": 3,
+      "expected_font_solids": 3,
+      "volume_mm3": 5.605735934944026,
+      "bbox": [
+        -4.735107471875001,
+        4.735107471875,
+        0.8651854468749998,
+        4.734814482749024,
+        4.494792698526873,
+        5.532387481276071
+      ]
+    }
+  ],
+  "base_valid": true,
+  "base_solid_count": 1,
+  "base_legend_overlap_mm3": [
+    0
+  ],
+  "legend_outside_original_cap_mm3": [
+    0
+  ],
+  "volume_conservation_residual_mm3": 0.00027645183015589936,
+  "volume_integration_tolerance": 1e-08,
+  "scope": "source actual original native cap shape; color bodies separated, no planar flatten; hold notes not manufactured in first proof"
+}

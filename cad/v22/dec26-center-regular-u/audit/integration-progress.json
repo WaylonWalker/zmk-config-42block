@@ -1,0 +1,32 @@
+[
+  {
+    "row": 0,
+    "source": "nominal U plus actual center-positive source side miter tool portions",
+    "native_positive_common_mm3": 607.4067397548824,
+    "valid": true,
+    "solids": 1,
+    "removed_mm3": 607.4049638532451,
+    "actual_center_residual_mm3": 0.0
+  },
+  {
+    "row": 1,
+    "source": "nominal U plus actual center-positive source side miter tool portions",
+    "native_positive_common_mm3": 510.00808073198556,
+    "valid": true,
+    "solids": 1,
+    "removed_mm3": 510.00563167530345,
+    "actual_center_residual_mm3": 0.0
+  },
+  {
+    "row": 2,
+    "source": "nominal U plus actual center-positive source side miter tool portions",
+    "native_positive_common_mm3": 835.0647353351749,
+    "valid": true,
+    "solids": 2,
+    "removed_mm3": 835.0563026727177,
+    "component_volumes_mm3": [
+      331768.31782580545,
+      0.054335208245791126
+    ]
+  }
+]

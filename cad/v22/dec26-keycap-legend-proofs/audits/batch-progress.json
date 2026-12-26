@@ -1,0 +1,20 @@
+{
+  "total": 42,
+  "positions": {
+    "0": {
+      "position": 0,
+      "status": "native_material_and_raw_pass",
+      "projected_nozzle_components_preserved": {
+        "0.4": true,
+        "0.2": true
+      },
+      "nozzle_limit": "projected screen only, not extrusion/slicer certification; optional hold notes not manufactured",
+      "rendered_layers": [
+        "Tab",
+        null,
+        null
+      ]
+    }
+  },
+  "scope": "source layers0,1,2 actual native per-key geometry; hold notes omitted from manufacturing, full mapping retained"
+}

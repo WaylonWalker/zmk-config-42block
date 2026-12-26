@@ -1,0 +1,147 @@
+{
+  "profile": "standard",
+  "vol_tol": 1e-08,
+  "source_boolean": {
+    "old_minus_reassembled_valid": true,
+    "reassembled_minus_old_valid": true,
+    "old_minus_reassembled_mm3": 0,
+    "reassembled_minus_old_mm3": 0,
+    "adaptive_cap_mm3": 1089.037327106697,
+    "adaptive_recombined_mm3": 1089.0370071233356,
+    "adaptive_sum_mm3": 1089.0368039171212,
+    "base_legend_overlap_mm3": [
+      0,
+      0,
+      0
+    ],
+    "glyph_outside_cap_mm3": [
+      0,
+      0,
+      0
+    ],
+    "recombined_valid": true,
+    "recombined_solids": 1
+  },
+  "raw_topology": [
+    {
+      "triangles": 80,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 0.8059856169747898,
+      "topology_pass": true,
+      "file": "amber-legend-2.stl",
+      "raw_closed_topology_no_faults": true
+    },
+    {
+      "triangles": 50698,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 1083.514692786224,
+      "topology_pass": true,
+      "file": "cap-with-inlay-recess.stl",
+      "raw_closed_topology_no_faults": true
+    },
+    {
+      "triangles": 676,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 2.312806597083847,
+      "topology_pass": true,
+      "file": "ivory-legend-0.stl",
+      "raw_closed_topology_no_faults": true
+    },
+    {
+      "triangles": 1332,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 1.3524832118511694,
+      "topology_pass": true,
+      "file": "teal-legend-1.stl",
+      "raw_closed_topology_no_faults": true
+    }
+  ],
+  "projected_stroke": [
+    {
+      "path": "amber-legend-2.stl",
+      "raster_mm": 0.02,
+      "projected_area_mm2": 2.6036,
+      "ridge_min_width_mm": 0.52,
+      "ridge_p5_width_mm": 0.52,
+      "ridge_median_width_mm": 0.52,
+      "nozzle_screens": [
+        {
+          "nozzle_mm": 0.4,
+          "retained_projected_area_percent": 97.4189583653403,
+          "before_components": 1,
+          "after_components": 1
+        },
+        {
+          "nozzle_mm": 0.2,
+          "retained_projected_area_percent": 99.23183284682747,
+          "before_components": 1,
+          "after_components": 1
+        }
+      ],
+      "limitations": "Native glyph STL projection raster. Min ridge includes tiny corner endpoints; opening estimates loss of features at nozzle scale, not actual slicer or extrusion width."
+    },
+    {
+      "path": "ivory-legend-0.stl",
+      "raster_mm": 0.02,
+      "projected_area_mm2": 7.3696,
+      "ridge_min_width_mm": 0.72,
+      "ridge_p5_width_mm": 0.7211102550927978,
+      "ridge_median_width_mm": 0.96,
+      "nozzle_screens": [
+        {
+          "nozzle_mm": 0.4,
+          "retained_projected_area_percent": 99.22383847155884,
+          "before_components": 1,
+          "after_components": 1
+        },
+        {
+          "nozzle_mm": 0.2,
+          "retained_projected_area_percent": 99.71775944420321,
+          "before_components": 1,
+          "after_components": 1
+        }
+      ],
+      "limitations": "Native glyph STL projection raster. Min ridge includes tiny corner endpoints; opening estimates loss of features at nozzle scale, not actual slicer or extrusion width."
+    },
+    {
+      "path": "teal-legend-1.stl",
+      "raster_mm": 0.02,
+      "projected_area_mm2": 4.3932,
+      "ridge_min_width_mm": 0.04,
+      "ridge_p5_width_mm": 0.48,
+      "ridge_median_width_mm": 0.5946427498927402,
+      "nozzle_screens": [
+        {
+          "nozzle_mm": 0.4,
+          "retained_projected_area_percent": 97.48702540289538,
+          "before_components": 1,
+          "after_components": 1
+        },
+        {
+          "nozzle_mm": 0.2,
+          "retained_projected_area_percent": 99.16234180096512,
+          "before_components": 1,
+          "after_components": 1
+        }
+      ],
+      "limitations": "Native glyph STL projection raster. Min ridge includes tiny corner endpoints; opening estimates loss of features at nozzle scale, not actual slicer or extrusion width."
+    }
+  ],
+  "scope": "actual native sample only, no physical slicer/print certification"
+}

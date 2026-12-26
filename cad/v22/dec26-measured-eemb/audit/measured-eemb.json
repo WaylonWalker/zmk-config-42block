@@ -1,0 +1,77 @@
+{
+  "dimensions": {
+    "width": 29.92,
+    "length": 43.5,
+    "thickness": 6.46,
+    "tape_band": 5.0,
+    "planar_radius": 1.2,
+    "edge_radius": 0.35,
+    "floor_z": 0.35,
+    "terminal_y": -1.0,
+    "wire_reach": 78.04,
+    "terminal_guard_thickness": 8.58,
+    "clearance_xy": 0.4,
+    "clearance_top": 0.6,
+    "plug_guard_length": 11.73,
+    "plug_guard_width": 9.52,
+    "plug_guard_thick": 9.01,
+    "wire_exit_x": 12.0
+  },
+  "terminal_orientation": "local -Y taped end; lead exits near +X corner toward source +X side extension; not validated connection",
+  "placement": "local cavity axes; world rotate -90 Z translate (0,25,1)",
+  "wire_and_plug": "plug detached conservative envelope; 78.04 reach measured, no connection path established; no assumed pin pitch",
+  "pack": {
+    "valid": true,
+    "volume_mm3": 8392.247624295223,
+    "bounds": [
+      29.92,
+      43.50000000000001,
+      6.46
+    ]
+  },
+  "foil": {
+    "valid": true,
+    "volume_mm3": 7431.856067573698,
+    "bounds": [
+      29.92,
+      38.5,
+      6.46
+    ]
+  },
+  "tape": {
+    "valid": true,
+    "volume_mm3": 960.3915567215286,
+    "bounds": [
+      29.92,
+      5.0000000000000036,
+      6.46
+    ]
+  },
+  "clearance": {
+    "valid": true,
+    "volume_mm3": 9584.69278023394,
+    "bounds": [
+      30.720000000000002,
+      44.3,
+      7.06
+    ]
+  },
+  "terminal_guard": {
+    "valid": true,
+    "volume_mm3": 1516.930512503157,
+    "bounds": [
+      30.7200001,
+      5.800000099999998,
+      8.58
+    ]
+  },
+  "plug_guard_service": {
+    "valid": true,
+    "volume_mm3": 1003.4994434400965,
+    "bounds": [
+      9.519999999999998,
+      11.730000000000004,
+      9.01
+    ]
+  }
+}

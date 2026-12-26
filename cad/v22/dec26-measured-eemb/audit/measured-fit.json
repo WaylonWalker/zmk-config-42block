@@ -1,0 +1,97 @@
+{
+  "fit": [
+    {
+      "floor_z": 0.15,
+      "pack": {
+        "outside_source_vacancy_mm3": 0.0,
+        "outside_new_vacancy_mm3": 0.0,
+        "door_overlap_mm3": 0.0
+      },
+      "clearance": {
+        "outside_source_vacancy_mm3": 0.0,
+        "outside_new_vacancy_mm3": 0.0,
+        "door_overlap_mm3": 0.0
+      },
+      "terminal_guard": {
+        "outside_source_vacancy_mm3": 0.4716343970208385,
+        "outside_new_vacancy_mm3": 0.4716343970208385,
+        "door_overlap_mm3": 0.0
+      }
+    },
+    {
+      "floor_z": 0.35,
+      "pack": {
+        "outside_source_vacancy_mm3": 0.0,
+        "outside_new_vacancy_mm3": 0.0,
+        "door_overlap_mm3": 0.0
+      },
+      "clearance": {
+        "outside_source_vacancy_mm3": 0.0,
+        "outside_new_vacancy_mm3": 0.0,
+        "door_overlap_mm3": 0.0
+      },
+      "terminal_guard": {
+        "outside_source_vacancy_mm3": 0.9931094222473583,
+        "outside_new_vacancy_mm3": 0.9931094222473583,
+        "door_overlap_mm3": 0.0
+      }
+    },
+    {
+      "floor_z": 0.65,
+      "pack": {
+        "outside_source_vacancy_mm3": 0.0,
+        "outside_new_vacancy_mm3": 0.0,
+        "door_overlap_mm3": 0.0
+      },
+      "clearance": {
+        "outside_source_vacancy_mm3": 0.0,
+        "outside_new_vacancy_mm3": 0.0,
+        "door_overlap_mm3": 0.0
+      },
+      "terminal_guard": {
+        "outside_source_vacancy_mm3": 2.2468626878684304,
+        "outside_new_vacancy_mm3": 2.2468626878684304,
+        "door_overlap_mm3": 0.0
+      }
+    },
+    {
+      "floor_z": 1.0,
+      "pack": {
+        "outside_source_vacancy_mm3": 0.0,
+        "outside_new_vacancy_mm3": 0.0,
+        "door_overlap_mm3": 0.0
+      },
+      "clearance": {
+        "outside_source_vacancy_mm3": 0.0,
+        "outside_new_vacancy_mm3": 0.0,
+        "door_overlap_mm3": 0.0
+      },
+      "terminal_guard": {
+        "outside_source_vacancy_mm3": 4.643258431721876,
+        "outside_new_vacancy_mm3": 4.643258431721876,
+        "door_overlap_mm3": 0.0
+      }
+    }
+  ],
+  "nominal_chamber": {
+    "width": 32,
+    "length": 50,
+    "depth": 10,
+    "roof_radius": 4
+  },
+  "notes": "Solid vacancy vs original native tool and deliberate M4 tool; static not thermal or electrical certification.",
+  "partial_lead": [
+    {
+      "length_mm": 33.07371832957789,
+      "outside_new_vacancy_mm3": 0.0,
+      "door_overlap_mm3": 0.0,
+      "pack_overlap_mm3": 0.27507755813397616
+    },
+    {
+      "length_mm": 33.07371832957789,
+      "outside_new_vacancy_mm3": 0.0,
+      "door_overlap_mm3": 0.0,
+      "pack_overlap_mm3": 0.2750775581339689
+    }
+  ]
+}
