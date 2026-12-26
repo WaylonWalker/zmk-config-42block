@@ -1,0 +1,226 @@
+{
+  "source": "Sketch29/Sweep8/Sketch30/Chamfer3/Fillet9/Boolean14 actual original authored source",
+  "middle_parameter": 0.5675028009346587,
+  "method": {
+    "method": "native source sweep, genuine BRep Chamfer3 4mm and Fillet9 R1 all six long section edges",
+    "chamfer_edges": 2,
+    "fillet_edges": 6
+  },
+  "valid": true,
+  "solids": 1,
+  "volume_mm3": 33433.18961859359,
+  "marker_overlaps": [
+    {
+      "side": "right",
+      "key": 1,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 2,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 3,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 4,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 5,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 6,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 7,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 8,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 9,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 10,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 11,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 12,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 13,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 14,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 15,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 16,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 17,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 18,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 19,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 20,
+      "mm3": 0.0
+    },
+    {
+      "side": "right",
+      "key": 21,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 1,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 2,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 3,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 4,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 5,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 6,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 7,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 8,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 9,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 10,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 11,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 12,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 13,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 14,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 15,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 16,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 17,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 18,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 19,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 20,
+      "mm3": 0.0
+    },
+    {
+      "side": "left",
+      "key": 21,
+      "mm3": 0.0
+    }
+  ],
+  "nominal_14mm_switch_seat_overlaps": [],
+  "source_cap_pocket_overlaps": []
+}

@@ -1,0 +1,202 @@
+{
+  "source": "Sketch27/28 Sweep7 Chamfer2 Boolean13; Sketch69 Extrude42 Fillet23 Chamfer8 Boolean25; source Extrude40/41 cap extension",
+  "middle_parameter": 0.4327584408876935,
+  "tray": {
+    "method": "actual native BRep 1mm Chamfer2 both upper longitudinal source sweep edges",
+    "source_edge_count": 2
+  },
+  "access": {
+    "method": "native Sketch69 stadium R2 (analytic rounded rectangle) Extrude42 3.5 and Chamfer8 actual upper cap",
+    "top_edges": 4
+  },
+  "tray_valid": true,
+  "tray_volume_mm3": 1615.1128128438513,
+  "access_valid": true,
+  "access_volume_mm3": 532.7463093942742,
+  "authored_extensions": [
+    {
+      "row": 1,
+      "volume": 16.336281798666914
+    },
+    {
+      "row": 2,
+      "volume": 20.797343366764437
+    }
+  ],
+  "combined_valid": true,
+  "combined_solids": 1,
+  "combined_volume_mm3": 1720.7527776231711,
+  "marker_guard_overlaps": [
+    {
+      "key": 1,
+      "mm3": 0.0
+    },
+    {
+      "key": 2,
+      "mm3": 0.0
+    },
+    {
+      "key": 3,
+      "mm3": 0.0
+    },
+    {
+      "key": 4,
+      "mm3": 0.0
+    },
+    {
+      "key": 5,
+      "mm3": 0.0
+    },
+    {
+      "key": 6,
+      "mm3": 0.0
+    },
+    {
+      "key": 7,
+      "mm3": 0.0
+    },
+    {
+      "key": 8,
+      "mm3": 0.0
+    },
+    {
+      "key": 9,
+      "mm3": 0.0
+    },
+    {
+      "key": 10,
+      "mm3": 0.0
+    },
+    {
+      "key": 11,
+      "mm3": 0.0
+    },
+    {
+      "key": 12,
+      "mm3": 0.0
+    },
+    {
+      "key": 13,
+      "mm3": 0.0
+    },
+    {
+      "key": 14,
+      "mm3": 0.0
+    },
+    {
+      "key": 15,
+      "mm3": 0.0
+    },
+    {
+      "key": 16,
+      "mm3": 0.0
+    },
+    {
+      "key": 17,
+      "mm3": 0.0
+    },
+    {
+      "key": 18,
+      "mm3": 0.0
+    },
+    {
+      "key": 19,
+      "mm3": 0.0
+    },
+    {
+      "key": 20,
+      "mm3": 0.0
+    },
+    {
+      "key": 21,
+      "mm3": 0.0
+    }
+  ],
+  "nominal_switch_seat_boxes_overlaps": [
+    {
+      "key": 1,
+      "mm3": 0.0
+    },
+    {
+      "key": 2,
+      "mm3": 0.0
+    },
+    {
+      "key": 3,
+      "mm3": 0.0
+    },
+    {
+      "key": 4,
+      "mm3": 0.0
+    },
+    {
+      "key": 5,
+      "mm3": 0.0
+    },
+    {
+      "key": 6,
+      "mm3": 0.0
+    },
+    {
+      "key": 7,
+      "mm3": 0.0
+    },
+    {
+      "key": 8,
+      "mm3": 0.0
+    },
+    {
+      "key": 9,
+      "mm3": 0.0
+    },
+    {
+      "key": 10,
+      "mm3": 0.0
+    },
+    {
+      "key": 11,
+      "mm3": 0.0
+    },
+    {
+      "key": 12,
+      "mm3": 0.0
+    },
+    {
+      "key": 13,
+      "mm3": 0.0
+    },
+    {
+      "key": 14,
+      "mm3": 0.0
+    },
+    {
+      "key": 15,
+      "mm3": 0.0
+    },
+    {
+      "key": 16,
+      "mm3": 0.0
+    },
+    {
+      "key": 17,
+      "mm3": 0.0011347335099804526
+    },
+    {
+      "key": 18,
+      "mm3": 0.0
+    },
+    {
+      "key": 19,
+      "mm3": 0.0
+    },
+    {
+      "key": 20,
+      "mm3": 0.0
+    },
+    {
+      "key": 21,
+      "mm3": 0.0
+    }
+  ],
+  "strict_nominal_box_guard_pass": false
+}

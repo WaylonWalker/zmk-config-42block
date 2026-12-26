@@ -1,0 +1,12 @@
+{
+  "rows": [
+    {
+      "x": 71.9625,
+      "local_exact_missing_mm3": 0.0,
+      "local_exact_added_mm3": 0.0
+    }
+  ],
+  "old_volume_mm3": 238931.1166710516,
+  "new_volume_mm3": 238931.1165178912,
+  "native_valid": true
+}

@@ -1,0 +1,10 @@
+{
+  "triangles": 1136,
+  "vertices": 570,
+  "degenerate": 0,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "winding_conflicts": 0,
+  "components": 1,
+  "signed_volume_mm3": 532.7243630944286
+}

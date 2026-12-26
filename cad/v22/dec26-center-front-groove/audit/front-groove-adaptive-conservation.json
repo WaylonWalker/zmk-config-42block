@@ -1,0 +1,37 @@
+{
+  "1e-06": {
+    "before": {
+      "mass_mm3": 328470.2579281723,
+      "estimated_relative_error": 2.2342725991361711e-07
+    },
+    "after": {
+      "mass_mm3": 317864.6331666214,
+      "estimated_relative_error": 2.8913383588843797e-07
+    },
+    "adaptive_removed_mm3": 10605.62476155092,
+    "actual_native_common": {
+      "mass_mm3": 10605.623594109424,
+      "estimated_relative_error": 6.09587303360399e-07
+    },
+    "conservation_difference_mm3": 0.0011674414963636082
+  },
+  "1e-08": {
+    "before": {
+      "mass_mm3": 328470.25835585315,
+      "estimated_relative_error": 7.78595100100942e-09
+    },
+    "after": {
+      "mass_mm3": 317864.63489145186,
+      "estimated_relative_error": 8.335865557642853e-09
+    },
+    "adaptive_removed_mm3": 10605.623464401287,
+    "actual_native_common": {
+      "mass_mm3": 10605.623517637969,
+      "estimated_relative_error": 1.1970908021819707e-08
+    },
+    "conservation_difference_mm3": -5.32366811967222e-05
+  },
+  "common_valid": true,
+  "residual_valid": true,
+  "residual_mm3": 0.0
+}

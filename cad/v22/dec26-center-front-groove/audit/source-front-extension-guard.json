@@ -1,0 +1,47 @@
+{
+  "scope": "actual authored true front groove spline segment from center X0 to right entrance, no power pin mapping, no source right joint yet, right controller tail/access/connector separate. Two \u00d81.3 envelopes include nominal \u00d81 wire clearance. End path not physically connected.",
+  "wire_guards": [
+    {
+      "i": 0,
+      "length_mm": 128.45342114336498,
+      "source_groove_outside_mm3": 0.0,
+      "actual_center_overlap_mm3": 0.0,
+      "reset_holder_overlap_mm3": 0.0,
+      "power_holder_overlap_mm3": 0.0,
+      "service_plate_overlap_mm3": 0.0,
+      "right_endpoint": [
+        123.79981197571419,
+        -56.55092341142631,
+        5.8
+      ],
+      "center_endpoint": [
+        6.254552431528282e-12,
+        -31.523310789001336,
+        5.799999999999999
+      ]
+    },
+    {
+      "i": 1,
+      "length_mm": 128.45342114336498,
+      "source_groove_outside_mm3": 0.0,
+      "actual_center_overlap_mm3": 0.0,
+      "reset_holder_overlap_mm3": 0.0,
+      "power_holder_overlap_mm3": 0.0,
+      "service_plate_overlap_mm3": 0.0,
+      "right_endpoint": [
+        123.79981197571419,
+        -56.55092341142631,
+        7.2
+      ],
+      "center_endpoint": [
+        6.254552431528282e-12,
+        -31.523310789001336,
+        7.199999999999999
+      ]
+    }
+  ],
+  "guard_pair_overlap_mm3": 0.0,
+  "owner_measured_lead_reach_mm": 78.04,
+  "already_source_battery_to_front_region_mm": 54.16259502739513,
+  "mechanical_two_segment_total_mm_before_actual_nrf_tail_and_slack": 182.6160161707601
+}

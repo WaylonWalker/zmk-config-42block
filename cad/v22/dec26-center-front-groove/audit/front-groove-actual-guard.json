@@ -1,0 +1,100 @@
+{
+  "source_tool_valid": true,
+  "source_tool_solids": 1,
+  "center_local_tool_mm3": 12002.238534982425,
+  "junctions": {
+    "curve": 395.42683922465574,
+    "diagonal": 321.7971352433406,
+    "connector": 0.0,
+    "power_void": 607.147149850992,
+    "reset_void": 222.5114207844458,
+    "battery_void": 0.0
+  },
+  "guards": {
+    "front M4 1 guard/cutter0": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "front M4 1 guard/cutter1": {
+      "full_source_tool_mm3": 495.5533414456351,
+      "center_local_mm3": 12.971172608533369
+    },
+    "front M4 1 guard/cutter2": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "front M4 1 guard/cutter3": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "front M4 -1 guard/cutter0": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "front M4 -1 guard/cutter1": {
+      "full_source_tool_mm3": 147.71283967912456,
+      "center_local_mm3": 1.0596509063815738
+    },
+    "front M4 -1 guard/cutter2": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "front M4 -1 guard/cutter3": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "rear M4 1 guard/cutter0": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "rear M4 1 guard/cutter1": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "rear M4 1 guard/cutter2": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "rear M4 1 guard/cutter3": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "rear M4 -1 guard/cutter0": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "rear M4 -1 guard/cutter1": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "rear M4 -1 guard/cutter2": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "rear M4 -1 guard/cutter3": {
+      "full_source_tool_mm3": 0.0,
+      "center_local_mm3": 0.0
+    },
+    "center broad plate M4 insert reserve": {
+      "center_local_mm3": 0.0
+    },
+    "battery_guard": {
+      "center_local_mm3": 0.0
+    },
+    "reset_holder": {
+      "center_local_mm3": 95.65123026845892
+    },
+    "power_holder": {
+      "center_local_mm3": 54.91059850553882
+    },
+    "flush_door": {
+      "center_local_mm3": 0.0
+    },
+    "plate0": {
+      "center_local_mm3": 0.0
+    },
+    "plate1": {
+      "center_local_mm3": 0.0
+    }
+  }
+}

@@ -1,0 +1,48 @@
+[
+  {
+    "i": 0,
+    "guard_mm3": {
+      "actual_center": 0.0,
+      "reset_holder": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0,
+      "door_standard": 0.0,
+      "plate0": 0.0,
+      "plate1": 0.0,
+      "battery_foil": 0.0
+    },
+    "nominal_wire_mm3": {
+      "actual_center": 0.0,
+      "reset_holder": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0,
+      "door_standard": 0.0,
+      "plate0": 0.0,
+      "plate1": 0.0,
+      "battery_foil": 0.0
+    }
+  },
+  {
+    "i": 1,
+    "guard_mm3": {
+      "actual_center": 0.0,
+      "reset_holder": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0,
+      "door_standard": 0.0,
+      "plate0": 0.0,
+      "plate1": 0.0,
+      "battery_foil": 0.0
+    },
+    "nominal_wire_mm3": {
+      "actual_center": 0.0,
+      "reset_holder": 0.0,
+      "power_holder": 0.0,
+      "power_grip": 0.0,
+      "door_standard": 0.0,
+      "plate0": 0.0,
+      "plate1": 0.0,
+      "battery_foil": 0.0
+    }
+  }
+]

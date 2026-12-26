@@ -1,0 +1,68 @@
+{
+  "scope": "actual new cover closed, sampled tilt/slide poses; collision-free continuous path not claimed",
+  "rows": [
+    {
+      "angle_deg": -10,
+      "local_dy": 0.25,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -9.375,
+      "local_dy": 0.25,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -8.75,
+      "local_dy": 0.25,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -8.125,
+      "local_dy": 0.25,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -7.5,
+      "local_dy": 0.25,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -7.5,
+      "local_dy": 0.1875,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -7.5,
+      "local_dy": 0.125,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -7.5,
+      "local_dy": 0.0625,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -7.5,
+      "local_dy": 0,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source_connector_local": {
+    "original_only_mm3": 0.0,
+    "native_only_mm3": 0.0,
+    "valid": true,
+    "original_volume_mm3": 631.5362888852947,
+    "native_volume_mm3": 631.5362888852952
+  },
+  "connector-world": {
+    "original_material_inside_native_tool_mm3": 59.60005789871738,
+    "common_valid": true
+  },
+  "battery-curved-sweep-10": {
+    "original_material_inside_native_tool_mm3": 0.0,
+    "common_valid": true
+  },
+  "battery-diagonal-sweep-9": {
+    "original_material_inside_native_tool_mm3": 0.0,
+    "common_valid": true
+  }
+}

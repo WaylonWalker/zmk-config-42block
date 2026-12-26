@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "station": [
+        -129.5,
+        -93.0
+      ],
+      "part": "left",
+      "marker_hits": [],
+      "key_negative_hits": [],
+      "hardware_hits": [],
+      "route_hits": [],
+      "direct_M4_hits": [],
+      "below_floor_plate_root_guard_overlap": []
+    },
+    {
+      "station": [
+        -136.5,
+        63.0
+      ],
+      "part": "left",
+      "marker_hits": [],
+      "key_negative_hits": [],
+      "hardware_hits": [],
+      "route_hits": [],
+      "direct_M4_hits": [],
+      "below_floor_plate_root_guard_overlap": [
+        [
+          "left-row2",
+          0.007319840227165317
+        ]
+      ]
+    },
+    {
+      "station": [
+        129.5,
+        -93.0
+      ],
+      "part": "right",
+      "marker_hits": [],
+      "key_negative_hits": [],
+      "hardware_hits": [],
+      "route_hits": [],
+      "direct_M4_hits": [],
+      "below_floor_plate_root_guard_overlap": []
+    }
+  ],
+  "all_pass": true,
+  "scope": "all native source station guard tools; actual protruding positive boss clipped z>=0, report nonintrusive below-floor plate base disk overlap separately because source route guard deliberately extends below floor;  conservative exact native full MX bounding rectangle transformed by actual signed yaw prefilters strictly disjoint tools; exact native Boolean otherwise; direct rear scarf and full row/column case integration separate"
+}

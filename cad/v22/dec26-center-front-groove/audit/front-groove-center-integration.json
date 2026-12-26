@@ -1,0 +1,34 @@
+{
+  "status": "actual native source center broad groove topology pass; pre-new-joinery, current front M4 station invalid, relay source groove keepouts to revised joint",
+  "native_valid": true,
+  "native_solids": 1,
+  "removed_mm3": 10573.85795190523,
+  "components": [
+    {
+      "volume_mm3": 317896.3089080418,
+      "bounds": [
+        -108.537827621878,
+        -48.00000010000146,
+        -1.0009299247656635e-07,
+        108.5378276219439,
+        77.0,
+        23.00000010000122
+      ]
+    }
+  ],
+  "raw": [
+    {
+      "triangles": 145938,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 317877.24515501526,
+      "topology_pass": true,
+      "tol": 0.025,
+      "ang": 0.1,
+      "relative": true
+    }
+  ]
+}

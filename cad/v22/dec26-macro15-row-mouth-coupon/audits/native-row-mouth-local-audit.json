@@ -1,0 +1,96 @@
+{
+  "status": "all 18 actual source positions full lower-lip conservative bounding guard checks and exact representative native insertion/height proofs",
+  "params": {
+    "width": 1.6,
+    "depth": 1.25,
+    "wire_d": 0.8
+  },
+  "old_row_mouth_mm": 0.8717797887081346,
+  "old_branch_mouth_mm": 1.1999999999999997,
+  "new_mouth_mm": 1.6,
+  "row_added_z_analytic": 0.30000000000000016,
+  "branch_added_z_analytic": 0.20000000000000018,
+  "marker_z_bounds_mm": [
+    2.2,
+    2.7
+  ],
+  "marker_clearance_proof": "strict disjoint Z all 15 management markers, actual max added lip .3",
+  "upper_bound_count": 18,
+  "M4_guard_overlap": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "hardware_overlap": {
+    "battery_M4": 0.0,
+    "nRF": 0.0,
+    "power": 0.0,
+    "reset": 0.0,
+    "battery_cavity": 0.0,
+    "battery_rim": 0.0,
+    "battery_latch": 0.0
+  },
+  "row_insertion": [
+    {
+      "y": -8,
+      "old_outside": 0.0,
+      "new_outside": 0.0,
+      "actual_added_cut_max_z": 0.30000000000005544
+    },
+    {
+      "y": 11,
+      "old_outside": 0.0,
+      "new_outside": 0.0,
+      "actual_added_cut_max_z": 0.3000000000000568
+    },
+    {
+      "y": 30,
+      "old_outside": 0.0,
+      "new_outside": 0.0,
+      "actual_added_cut_max_z": 0.30000000000005256
+    }
+  ],
+  "branch_insertion": [
+    {
+      "x": 0,
+      "y": -8,
+      "old_outside": 0.0,
+      "new_outside": 0.0,
+      "actual_added_cut_max_z": 0.20000000000009188
+    },
+    {
+      "x": 0,
+      "y": 11,
+      "old_outside": 0.0,
+      "new_outside": 0.0,
+      "actual_added_cut_max_z": 0.200000000000094
+    },
+    {
+      "x": 0,
+      "y": 30,
+      "old_outside": 0.0,
+      "new_outside": 0.0,
+      "actual_added_cut_max_z": 0.20000000000009754
+    }
+  ],
+  "overbound_overlap_already_native_MX_void_mm3": [
+    0.16080000000000017,
+    0.1608,
+    0.16080000000000008,
+    0.16080000000000017,
+    0.16080000000000017,
+    0.16080000000000017,
+    0.1608,
+    0.16080000000000008,
+    0.16080000000000017,
+    0.16080000000000017,
+    0.3647748043645179,
+    0.3647748043645124,
+    0.3647748043645137,
+    0.3647748043645106,
+    0.3647748043645145
+  ],
+  "scope_of_MX_overlap": "upper-bound box overlap with positive native negative void only, not physical retention changes; that intersects already-cut stock; actual additional lip confined z<=.3, upper socket seats/marker unaffected. Physical lower retention test still required."
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "side": 1,
+    "guard_index": 0,
+    "source_groove_overlap_mm3": 0.0,
+    "valid": true
+  },
+  {
+    "side": 1,
+    "guard_index": 1,
+    "source_groove_overlap_mm3": 495.5533414456351,
+    "valid": true
+  },
+  {
+    "side": 1,
+    "guard_index": 2,
+    "source_groove_overlap_mm3": 0.0,
+    "valid": true
+  },
+  {
+    "side": 1,
+    "guard_index": 3,
+    "source_groove_overlap_mm3": 0.0,
+    "valid": true
+  },
+  {
+    "side": -1,
+    "guard_index": 0,
+    "source_groove_overlap_mm3": 0.0,
+    "valid": true
+  },
+  {
+    "side": -1,
+    "guard_index": 1,
+    "source_groove_overlap_mm3": 147.71283967912456,
+    "valid": true
+  },
+  {
+    "side": -1,
+    "guard_index": 2,
+    "source_groove_overlap_mm3": 0.0,
+    "valid": true
+  },
+  {
+    "side": -1,
+    "guard_index": 3,
+    "source_groove_overlap_mm3": 0.0,
+    "valid": true
+  }
+]

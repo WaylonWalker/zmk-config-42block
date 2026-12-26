@@ -1,0 +1,14 @@
+{
+  "triangles": 145938,
+  "vertices_exact_float32": 72957,
+  "zero_area_triangles": 0,
+  "duplicate_triangles": 0,
+  "boundary_edges": 0,
+  "nonmanifold_edges": 0,
+  "inconsistent_winding_edges": 0,
+  "components": 1,
+  "signed_volume_mm3": 317877.2451550245,
+  "directed_strict_intersections": 0,
+  "directed_aabb_candidate_pairs": 909701,
+  "limitations": "Excludes shared-vertex pairs and coplanar overlaps; not a comprehensive strict certificate."
+}

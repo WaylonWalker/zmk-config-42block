@@ -1,0 +1,25 @@
+{
+  "scope": "8mm straight ideal swept wire local source proof; no physical tolerance",
+  "rows": [
+    {
+      "diameter_mm": 0.8,
+      "old_insertion_outside_mm3": 0.0,
+      "new_insertion_outside_mm3": 0.0
+    },
+    {
+      "diameter_mm": 1,
+      "old_insertion_outside_mm3": 0.016915435096665644,
+      "new_insertion_outside_mm3": 0.0
+    },
+    {
+      "diameter_mm": 1.2,
+      "old_insertion_outside_mm3": 0.12179838467452682,
+      "new_insertion_outside_mm3": 0.0
+    },
+    {
+      "diameter_mm": 1.4,
+      "old_insertion_outside_mm3": 0.34742736215077286,
+      "new_insertion_outside_mm3": 0.0
+    }
+  ]
+}

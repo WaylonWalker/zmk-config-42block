@@ -1,0 +1,81 @@
+{
+  "source": "Read-only exact original owner face intersections; original full owner BRep invalid, not operand",
+  "all_brep_boundaries": {
+    "boundary_count": 78,
+    "median_mm": 0.0007828999999901498,
+    "p95_mm": 2.2469409999999925,
+    "max_mm": 2.980782099999999
+  },
+  "interior_y_ge_minus25": {
+    "boundary_count": 66,
+    "median_mm": 0.00047300000001371245,
+    "p95_mm": 0.0028808000000140055,
+    "max_mm": 1.6942367000000047
+  },
+  "raw_section_summary": {
+    "samples": 180,
+    "odd": 5,
+    "mean_reference_void_fraction": 0.9327886710239651,
+    "median_boundary_error_mm": 0.03352905192492983,
+    "p95_boundary_error_mm": 0.5520848700104554
+  },
+  "nominal_seat_summary": [
+    {
+      "box_width_mm": 14.0,
+      "actual_native_material_overlap_mm3": 0.0,
+      "original_owner_overlap_mm3": 0.0,
+      "original_owner_valid": false,
+      "intersection_valid": true,
+      "raw_sample_count": 0,
+      "raw_material_count": 0,
+      "raw_odd_count": 0
+    },
+    {
+      "box_width_mm": 14.2,
+      "actual_native_material_overlap_mm3": 0.00038885741253051766,
+      "original_owner_overlap_mm3": 0.0,
+      "original_owner_valid": false,
+      "intersection_valid": true,
+      "raw_sample_count": 644,
+      "raw_material_count": 9,
+      "raw_odd_count": 0
+    },
+    {
+      "box_width_mm": 14.5,
+      "actual_native_material_overlap_mm3": 0.010275001734762942,
+      "original_owner_overlap_mm3": 0.0,
+      "original_owner_valid": false,
+      "intersection_valid": true,
+      "raw_sample_count": 626,
+      "raw_material_count": 1,
+      "raw_odd_count": 0
+    },
+    {
+      "box_width_mm": 15.0,
+      "actual_native_material_overlap_mm3": 0.14264566272913068,
+      "original_owner_overlap_mm3": 0.0,
+      "original_owner_valid": false,
+      "intersection_valid": true,
+      "raw_sample_count": 526,
+      "raw_material_count": 11,
+      "raw_odd_count": 0
+    },
+    {
+      "box_width_mm": 16.0,
+      "actual_native_material_overlap_mm3": 0.7472191455632534,
+      "original_owner_overlap_mm3": 0.0,
+      "original_owner_valid": false,
+      "intersection_valid": true,
+      "raw_sample_count": 702,
+      "raw_material_count": 15,
+      "raw_odd_count": 0
+    }
+  ],
+  "private_full_sha256": {
+    "right-outboard-bus-original-seat-classification.json": "d21e4b5c7e0283a1d236b70775a497b0d9105e1865b2a9c844c0c8d52c1af15d",
+    "right-outboard-tray-source-contour-audit.json": "4437ae251edc4435e5137e29bc90a72a3e0ec1153ea178ef5c4283e35bac0294",
+    "right-outboard-original-brep-ray-probe.log": "b84e5d97196aaede5363fd0c425194edf7cf4b9feae213eddff26572fe11ca17",
+    "right-tray-front-source-wall-face-probe.log": "f350030c9654fd85bf93b361c1ead788105a834d0d355f006c8c6c4ba9b787db"
+  },
+  "caveat": "At y-31 to -28 original source front inner wall positive retained material differs from basic tool; exact source later fixture/recess chronology unresolved. Do not use simple bus final case cut."
+}

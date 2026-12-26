@@ -1,0 +1,42 @@
+[
+  {
+    "z_mm": 2.50013,
+    "missing_original_void_native_material_mm2": 1529.0495999999998,
+    "new_authored_tool_matches_missing_void_area_mm2": 244.58399999999997,
+    "new_authored_tool_inside_original_material_area_mm2": 13.9248,
+    "inside_original_material_also_prior_battery_cavity_mm2": 11.088,
+    "original_material_overlap_outside_prior_battery_cavity_mm2": 2.8367999999999998,
+    "connector_original_material_mm2": 11.088,
+    "connector_original_material_prior_battery_cavity_mm2": 11.088
+  },
+  {
+    "z_mm": 4.00013,
+    "missing_original_void_native_material_mm2": 1488.9455999999998,
+    "new_authored_tool_matches_missing_void_area_mm2": 258.37919999999997,
+    "new_authored_tool_inside_original_material_area_mm2": 13.9392,
+    "inside_original_material_also_prior_battery_cavity_mm2": 11.088,
+    "original_material_overlap_outside_prior_battery_cavity_mm2": 2.8511999999999995,
+    "connector_original_material_mm2": 11.088,
+    "connector_original_material_prior_battery_cavity_mm2": 11.088
+  },
+  {
+    "z_mm": 6.00013,
+    "missing_original_void_native_material_mm2": 1648.2527999999998,
+    "new_authored_tool_matches_missing_void_area_mm2": 474.40799999999996,
+    "new_authored_tool_inside_original_material_area_mm2": 13.32,
+    "inside_original_material_also_prior_battery_cavity_mm2": 11.088,
+    "original_material_overlap_outside_prior_battery_cavity_mm2": 2.2319999999999998,
+    "connector_original_material_mm2": 11.088,
+    "connector_original_material_prior_battery_cavity_mm2": 11.088
+  },
+  {
+    "z_mm": 8.00013,
+    "missing_original_void_native_material_mm2": 1320.9984,
+    "new_authored_tool_matches_missing_void_area_mm2": 268.01279999999997,
+    "new_authored_tool_inside_original_material_area_mm2": 0.9071999999999999,
+    "inside_original_material_also_prior_battery_cavity_mm2": 0.0,
+    "original_material_overlap_outside_prior_battery_cavity_mm2": 0.9071999999999999,
+    "connector_original_material_mm2": 0.0,
+    "connector_original_material_prior_battery_cavity_mm2": 0.0
+  }
+]

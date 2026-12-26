@@ -1,0 +1,31 @@
+{
+  "status": "physical battery flip, not mirror of electronics, chosen to align source front-right connector entry. Native partial pair reaches authored Sweep10 end, no electrical/polarity/cable product claim. Actual connector dimensions ambiguous; source collar designed 7x5.5 and 6x4.5, conservative detached envelope may not fit",
+  "pack_outside_native_union_mm3": 0.0,
+  "guard_outside_native_union_mm3": 0.0,
+  "door_pack_overlap_mm3": 0.0,
+  "wire": [
+    {
+      "i": 0,
+      "length_mm": 54.20007479472799,
+      "min_bend_radius_sampled_mm": 6.7880031515187556,
+      "guard_outside_source_union_mm3": 0.0017147839723195076,
+      "foil_overlap_mm3": 0.0,
+      "tape_termination_overlap_mm3": 1.3823194101850749,
+      "door_overlap_mm3": 0.0,
+      "wire_to_pack_overlap_mm3": 0.8436279974511677
+    },
+    {
+      "i": 1,
+      "length_mm": 54.20007479472799,
+      "min_bend_radius_sampled_mm": 6.7880031515187556,
+      "guard_outside_source_union_mm3": 0.0017147839723195787,
+      "foil_overlap_mm3": 0.0,
+      "tape_termination_overlap_mm3": 1.3823194101850727,
+      "door_overlap_mm3": 0.0,
+      "wire_to_pack_overlap_mm3": 0.8436279974511671
+    }
+  ],
+  "pair_overlap_mm3": 0.0,
+  "guard_pair_overlap_mm3": 0.0,
+  "remaining_before_actual_plug_and_strain_relief_mm": 23.839925205272017
+}

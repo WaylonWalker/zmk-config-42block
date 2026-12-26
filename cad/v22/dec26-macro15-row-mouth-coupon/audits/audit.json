@@ -1,0 +1,36 @@
+{
+  "status": "actual isolated native old/current source row access comparison, no physical wire fit claim",
+  "old_mouth_mm": 0.8717797887081346,
+  "new_mouth_mm": 1.6,
+  "material_removed_mm3": 1.8286137775198767,
+  "actual_added_cut_bbox": [
+    -10.0,
+    10.0,
+    -0.8000000000000284,
+    0.8000000000000287,
+    -1.1102230246251565e-16,
+    0.30000000000004795
+  ],
+  "old-0p87-mouth": {
+    "triangles": 1200,
+    "vertices": 602,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 417.4287533591178,
+    "topology_pass": true
+  },
+  "new-1p6-mouth": {
+    "triangles": 1112,
+    "vertices": 558,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 415.5976387596611,
+    "topology_pass": true
+  }
+}

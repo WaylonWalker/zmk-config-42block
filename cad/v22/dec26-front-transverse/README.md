@@ -1,0 +1,8 @@
+# Native authored broad front transverse groove
+Source FS Plane12 z2, Sketch29 exact authored 3-point spline interpolation, endpoint derivative vectors and handle-derived normalized middle t=.5675028009346587. Sketch30 native editable 14×9 section center z6.5, source sweep8, **genuine BRep** Chamfer3 both upper long edges 4mm, genuine native Fillet9 R1 all six longitudinal edges. Native source Boolean14 cut tool valid one solid, volume33433.18961859359mm³. Raw direct STL62376 triangles/31190 vertices, no topology defects, one component. Tool overlap exact zero all42 source sink markers, all42 nominal 14mm installed switch seat boxes, all42 nominal 20mm cap pocket boxes. The fallback rounded section equivalent is explicitly distinguished and is NOT accepted by the portable exact tool wrapper. Original source roof chamfer 45 degrees, nominal flat roof 6mm span before R1; geometric only, no physical print/slicer claim. This checkpoint is tool-only; optional actual source-generated case successor command asserts single native body, actual merged whole keyboard including M4 and battery separately validated. Prior M4 front access overlaps this source route and **must be redesigned**; no source groove reroute allowed. No original CAD/mesh or sampled private occupancy points shipped.
+```
+python -m unittest test_front_groove.py
+python build_front_groove.py --out /tmp/front-groove
+python audit_raw_stl.py /tmp/front-groove/source-front-transverse-groove-tool.stl
+```
+Optional actual prior source-native case: `python build_front_groove.py --side right --input-native-case /path/to/native-case.step --out /tmp/front-right`. Never use original reference as a cut operand.

@@ -1,0 +1,2634 @@
+{
+  "schema_version": 1,
+  "scope": "native CAD review artifact registry; no full assembly release or physical fit claims",
+  "assets": {
+    "joined-wide36-left-representative": {
+      "id": "joined-wide36-left-representative",
+      "role": "case",
+      "source": {
+        "path": "variant-family/proof/wide36/left-representative-rim.stl",
+        "sha256": "39003e88c840870319901e98aadeb4b66c2dddd1d020ce583c7965cd5f7de857",
+        "bytes": 4688484
+      },
+      "evidence": [
+        {
+          "path": "variant-family/proof/wide36/proof.json",
+          "sha256": "c4ef5b0125bf2667a58d8a8646bd5bf955186f384eb329d2f37cf95808a4bcc9",
+          "bytes": 20348
+        },
+        {
+          "path": "variant-family/proof/wide36/native-rim-proof.json",
+          "sha256": "2a269d750a0113a86ae50c52c3a29c4541ad84954fb72315105341303b94fff1",
+          "bytes": 682
+        }
+      ],
+      "scope": "left: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "joined-wide36"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-wide36-right-representative": {
+      "id": "joined-wide36-right-representative",
+      "role": "case",
+      "source": {
+        "path": "variant-family/proof/wide36/right-representative-rim.stl",
+        "sha256": "a7579739a41ccb6a602b8b8ae921b3341724b76ff2b1366de31eb5071f6d0396",
+        "bytes": 4449584
+      },
+      "evidence": [
+        {
+          "path": "variant-family/proof/wide36/proof.json",
+          "sha256": "c4ef5b0125bf2667a58d8a8646bd5bf955186f384eb329d2f37cf95808a4bcc9",
+          "bytes": 20348
+        },
+        {
+          "path": "variant-family/proof/wide36/native-rim-proof.json",
+          "sha256": "2a269d750a0113a86ae50c52c3a29c4541ad84954fb72315105341303b94fff1",
+          "bytes": 682
+        }
+      ],
+      "scope": "right: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "joined-wide36"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-wide36-center-stock": {
+      "id": "joined-wide36-center-stock",
+      "role": "case",
+      "source": {
+        "path": "variant-family/proof/wide36/center-stock.step",
+        "sha256": "e5e101781ac0fc3bd3d4c7f04b2457f562b3fe9067cc397fbed7b04fd618eb59",
+        "bytes": 196651
+      },
+      "evidence": [
+        {
+          "path": "variant-family/proof/wide36/proof.json",
+          "sha256": "c4ef5b0125bf2667a58d8a8646bd5bf955186f384eb329d2f37cf95808a4bcc9",
+          "bytes": 20348
+        }
+      ],
+      "scope": "actual three-part seam center stock; uncut hardware",
+      "allowed_variants": [
+        "joined-wide36"
+      ],
+      "frame": "world",
+      "rgb": [
+        92,
+        110,
+        122
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-narrow36-left-representative": {
+      "id": "joined-narrow36-left-representative",
+      "role": "case",
+      "source": {
+        "path": "variant-family/proof/narrow36/left-representative-rim.stl",
+        "sha256": "7ffa52964aaccb6bfede7fa3ed66bec31b3f44f7eef93d2957f6ea6d4950335e",
+        "bytes": 4681784
+      },
+      "evidence": [
+        {
+          "path": "variant-family/proof/narrow36/proof.json",
+          "sha256": "ba1ea2302e3758c0965edb28c1c14046aa056484445cecb36eb16bb2c9a5f9e7",
+          "bytes": 18789
+        },
+        {
+          "path": "variant-family/proof/narrow36/native-rim-proof.json",
+          "sha256": "2d22f558b57ed2fd619636ff43790f98b38bd2d16ff3747fef32a316b7b78c51",
+          "bytes": 684
+        }
+      ],
+      "scope": "left: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "joined-narrow36"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-narrow36-right-representative": {
+      "id": "joined-narrow36-right-representative",
+      "role": "case",
+      "source": {
+        "path": "variant-family/proof/narrow36/right-representative-rim.stl",
+        "sha256": "4d13c853e321d03857864a60c3167e72c711b753233fb5c931711b0dbcc8ac67",
+        "bytes": 4437084
+      },
+      "evidence": [
+        {
+          "path": "variant-family/proof/narrow36/proof.json",
+          "sha256": "ba1ea2302e3758c0965edb28c1c14046aa056484445cecb36eb16bb2c9a5f9e7",
+          "bytes": 18789
+        },
+        {
+          "path": "variant-family/proof/narrow36/native-rim-proof.json",
+          "sha256": "2d22f558b57ed2fd619636ff43790f98b38bd2d16ff3747fef32a316b7b78c51",
+          "bytes": 684
+        }
+      ],
+      "scope": "right: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "joined-narrow36"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-narrow36-center-stock": {
+      "id": "joined-narrow36-center-stock",
+      "role": "case",
+      "source": {
+        "path": "variant-family/proof/narrow36/center-stock.step",
+        "sha256": "2a46c347705bae3be0bfa340c0640b6009e606fdcc41831b9e2b802991289eb8",
+        "bytes": 196767
+      },
+      "evidence": [
+        {
+          "path": "variant-family/proof/narrow36/proof.json",
+          "sha256": "ba1ea2302e3758c0965edb28c1c14046aa056484445cecb36eb16bb2c9a5f9e7",
+          "bytes": 18789
+        }
+      ],
+      "scope": "actual three-part seam center stock; uncut hardware",
+      "allowed_variants": [
+        "joined-narrow36"
+      ],
+      "frame": "world",
+      "rgb": [
+        92,
+        110,
+        122
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-extended54-left-representative": {
+      "id": "joined-extended54-left-representative",
+      "role": "case",
+      "source": {
+        "path": "variant-family/proof/extended54/left-representative-rim.stl",
+        "sha256": "976389d8d994f8389d147f3bbc76990c81ba1ec03969aa97f87014df76f873fd",
+        "bytes": 4684784
+      },
+      "evidence": [
+        {
+          "path": "variant-family/proof/extended54/proof.json",
+          "sha256": "8fa841afa6fa10ec5034d82d4997010666a01f8ce935af934d954f4e02e7d47c",
+          "bytes": 23403
+        },
+        {
+          "path": "variant-family/proof/extended54/native-rim-proof.json",
+          "sha256": "100d7a260e6b6e0a7da579b3d3178e5a5e7b3930c9f2b7bc875b49c6ea7edb8e",
+          "bytes": 685
+        }
+      ],
+      "scope": "left: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "joined-extended54"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-extended54-right-representative": {
+      "id": "joined-extended54-right-representative",
+      "role": "case",
+      "source": {
+        "path": "variant-family/proof/extended54/right-representative-rim.stl",
+        "sha256": "41791a036c9ad28d770f3431a849d1a9c2874cd570a0b3daa98587eb9720f7c4",
+        "bytes": 4450484
+      },
+      "evidence": [
+        {
+          "path": "variant-family/proof/extended54/proof.json",
+          "sha256": "8fa841afa6fa10ec5034d82d4997010666a01f8ce935af934d954f4e02e7d47c",
+          "bytes": 23403
+        },
+        {
+          "path": "variant-family/proof/extended54/native-rim-proof.json",
+          "sha256": "100d7a260e6b6e0a7da579b3d3178e5a5e7b3930c9f2b7bc875b49c6ea7edb8e",
+          "bytes": 685
+        }
+      ],
+      "scope": "right: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "joined-extended54"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-extended54-center-stock": {
+      "id": "joined-extended54-center-stock",
+      "role": "case",
+      "source": {
+        "path": "variant-family/proof/extended54/center-stock.step",
+        "sha256": "7d9672e63a8a022a29bffd71c2ab5c4a8ecc0aac4e355aceb9b1ca556523fdc2",
+        "bytes": 196926
+      },
+      "evidence": [
+        {
+          "path": "variant-family/proof/extended54/proof.json",
+          "sha256": "8fa841afa6fa10ec5034d82d4997010666a01f8ce935af934d954f4e02e7d47c",
+          "bytes": 23403
+        }
+      ],
+      "scope": "actual three-part seam center stock; uncut hardware",
+      "allowed_variants": [
+        "joined-extended54"
+      ],
+      "frame": "world",
+      "rgb": [
+        92,
+        110,
+        122
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "split36-left-representative": {
+      "id": "split36-left-representative",
+      "role": "case",
+      "source": {
+        "path": "split-family-slim-v2/split-proof/narrow36/left-representative-rim.stl",
+        "sha256": "1a31c44987b58de981e0c6c082f85343dcfc690e96587f099993f13bb893cbb4",
+        "bytes": 5124784
+      },
+      "evidence": [
+        {
+          "path": "split-family-slim-v2/split-proof/narrow36/proof.json",
+          "sha256": "5f06e074bc2efc227852c021e6f808c839f5a6d00bcd3305df7a244d042263ad",
+          "bytes": 22935
+        },
+        {
+          "path": "split-family-slim-v2/split-proof/narrow36/native-rim-proof.json",
+          "sha256": "e748eee0a7d717c186889c6ef07730fe23363a8424b07284ac017bed7507f869",
+          "bytes": 746
+        }
+      ],
+      "scope": "left: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "split36"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "split36-right-representative": {
+      "id": "split36-right-representative",
+      "role": "case",
+      "source": {
+        "path": "split-family-slim-v2/split-proof/narrow36/right-representative-rim.stl",
+        "sha256": "d5dd231f45fafcd5ab528a0027d498f7a610557fab2f2ab095fc2db059e67e15",
+        "bytes": 5124884
+      },
+      "evidence": [
+        {
+          "path": "split-family-slim-v2/split-proof/narrow36/proof.json",
+          "sha256": "5f06e074bc2efc227852c021e6f808c839f5a6d00bcd3305df7a244d042263ad",
+          "bytes": 22935
+        },
+        {
+          "path": "split-family-slim-v2/split-proof/narrow36/native-rim-proof.json",
+          "sha256": "e748eee0a7d717c186889c6ef07730fe23363a8424b07284ac017bed7507f869",
+          "bytes": 746
+        }
+      ],
+      "scope": "right: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "split36"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "split42-left-representative": {
+      "id": "split42-left-representative",
+      "role": "case",
+      "source": {
+        "path": "split-family-slim-v2/split-proof/original42/left-representative-rim.stl",
+        "sha256": "8202a655acef25b6634560eaada7b5745b1189a69360ad10c866e3be263ab462",
+        "bytes": 5126584
+      },
+      "evidence": [
+        {
+          "path": "split-family-slim-v2/split-proof/original42/proof.json",
+          "sha256": "3b8a1d35f2ab986b2fd36630515fa881029d02e2d0b4af4ac7d0abe8208f03fe",
+          "bytes": 24304
+        },
+        {
+          "path": "split-family-slim-v2/split-proof/original42/native-rim-proof.json",
+          "sha256": "ff1fa3653a62a01a7fb0a3fe411bb4a9b670df0c96caad93e59b552915d66975",
+          "bytes": 746
+        }
+      ],
+      "scope": "left: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "split42"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "split42-right-representative": {
+      "id": "split42-right-representative",
+      "role": "case",
+      "source": {
+        "path": "split-family-slim-v2/split-proof/original42/right-representative-rim.stl",
+        "sha256": "199a959bafc6360dd8c753ff25408c1bf0ccc6aa345663b6f9d08eec1da8f159",
+        "bytes": 5126684
+      },
+      "evidence": [
+        {
+          "path": "split-family-slim-v2/split-proof/original42/proof.json",
+          "sha256": "3b8a1d35f2ab986b2fd36630515fa881029d02e2d0b4af4ac7d0abe8208f03fe",
+          "bytes": 24304
+        },
+        {
+          "path": "split-family-slim-v2/split-proof/original42/native-rim-proof.json",
+          "sha256": "ff1fa3653a62a01a7fb0a3fe411bb4a9b670df0c96caad93e59b552915d66975",
+          "bytes": 746
+        }
+      ],
+      "scope": "right: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "split42"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "split54-left-representative": {
+      "id": "split54-left-representative",
+      "role": "case",
+      "source": {
+        "path": "split-family-slim-v2/split-proof/extended54/left-representative-rim.stl",
+        "sha256": "ef498186acd822e381a54b5e6a3448657bb6d642b42c44d71fa9a402a0224551",
+        "bytes": 5127684
+      },
+      "evidence": [
+        {
+          "path": "split-family-slim-v2/split-proof/extended54/proof.json",
+          "sha256": "e3bae009da35dafbf8bb20562d123e0eed1d7f1b5d64fa16ff0921f3799ee334",
+          "bytes": 27364
+        },
+        {
+          "path": "split-family-slim-v2/split-proof/extended54/native-rim-proof.json",
+          "sha256": "c2ca03b0fbaa80c79d8d67d9866b8db72989817584aa9f08972c0dd35d8f8810",
+          "bytes": 749
+        }
+      ],
+      "scope": "left: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "split54"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "split54-right-representative": {
+      "id": "split54-right-representative",
+      "role": "case",
+      "source": {
+        "path": "split-family-slim-v2/split-proof/extended54/right-representative-rim.stl",
+        "sha256": "4321b7ac224872afe79c8836d1a51024afbc2810344851a87ec26a13dc187a16",
+        "bytes": 5121884
+      },
+      "evidence": [
+        {
+          "path": "split-family-slim-v2/split-proof/extended54/proof.json",
+          "sha256": "e3bae009da35dafbf8bb20562d123e0eed1d7f1b5d64fa16ff0921f3799ee334",
+          "bytes": 27364
+        },
+        {
+          "path": "split-family-slim-v2/split-proof/extended54/native-rim-proof.json",
+          "sha256": "c2ca03b0fbaa80c79d8d67d9866b8db72989817584aa9f08972c0dd35d8f8810",
+          "bytes": 749
+        }
+      ],
+      "scope": "right: actual native stock/rim + representative upper/lower cuts; remaining nominal key positions not all cut",
+      "allowed_variants": [
+        "split54"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-compact36-candidate-left": {
+      "id": "joined-compact36-candidate-left",
+      "role": "case",
+      "source": {
+        "path": "joined-compact36/full-population-postfast/left/left-full-native-RAW.stl",
+        "sha256": "c8b521192bfaea00d57abea917f7d508d009f47e55ea1ace236f9e3be0b5f1eb",
+        "bytes": 23805084
+      },
+      "evidence": [
+        {
+          "path": "joined-compact36/full-population-postfast/left/progress.json",
+          "sha256": "109691b6ca8a590f2dece0201791cc1d8e851574e22f720aeed51cb836176a4a",
+          "bytes": 5718
+        },
+        {
+          "path": "joined-compact36/full-population-postfast/left/raw-strict.log",
+          "sha256": "595ba680c4852550f3688326e0205743c8f676320ccf1dd27e0f84897825fce6",
+          "bytes": 191
+        },
+        {
+          "path": "joined-compact36/proof-16.5/narrow36/proof.json",
+          "sha256": "71f052b977f50027baf4e066d06dada1e757801dbce774674d9d8a24b1cf5d85",
+          "bytes": 20814
+        }
+      ],
+      "scope": "native full key populated compact candidate; routing/M4/PCB service integration not final; center numerical near-sliver review",
+      "allowed_variants": [
+        "joined-compact36-candidate"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-compact36-candidate-center": {
+      "id": "joined-compact36-candidate-center",
+      "role": "case",
+      "source": {
+        "path": "joined-compact36/full-population-flat/center/center-full-native-RAW.stl",
+        "sha256": "4d2608e46b38d74abbd5bd2475faa3b45f315f3d89c1f27c74c583f9c5310fdf",
+        "bytes": 6270484
+      },
+      "evidence": [
+        {
+          "path": "joined-compact36/full-population-flat/center/progress.json",
+          "sha256": "684cde694782660aa6bd7af50e7fcb878dc035a18cffdd82ff2a99b0f58058b5",
+          "bytes": 6437
+        },
+        {
+          "path": "joined-compact36/full-population-flat/center/raw-strict.log",
+          "sha256": "9d194454a09cb8a470e8cd0e04389e702a8b7a138e90d084bf16a90f15df5fd8",
+          "bytes": 190
+        },
+        {
+          "path": "joined-compact36/proof-16.5/narrow36/proof.json",
+          "sha256": "71f052b977f50027baf4e066d06dada1e757801dbce774674d9d8a24b1cf5d85",
+          "bytes": 20814
+        }
+      ],
+      "scope": "native full key populated compact candidate; routing/M4/PCB service integration not final; center numerical near-sliver review",
+      "allowed_variants": [
+        "joined-compact36-candidate"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-compact36-candidate-right": {
+      "id": "joined-compact36-candidate-right",
+      "role": "case",
+      "source": {
+        "path": "joined-compact36/full-population-postfast/right/right-full-native-RAW.stl",
+        "sha256": "bf33c77e0a4950d3ee3fffc72229a842de4c0820fa9afe9dba9399af8178dbf9",
+        "bytes": 23314584
+      },
+      "evidence": [
+        {
+          "path": "joined-compact36/full-population-postfast/right/progress.json",
+          "sha256": "0ff21df5c45b049f10c4f8f488852b46a9895dc64e6dd7e47ce657be6af352d2",
+          "bytes": 5743
+        },
+        {
+          "path": "joined-compact36/full-population-postfast/right/raw-strict.log",
+          "sha256": "6436af06854ce152b86cd92efb8274cf75302597133f329412dc985af9fca320",
+          "bytes": 192
+        },
+        {
+          "path": "joined-compact36/proof-16.5/narrow36/proof.json",
+          "sha256": "71f052b977f50027baf4e066d06dada1e757801dbce774674d9d8a24b1cf5d85",
+          "bytes": 20814
+        }
+      ],
+      "scope": "native full key populated compact candidate; routing/M4/PCB service integration not final; center numerical near-sliver review",
+      "allowed_variants": [
+        "joined-compact36-candidate"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-original42-left": {
+      "id": "joined-original42-left",
+      "role": "case",
+      "source": {
+        "path": "porta-geometry/wiring-native/out/left-regular-thumb-stacked-miter.stl",
+        "sha256": "a8e6d77dec1afa113751a7812067b23c5518298435731494f57af9528f0de2af",
+        "bytes": 38800284
+      },
+      "evidence": [
+        {
+          "path": "porta-geometry/wiring-native/out/left-regular-thumb-stacked-miter-proof.json",
+          "sha256": "da9382e5442e31e0a9a6f6ce5a7cb5fbf929597249cc62ea3a09962e06689b44",
+          "bytes": 2110
+        },
+        {
+          "path": "porta-geometry/wiring-native/out/left-regular-thumb-stacked-miter-topology.json",
+          "sha256": "39401780af4feb4a38f3613603fc074ea8233d0584077c41d7b9904821700a0f",
+          "bytes": 192
+        }
+      ],
+      "scope": "left native regular+stacked thumb path, exact protected seat unchanged; controller/M4 and new authored tray pending",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-original42-right": {
+      "id": "joined-original42-right",
+      "role": "case",
+      "source": {
+        "path": "porta-geometry/wiring-native/out/right-regular-thumb-stacked-miter.stl",
+        "sha256": "4d0c5cf8181b520bf73201db87276603c325685ca33e39a61188d4a392a3e413",
+        "bytes": 37882784
+      },
+      "evidence": [
+        {
+          "path": "porta-geometry/wiring-native/out/right-regular-thumb-stacked-miter-proof.json",
+          "sha256": "cb21eb373cdd8c56edfaefc0204fcfd7633d653f9fb2ca327d57923abe522726",
+          "bytes": 2122
+        },
+        {
+          "path": "porta-geometry/wiring-native/out/right-regular-thumb-stacked-miter-topology.json",
+          "sha256": "6cc48158ad757571fd633a95cfca468e3b4f0a62950d752d577cf2a206fee8e6",
+          "bytes": 192
+        }
+      ],
+      "scope": "right native regular+stacked thumb path; source outboard slot/front groove and M4/controller pending",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-original42-center": {
+      "id": "joined-original42-center",
+      "role": "case",
+      "source": {
+        "path": "center-thumb-u/out/center-u-m4-thumb-RAW-CLEAN-REVIEW.stl",
+        "sha256": "47bfb08a548a1b406df73b213e7acea3b1f382a510918ccf63164a0cb980363b",
+        "bytes": 6823884
+      },
+      "evidence": [
+        {
+          "path": "center-thumb-u/out/thumb-center-integration.json",
+          "sha256": "b398e70f89701881a7f8fad98ccdbaa3f2bb8aa2aa5622fbe3a1f85575e5efe8",
+          "bytes": 904
+        }
+      ],
+      "scope": "center four U routes and battery M4 service candidate; direct joints not integrated",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        155,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "cap-standard": {
+      "id": "cap-standard",
+      "role": "keycap",
+      "source": {
+        "path": "standard-cap-poles/standard-v22-transverse-direct.stl",
+        "sha256": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+        "bytes": 4060584
+      },
+      "evidence": [],
+      "scope": "actual native validated cap profile, nominal installed Z unverified",
+      "allowed_variants": [
+        "global"
+      ],
+      "frame": "local",
+      "rgb": [
+        222,
+        204,
+        168
+      ],
+      "material": "plastic",
+      "status": "verified-subsystem",
+      "provenance": "source-native"
+    },
+    "cap-saddle": {
+      "id": "cap-saddle",
+      "role": "keycap",
+      "source": {
+        "path": "saddle-cap/transverse-sphere/native-saddle-transverse.stl",
+        "sha256": "0a6ec55ccb7fd344daf4f4cc91a4d327b325425535cdec291cd435f4bfdd269a",
+        "bytes": 2758684
+      },
+      "evidence": [],
+      "scope": "actual native validated cap profile, nominal installed Z unverified",
+      "allowed_variants": [
+        "global"
+      ],
+      "frame": "local",
+      "rgb": [
+        208,
+        153,
+        80
+      ],
+      "material": "plastic",
+      "status": "verified-subsystem",
+      "provenance": "source-native"
+    },
+    "akko-v3-yellow": {
+      "id": "akko-v3-yellow",
+      "role": "switch",
+      "source": {
+        "path": "recovered-positive-hardware/out/mx-akko-pro-v3/mx-measured-material-yellow.stl",
+        "sha256": "9e5bec7b310a966b65e61fdd1fc2b49a547c26548f80aa0a55f144f2b1d052eb",
+        "bytes": 339984
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/mx-measured-manifest.json",
+          "sha256": "bff352fff6b280993fe931f2facef6991017d536e73d7431b78b297dcc9a9db5",
+          "bytes": 5311
+        },
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/raw-topology.json",
+          "sha256": "5f71f4d4a13b6ef5be9baa0d40723e92ab867263cfb5a0acd1140d660509575c",
+          "bytes": 1684
+        },
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/stem-travel-housing-audit.json",
+          "sha256": "6331e2e3bcda6f99940ed09b7e171e247b88c00372bbbbd36310ec7028531b9c",
+          "bytes": 1269
+        }
+      ],
+      "scope": "Actual independent native owner/manufacturer Akko V3 Pro positive, visible detail 8/10, provisional +5 caliper correction and unresolved physical fit; actual rigid 3.3mm stroke and raw pass",
+      "allowed_variants": [
+        "global"
+      ],
+      "frame": "local",
+      "rgb": [
+        226,
+        209,
+        131
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "akko-v3-amber_clear": {
+      "id": "akko-v3-amber_clear",
+      "role": "switch",
+      "source": {
+        "path": "recovered-positive-hardware/out/mx-akko-pro-v3/mx-measured-material-amber_clear.stl",
+        "sha256": "fda9cae4bda6363779270e0caa4abf177448a3962d2290629eea9b554ac8d1bf",
+        "bytes": 289084
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/mx-measured-manifest.json",
+          "sha256": "bff352fff6b280993fe931f2facef6991017d536e73d7431b78b297dcc9a9db5",
+          "bytes": 5311
+        },
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/raw-topology.json",
+          "sha256": "5f71f4d4a13b6ef5be9baa0d40723e92ab867263cfb5a0acd1140d660509575c",
+          "bytes": 1684
+        },
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/stem-travel-housing-audit.json",
+          "sha256": "6331e2e3bcda6f99940ed09b7e171e247b88c00372bbbbd36310ec7028531b9c",
+          "bytes": 1269
+        }
+      ],
+      "scope": "Actual independent native owner/manufacturer Akko V3 Pro positive, visible detail 8/10, provisional +5 caliper correction and unresolved physical fit; actual rigid 3.3mm stroke and raw pass",
+      "allowed_variants": [
+        "global"
+      ],
+      "frame": "local",
+      "rgb": [
+        218,
+        211,
+        159
+      ],
+      "material": "transparent",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "akko-v3-stem": {
+      "id": "akko-v3-stem",
+      "role": "switch",
+      "source": {
+        "path": "recovered-positive-hardware/out/mx-akko-pro-v3/mx-measured-material-stem.stl",
+        "sha256": "628d73fe07e675262333d3bf4da433474196e79b0f45548f4917e6fae70bb4a0",
+        "bytes": 114484
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/mx-measured-manifest.json",
+          "sha256": "bff352fff6b280993fe931f2facef6991017d536e73d7431b78b297dcc9a9db5",
+          "bytes": 5311
+        },
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/raw-topology.json",
+          "sha256": "5f71f4d4a13b6ef5be9baa0d40723e92ab867263cfb5a0acd1140d660509575c",
+          "bytes": 1684
+        },
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/stem-travel-housing-audit.json",
+          "sha256": "6331e2e3bcda6f99940ed09b7e171e247b88c00372bbbbd36310ec7028531b9c",
+          "bytes": 1269
+        }
+      ],
+      "scope": "Actual independent native owner/manufacturer Akko V3 Pro positive, visible detail 8/10, provisional +5 caliper correction and unresolved physical fit; actual rigid 3.3mm stroke and raw pass",
+      "allowed_variants": [
+        "global"
+      ],
+      "frame": "local",
+      "rgb": [
+        246,
+        232,
+        151
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "akko-v3-metal": {
+      "id": "akko-v3-metal",
+      "role": "switch",
+      "source": {
+        "path": "recovered-positive-hardware/out/mx-akko-pro-v3/mx-measured-material-metal.stl",
+        "sha256": "a9efad573a8c95d3b31110f7f7bd18eae07583cc61d0523e85c84808e4c91578",
+        "bytes": 4740584
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/mx-measured-manifest.json",
+          "sha256": "bff352fff6b280993fe931f2facef6991017d536e73d7431b78b297dcc9a9db5",
+          "bytes": 5311
+        },
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/raw-topology.json",
+          "sha256": "5f71f4d4a13b6ef5be9baa0d40723e92ab867263cfb5a0acd1140d660509575c",
+          "bytes": 1684
+        },
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/stem-travel-housing-audit.json",
+          "sha256": "6331e2e3bcda6f99940ed09b7e171e247b88c00372bbbbd36310ec7028531b9c",
+          "bytes": 1269
+        }
+      ],
+      "scope": "Actual independent native owner/manufacturer Akko V3 Pro positive, visible detail 8/10, provisional +5 caliper correction and unresolved physical fit; actual rigid 3.3mm stroke and raw pass",
+      "allowed_variants": [
+        "global"
+      ],
+      "frame": "local",
+      "rgb": [
+        190,
+        198,
+        206
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "akko-v3-copper": {
+      "id": "akko-v3-copper",
+      "role": "switch",
+      "source": {
+        "path": "recovered-positive-hardware/out/mx-akko-pro-v3/mx-measured-material-copper.stl",
+        "sha256": "0dd592873b08d1279729dd10c89db519c0fe259e8837040f41dc77501d3d0eba",
+        "bytes": 44484
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/mx-measured-manifest.json",
+          "sha256": "bff352fff6b280993fe931f2facef6991017d536e73d7431b78b297dcc9a9db5",
+          "bytes": 5311
+        },
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/raw-topology.json",
+          "sha256": "5f71f4d4a13b6ef5be9baa0d40723e92ab867263cfb5a0acd1140d660509575c",
+          "bytes": 1684
+        },
+        {
+          "path": "recovered-positive-hardware/out/mx-akko-pro-v3/stem-travel-housing-audit.json",
+          "sha256": "6331e2e3bcda6f99940ed09b7e171e247b88c00372bbbbd36310ec7028531b9c",
+          "bytes": 1269
+        }
+      ],
+      "scope": "Actual independent native owner/manufacturer Akko V3 Pro positive, visible detail 8/10, provisional +5 caliper correction and unresolved physical fit; actual rigid 3.3mm stroke and raw pass",
+      "allowed_variants": [
+        "global"
+      ],
+      "frame": "local",
+      "rgb": [
+        178,
+        116,
+        53
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "socket-v2-socket": {
+      "id": "socket-v2-socket",
+      "role": "socket",
+      "source": {
+        "path": "recovered-positive-hardware/out/socket-detail-v2/socket-detail-v2-material-socket.stl",
+        "sha256": "c8dd7d8726f0d371a70ce1481a7ba35025b958961da4bbc72ee7791254341837",
+        "bytes": 1585784
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/socket-detail-v2/socket-detail-manifest.json",
+          "sha256": "7de8411d6d19d4a5b5af911fdbc61d16b0c60fd517f77dbabb802536445d2692",
+          "bytes": 2597
+        },
+        {
+          "path": "recovered-positive-hardware/out/socket-detail-v2/raw-topology.json",
+          "sha256": "9cb395deaf5165110fde313d9dedff32c9abbcb748d54d2c7f3e0a8be41d7bb4",
+          "bytes": 1022
+        },
+        {
+          "path": "recovered-positive-hardware/out/socket-detail-v2/physical-oriented-fit.json",
+          "sha256": "c3b9d55c35187479f615f5eecd22dc5cc842c03c20be24fae00021af13b93bd0",
+          "bytes": 9554
+        }
+      ],
+      "scope": "Owner-measured native positive, physically aligned original/V9a collar zero but retained lower body unresolved. No knockout assumption.",
+      "allowed_variants": [
+        "global"
+      ],
+      "frame": "local",
+      "rgb": [
+        65,
+        72,
+        80
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "socket-v2-metal": {
+      "id": "socket-v2-metal",
+      "role": "socket",
+      "source": {
+        "path": "recovered-positive-hardware/out/socket-detail-v2/socket-detail-v2-material-metal.stl",
+        "sha256": "99b44a26d3254f555ece3dc8649e27d7482786d21d8e0f72ab218b9e356e853e",
+        "bytes": 83484
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/socket-detail-v2/socket-detail-manifest.json",
+          "sha256": "7de8411d6d19d4a5b5af911fdbc61d16b0c60fd517f77dbabb802536445d2692",
+          "bytes": 2597
+        },
+        {
+          "path": "recovered-positive-hardware/out/socket-detail-v2/raw-topology.json",
+          "sha256": "9cb395deaf5165110fde313d9dedff32c9abbcb748d54d2c7f3e0a8be41d7bb4",
+          "bytes": 1022
+        },
+        {
+          "path": "recovered-positive-hardware/out/socket-detail-v2/physical-oriented-fit.json",
+          "sha256": "c3b9d55c35187479f615f5eecd22dc5cc842c03c20be24fae00021af13b93bd0",
+          "bytes": 9554
+        }
+      ],
+      "scope": "Owner-measured native positive, physically aligned original/V9a collar zero but retained lower body unresolved. No knockout assumption.",
+      "allowed_variants": [
+        "global"
+      ],
+      "frame": "local",
+      "rgb": [
+        193,
+        201,
+        205
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "socket-v2-gold": {
+      "id": "socket-v2-gold",
+      "role": "socket",
+      "source": {
+        "path": "recovered-positive-hardware/out/socket-detail-v2/socket-detail-v2-material-gold.stl",
+        "sha256": "2f39cc8a704fff618949fe4022d0dbfcfc75763de2a47a161a74a6e89d3f7768",
+        "bytes": 19284
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/socket-detail-v2/socket-detail-manifest.json",
+          "sha256": "7de8411d6d19d4a5b5af911fdbc61d16b0c60fd517f77dbabb802536445d2692",
+          "bytes": 2597
+        },
+        {
+          "path": "recovered-positive-hardware/out/socket-detail-v2/raw-topology.json",
+          "sha256": "9cb395deaf5165110fde313d9dedff32c9abbcb748d54d2c7f3e0a8be41d7bb4",
+          "bytes": 1022
+        },
+        {
+          "path": "recovered-positive-hardware/out/socket-detail-v2/physical-oriented-fit.json",
+          "sha256": "c3b9d55c35187479f615f5eecd22dc5cc842c03c20be24fae00021af13b93bd0",
+          "bytes": 9554
+        }
+      ],
+      "scope": "Owner-measured native positive, physically aligned original/V9a collar zero but retained lower body unresolved. No knockout assumption.",
+      "allowed_variants": [
+        "global"
+      ],
+      "frame": "local",
+      "rgb": [
+        211,
+        169,
+        79
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "nrf-v2-pcb": {
+      "id": "nrf-v2-pcb",
+      "role": "nrf",
+      "source": {
+        "path": "recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-installed-pcb.stl",
+        "sha256": "59572f2d78f5721fe919cd2942cccf4b7ddec2eeef36df41b531c195543753b9",
+        "bytes": 494284
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-manifest.json",
+          "sha256": "ce33a212ecc25e2d45ef2b3e0ee961d0014103c1c0d81fdfefceba04b465efac",
+          "bytes": 2208
+        }
+      ],
+      "scope": "Native representative nice!nano v2 manufacturer-photo detail, actual holder-aligned pose source world for original42 only, no exact OEM/electrical fit.",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        38,
+        42,
+        43
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "nrf-v2-gold": {
+      "id": "nrf-v2-gold",
+      "role": "nrf",
+      "source": {
+        "path": "recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-installed-gold.stl",
+        "sha256": "b2455de717d8f75bf8425041de72a49627008064896373ec60a10eae80514dbf",
+        "bytes": 2000484
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-manifest.json",
+          "sha256": "ce33a212ecc25e2d45ef2b3e0ee961d0014103c1c0d81fdfefceba04b465efac",
+          "bytes": 2208
+        }
+      ],
+      "scope": "Native representative nice!nano v2 manufacturer-photo detail, actual holder-aligned pose source world for original42 only, no exact OEM/electrical fit.",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        208,
+        164,
+        66
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "nrf-v2-metal": {
+      "id": "nrf-v2-metal",
+      "role": "nrf",
+      "source": {
+        "path": "recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-installed-metal.stl",
+        "sha256": "dbc4e612e7f82ee2b39c0312489c0437e7f243295a8a1bdaeee4854a4a60effe",
+        "bytes": 201884
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-manifest.json",
+          "sha256": "ce33a212ecc25e2d45ef2b3e0ee961d0014103c1c0d81fdfefceba04b465efac",
+          "bytes": 2208
+        }
+      ],
+      "scope": "Native representative nice!nano v2 manufacturer-photo detail, actual holder-aligned pose source world for original42 only, no exact OEM/electrical fit.",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        181,
+        187,
+        191
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "nrf-v2-chip": {
+      "id": "nrf-v2-chip",
+      "role": "nrf",
+      "source": {
+        "path": "recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-installed-chip.stl",
+        "sha256": "bb85e8ffb23f6db5fa14ae58ebb06ce78becc7ad4bf383b95677d4c94eb103a9",
+        "bytes": 63684
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-manifest.json",
+          "sha256": "ce33a212ecc25e2d45ef2b3e0ee961d0014103c1c0d81fdfefceba04b465efac",
+          "bytes": 2208
+        }
+      ],
+      "scope": "Native representative nice!nano v2 manufacturer-photo detail, actual holder-aligned pose source world for original42 only, no exact OEM/electrical fit.",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        55,
+        58,
+        61
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "nrf-v2-cream": {
+      "id": "nrf-v2-cream",
+      "role": "nrf",
+      "source": {
+        "path": "recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-installed-cream.stl",
+        "sha256": "1701a443b52f5152542c76a4a57a6fd6f79ae3a0eb6caa815d1579c2b26b537e",
+        "bytes": 40884
+      },
+      "evidence": [
+        {
+          "path": "recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-manifest.json",
+          "sha256": "ce33a212ecc25e2d45ef2b3e0ee961d0014103c1c0d81fdfefceba04b465efac",
+          "bytes": 2208
+        }
+      ],
+      "scope": "Native representative nice!nano v2 manufacturer-photo detail, actual holder-aligned pose source world for original42 only, no exact OEM/electrical fit.",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        185,
+        175,
+        153
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "m4-common-thread": {
+      "id": "m4-common-thread",
+      "role": "fastener",
+      "source": {
+        "path": "joint-m4/direct-seam-study/common-m4-shcs/socket-head-illustrative-thread.stl",
+        "sha256": "a2a3dc9e736f0ed5024ba4d13c1a34bb4cbb3dfce0fe6635e07ee9b7683ebcbb",
+        "bytes": 537084
+      },
+      "evidence": [
+        {
+          "path": "joint-m4/direct-seam-study/common-m4-shcs/report.json",
+          "sha256": "e0bb43fb1ab7ad35d351a380fc86227a0c6f8430c7e7fc9b13709975b504b7a4",
+          "bytes": 1000
+        }
+      ],
+      "scope": "Actual native M4\u00d78 SHCS detailed .7mm groove, true AF3 socket, not exact OEM thread tolerance; local bearing plane Z0/shank +Z",
+      "allowed_variants": [
+        "global"
+      ],
+      "frame": "local",
+      "rgb": [
+        155,
+        165,
+        175
+      ],
+      "material": "metal",
+      "status": "verified-subsystem",
+      "provenance": "source-native"
+    },
+    "eemb-foil": {
+      "id": "eemb-foil",
+      "role": "battery",
+      "source": {
+        "path": "center-battery-m4-successor/out-measured-battery/foil-world.step",
+        "sha256": "12b7dcbd4402e0015325f2c95840f21254dc75640d6b71728af18d4e6552a283",
+        "bytes": 54343
+      },
+      "evidence": [
+        {
+          "path": "center-battery-m4-successor/out-measured-battery/measured-eemb.json",
+          "sha256": "ec9c25e854129d45b86c68ea73b87a8594edcddd9feeb453ab78c1b8bf372a44",
+          "bytes": 1677
+        },
+        {
+          "path": "center-battery-m4-successor/out-measured-battery/measured-fit.json",
+          "sha256": "c20ee8ed51c8f0c858e2fbd8046731a5014fa07753f2313a632abbe250576345",
+          "bytes": 2594
+        }
+      ],
+      "scope": "Actual measured EEMB native battery foil/tape world pose in original42 center; terminal/plug clearance pending, no chemistry/electrical claim",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        185,
+        189,
+        192
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "eemb-tape": {
+      "id": "eemb-tape",
+      "role": "battery",
+      "source": {
+        "path": "center-battery-m4-successor/out-measured-battery/tape-world.step",
+        "sha256": "4a68dd151725306aea0c7067ba2fce9c7161f00aa1057f923c4c90ba246ce742",
+        "bytes": 54431
+      },
+      "evidence": [
+        {
+          "path": "center-battery-m4-successor/out-measured-battery/measured-eemb.json",
+          "sha256": "ec9c25e854129d45b86c68ea73b87a8594edcddd9feeb453ab78c1b8bf372a44",
+          "bytes": 1677
+        },
+        {
+          "path": "center-battery-m4-successor/out-measured-battery/measured-fit.json",
+          "sha256": "c20ee8ed51c8f0c858e2fbd8046731a5014fa07753f2313a632abbe250576345",
+          "bytes": 2594
+        }
+      ],
+      "scope": "Actual measured EEMB native battery foil/tape world pose in original42 center; terminal/plug clearance pending, no chemistry/electrical claim",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        210,
+        165,
+        83
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "nrf-holder": {
+      "id": "nrf-holder",
+      "role": "holder",
+      "source": {
+        "path": "right-controller/positive-holder/out-v4-fit/nrf-holder-native-positioned.stl",
+        "sha256": "42a713c46ade215cb0835e4dfce655d0c0468df4749abd8462b0be0df74c7789",
+        "bytes": 586184
+      },
+      "evidence": [
+        {
+          "path": "right-controller/positive-holder/out-v4-fit/positive-holder-audit.json",
+          "sha256": "16cde9acb3e118caeec3f11025c5b58fdeac4cf107f03ec1f1c60bb7bdd4c042",
+          "bytes": 1620
+        }
+      ],
+      "scope": "Native nRF holder deliberate fit-clearance variant; original42 source position, exact native local pocket fit, no purchased PCB",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        125,
+        150,
+        165
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "reset-holder": {
+      "id": "reset-holder",
+      "role": "holder",
+      "source": {
+        "path": "reset-hardware/out/reset-holder-installed.stl",
+        "sha256": "e2defc2ff101eb70dfda99052ae734defa11fc129ee317bbe7afab2b2d167908",
+        "bytes": 426784
+      },
+      "evidence": [
+        {
+          "path": "reset-hardware/out/reset-positive-audit.json",
+          "sha256": "564502c72f647b7f999a0b9ea99bfc74476d8fce9f9365aff12fcda7cd9509e3",
+          "bytes": 1027
+        }
+      ],
+      "scope": "Actual native reset holder measured/source candidate, R6 lobe blend not reconstructed; no purchased switch envelope substituted",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        119,
+        210,
+        205
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "power-holder": {
+      "id": "power-holder",
+      "role": "holder",
+      "source": {
+        "path": "power-holder/out/power-holder-installed.stl",
+        "sha256": "d5a29063f4b313e87305c1824f92d7a5e4b62b7fe8cd2899be80a750bc8c5f8a",
+        "bytes": 364284
+      },
+      "evidence": [
+        {
+          "path": "power-holder/out/power-assembly-audit.json",
+          "sha256": "796a2693e0de7c92e6ab63cb1386aff07864d094977ba5b65705ff30a2d52ed2",
+          "bytes": 7335
+        }
+      ],
+      "scope": "Actual native source-positive power holder; purchased slide switch not represented",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        124,
+        212,
+        205
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "power-grip": {
+      "id": "power-grip",
+      "role": "holder",
+      "source": {
+        "path": "power-holder/out/power-grip-installed.stl",
+        "sha256": "d0ef4b9acca4a663e79e01ff0b0d2d28fce69b6f4c5a489b587bf4e8149bb488",
+        "bytes": 3382984
+      },
+      "evidence": [
+        {
+          "path": "power-holder/out/power-assembly-audit.json",
+          "sha256": "796a2693e0de7c92e6ab63cb1386aff07864d094977ba5b65705ff30a2d52ed2",
+          "bytes": 7335
+        }
+      ],
+      "scope": "Actual native source-positive power grip; purchased slide switch not represented",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        218,
+        169,
+        87
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "battery-door-flush": {
+      "id": "battery-door-flush",
+      "role": "cover",
+      "source": {
+        "path": "center-battery-m4-successor/out-flush-door/door-flush-world.step",
+        "sha256": "2120c82f041c7101dca634eb90efe43c1054d327bb9be580fa4bba3661b10a71",
+        "bytes": 313893
+      },
+      "evidence": [
+        {
+          "path": "center-battery-m4-successor/out-flush-door/door-flush-audit.json",
+          "sha256": "37720e5a2d27a080fec881212514b84c34aa3880bef10b88e60424d2a62c47c4",
+          "bytes": 2333
+        }
+      ],
+      "scope": "Native 2mm flush battery door actual source pose, service fit candidate; later standard recess variant may supersede; REVIEW ONLY",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        121,
+        185,
+        172
+      ],
+      "material": "plastic",
+      "status": "superseded",
+      "provenance": "source-native"
+    },
+    "battery-door-standard": {
+      "id": "battery-door-standard",
+      "role": "cover",
+      "source": {
+        "path": "center-door-standard-recess/out/door-standard-world.step",
+        "sha256": "5108b307488c85e19042be114bc2c84a353eb33ed1388464255283885d51cf1f",
+        "bytes": 316505
+      },
+      "evidence": [
+        {
+          "path": "center-door-standard-recess/out/door-standard-audit.json",
+          "sha256": "ba215ecbe19a4f65ba8617612639508006fb9243cd79053163727113f5fdbb83",
+          "bytes": 4985
+        }
+      ],
+      "scope": "Latest native common \u00d87.5 + .4 entry recess flush battery door. Actual service/driver/plate fit review, full integrated center pending",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        121,
+        185,
+        172
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "battery-door-standard-seated-screw": {
+      "id": "battery-door-standard-seated-screw",
+      "role": "fastener",
+      "source": {
+        "path": "center-door-standard-recess/out/door-standard-seated-screw-world.step",
+        "sha256": "0c69c07e00b9f04d0df2990b51b3d336a305d39ea5567841fbceb90218e2322a",
+        "bytes": 9650
+      },
+      "evidence": [
+        {
+          "path": "center-door-standard-recess/out/door-standard-audit.json",
+          "sha256": "ba215ecbe19a4f65ba8617612639508006fb9243cd79053163727113f5fdbb83",
+          "bytes": 4985
+        }
+      ],
+      "scope": "Actual native common M4\u00d78 nominal seated world pose for standard battery door, local service fit only",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        165,
+        175,
+        183
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-original42-plate-0": {
+      "id": "joined-original42-plate-0",
+      "role": "plate",
+      "source": {
+        "path": "broad-plate-standard-recess/out/plate-0-M4-service.step",
+        "sha256": "966e9e1b6fb9c66c095a79ee676938e80ce31424c0795ec0ea9e2b1ce3d874b7",
+        "bytes": 566974
+      },
+      "evidence": [
+        {
+          "path": "broad-plate-standard-recess/out/service-aperture-proof.json",
+          "sha256": "4fe6e6f59fbe05f5ede865cc764cba6f630e6900da6ccde3f52caed890cbfb20",
+          "bytes": 9955
+        },
+        {
+          "path": "broad-plate-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "5bee0f3a8f961e5ea40749df60936f5cfa26d7a95108c6c2d3f0e34ef9d663a5",
+          "bytes": 3786
+        }
+      ],
+      "scope": "Native common M4 service plate source, actual previous socket fit, current whole assembly pending",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        118,
+        133,
+        149
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-original42-plate-1": {
+      "id": "joined-original42-plate-1",
+      "role": "plate",
+      "source": {
+        "path": "broad-plate-standard-recess/out/plate-1-M4-service.step",
+        "sha256": "8ab97483bee9085c23f8c24e5e29a948fc37c0ab241a4abd6ac3ad9a3eb70ae0",
+        "bytes": 661855
+      },
+      "evidence": [
+        {
+          "path": "broad-plate-standard-recess/out/service-aperture-proof.json",
+          "sha256": "4fe6e6f59fbe05f5ede865cc764cba6f630e6900da6ccde3f52caed890cbfb20",
+          "bytes": 9955
+        },
+        {
+          "path": "broad-plate-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "5bee0f3a8f961e5ea40749df60936f5cfa26d7a95108c6c2d3f0e34ef9d663a5",
+          "bytes": 3786
+        }
+      ],
+      "scope": "Native common M4 service plate source, actual previous socket fit, current whole assembly pending",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        118,
+        133,
+        149
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-original42-plate-center-0--4-common-M4": {
+      "id": "joined-original42-plate-center-0--4-common-M4",
+      "role": "fastener",
+      "source": {
+        "path": "broad-plate-standard-recess/standard-fit/center-0--4-common-M4.step",
+        "sha256": "6a18cf4701c6bfc13e98d5f5be560b23547f93fa4c55312ab6406d4f9ee8044a",
+        "bytes": 39391
+      },
+      "evidence": [
+        {
+          "path": "broad-plate-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "5bee0f3a8f961e5ea40749df60936f5cfa26d7a95108c6c2d3f0e34ef9d663a5",
+          "bytes": 3786
+        }
+      ],
+      "scope": "Actual common M4 seated world pose for source standard plate proof. Previous native socket, final coordinated body integration pending.",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        165,
+        175,
+        183
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-original42-plate-left--162.891-67-common-M4": {
+      "id": "joined-original42-plate-left--162.891-67-common-M4",
+      "role": "fastener",
+      "source": {
+        "path": "broad-plate-standard-recess/standard-fit/left--162.891-67-common-M4.step",
+        "sha256": "d2ddd291a8f333e70da73cad16347395dd8bac6e99b989dea28914341c4902cf",
+        "bytes": 40079
+      },
+      "evidence": [
+        {
+          "path": "broad-plate-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "5bee0f3a8f961e5ea40749df60936f5cfa26d7a95108c6c2d3f0e34ef9d663a5",
+          "bytes": 3786
+        }
+      ],
+      "scope": "Actual common M4 seated world pose for source standard plate proof. Previous native socket, final coordinated body integration pending.",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        165,
+        175,
+        183
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-original42-plate-left--165--93-common-M4": {
+      "id": "joined-original42-plate-left--165--93-common-M4",
+      "role": "fastener",
+      "source": {
+        "path": "broad-plate-standard-recess/standard-fit/left--165--93-common-M4.step",
+        "sha256": "ebd8649427191dfbde64b89ba8c933a5c64cbc5c52fd0aa187aacef86df21222",
+        "bytes": 39332
+      },
+      "evidence": [
+        {
+          "path": "broad-plate-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "5bee0f3a8f961e5ea40749df60936f5cfa26d7a95108c6c2d3f0e34ef9d663a5",
+          "bytes": 3786
+        }
+      ],
+      "scope": "Actual common M4 seated world pose for source standard plate proof. Previous native socket, final coordinated body integration pending.",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        165,
+        175,
+        183
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-original42-plate-right-162.891-67-common-M4": {
+      "id": "joined-original42-plate-right-162.891-67-common-M4",
+      "role": "fastener",
+      "source": {
+        "path": "broad-plate-standard-recess/standard-fit/right-162.891-67-common-M4.step",
+        "sha256": "1c7e93f3b10d5537d9ce7458d73dd3990d92599d01940fdacc18f68700b4069a",
+        "bytes": 40015
+      },
+      "evidence": [
+        {
+          "path": "broad-plate-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "5bee0f3a8f961e5ea40749df60936f5cfa26d7a95108c6c2d3f0e34ef9d663a5",
+          "bytes": 3786
+        }
+      ],
+      "scope": "Actual common M4 seated world pose for source standard plate proof. Previous native socket, final coordinated body integration pending.",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        165,
+        175,
+        183
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-original42-plate-right-165--93-common-M4": {
+      "id": "joined-original42-plate-right-165--93-common-M4",
+      "role": "fastener",
+      "source": {
+        "path": "broad-plate-standard-recess/standard-fit/right-165--93-common-M4.step",
+        "sha256": "97aa2d1971634b1072c7200b1f960815b404bc46fe27bfa99b9fbd775a69a683",
+        "bytes": 39268
+      },
+      "evidence": [
+        {
+          "path": "broad-plate-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "5bee0f3a8f961e5ea40749df60936f5cfa26d7a95108c6c2d3f0e34ef9d663a5",
+          "bytes": 3786
+        }
+      ],
+      "scope": "Actual common M4 seated world pose for source standard plate proof. Previous native socket, final coordinated body integration pending.",
+      "allowed_variants": [
+        "joined-original42"
+      ],
+      "frame": "world",
+      "rgb": [
+        165,
+        175,
+        183
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-compact36-candidate-plate-0": {
+      "id": "joined-compact36-candidate-plate-0",
+      "role": "plate",
+      "source": {
+        "path": "compact-broad-standard-recess/out/plate-0-M4-service.step",
+        "sha256": "52f1e0b4877e8e4d1f728e449f53dccf899fd41db121a4b6a4cf8f62a688eaad",
+        "bytes": 566743
+      },
+      "evidence": [
+        {
+          "path": "compact-broad-standard-recess/out/service-aperture-proof.json",
+          "sha256": "ab43c6ce8dfd462be44fda2c3f6e07995f5d63d163711b038ca11d39f32a7742",
+          "bytes": 10259
+        },
+        {
+          "path": "compact-broad-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "63f4be77cc175c4e159f3fbbf77bacaef66bdace79afa69bb57bb516102439c3",
+          "bytes": 3768
+        }
+      ],
+      "scope": "Native common M4 service plate source, actual previous socket fit, current whole assembly pending",
+      "allowed_variants": [
+        "joined-compact36-candidate"
+      ],
+      "frame": "world",
+      "rgb": [
+        118,
+        133,
+        149
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-compact36-candidate-plate-1": {
+      "id": "joined-compact36-candidate-plate-1",
+      "role": "plate",
+      "source": {
+        "path": "compact-broad-standard-recess/out/plate-1-M4-service.step",
+        "sha256": "7997275859b32bbb5dd82fd30af6b2b7674fd08980b1141516318113b55c7f0f",
+        "bytes": 661600
+      },
+      "evidence": [
+        {
+          "path": "compact-broad-standard-recess/out/service-aperture-proof.json",
+          "sha256": "ab43c6ce8dfd462be44fda2c3f6e07995f5d63d163711b038ca11d39f32a7742",
+          "bytes": 10259
+        },
+        {
+          "path": "compact-broad-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "63f4be77cc175c4e159f3fbbf77bacaef66bdace79afa69bb57bb516102439c3",
+          "bytes": 3768
+        }
+      ],
+      "scope": "Native common M4 service plate source, actual previous socket fit, current whole assembly pending",
+      "allowed_variants": [
+        "joined-compact36-candidate"
+      ],
+      "frame": "world",
+      "rgb": [
+        118,
+        133,
+        149
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-compact36-candidate-plate-center-0--4-common-M4": {
+      "id": "joined-compact36-candidate-plate-center-0--4-common-M4",
+      "role": "fastener",
+      "source": {
+        "path": "compact-broad-standard-recess/standard-fit/center-0--4-common-M4.step",
+        "sha256": "1c379c21654a36444a1c071289b4d20ae97ab8a01c76cb50358b2e76f1636090",
+        "bytes": 39391
+      },
+      "evidence": [
+        {
+          "path": "compact-broad-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "63f4be77cc175c4e159f3fbbf77bacaef66bdace79afa69bb57bb516102439c3",
+          "bytes": 3768
+        }
+      ],
+      "scope": "Actual common M4 seated world pose for source standard plate proof. Previous native socket, final coordinated body integration pending.",
+      "allowed_variants": [
+        "joined-compact36-candidate"
+      ],
+      "frame": "world",
+      "rgb": [
+        165,
+        175,
+        183
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-compact36-candidate-plate-left--129.5--93-common-M4": {
+      "id": "joined-compact36-candidate-plate-left--129.5--93-common-M4",
+      "role": "fastener",
+      "source": {
+        "path": "compact-broad-standard-recess/standard-fit/left--129.5--93-common-M4.step",
+        "sha256": "55d35e20d4db3294b9293ddb0ae7ba16bfd8a2b19e1507e18455d955cea308ad",
+        "bytes": 39336
+      },
+      "evidence": [
+        {
+          "path": "compact-broad-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "63f4be77cc175c4e159f3fbbf77bacaef66bdace79afa69bb57bb516102439c3",
+          "bytes": 3768
+        }
+      ],
+      "scope": "Actual common M4 seated world pose for source standard plate proof. Previous native socket, final coordinated body integration pending.",
+      "allowed_variants": [
+        "joined-compact36-candidate"
+      ],
+      "frame": "world",
+      "rgb": [
+        165,
+        175,
+        183
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-compact36-candidate-plate-left--136.5-63-common-M4": {
+      "id": "joined-compact36-candidate-plate-left--136.5-63-common-M4",
+      "role": "fastener",
+      "source": {
+        "path": "compact-broad-standard-recess/standard-fit/left--136.5-63-common-M4.step",
+        "sha256": "0e410a379a895323391e1c6a9a8e6789952be14e3811df2abcde555f9954a1f7",
+        "bytes": 39309
+      },
+      "evidence": [
+        {
+          "path": "compact-broad-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "63f4be77cc175c4e159f3fbbf77bacaef66bdace79afa69bb57bb516102439c3",
+          "bytes": 3768
+        }
+      ],
+      "scope": "Actual common M4 seated world pose for source standard plate proof. Previous native socket, final coordinated body integration pending.",
+      "allowed_variants": [
+        "joined-compact36-candidate"
+      ],
+      "frame": "world",
+      "rgb": [
+        165,
+        175,
+        183
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-compact36-candidate-plate-right-129.5--93-common-M4": {
+      "id": "joined-compact36-candidate-plate-right-129.5--93-common-M4",
+      "role": "fastener",
+      "source": {
+        "path": "compact-broad-standard-recess/standard-fit/right-129.5--93-common-M4.step",
+        "sha256": "721eca846c29e35c5d49b9b469fdf1a25911626569cb812ea1a05bf43919c3f1",
+        "bytes": 39272
+      },
+      "evidence": [
+        {
+          "path": "compact-broad-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "63f4be77cc175c4e159f3fbbf77bacaef66bdace79afa69bb57bb516102439c3",
+          "bytes": 3768
+        }
+      ],
+      "scope": "Actual common M4 seated world pose for source standard plate proof. Previous native socket, final coordinated body integration pending.",
+      "allowed_variants": [
+        "joined-compact36-candidate"
+      ],
+      "frame": "world",
+      "rgb": [
+        165,
+        175,
+        183
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "joined-compact36-candidate-plate-right-136.5-63-common-M4": {
+      "id": "joined-compact36-candidate-plate-right-136.5-63-common-M4",
+      "role": "fastener",
+      "source": {
+        "path": "compact-broad-standard-recess/standard-fit/right-136.5-63-common-M4.step",
+        "sha256": "de3a57d0010d3aaa0471cd362c7ea7aefb1539650dd147e83235f686df3eb198",
+        "bytes": 39245
+      },
+      "evidence": [
+        {
+          "path": "compact-broad-standard-recess/standard-fit/standard-recess-fit.json",
+          "sha256": "63f4be77cc175c4e159f3fbbf77bacaef66bdace79afa69bb57bb516102439c3",
+          "bytes": 3768
+        }
+      ],
+      "scope": "Actual common M4 seated world pose for source standard plate proof. Previous native socket, final coordinated body integration pending.",
+      "allowed_variants": [
+        "joined-compact36-candidate"
+      ],
+      "frame": "world",
+      "rgb": [
+        165,
+        175,
+        183
+      ],
+      "material": "metal",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "macro15-owner-slack-review": {
+      "id": "macro15-owner-slack-review",
+      "role": "case",
+      "source": {
+        "path": "macro15/narrow-merged/owner-slack-successor/case-RAW-REVIEW.stl",
+        "sha256": "8c9e0524463d4ea203eccfed9e7d8ce58392ff4b98e0639ce6fc56338dd7e085",
+        "bytes": 32337084
+      },
+      "evidence": [
+        {
+          "path": "macro15/narrow-merged/owner-slack-successor/owner-slack-full-audit.json",
+          "sha256": "1b193f715bfe4bf831589cc40b2ef1da941fb1da8747383cab9b7ca521b4dd76",
+          "bytes": 2514
+        }
+      ],
+      "scope": "Prior owner markup pocket baseline for diagnostic comparison only, not current printing release.",
+      "allowed_variants": [
+        "macro15-review"
+      ],
+      "frame": "world",
+      "rgb": [
+        130,
+        156,
+        164
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    },
+    "macro15-natural-manifold-review": {
+      "id": "macro15-natural-manifold-review",
+      "role": "case",
+      "source": {
+        "path": "macro15/narrow-merged/natural-manifold-successor/case-RAW-REVIEW.stl",
+        "sha256": "2488bef64ce68ac49d406296bd07e6088f20e13f2f7685fc254119f84325b82b",
+        "bytes": 32283584
+      },
+      "evidence": [
+        {
+          "path": "macro15/narrow-merged/natural-manifold-successor/natural-manifold-full.json",
+          "sha256": "9f51a8db4f4e9d962a54931b6d252d385ae7fdb89c573af133d44639365bb249",
+          "bytes": 2839
+        }
+      ],
+      "scope": "Actual new native broad natural manifold candidate; strict raw one clean; support/final mating pending. No wire overlay.",
+      "allowed_variants": [
+        "macro15-review"
+      ],
+      "frame": "world",
+      "rgb": [
+        130,
+        156,
+        164
+      ],
+      "material": "plastic",
+      "status": "review",
+      "provenance": "source-native"
+    }
+  },
+  "variants": {
+    "joined-wide36": {
+      "scope": "Native joined representative body proof (not fully populated). Canonical dimensions; no variant service/electronics fit.",
+      "layout": {
+        "path": "configurator/studio-v4-family-slim-v2/family-specs.json",
+        "sha256": "a48572fb5682ef7a2d7e2f6aaf81ffd4b1e96f79ed959cfbe5d62687dd5a9db5",
+        "bytes": 56822
+      },
+      "layout_key": "wide36",
+      "body_parts": [
+        {
+          "asset": "joined-wide36-left-representative",
+          "hand": "left",
+          "native_world": true,
+          "explode_mm": [
+            -25,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "joined-wide36-center-stock",
+          "hand": "center",
+          "native_world": true,
+          "explode_mm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "joined-wide36-right-representative",
+          "hand": "right",
+          "native_world": true,
+          "explode_mm": [
+            25,
+            0,
+            0
+          ]
+        }
+      ],
+      "coherent_review_set": true,
+      "assembly_release": false,
+      "release_missing": [
+        "complete integrated housing, hardware, wiring and service clearances; physical fit/print unverified"
+      ],
+      "stock_review_only": true,
+      "review_hardware_slots": {
+        "caps": "nominal source key positions; optional layout review only",
+        "switches": "actual native positive; assumed install pose conflicts, do not include unless explicit future fit report",
+        "sockets": "actual native positive collar aligns but body unresolved",
+        "service_plates": "variant-specific native review gallery only where registered",
+        "controller": "variant-specific actual physical path not yet integrated",
+        "reset_switch": "missing actual purchased tactile positive; no placeholder",
+        "power_switch": "missing actual purchased positive; no placeholder",
+        "fasteners": "local detailed native M4 gallery; no full variant-specific station placement yet",
+        "battery": "actual measured EEMB original-specific review only",
+        "wiring": "source native channels in latest body proofs; not full electrical net assignment"
+      }
+    },
+    "joined-narrow36": {
+      "scope": "Native joined representative body proof (not fully populated). Canonical dimensions; no variant service/electronics fit.",
+      "layout": {
+        "path": "configurator/studio-v4-family-slim-v2/family-specs.json",
+        "sha256": "a48572fb5682ef7a2d7e2f6aaf81ffd4b1e96f79ed959cfbe5d62687dd5a9db5",
+        "bytes": 56822
+      },
+      "layout_key": "narrow36",
+      "body_parts": [
+        {
+          "asset": "joined-narrow36-left-representative",
+          "hand": "left",
+          "native_world": true,
+          "explode_mm": [
+            -25,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "joined-narrow36-center-stock",
+          "hand": "center",
+          "native_world": true,
+          "explode_mm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "joined-narrow36-right-representative",
+          "hand": "right",
+          "native_world": true,
+          "explode_mm": [
+            25,
+            0,
+            0
+          ]
+        }
+      ],
+      "coherent_review_set": true,
+      "assembly_release": false,
+      "release_missing": [
+        "complete integrated housing, hardware, wiring and service clearances; physical fit/print unverified"
+      ],
+      "stock_review_only": true,
+      "review_hardware_slots": {
+        "caps": "nominal source key positions; optional layout review only",
+        "switches": "actual native positive; assumed install pose conflicts, do not include unless explicit future fit report",
+        "sockets": "actual native positive collar aligns but body unresolved",
+        "service_plates": "variant-specific native review gallery only where registered",
+        "controller": "variant-specific actual physical path not yet integrated",
+        "reset_switch": "missing actual purchased tactile positive; no placeholder",
+        "power_switch": "missing actual purchased positive; no placeholder",
+        "fasteners": "local detailed native M4 gallery; no full variant-specific station placement yet",
+        "battery": "actual measured EEMB original-specific review only",
+        "wiring": "source native channels in latest body proofs; not full electrical net assignment"
+      }
+    },
+    "joined-extended54": {
+      "scope": "Native joined representative body proof (not fully populated). Canonical dimensions; no variant service/electronics fit.",
+      "layout": {
+        "path": "configurator/studio-v4-family-slim-v2/family-specs.json",
+        "sha256": "a48572fb5682ef7a2d7e2f6aaf81ffd4b1e96f79ed959cfbe5d62687dd5a9db5",
+        "bytes": 56822
+      },
+      "layout_key": "extended54",
+      "body_parts": [
+        {
+          "asset": "joined-extended54-left-representative",
+          "hand": "left",
+          "native_world": true,
+          "explode_mm": [
+            -25,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "joined-extended54-center-stock",
+          "hand": "center",
+          "native_world": true,
+          "explode_mm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "joined-extended54-right-representative",
+          "hand": "right",
+          "native_world": true,
+          "explode_mm": [
+            25,
+            0,
+            0
+          ]
+        }
+      ],
+      "coherent_review_set": true,
+      "assembly_release": false,
+      "release_missing": [
+        "complete integrated housing, hardware, wiring and service clearances; physical fit/print unverified"
+      ],
+      "stock_review_only": true,
+      "review_hardware_slots": {
+        "caps": "nominal source key positions; optional layout review only",
+        "switches": "actual native positive; assumed install pose conflicts, do not include unless explicit future fit report",
+        "sockets": "actual native positive collar aligns but body unresolved",
+        "service_plates": "variant-specific native review gallery only where registered",
+        "controller": "variant-specific actual physical path not yet integrated",
+        "reset_switch": "missing actual purchased tactile positive; no placeholder",
+        "power_switch": "missing actual purchased positive; no placeholder",
+        "fasteners": "local detailed native M4 gallery; no full variant-specific station placement yet",
+        "battery": "actual measured EEMB original-specific review only",
+        "wiring": "source native channels in latest body proofs; not full electrical net assignment"
+      }
+    },
+    "split36": {
+      "scope": "Native independent closed split halves, straight zero-yaw finger layout and preserved thumb; representative cuts only, no covers/electronics.",
+      "layout": {
+        "path": "split-family-slim-v2/family-specs-split.json",
+        "sha256": "979564b0d92a63d3719daeb2b55a26049462b82d0bbbf0db2de36485a578ce26",
+        "bytes": 47774
+      },
+      "layout_key": "split36",
+      "body_parts": [
+        {
+          "asset": "split36-left-representative",
+          "hand": "left",
+          "native_world": true,
+          "explode_mm": [
+            -25,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "split36-right-representative",
+          "hand": "right",
+          "native_world": true,
+          "explode_mm": [
+            25,
+            0,
+            0
+          ]
+        }
+      ],
+      "coherent_review_set": true,
+      "assembly_release": false,
+      "release_missing": [
+        "complete integrated housing, hardware, wiring and service clearances; physical fit/print unverified"
+      ],
+      "stock_review_only": true,
+      "review_hardware_slots": {
+        "caps": "nominal source key positions; optional layout review only",
+        "switches": "actual native positive; assumed install pose conflicts, do not include unless explicit future fit report",
+        "sockets": "actual native positive collar aligns but body unresolved",
+        "service_plates": "variant-specific native review gallery only where registered",
+        "controller": "variant-specific actual physical path not yet integrated",
+        "reset_switch": "missing actual purchased tactile positive; no placeholder",
+        "power_switch": "missing actual purchased positive; no placeholder",
+        "fasteners": "local detailed native M4 gallery; no full variant-specific station placement yet",
+        "battery": "actual measured EEMB original-specific review only",
+        "wiring": "source native channels in latest body proofs; not full electrical net assignment"
+      }
+    },
+    "split42": {
+      "scope": "Native independent closed split halves, straight zero-yaw finger layout and preserved thumb; representative cuts only, no covers/electronics.",
+      "layout": {
+        "path": "split-family-slim-v2/family-specs-split.json",
+        "sha256": "979564b0d92a63d3719daeb2b55a26049462b82d0bbbf0db2de36485a578ce26",
+        "bytes": 47774
+      },
+      "layout_key": "original42",
+      "body_parts": [
+        {
+          "asset": "split42-left-representative",
+          "hand": "left",
+          "native_world": true,
+          "explode_mm": [
+            -25,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "split42-right-representative",
+          "hand": "right",
+          "native_world": true,
+          "explode_mm": [
+            25,
+            0,
+            0
+          ]
+        }
+      ],
+      "coherent_review_set": true,
+      "assembly_release": false,
+      "release_missing": [
+        "complete integrated housing, hardware, wiring and service clearances; physical fit/print unverified"
+      ],
+      "stock_review_only": true,
+      "review_hardware_slots": {
+        "caps": "nominal source key positions; optional layout review only",
+        "switches": "actual native positive; assumed install pose conflicts, do not include unless explicit future fit report",
+        "sockets": "actual native positive collar aligns but body unresolved",
+        "service_plates": "variant-specific native review gallery only where registered",
+        "controller": "variant-specific actual physical path not yet integrated",
+        "reset_switch": "missing actual purchased tactile positive; no placeholder",
+        "power_switch": "missing actual purchased positive; no placeholder",
+        "fasteners": "local detailed native M4 gallery; no full variant-specific station placement yet",
+        "battery": "actual measured EEMB original-specific review only",
+        "wiring": "source native channels in latest body proofs; not full electrical net assignment"
+      }
+    },
+    "split54": {
+      "scope": "Native independent closed split halves, straight zero-yaw finger layout and preserved thumb; representative cuts only, no covers/electronics.",
+      "layout": {
+        "path": "split-family-slim-v2/family-specs-split.json",
+        "sha256": "979564b0d92a63d3719daeb2b55a26049462b82d0bbbf0db2de36485a578ce26",
+        "bytes": 47774
+      },
+      "layout_key": "extended54",
+      "body_parts": [
+        {
+          "asset": "split54-left-representative",
+          "hand": "left",
+          "native_world": true,
+          "explode_mm": [
+            -25,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "split54-right-representative",
+          "hand": "right",
+          "native_world": true,
+          "explode_mm": [
+            25,
+            0,
+            0
+          ]
+        }
+      ],
+      "coherent_review_set": true,
+      "assembly_release": false,
+      "release_missing": [
+        "complete integrated housing, hardware, wiring and service clearances; physical fit/print unverified"
+      ],
+      "stock_review_only": true,
+      "review_hardware_slots": {
+        "caps": "nominal source key positions; optional layout review only",
+        "switches": "actual native positive; assumed install pose conflicts, do not include unless explicit future fit report",
+        "sockets": "actual native positive collar aligns but body unresolved",
+        "service_plates": "variant-specific native review gallery only where registered",
+        "controller": "variant-specific actual physical path not yet integrated",
+        "reset_switch": "missing actual purchased tactile positive; no placeholder",
+        "power_switch": "missing actual purchased positive; no placeholder",
+        "fasteners": "local detailed native M4 gallery; no full variant-specific station placement yet",
+        "battery": "actual measured EEMB original-specific review only",
+        "wiring": "source native channels in latest body proofs; not full electrical net assignment"
+      }
+    },
+    "joined-compact36-candidate": {
+      "scope": "Isolated preferred compact 289mm candidate; not promoted canonical default. Full key cuts only, direct rear/hardware pending.",
+      "layout": {
+        "path": "family-combined-candidate/family-specs-joined.json",
+        "sha256": "d5fd5d51e6aefb6a20d15450b6c4611c8a5002a42aa81e267548f507416eeed8",
+        "bytes": 57418
+      },
+      "layout_key": "narrow36",
+      "body_parts": [
+        {
+          "asset": "joined-compact36-candidate-left",
+          "hand": "left",
+          "native_world": true,
+          "explode_mm": [
+            -25,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "joined-compact36-candidate-center",
+          "hand": "center",
+          "native_world": true,
+          "explode_mm": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "joined-compact36-candidate-right",
+          "hand": "right",
+          "native_world": true,
+          "explode_mm": [
+            25,
+            0,
+            0
+          ]
+        }
+      ],
+      "coherent_review_set": true,
+      "assembly_release": false,
+      "release_missing": [
+        "complete integrated housing, hardware, wiring and service clearances; physical fit/print unverified"
+      ],
+      "stock_review_only": true,
+      "review_hardware_slots": {
+        "caps": "nominal source key positions; optional layout review only",
+        "switches": "actual native positive; assumed install pose conflicts, do not include unless explicit future fit report",
+        "sockets": "actual native positive collar aligns but body unresolved",
+        "service_plates": "variant-specific native review gallery only where registered",
+        "controller": "variant-specific actual physical path not yet integrated",
+        "reset_switch": "missing actual purchased tactile positive; no placeholder",
+        "power_switch": "missing actual purchased positive; no placeholder",
+        "fasteners": "local detailed native M4 gallery; no full variant-specific station placement yet",
+        "battery": "actual measured EEMB original-specific review only",
+        "wiring": "source native channels in latest body proofs; not full electrical net assignment"
+      }
+    },
+    "joined-original42": {
+      "scope": "Latest independently valid subsystem stages are intentionally incompatible for a whole current assembly image. Use separate component gallery only until coordinated native side/joint/center integration.",
+      "layout": {
+        "path": "configurator/studio-v4-family-slim-v2/family-specs.json",
+        "sha256": "a48572fb5682ef7a2d7e2f6aaf81ffd4b1e96f79ed959cfbe5d62687dd5a9db5",
+        "bytes": 56822
+      },
+      "layout_key": "original42",
+      "body_parts": [
+        {
+          "asset": "joined-original42-left",
+          "hand": "left",
+          "native_world": true,
+          "explode_mm": [
+            -25,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "joined-original42-right",
+          "hand": "right",
+          "native_world": true,
+          "explode_mm": [
+            25,
+            0,
+            0
+          ]
+        },
+        {
+          "asset": "joined-original42-center",
+          "hand": "center",
+          "native_world": true,
+          "explode_mm": [
+            0,
+            0,
+            0
+          ]
+        }
+      ],
+      "coherent_review_set": false,
+      "assembly_release": false,
+      "release_missing": [
+        "complete integrated housing, hardware, wiring and service clearances; physical fit/print unverified"
+      ],
+      "stock_review_only": true,
+      "review_hardware_slots": {
+        "caps": "nominal source key positions; optional layout review only",
+        "switches": "actual native positive; assumed install pose conflicts, do not include unless explicit future fit report",
+        "sockets": "actual native positive collar aligns but body unresolved",
+        "service_plates": "variant-specific native review gallery only where registered",
+        "controller": "variant-specific actual physical path not yet integrated",
+        "reset_switch": "missing actual purchased tactile positive; no placeholder",
+        "power_switch": "missing actual purchased positive; no placeholder",
+        "fasteners": "local detailed native M4 gallery; no full variant-specific station placement yet",
+        "battery": "actual measured EEMB original-specific review only",
+        "wiring": "source native channels in latest body proofs; not full electrical net assignment"
+      }
+    }
+  },
+  "gallery": {
+    "joined-original42-left": {
+      "assets": [
+        "joined-original42-left"
+      ],
+      "scope": "Current independent native body subsystem. No compatible full assembly claimed."
+    },
+    "joined-original42-right": {
+      "assets": [
+        "joined-original42-right"
+      ],
+      "scope": "Current independent native body subsystem. No compatible full assembly claimed."
+    },
+    "joined-original42-center": {
+      "assets": [
+        "joined-original42-center"
+      ],
+      "scope": "Current independent native body subsystem. No compatible full assembly claimed."
+    },
+    "cap-standard": {
+      "assets": [
+        "cap-standard"
+      ],
+      "scope": "Native cap geometry only"
+    },
+    "cap-saddle": {
+      "assets": [
+        "cap-saddle"
+      ],
+      "scope": "Native cap geometry only"
+    },
+    "akko-v3": {
+      "scope": "Actual independent native owner/manufacturer Akko V3 Pro positive, visible detail 8/10, provisional +5 caliper correction and unresolved physical fit; actual rigid 3.3mm stroke and raw pass",
+      "assets": [
+        "akko-v3-yellow",
+        "akko-v3-amber_clear",
+        "akko-v3-stem",
+        "akko-v3-metal",
+        "akko-v3-copper"
+      ]
+    },
+    "socket-v2": {
+      "scope": "Owner-measured native positive, physically aligned original/V9a collar zero but retained lower body unresolved. No knockout assumption.",
+      "assets": [
+        "socket-v2-socket",
+        "socket-v2-metal",
+        "socket-v2-gold"
+      ]
+    },
+    "nrf-v2": {
+      "scope": "Native representative nice!nano v2 manufacturer-photo detail, actual holder-aligned pose source world for original42 only, no exact OEM/electrical fit.",
+      "assets": [
+        "nrf-v2-pcb",
+        "nrf-v2-gold",
+        "nrf-v2-metal",
+        "nrf-v2-chip",
+        "nrf-v2-cream"
+      ]
+    },
+    "m4-common-thread": {
+      "assets": [
+        "m4-common-thread"
+      ],
+      "scope": "Actual native M4\u00d78 SHCS detailed .7mm groove, true AF3 socket, not exact OEM thread tolerance; local bearing plane Z0/shank +Z"
+    },
+    "eemb-measured": {
+      "assets": [
+        "eemb-foil",
+        "eemb-tape"
+      ],
+      "scope": "Native measured pack, no terminal route or physical certification"
+    },
+    "nrf-holder": {
+      "assets": [
+        "nrf-holder"
+      ],
+      "scope": "Native nRF holder deliberate fit-clearance variant; original42 source position, exact native local pocket fit, no purchased PCB"
+    },
+    "reset-holder": {
+      "assets": [
+        "reset-holder"
+      ],
+      "scope": "Actual native reset holder measured/source candidate, R6 lobe blend not reconstructed; no purchased switch envelope substituted"
+    },
+    "power-holder": {
+      "assets": [
+        "power-holder"
+      ],
+      "scope": "Actual native source-positive power holder; purchased slide switch not represented"
+    },
+    "power-grip": {
+      "assets": [
+        "power-grip"
+      ],
+      "scope": "Actual native source-positive power grip; purchased slide switch not represented"
+    },
+    "battery-door-flush": {
+      "assets": [
+        "battery-door-flush"
+      ],
+      "scope": "Native 2mm flush battery door actual source pose, service fit candidate; later standard recess variant may supersede; REVIEW ONLY"
+    },
+    "battery-door-standard": {
+      "assets": [
+        "battery-door-standard"
+      ],
+      "scope": "Latest native common \u00d87.5 + .4 entry recess flush battery door. Actual service/driver/plate fit review, full integrated center pending"
+    },
+    "battery-door-standard-seated-screw": {
+      "assets": [
+        "battery-door-standard-seated-screw"
+      ],
+      "scope": "Actual native common M4\u00d78 nominal seated world pose for standard battery door, local service fit only"
+    },
+    "joined-original42-plate-0": {
+      "assets": [
+        "joined-original42-plate-0"
+      ],
+      "scope": "Native common M4 service plate source, actual previous socket fit, current whole assembly pending"
+    },
+    "joined-original42-plate-1": {
+      "assets": [
+        "joined-original42-plate-1"
+      ],
+      "scope": "Native common M4 service plate source, actual previous socket fit, current whole assembly pending"
+    },
+    "joined-original42-actual-plate-fasteners": {
+      "assets": [
+        "joined-original42-plate-center-0--4-common-M4",
+        "joined-original42-plate-left--162.891-67-common-M4",
+        "joined-original42-plate-left--165--93-common-M4",
+        "joined-original42-plate-right-162.891-67-common-M4",
+        "joined-original42-plate-right-165--93-common-M4"
+      ],
+      "scope": "Actual seated source standard plate M4 hardware, independent proof only; not whole assembly fit."
+    },
+    "joined-compact36-candidate-plate-0": {
+      "assets": [
+        "joined-compact36-candidate-plate-0"
+      ],
+      "scope": "Native common M4 service plate source, actual previous socket fit, current whole assembly pending"
+    },
+    "joined-compact36-candidate-plate-1": {
+      "assets": [
+        "joined-compact36-candidate-plate-1"
+      ],
+      "scope": "Native common M4 service plate source, actual previous socket fit, current whole assembly pending"
+    },
+    "joined-compact36-candidate-actual-plate-fasteners": {
+      "assets": [
+        "joined-compact36-candidate-plate-center-0--4-common-M4",
+        "joined-compact36-candidate-plate-left--129.5--93-common-M4",
+        "joined-compact36-candidate-plate-left--136.5-63-common-M4",
+        "joined-compact36-candidate-plate-right-129.5--93-common-M4",
+        "joined-compact36-candidate-plate-right-136.5-63-common-M4"
+      ],
+      "scope": "Actual seated source standard plate M4 hardware, independent proof only; not whole assembly fit."
+    },
+    "macro15-owner-slack-review": {
+      "assets": [
+        "macro15-owner-slack-review"
+      ],
+      "scope": "Prior owner markup pocket baseline for diagnostic comparison only, not current printing release."
+    },
+    "macro15-natural-manifold-review": {
+      "assets": [
+        "macro15-natural-manifold-review"
+      ],
+      "scope": "Actual new native broad natural manifold candidate; strict raw one clean; support/final mating pending. No wire overlay."
+    }
+  },
+  "policy": {
+    "forbidden_path_components": [
+      "private",
+      "superseded",
+      "donor",
+      "reference",
+      "original-keyboard"
+    ],
+    "release_default": "blocked",
+    "pose_states": [
+      "native_world",
+      "native_local",
+      "nominal_layout",
+      "provisional_mount",
+      "unresolved"
+    ]
+  }
+}

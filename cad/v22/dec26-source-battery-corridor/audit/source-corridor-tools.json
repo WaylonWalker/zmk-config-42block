@@ -1,0 +1,74 @@
+{
+  "status": "source-native exact authored connector+sweep parameter source, no original CAD operative. Actual owner source read-only comparison pending",
+  "params": {
+    "conn_x": 18.536232310884873,
+    "conn_y": 9.0,
+    "conn_z": 4.5,
+    "big_w": 7.0,
+    "big_h": 5.5,
+    "big_front": -5.0,
+    "big_back": 6.5,
+    "small_w": 6.0,
+    "small_h": 4.5,
+    "small_back": 13.5,
+    "edge_r": 0.2,
+    "shoulder_c": 0.2,
+    "path_start_y": -4.5,
+    "path_end_y": -35.66672231022382,
+    "start_handle_x": 12.783588875526288,
+    "start_handle_y": -30.251829094940273,
+    "end_handle_y": -25.52914174917663,
+    "path_plane_z": 2.0,
+    "sweep_radius": 3.0,
+    "cap_extend": 4.0,
+    "branch_x": 35.22175570158615,
+    "branch_y": -19.36539287068437,
+    "branch_ux": 0.757155626988282,
+    "branch_uy": -0.6532345340840315,
+    "branch_min": -25.24042201372091,
+    "branch_max": 22.32012300817163,
+    "branch_profile_offset": 5.0
+  },
+  "connector_local_volume_mm3": 631.5362888852945,
+  "connector_local_bbox": [
+    -3.5,
+    -5.0,
+    -2.75,
+    3.5,
+    13.5,
+    2.75
+  ],
+  "connector_world_bbox": [
+    15.036232310884873,
+    -4.5,
+    1.75,
+    22.036232310884873,
+    14.0,
+    7.25
+  ],
+  "curved_volume_mm3": 1170.063003330068,
+  "curved_bounding_box": [
+    -3.0000001000000127,
+    -35.66672241022384,
+    1.4999998999999957,
+    22.336126324281203,
+    0.05782529226473693,
+    7.500000100000008
+  ],
+  "curved_centerline_length_mm": 37.3814558839087,
+  "curve_z_profile_center": 4.5,
+  "branch_start": [
+    16.110828146338456,
+    -2.87747755646706,
+    7.0
+  ],
+  "branch_end": [
+    52.12156243229391,
+    -33.94566802462564,
+    7.0
+  ],
+  "branch_volume_mm3": 1344.7427295735379,
+  "branch_centerline_length_mm": 47.560545021892544,
+  "connector_curve_common_mm3": 93.32940423554184,
+  "curve_branch_common_mm3": 85.83264115755756
+}

@@ -1,0 +1,48 @@
+{
+  "status": "native small coupon matching actual visible plate and case insert pilot; physical fit test required",
+  "case_cover_overlap": 0.0,
+  "screw_case_overlap": 0.0,
+  "screw_cover_overlap": 0.0,
+  "head_recess_mm": 0.4500000000000002,
+  "radial_head_clearance_mm": 0.25,
+  "pilot_d_mm": 5.6,
+  "insert_nominal_d_mm": 6.3,
+  "insert_length_mm": 4,
+  "nominal_thread_engagement_mm": 4.0,
+  "coupon_size_mm": [
+    22,
+    22,
+    20
+  ],
+  "profile": {
+    "plate_bottom": -2,
+    "seat_z": 2.45,
+    "boss_top": 3.5,
+    "head_bore_d": 7.5,
+    "entry_chamfer": 0.4,
+    "shaft_bore_d": 4.5,
+    "overcut": 0.1
+  },
+  "case-pilot_raw": {
+    "triangles": 2918,
+    "vertices": 1461,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 8005.558504344063,
+    "topology_pass": true
+  },
+  "plate-seat_raw": {
+    "triangles": 2418,
+    "vertices": 1209,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 1048.9134166379597,
+    "topology_pass": true
+  }
+}

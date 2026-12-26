@@ -1,0 +1,458 @@
+[
+  {
+    "label": "!",
+    "mask_iou": 1.0,
+    "width_source": 344.0,
+    "width_normalized": 344.0
+  },
+  {
+    "label": "\"",
+    "mask_iou": 1.0,
+    "width_source": 518.0,
+    "width_normalized": 518.0
+  },
+  {
+    "label": "#",
+    "mask_iou": 0.9985559165764114,
+    "width_source": 667.0,
+    "width_normalized": 667.0
+  },
+  {
+    "label": "$",
+    "mask_iou": 0.9991906651475269,
+    "width_source": 622.0,
+    "width_normalized": 622.0
+  },
+  {
+    "label": "%",
+    "mask_iou": 1.0,
+    "width_source": 919.0,
+    "width_normalized": 919.0
+  },
+  {
+    "label": "&",
+    "mask_iou": 0.9986936618681739,
+    "width_source": 752.0,
+    "width_normalized": 752.0
+  },
+  {
+    "label": "'",
+    "mask_iou": 1.0,
+    "width_source": 307.0,
+    "width_normalized": 307.0
+  },
+  {
+    "label": "(",
+    "mask_iou": 1.0,
+    "width_source": 341.0,
+    "width_normalized": 341.0
+  },
+  {
+    "label": ")",
+    "mask_iou": 1.0,
+    "width_source": 341.0,
+    "width_normalized": 341.0
+  },
+  {
+    "label": "*",
+    "mask_iou": 0.9981236621182357,
+    "width_source": 592.0,
+    "width_normalized": 592.0
+  },
+  {
+    "label": "+",
+    "mask_iou": 1.0,
+    "width_source": 674.0,
+    "width_normalized": 674.0
+  },
+  {
+    "label": ",",
+    "mask_iou": 1.0,
+    "width_source": 324.0,
+    "width_normalized": 324.0
+  },
+  {
+    "label": ".",
+    "mask_iou": 1.0,
+    "width_source": 322.0,
+    "width_normalized": 322.0
+  },
+  {
+    "label": "/",
+    "mask_iou": 1.0,
+    "width_source": 608.0,
+    "width_normalized": 608.0
+  },
+  {
+    "label": "0",
+    "mask_iou": 1.0,
+    "width_source": 662.0,
+    "width_normalized": 662.0
+  },
+  {
+    "label": "1",
+    "mask_iou": 1.0,
+    "width_source": 509.0,
+    "width_normalized": 509.0
+  },
+  {
+    "label": "2",
+    "mask_iou": 1.0,
+    "width_source": 656.0,
+    "width_normalized": 656.0
+  },
+  {
+    "label": "3",
+    "mask_iou": 0.9995370922057327,
+    "width_source": 621.0,
+    "width_normalized": 621.0
+  },
+  {
+    "label": "4",
+    "mask_iou": 0.9999858082889054,
+    "width_source": 698.0,
+    "width_normalized": 698.0
+  },
+  {
+    "label": "5",
+    "mask_iou": 1.0,
+    "width_source": 645.0,
+    "width_normalized": 645.0
+  },
+  {
+    "label": "6",
+    "mask_iou": 0.9997021008367081,
+    "width_source": 669.0,
+    "width_normalized": 669.0
+  },
+  {
+    "label": "7",
+    "mask_iou": 1.0,
+    "width_source": 603.0,
+    "width_normalized": 603.0
+  },
+  {
+    "label": "8",
+    "mask_iou": 0.9994546417775562,
+    "width_source": 627.0,
+    "width_normalized": 627.0
+  },
+  {
+    "label": "9",
+    "mask_iou": 0.9998142315884063,
+    "width_source": 669.0,
+    "width_normalized": 669.0
+  },
+  {
+    "label": ";",
+    "mask_iou": 1.0,
+    "width_source": 393.0,
+    "width_normalized": 393.0
+  },
+  {
+    "label": "=",
+    "mask_iou": 1.0,
+    "width_source": 626.0,
+    "width_normalized": 626.0
+  },
+  {
+    "label": "@",
+    "mask_iou": 0.9995016540495526,
+    "width_source": 770.0,
+    "width_normalized": 770.0
+  },
+  {
+    "label": "A",
+    "mask_iou": 0.9995120165914358,
+    "width_source": 735.0,
+    "width_normalized": 735.0
+  },
+  {
+    "label": "B",
+    "mask_iou": 0.999774577940544,
+    "width_source": 664.0,
+    "width_normalized": 664.0
+  },
+  {
+    "label": "Bksp",
+    "mask_iou": 0.9997865026234847,
+    "width_source": 2314.0,
+    "width_normalized": 2314.0
+  },
+  {
+    "label": "C",
+    "mask_iou": 1.0,
+    "width_source": 701.0,
+    "width_normalized": 701.0
+  },
+  {
+    "label": "D",
+    "mask_iou": 0.9998390466079928,
+    "width_source": 733.0,
+    "width_normalized": 733.0
+  },
+  {
+    "label": "Del",
+    "mask_iou": 0.9996671435865888,
+    "width_source": 1576.0,
+    "width_normalized": 1576.0
+  },
+  {
+    "label": "E",
+    "mask_iou": 1.0,
+    "width_source": 603.0,
+    "width_normalized": 603.0
+  },
+  {
+    "label": "Enter",
+    "mask_iou": 0.9997949656799004,
+    "width_source": 2480.0,
+    "width_normalized": 2480.0
+  },
+  {
+    "label": "Esc",
+    "mask_iou": 1.0,
+    "width_source": 1553.0,
+    "width_normalized": 1553.0
+  },
+  {
+    "label": "F",
+    "mask_iou": 1.0,
+    "width_source": 553.0,
+    "width_normalized": 553.0
+  },
+  {
+    "label": "G",
+    "mask_iou": 1.0,
+    "width_source": 814.0,
+    "width_normalized": 814.0
+  },
+  {
+    "label": "GUI",
+    "mask_iou": 1.0,
+    "width_source": 1835.0,
+    "width_normalized": 1835.0
+  },
+  {
+    "label": "H",
+    "mask_iou": 1.0,
+    "width_source": 786.0,
+    "width_normalized": 786.0
+  },
+  {
+    "label": "Hyper",
+    "mask_iou": 0.9996442671739599,
+    "width_source": 2908.0,
+    "width_normalized": 2908.0
+  },
+  {
+    "label": "I",
+    "mask_iou": 1.0,
+    "width_source": 320.0,
+    "width_normalized": 320.0
+  },
+  {
+    "label": "J",
+    "mask_iou": 1.0,
+    "width_source": 330.0,
+    "width_normalized": 330.0
+  },
+  {
+    "label": "K",
+    "mask_iou": 0.9998887247472326,
+    "width_source": 699.0,
+    "width_normalized": 699.0
+  },
+  {
+    "label": "L",
+    "mask_iou": 1.0,
+    "width_source": 528.0,
+    "width_normalized": 528.0
+  },
+  {
+    "label": "L Alt",
+    "mask_iou": 0.9998227180280992,
+    "width_source": 2151.0,
+    "width_normalized": 2151.0
+  },
+  {
+    "label": "L Ctrl",
+    "mask_iou": 0.9999846020325317,
+    "width_source": 2528.0,
+    "width_normalized": 2528.0
+  },
+  {
+    "label": "L Shift",
+    "mask_iou": 0.9999683288395476,
+    "width_source": 2960.0,
+    "width_normalized": 2960.0
+  },
+  {
+    "label": "M",
+    "mask_iou": 1.0,
+    "width_source": 891.0,
+    "width_normalized": 891.0
+  },
+  {
+    "label": "N",
+    "mask_iou": 1.0,
+    "width_source": 794.0,
+    "width_normalized": 794.0
+  },
+  {
+    "label": "O",
+    "mask_iou": 1.0,
+    "width_source": 821.0,
+    "width_normalized": 821.0
+  },
+  {
+    "label": "P",
+    "mask_iou": 0.9999511180632088,
+    "width_source": 623.0,
+    "width_normalized": 623.0
+  },
+  {
+    "label": "Q",
+    "mask_iou": 0.9995103072895953,
+    "width_source": 863.0,
+    "width_normalized": 863.0
+  },
+  {
+    "label": "R",
+    "mask_iou": 0.9996162534754403,
+    "width_source": 647.0,
+    "width_normalized": 647.0
+  },
+  {
+    "label": "R Shift",
+    "mask_iou": 0.9998722300460442,
+    "width_source": 3079.0,
+    "width_normalized": 3079.0
+  },
+  {
+    "label": "S",
+    "mask_iou": 1.0,
+    "width_source": 625.0,
+    "width_normalized": 625.0
+  },
+  {
+    "label": "Space",
+    "mask_iou": 0.9996784393590225,
+    "width_source": 2848.0,
+    "width_normalized": 2848.0
+  },
+  {
+    "label": "T",
+    "mask_iou": 1.0,
+    "width_source": 561.0,
+    "width_normalized": 561.0
+  },
+  {
+    "label": "Tab",
+    "mask_iou": 0.9997812633376013,
+    "width_source": 1617.0,
+    "width_normalized": 1617.0
+  },
+  {
+    "label": "U",
+    "mask_iou": 1.0,
+    "width_source": 701.0,
+    "width_normalized": 701.0
+  },
+  {
+    "label": "V",
+    "mask_iou": 1.0,
+    "width_source": 735.0,
+    "width_normalized": 735.0
+  },
+  {
+    "label": "W",
+    "mask_iou": 1.0,
+    "width_source": 1065.0,
+    "width_normalized": 1065.0
+  },
+  {
+    "label": "X",
+    "mask_iou": 1.0,
+    "width_source": 686.0,
+    "width_normalized": 686.0
+  },
+  {
+    "label": "Y",
+    "mask_iou": 1.0,
+    "width_source": 660.0,
+    "width_normalized": 660.0
+  },
+  {
+    "label": "Z",
+    "mask_iou": 1.0,
+    "width_source": 620.0,
+    "width_normalized": 620.0
+  },
+  {
+    "label": "[",
+    "mask_iou": 1.0,
+    "width_source": 362.0,
+    "width_normalized": 362.0
+  },
+  {
+    "label": "\\",
+    "mask_iou": 1.0,
+    "width_source": 546.0,
+    "width_normalized": 546.0
+  },
+  {
+    "label": "]",
+    "mask_iou": 1.0,
+    "width_source": 362.0,
+    "width_normalized": 362.0
+  },
+  {
+    "label": "^",
+    "mask_iou": 1.0,
+    "width_source": 510.0,
+    "width_normalized": 510.0
+  },
+  {
+    "label": "_",
+    "mask_iou": 1.0,
+    "width_source": 531.0,
+    "width_normalized": 531.0
+  },
+  {
+    "label": "`",
+    "mask_iou": 1.0,
+    "width_source": 375.0,
+    "width_normalized": 375.0
+  },
+  {
+    "label": "{",
+    "mask_iou": 0.9997817033852767,
+    "width_source": 398.0,
+    "width_normalized": 398.0
+  },
+  {
+    "label": "|",
+    "mask_iou": 1.0,
+    "width_source": 352.0,
+    "width_normalized": 352.0
+  },
+  {
+    "label": "}",
+    "mask_iou": 0.9997202061521071,
+    "width_source": 398.0,
+    "width_normalized": 398.0
+  },
+  {
+    "label": "~",
+    "mask_iou": 0.9996303370094264,
+    "width_source": 575.0,
+    "width_normalized": 575.0
+  },
+  {
+    "label": "\u2212",
+    "mask_iou": 1.0,
+    "width_source": 593.0,
+    "width_normalized": 593.0
+  }
+]

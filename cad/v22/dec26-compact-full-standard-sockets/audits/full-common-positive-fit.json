@@ -1,0 +1,157 @@
+{
+  "stations": [
+    {
+      "part": "left",
+      "station": [
+        -129.5,
+        -93.0
+      ],
+      "positive_screw_case_overlap_mm3": 0.0,
+      "positive_screw_plate_overlap_mm3": 0.0,
+      "driver_case_overlap_mm3": 0.0,
+      "driver_plate_overlap_mm3": 0.0,
+      "bearing_material_missing_mm3": 0.0,
+      "bearing_area_mm2": 19.986498302872704,
+      "plate_case_overlap_mm3": 0.0
+    },
+    {
+      "part": "left",
+      "station": [
+        -136.5,
+        63.0
+      ],
+      "positive_screw_case_overlap_mm3": 0.0,
+      "positive_screw_plate_overlap_mm3": 0.0,
+      "driver_case_overlap_mm3": 0.0,
+      "driver_plate_overlap_mm3": 0.0,
+      "bearing_material_missing_mm3": 0.0,
+      "bearing_area_mm2": 19.986498302872697,
+      "plate_case_overlap_mm3": 0.0
+    },
+    {
+      "part": "right",
+      "station": [
+        129.5,
+        -93.0
+      ],
+      "positive_screw_case_overlap_mm3": 0.0,
+      "positive_screw_plate_overlap_mm3": 0.0,
+      "driver_case_overlap_mm3": 0.0,
+      "driver_plate_overlap_mm3": 0.0,
+      "bearing_material_missing_mm3": 0.0,
+      "bearing_area_mm2": 19.986498302872718,
+      "plate_case_overlap_mm3": 0.0
+    },
+    {
+      "part": "right",
+      "station": [
+        136.5,
+        63.0
+      ],
+      "positive_screw_case_overlap_mm3": 0.0,
+      "positive_screw_plate_overlap_mm3": 0.0,
+      "driver_case_overlap_mm3": 0.0,
+      "driver_plate_overlap_mm3": 0.0,
+      "bearing_material_missing_mm3": 0.0,
+      "bearing_area_mm2": 19.986498302872697,
+      "plate_case_overlap_mm3": 0.0
+    },
+    {
+      "part": "center",
+      "station": [
+        0.0,
+        -4.0
+      ],
+      "positive_screw_case_overlap_mm3": 0.0,
+      "positive_screw_plate_overlap_mm3": 0.0,
+      "driver_case_overlap_mm3": 0.0,
+      "driver_plate_overlap_mm3": 0.0,
+      "bearing_material_missing_mm3": 0.0,
+      "bearing_area_mm2": 19.98649830287276,
+      "plate_case_overlap_mm3": 0.0
+    }
+  ],
+  "whole_plate_case_intersections": [
+    {
+      "part": "left",
+      "plate": 0,
+      "actual_positive_overlap_mm3": 0.0
+    },
+    {
+      "part": "left",
+      "plate": 1,
+      "actual_positive_overlap_mm3": 0.0
+    },
+    {
+      "part": "right",
+      "plate": 0,
+      "actual_positive_overlap_mm3": 0.0
+    },
+    {
+      "part": "right",
+      "plate": 1,
+      "actual_positive_overlap_mm3": 0.0
+    },
+    {
+      "part": "center",
+      "plate": 0,
+      "actual_positive_overlap_mm3": 0.0
+    },
+    {
+      "part": "center",
+      "plate": 1,
+      "actual_positive_overlap_mm3": 0.0
+    }
+  ],
+  "latest_standard_door_and_pack": [
+    {
+      "hardware": "door",
+      "body_intersections": {
+        "left": 0.0,
+        "right": 0.0,
+        "center": 0.0
+      },
+      "plate_intersections": {
+        "0": 0.0,
+        "1": 0.0
+      }
+    },
+    {
+      "hardware": "door_seated_screw",
+      "body_intersections": {
+        "left": 0.0,
+        "right": 0.0,
+        "center": 0.0
+      },
+      "plate_intersections": {
+        "0": 0.0,
+        "1": 0.0
+      }
+    },
+    {
+      "hardware": "door_driver",
+      "body_intersections": {
+        "left": 0.0,
+        "right": 0.0,
+        "center": 0.0
+      },
+      "plate_intersections": {
+        "0": 0.0,
+        "1": 0.0
+      }
+    },
+    {
+      "hardware": "measured_pack_noncompression",
+      "body_intersections": {
+        "left": 0.0,
+        "right": 0.0,
+        "center": 0.0
+      },
+      "plate_intersections": {
+        "0": 0.0,
+        "1": 0.0
+      }
+    }
+  ],
+  "scope": "actual source native fully populated 36 with standard broad retention sockets/plates and latest flush door, complete direct rear scarf, row/column paths, controller and physical assembly pending"
+}

@@ -1,0 +1,67 @@
+{
+  "gallery_fast": {
+    "mode": "fast",
+    "camera": "iso",
+    "scene_sha256": "886a3e0e1723a8c5f3d0e6d440398b2eccc8a7e7ed2b83335635817ea3f078c2",
+    "scope": "Independent actual source-native components arranged in a gallery for inspection. No mounting/assembly fit review.",
+    "variant": null,
+    "instance_count": 9,
+    "triangles_instances": 155070,
+    "native_mesh_only": true,
+    "assembly_fit_certified": false,
+    "transparent_studio": false,
+    "note": "Workbench fast/diagnostic is opaque material shading; Cycles true transmission; no image generation or geometric alteration."
+  },
+  "gallery_studio": {
+    "mode": "studio",
+    "camera": "iso",
+    "scene_sha256": "886a3e0e1723a8c5f3d0e6d440398b2eccc8a7e7ed2b83335635817ea3f078c2",
+    "scope": "Independent actual source-native components arranged in a gallery for inspection. No mounting/assembly fit review.",
+    "variant": null,
+    "instance_count": 9,
+    "triangles_instances": 155070,
+    "native_mesh_only": true,
+    "assembly_fit_certified": false,
+    "transparent_studio": true,
+    "note": "Workbench fast/diagnostic is opaque material shading; Cycles true transmission; no image generation or geometric alteration."
+  },
+  "split_layout": {
+    "mode": "fast",
+    "camera": "iso",
+    "scene_sha256": "9dd7dc34d08c5eb2fed88506a8fc3be7096af43a0972f9087eca3cd005a93030",
+    "scope": "Native independent closed split halves, straight zero-yaw finger layout and preserved thumb; representative cuts only, no covers/electronics. Native caps shown exploded at exact source XY/yaw and explicitly provisional Z; no assembled fit.",
+    "variant": "split36",
+    "instance_count": 38,
+    "triangles_instances": 2972322,
+    "native_mesh_only": true,
+    "assembly_fit_certified": false,
+    "transparent_studio": false,
+    "note": "Workbench fast/diagnostic is opaque material shading; Cycles true transmission; no image generation or geometric alteration."
+  },
+  "macro_before": {
+    "mode": "wire-diagnostic",
+    "camera": "underside",
+    "scene_sha256": "555c2e81cfd247f63383a582aa3e275838d72c9a221e0b593decfe4831366835",
+    "scope": "Independent actual source-native components arranged in a gallery for inspection. No mounting/assembly fit review.",
+    "variant": null,
+    "instance_count": 1,
+    "triangles_instances": 646740,
+    "native_mesh_only": true,
+    "assembly_fit_certified": false,
+    "transparent_studio": false,
+    "note": "Workbench fast/diagnostic is opaque material shading; Cycles true transmission; no image generation or geometric alteration."
+  },
+  "macro_after": {
+    "mode": "wire-diagnostic",
+    "camera": "underside",
+    "scene_sha256": "ad43a2521f8710e460c5f316db2480dc5b44b94b9292e19e2afd73894eeddf09",
+    "scope": "Independent actual source-native components arranged in a gallery for inspection. No mounting/assembly fit review.",
+    "variant": null,
+    "instance_count": 1,
+    "triangles_instances": 645670,
+    "native_mesh_only": true,
+    "assembly_fit_certified": false,
+    "transparent_studio": false,
+    "note": "Workbench fast/diagnostic is opaque material shading; Cycles true transmission; no image generation or geometric alteration."
+  }
+}

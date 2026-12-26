@@ -1,0 +1,70 @@
+{
+  "sampling_mm": 0.15,
+  "read_only_original_source": true,
+  "actual_before_after_native_mesh_sections": true,
+  "rows": [
+    {
+      "z_mm": 2.10013,
+      "actual_native_new_void_area_mm2": 1330.065,
+      "new_void_also_original_void_mm2": 1324.305,
+      "new_void_overlap_original_material_mm2": 5.76,
+      "agreement_fraction": 0.9956693845789492
+    },
+    {
+      "z_mm": 2.50013,
+      "actual_native_new_void_area_mm2": 1400.94,
+      "new_void_also_original_void_mm2": 1396.8,
+      "new_void_overlap_original_material_mm2": 4.14,
+      "agreement_fraction": 0.9970448413208275
+    },
+    {
+      "z_mm": 3.50013,
+      "actual_native_new_void_area_mm2": 1346.6475,
+      "new_void_also_original_void_mm2": 1342.1025,
+      "new_void_overlap_original_material_mm2": 4.545,
+      "agreement_fraction": 0.996624951964044
+    },
+    {
+      "z_mm": 4.50013,
+      "actual_native_new_void_area_mm2": 1303.5825,
+      "new_void_also_original_void_mm2": 1301.7825,
+      "new_void_overlap_original_material_mm2": 1.7999999999999998,
+      "agreement_fraction": 0.9986191898096208
+    },
+    {
+      "z_mm": 6.50013,
+      "actual_native_new_void_area_mm2": 1286.7975,
+      "new_void_also_original_void_mm2": 1286.4824999999998,
+      "new_void_overlap_original_material_mm2": 0.315,
+      "agreement_fraction": 0.9997552062387438
+    },
+    {
+      "z_mm": 7.50013,
+      "actual_native_new_void_area_mm2": 1226.1599999999999,
+      "new_void_also_original_void_mm2": 1225.6425,
+      "new_void_overlap_original_material_mm2": 0.5175,
+      "agreement_fraction": 0.9995779506752789
+    },
+    {
+      "z_mm": 8.50013,
+      "actual_native_new_void_area_mm2": 1066.6575,
+      "new_void_also_original_void_mm2": 1063.2375,
+      "new_void_overlap_original_material_mm2": 3.42,
+      "agreement_fraction": 0.9967937224460522
+    },
+    {
+      "z_mm": 9.30013,
+      "actual_native_new_void_area_mm2": 992.115,
+      "new_void_also_original_void_mm2": 986.0625,
+      "new_void_overlap_original_material_mm2": 6.0525,
+      "agreement_fraction": 0.9938993967433211
+    },
+    {
+      "z_mm": 10.50013,
+      "actual_native_new_void_area_mm2": 770.7149999999999,
+      "new_void_also_original_void_mm2": 750.1949999999999,
+      "new_void_overlap_original_material_mm2": 20.52,
+      "agreement_fraction": 0.9733753722193028
+    }
+  ]
+}

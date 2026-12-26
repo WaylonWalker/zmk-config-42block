@@ -1,0 +1,178 @@
+{
+  "status": "actual primary vs optional native raw STL geometric raster; newly introduced risk only, no slicer/physical proof",
+  "sampled_z_to_mm": 14.7,
+  "pixel_mm": 0.15,
+  "directions": 16,
+  "new_max_shortest_span_mm": 27.299999999999997,
+  "new_max_unbounded_area_mm2": 0.0,
+  "rows": [
+    {
+      "z_mm": 7.50013,
+      "new_risk_area_mm2": 0.0225,
+      "max_new_shortest_span_mm": 21.0,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -51.675000000000075,
+        -51.675000000000075,
+        -43.024999999998144,
+        -43.024999999998144
+      ]
+    },
+    {
+      "z_mm": 7.700130000000001,
+      "new_risk_area_mm2": 0.0225,
+      "max_new_shortest_span_mm": 27.299999999999997,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -26.325000000000315,
+        -26.325000000000315,
+        -43.024999999998144,
+        -43.024999999998144
+      ]
+    },
+    {
+      "z_mm": 8.10013,
+      "new_risk_area_mm2": 0.0225,
+      "max_new_shortest_span_mm": 26.4,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -26.77500000000031,
+        -26.77500000000031,
+        -43.324999999998155,
+        -43.324999999998155
+      ]
+    },
+    {
+      "z_mm": 8.90013,
+      "new_risk_area_mm2": 2.8125,
+      "max_new_shortest_span_mm": 16.05,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -46.72500000000012,
+        -28.1250000000003,
+        -43.62499999999817,
+        -43.62499999999817
+      ]
+    },
+    {
+      "z_mm": 9.50013,
+      "new_risk_area_mm2": 1.0799999999999998,
+      "max_new_shortest_span_mm": 14.399999999999999,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -46.72500000000012,
+        -26.77500000000031,
+        -43.024999999998144,
+        -43.024999999998144
+      ]
+    },
+    {
+      "z_mm": 10.10013,
+      "new_risk_area_mm2": 1.125,
+      "max_new_shortest_span_mm": 16.35,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -51.97500000000007,
+        -26.02500000000032,
+        -42.42499999999812,
+        -42.42499999999812
+      ]
+    },
+    {
+      "z_mm": 10.50013,
+      "new_risk_area_mm2": 0.09,
+      "max_new_shortest_span_mm": 9.6,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -53.775000000000055,
+        -53.47500000000006,
+        -33.8749999999978,
+        -33.72499999999779
+      ]
+    },
+    {
+      "z_mm": 10.700130000000001,
+      "new_risk_area_mm2": 2.9024999999999994,
+      "max_new_shortest_span_mm": 15.75,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -53.775000000000055,
+        -24.225000000000335,
+        -41.8249999999981,
+        -33.8749999999978
+      ]
+    },
+    {
+      "z_mm": 11.300130000000001,
+      "new_risk_area_mm2": 2.8349999999999995,
+      "max_new_shortest_span_mm": 7.05,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -53.775000000000055,
+        -24.225000000000335,
+        -41.224999999998076,
+        -34.77499999999783
+      ]
+    },
+    {
+      "z_mm": 11.90013,
+      "new_risk_area_mm2": 2.925,
+      "max_new_shortest_span_mm": 5.85,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -53.775000000000055,
+        -24.225000000000335,
+        -40.62499999999805,
+        -35.374999999997854
+      ]
+    },
+    {
+      "z_mm": 12.50013,
+      "new_risk_area_mm2": 3.2399999999999998,
+      "max_new_shortest_span_mm": 6.6,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -53.775000000000055,
+        -24.225000000000335,
+        -40.02499999999803,
+        -35.97499999999788
+      ]
+    },
+    {
+      "z_mm": 13.10013,
+      "new_risk_area_mm2": 3.9149999999999996,
+      "max_new_shortest_span_mm": 11.249999999999998,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -53.775000000000055,
+        -24.225000000000335,
+        -39.42499999999801,
+        -36.5749999999979
+      ]
+    },
+    {
+      "z_mm": 13.700130000000001,
+      "new_risk_area_mm2": 4.68,
+      "max_new_shortest_span_mm": 10.649999999999999,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -53.775000000000055,
+        -24.225000000000335,
+        -38.824999999997985,
+        -37.17499999999792
+      ]
+    },
+    {
+      "z_mm": 14.300130000000001,
+      "new_risk_area_mm2": 8.819999999999999,
+      "max_new_shortest_span_mm": 1.35,
+      "new_unbounded_area_mm2": 0.0,
+      "bbox_xy": [
+        -53.775000000000055,
+        -24.225000000000335,
+        -38.22499999999796,
+        -37.774999999997945
+      ]
+    }
+  ]
+}

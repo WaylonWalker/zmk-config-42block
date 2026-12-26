@@ -1,0 +1,103 @@
+{
+  "status": "actual latest simplified native manifold + owner original profile cover/door. Static exact geometry and sampled assembly motion; physical fit not certified",
+  "case_cover": 0.0,
+  "case_door": 0.0,
+  "cover_door": 0.0,
+  "screw_case": 0.0,
+  "screw_cover": 0.0,
+  "screw_door": 0.0,
+  "cover_vertical_boss_sweep_case_overlap": 0.0,
+  "prior_sample_path_actual": [
+    {
+      "angle_deg": -10,
+      "local_dy": 1,
+      "dz": -4,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "local_dy": 1,
+      "dz": -3,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "local_dy": 1,
+      "dz": -2,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "local_dy": 1,
+      "dz": -1,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "local_dy": 1,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "local_dy": 0.75,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "local_dy": 0.5,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "local_dy": 0.25,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -10,
+      "local_dy": 0,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.1554779750696818
+    },
+    {
+      "angle_deg": -7.5,
+      "local_dy": 0,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -5,
+      "local_dy": 0,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": -2.5,
+      "local_dy": 0,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    },
+    {
+      "angle_deg": 0,
+      "local_dy": 0,
+      "dz": 0,
+      "case_overlap_mm3": 0.0,
+      "cover_overlap_mm3": 0.0
+    }
+  ]
+}

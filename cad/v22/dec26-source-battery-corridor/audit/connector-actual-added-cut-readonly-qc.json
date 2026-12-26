@@ -1,0 +1,8 @@
+{
+  "actual_native_additional_connector_cut_mm3": 439.4679166789427,
+  "prior_native_battery_void_connector_overlap_mm3": 192.06837219037598,
+  "original_material_in_actual_additional_connector_cut_mm3": 0.0,
+  "original_material_inside_connector_prior_battery_void_mm3": 59.60005789871738,
+  "valid": true,
+  "scope": "read-only original analytic material intersection; source native actual new change only, no reference CAD operative"
+}

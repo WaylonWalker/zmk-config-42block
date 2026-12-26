@@ -1,0 +1,482 @@
+[
+  {
+    "name": "sketch57",
+    "side": "left",
+    "points": [
+      [
+        -60.0,
+        -28.0,
+        0.0
+      ],
+      [
+        -109.6273075820661,
+        -21.906532829742623,
+        0.0
+      ],
+      [
+        -110.84600101611757,
+        -31.831994346155845,
+        0.0
+      ],
+      [
+        -61.218693434051474,
+        -37.92546151641322,
+        0.0
+      ]
+    ],
+    "depth": 8.0,
+    "fillet": 3.0,
+    "chamfer": 2.0,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 3716.8731396249623,
+    "front_positive_overlap_mm3": 2732.3244718603455,
+    "outboard_bus_positive_overlap_mm3": 0.0,
+    "markers": [
+      {
+        "key": 1,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 2,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 3,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 4,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 5,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 6,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 7,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 8,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 9,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 10,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 11,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 12,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 13,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 14,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 15,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 16,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 17,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 18,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 19,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 20,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 21,
+        "marker_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "name": "sketch66",
+    "side": "left",
+    "points": [
+      [
+        -130.0,
+        -16.0,
+        0.0
+      ],
+      [
+        -174.21803801316267,
+        -3.3206816324180366,
+        0.0
+      ],
+      [
+        -176.97441157133267,
+        -12.933298591801226,
+        0.0
+      ],
+      [
+        -132.75637355817,
+        -25.61261695938319,
+        0.0
+      ]
+    ],
+    "depth": 8.0,
+    "fillet": 3.0,
+    "chamfer": 2.0,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 3412.87313962496,
+    "front_positive_overlap_mm3": 2453.373114612284,
+    "outboard_bus_positive_overlap_mm3": 0.0,
+    "markers": [
+      {
+        "key": 1,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 2,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 3,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 4,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 5,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 6,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 7,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 8,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 9,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 10,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 11,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 12,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 13,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 14,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 15,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 16,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 17,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 18,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 19,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 20,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 21,
+        "marker_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "name": "sketch67",
+    "side": "right",
+    "points": [
+      [
+        45.0,
+        -30.0,
+        0.0
+      ],
+      [
+        92.53286729959538,
+        -36.68030884608314,
+        0.0
+      ],
+      [
+        91.14113628999473,
+        -46.582989533498846,
+        0.0
+      ],
+      [
+        43.608268990399345,
+        -39.9026806874157,
+        0.0
+      ]
+    ],
+    "depth": 8.0,
+    "fillet": 3.0,
+    "chamfer": 2.0,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 3564.873139624961,
+    "front_positive_overlap_mm3": 2546.9934074455914,
+    "outboard_bus_positive_overlap_mm3": 0.0,
+    "markers": [
+      {
+        "key": 1,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 2,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 3,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 4,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 5,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 6,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 7,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 8,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 9,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 10,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 11,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 12,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 13,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 14,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 15,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 16,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 17,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 18,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 19,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 20,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 21,
+        "marker_mm3": 0.0
+      }
+    ]
+  },
+  {
+    "name": "sketch68",
+    "side": "right",
+    "points": [
+      [
+        178.0,
+        -24.0,
+        0.0
+      ],
+      [
+        113.35607680106223,
+        -30.794350112397492,
+        0.0
+      ],
+      [
+        114.61041836027407,
+        -42.72861285681677,
+        0.0
+      ],
+      [
+        178.0,
+        -36.06609935476219,
+        0.0
+      ]
+    ],
+    "depth": 10.0,
+    "fillet": 3.0,
+    "chamfer": 2.0,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 7359.277769323227,
+    "front_positive_overlap_mm3": 0.0,
+    "outboard_bus_positive_overlap_mm3": 138.18757648952274,
+    "markers": [
+      {
+        "key": 1,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 2,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 3,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 4,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 5,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 6,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 7,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 8,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 9,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 10,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 11,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 12,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 13,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 14,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 15,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 16,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 17,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 18,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 19,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 20,
+        "marker_mm3": 0.0
+      },
+      {
+        "key": 21,
+        "marker_mm3": 0.0
+      }
+    ]
+  }
+]

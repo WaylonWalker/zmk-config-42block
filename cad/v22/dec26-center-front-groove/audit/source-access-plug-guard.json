@@ -1,0 +1,74 @@
+{
+  "scope": "native source Sketch73 basic tool, true original controller source and true front groove union; final source access neck/Boolean24 integration pending. Conservative ambiguous detached plug clearance only. Length oriented along Y in 12mm wide source entrance; physical insertion after broad plate removal only.",
+  "rows": [
+    {
+      "center_x": 121,
+      "center_y": -64,
+      "floor_z": 0.6,
+      "outside_actual_native_source_union_mm3": 0.0,
+      "holder_overlap_mm3": 0.0,
+      "representative_board_overlap_mm3": 0.0,
+      "service_plate_overlap_mm3": 0.0
+    }
+  ],
+  "clear_static": true,
+  "chosen": {
+    "center_x": 121,
+    "center_y": -64,
+    "floor_z": 0.6,
+    "outside_actual_native_source_union_mm3": 0.0,
+    "holder_overlap_mm3": 0.0,
+    "representative_board_overlap_mm3": 0.0,
+    "service_plate_overlap_mm3": 0.0
+  },
+  "insertion_poses": [
+    {
+      "dz": -12,
+      "inside_stock_outside_source_void_mm3": 0,
+      "positive_holder_mm3": 0.0,
+      "representative_pcb_mm3": 0.0
+    },
+    {
+      "dz": -10,
+      "inside_stock_outside_source_void_mm3": 0,
+      "positive_holder_mm3": 0.0,
+      "representative_pcb_mm3": 0.0
+    },
+    {
+      "dz": -8,
+      "inside_stock_outside_source_void_mm3": 0.0,
+      "positive_holder_mm3": 0.0,
+      "representative_pcb_mm3": 0.0
+    },
+    {
+      "dz": -6,
+      "inside_stock_outside_source_void_mm3": 0.0,
+      "positive_holder_mm3": 0.0,
+      "representative_pcb_mm3": 0.0
+    },
+    {
+      "dz": -4,
+      "inside_stock_outside_source_void_mm3": 0.0,
+      "positive_holder_mm3": 0.0,
+      "representative_pcb_mm3": 0.0
+    },
+    {
+      "dz": -2,
+      "inside_stock_outside_source_void_mm3": 0.0,
+      "positive_holder_mm3": 0.0,
+      "representative_pcb_mm3": 0.0
+    },
+    {
+      "dz": -1,
+      "inside_stock_outside_source_void_mm3": 0.0,
+      "positive_holder_mm3": 0.0,
+      "representative_pcb_mm3": 0.0
+    },
+    {
+      "dz": 0,
+      "inside_stock_outside_source_void_mm3": 0.0,
+      "positive_holder_mm3": 0.0,
+      "representative_pcb_mm3": 0.0
+    }
+  ]
+}

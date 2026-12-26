@@ -1,0 +1,47 @@
+[
+  {
+    "test": "release",
+    "passed": true,
+    "actual_error": "REJECTED: assembly-ready denied: complete integrated housing, hardware, wiring and service clearances; physical fit/print unverified"
+  },
+  {
+    "test": "mixed_source",
+    "passed": true,
+    "actual_error": "REJECTED: variant source stages are mixed/unintegrated; use independent gallery, no whole assembly allowed: Latest independently valid subsystem stages are intentionally incompatible for a whole current assembly image. Use separate component gallery only until coordinated native side/joint/center integration."
+  },
+  {
+    "test": "preview_not_assembly",
+    "passed": true,
+    "actual_error": "REJECTED: actual reviewed assembly placements unavailable; use layout-review or gallery. Missing: complete integrated housing, hardware, wiring and service clearances; physical fit/print unverified"
+  },
+  {
+    "test": "old_battery_door",
+    "passed": true,
+    "actual_error": "REJECTED: unrenderable asset status battery-door-flush: superseded"
+  },
+  {
+    "test": "missing_component",
+    "passed": true,
+    "actual_error": "REJECTED: unknown component nonexistent"
+  },
+  {
+    "test": "nominal_z",
+    "passed": true,
+    "actual_error": "REJECTED: explicit --cap-z-mm required: current native cap physical installed datum not confirmed"
+  },
+  {
+    "test": "changed_hash",
+    "passed": true,
+    "actual_error": "REJECTED: source changed/obsolete; review registry before updating pins: standard-cap-poles/standard-v22-transverse-direct.stl"
+  },
+  {
+    "test": "missing_source",
+    "passed": true,
+    "actual_error": "REJECTED: approved source missing: standard-cap-poles/standard-v22-transverse-direct.stl"
+  },
+  {
+    "test": "wrong_variant",
+    "passed": true,
+    "actual_error": "REJECTED: variant mismatch: joined-wide36-left-representative is not registered to split36"
+  }
+]
