@@ -1,0 +1,10 @@
+{
+  "source_revision": "7943b6cb7523f977fca008e6e2e74c3a9dc71219",
+  "stls": {
+    "left-full-lower.stl": "b0782180980647e1283a7d7a146317f252948ee2b8950becca00b66a4f969fdb",
+    "right-full-lower.stl": "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad",
+    "center-full-lower.stl": "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8",
+    "power-holder-installed.stl": "d5a29063f4b313e87305c1824f92d7a5e4b62b7fe8cd2899be80a750bc8c5f8a",
+    "power-grip-installed.stl": "d0ef4b9acca4a663e79e01ff0b0d2d28fce69b6f4c5a489b587bf4e8149bb488"
+  }
+}

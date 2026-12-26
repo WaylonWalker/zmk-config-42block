@@ -1,0 +1,28 @@
+{
+  "source_revision": "7943b6cb7523f977fca008e6e2e74c3a9dc71219",
+  "stls": {
+    "case.stl": "92521162ca8f9554db6188a103e7a092bc12e82638424c0898482cfd2a4ceac1",
+    "bottom-cover.stl": "60d945ade6bd4973d8708325692f1eb8b520f78f1d6087147024439d6dabe0d7",
+    "battery-door.stl": "c86033efd045fddcb9a819788aad6f655494dc3a8d564031c7088fd7b5e00826"
+  },
+  "exploded": {
+    "matching_evidence": "Run 51899193672 artifact 17892973509, proof.json. The world STLs have the same seated frame as the native case, cover and door with zero reported static mating overlap.",
+    "offsets": {
+      "case.stl": [
+        0,
+        0,
+        52
+      ],
+      "bottom-cover.stl": [
+        0,
+        0,
+        0
+      ],
+      "battery-door.stl": [
+        0,
+        0,
+        -42
+      ]
+    }
+  }
+}
