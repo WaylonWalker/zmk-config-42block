@@ -1,0 +1,23 @@
+{
+  "bootstrap_source_commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+  "event_count": 168,
+  "genesis_jsonl_sha256": "fffec371f72e3975937f3977bf5a70289b2197cb17d8f02992c55ae99372e255",
+  "historical_head_sha256": "e68b3c83d00d8bbc07dcdaa93b8f3ebfa07ff2d2052039d087a92107948c396d",
+  "schema_version": 1,
+  "scope": "historical catalog migration, not native export or physical release",
+  "source_pins": {
+    "cad/v22/dec26-catalog-calibration-successor/catalog.json": "e9533e32009dc13b1de5143e227b1dce7ad64554",
+    "cad/v22/dec26-catalog-traceability/traceability_report.py": "2cf99d2a2655b7c222935bfbe2cb3bd50254b2f4",
+    "cad/v22/dec26-part-catalog-v1/catalog.json": "f93529939ee46368d425ffab2db993c6e3f121bc",
+    "cad/v22/dec26-part-catalog-v1/catalog_tools.py": "19474b414e58095634fdd51d6740de469fa905d4",
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/compact.py": "92b48c0f8f5666b31a61515367d3463c790c35f8",
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/proof/TMK-9005-R02-audit.json": "afa6074456d637642840a0bed5fcf57a849a122a",
+    "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/proof/TMK-9006-R04-audit.json": "f0939c327c16ebc8c06ea0c56f96db0247c2d6ec",
+    "cad/v22/dec26-tmk9005-tracked-label-repro/proof/audit.json": "da8bf5e757cb6abb25fe6fd9fa2d9793e17a1f75",
+    "cad/v22/dec26-tmk9005-tracked-label-repro/tracked_candidate.py": "904cd19cff9c8606dfb26a1660c75f4ed65f5e5c",
+    "cad/v22/dec26-tmk9006-r03-measured6/proof/label-audit.json": "d243a6c33cf29330e52adec48f4771bd4092269e",
+    "cad/v22/dec26-tmk9006-r03-measured6/source/v3_measured_candidate.py": "fe462741e0a7befd3f159f128bc8be358989502b",
+    "cad/v22/dec26-tmk9006-r05-edge/edge_successor.py": "9e2745de0015859419fdad540f179bd77a5d7bd9",
+    "cad/v22/dec26-tmk9006-r05-edge/proof/TMK-9006-R05-audit.json": "dca02092da3b350c4cd7d0d372e925a7dbefb0f7"
+  }
+}

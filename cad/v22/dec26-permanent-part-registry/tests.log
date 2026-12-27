@@ -1,0 +1,15 @@
+test_actual_history (__main__.RegistryTests.test_actual_history) ... ok
+test_append_cas (__main__.RegistryTests.test_append_cas) ... ok
+test_artifact_filename_render_and_mark_preflight (__main__.RegistryTests.test_artifact_filename_render_and_mark_preflight) ... ok
+test_feature_root_and_receipt_alias (__main__.RegistryTests.test_feature_root_and_receipt_alias) ... ok
+test_fit_mark (__main__.RegistryTests.test_fit_mark) ... ok
+test_no_kernel (__main__.RegistryTests.test_no_kernel) ... ok
+test_reuse_gap_and_fit_rejected (__main__.RegistryTests.test_reuse_gap_and_fit_rejected) ... ok
+test_review_blockers (__main__.RegistryTests.test_review_blockers) ... ok
+test_tamper_and_historical_forgery (__main__.RegistryTests.test_tamper_and_historical_forgery) ... ok
+test_unmarked_release_and_stale_manifest (__main__.RegistryTests.test_unmarked_release_and_stale_manifest) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.806s
+
+OK

@@ -1,0 +1,9 @@
+# Proposed scoped CAD agent guidance
+
+See [native CAD engineering playbook](../../docs/cad-engineering-playbook.md).
+
+- Native editable geometry only; no reference-body imports, hidden mesh fixes, or generated images as proof. Edit the existing feature owner rather than clone variants.
+- Pin source/input/runtime/settings, verify same-run intermediates and distinguish proposed/local/native/full/physical evidence.
+- Establish a cheap analytic preflight and exact acceptance gates before native execution. Keep original guards, STEP/raw validation; fail closed and preserve a reproducible witness.
+- Coordinate feature ownership and the single heavy-job slot; source-only review, tests, docs and rendering completed artifacts may proceed separately. No unrequested heavy reruns.
+- Deliver small reviewed source checkpoints and exact artifact manifests. Do not claim released/print-verified unless the required physical evidence and owner approval exist.

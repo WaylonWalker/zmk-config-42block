@@ -1,0 +1,409 @@
+[
+  {
+    "artifact_sha256s": {
+      "TMK-9005-R01-tracked-candidate.step": "3ddd284ed0cf7ac83c889caeee5c427e3f1ef27bc94ba77e440e66eaa4d439de",
+      "TMK-9005-R01-tracked-candidate.stl": "411d8052777dfb2c7a7fa8a260a589a47efb5265197a71339d613bf88855a0ac"
+    },
+    "audit": {
+      "commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+      "object_sha": "da8bf5e757cb6abb25fe6fd9fa2d9793e17a1f75",
+      "path": "cad/v22/dec26-tmk9005-tracked-label-repro/proof/audit.json",
+      "sha256": "563f94c61bde7770dbab907f4bf0e458b63cfc28216fdc1c022ffd2cf86c19ef"
+    },
+    "identity": "TMK-9005 R01",
+    "mark": {
+      "font": {
+        "basename": "DejaVuSans-Bold.ttf",
+        "family": "DejaVu Sans",
+        "glyph_names": [
+          "T",
+          "M",
+          "K",
+          "hyphen",
+          "nine",
+          "zero",
+          "zero",
+          "five",
+          "space",
+          "R",
+          "zero",
+          "one",
+          "space",
+          "N",
+          "O",
+          "M",
+          "space",
+          "period",
+          "two",
+          "five",
+          "space",
+          "C"
+        ],
+        "method": "explicit OCP font file path, no automatic fallback",
+        "source_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+      },
+      "format": "historical_full_text",
+      "placement": {
+        "calibration_offset_y_mm": null,
+        "calibration_size_mm": null,
+        "calibration_with_revision": true,
+        "clearance_unit": "mm",
+        "clearance_value": 0.25,
+        "depth_mm": 0.5,
+        "edge_land_mm": 2.0,
+        "fit_dimension": "CLR",
+        "fit_display": "nominal_offset",
+        "fit_profile": "standard",
+        "font_family": "DejaVu Sans",
+        "label_format": "stacked",
+        "mode": "engraved",
+        "nominal_reference": 0.25,
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "nozzle_mm": 0.4,
+        "origin": [
+          -49.0,
+          3.6999999999999993,
+          2.65
+        ],
+        "part_number": "TMK-9005",
+        "print_calibration": true,
+        "print_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "revision": "R01",
+        "revision_offset_y_mm": -7.4,
+        "root_embed_mm": 0.1,
+        "side_mark": "C",
+        "side_mark_with_revision": true,
+        "signed_delta": 0.0,
+        "size_mm": 6.4,
+        "stroke_mm": 0.8,
+        "surface_description": "integral coupon-only bed-supported outboard badge; positive-X baseline read from original Z-up top",
+        "tracking_mm": 0.8,
+        "x_dir": [
+          1,
+          0,
+          0
+        ]
+      },
+      "printed_lines": [
+        "TMK-9005",
+        "R01 NOM .25 C"
+      ]
+    },
+    "physical_status": "pending",
+    "release": false,
+    "source": {
+      "commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+      "object_sha": "904cd19cff9c8606dfb26a1660c75f4ed65f5e5c",
+      "path": "cad/v22/dec26-tmk9005-tracked-label-repro/tracked_candidate.py",
+      "sha256": "d4f7927622c731b3b8b362e5f69d3f589ae8ffc34cd93c82258c97dc2a2058f6"
+    }
+  },
+  {
+    "artifact_sha256s": {
+      "TMK-9005-R02-compact.step": "10d592063515327d1d1d7f8f755330ef6bc09f49a1ab184b42f53567e59abe50",
+      "TMK-9005-R02-compact.stl": "0cf9f1ec55df17b9b69099773cb4ebc9964d912c2f29fc718ce712a84238f675"
+    },
+    "audit": {
+      "commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+      "object_sha": "afa6074456d637642840a0bed5fcf57a849a122a",
+      "path": "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/proof/TMK-9005-R02-audit.json",
+      "sha256": "5fd8e4ab00ecf6db9ee1f311f3c449447185e034852c79ae17054532dd8b7b87"
+    },
+    "identity": "TMK-9005 R02",
+    "mark": {
+      "depth_mm": 0.5,
+      "fit_basis": "matched receiver clearance; not pilot size",
+      "fit_nominal_mm": 0.25,
+      "font": "native primitive strokes, not TTF",
+      "format": "historical_native_monoline",
+      "gap_mm": 0.9,
+      "glyph_mm": [
+        2.8,
+        4.4,
+        0.86
+      ],
+      "placement": {
+        "print_orientation": "bed down as documented; exact print matrix not present in compact audit",
+        "tag": false,
+        "tool_bounds": [
+          -21.400000100000007,
+          -6.399999899999995,
+          -6.950000100000004,
+          6.950000100000006,
+          22.499999899999995,
+          23.100000100000006
+        ]
+      },
+      "printed_lines": [
+        "9005",
+        "R02",
+        "N25"
+      ]
+    },
+    "physical_status": "pending",
+    "release": false,
+    "source": {
+      "commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+      "object_sha": "92b48c0f8f5666b31a61515367d3463c790c35f8",
+      "path": "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/compact.py",
+      "sha256": "ae9ef34220f6d83127cfd931d540ec26a11960abbdc6ffe400eb30ea5ca02dd9"
+    }
+  },
+  {
+    "artifact_sha256s": {
+      "TMK-9006-R03-measured6-candidate.step": "1f2bac85577675d2e9036c7facb936875c87eacb5ffe29f318859c71ff34ef72",
+      "TMK-9006-R03-measured6-candidate.stl": "1e04ae3f7e6925ea3bcc77a3a5fb9d24f453bc0ec7161e1425dbd5feb7393d63"
+    },
+    "audit": {
+      "commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+      "object_sha": "d243a6c33cf29330e52adec48f4771bd4092269e",
+      "path": "cad/v22/dec26-tmk9006-r03-measured6/proof/label-audit.json",
+      "sha256": "6b66c668f3c61d895c80d0150c1034b0190be3f5856727301823884e35ce93fb"
+    },
+    "identity": "TMK-9006 R03",
+    "mark": {
+      "font": {
+        "basename": "DejaVuSans-Bold.ttf",
+        "family": "DejaVu Sans",
+        "glyph_names": [
+          "T",
+          "M",
+          "K",
+          "hyphen",
+          "nine",
+          "zero",
+          "zero",
+          "six",
+          "space",
+          "R",
+          "zero",
+          "three",
+          "space",
+          "N",
+          "O",
+          "M",
+          "space",
+          "period",
+          "two",
+          "five",
+          "space",
+          "S"
+        ],
+        "method": "explicit OCP font file path, no automatic fallback",
+        "source_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890"
+      },
+      "format": "historical_full_text",
+      "placement": {
+        "calibration_offset_y_mm": null,
+        "calibration_size_mm": null,
+        "calibration_with_revision": true,
+        "clearance_unit": "mm",
+        "clearance_value": 0.25,
+        "depth_mm": 0.5,
+        "edge_land_mm": 2.0,
+        "fit_dimension": "CLR",
+        "fit_display": "nominal_offset",
+        "fit_profile": "standard",
+        "font_family": "DejaVu Sans",
+        "label_format": "stacked",
+        "mode": "engraved",
+        "nominal_reference": 0.25,
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "nozzle_mm": 0.4,
+        "origin": [
+          38.5000001,
+          3.6999999999999993,
+          2.6499998999999965
+        ],
+        "part_number": "TMK-9006",
+        "print_calibration": true,
+        "print_transform": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "revision": "R03",
+        "revision_offset_y_mm": -7.4,
+        "root_embed_mm": 0.1,
+        "side_mark": "S",
+        "side_mark_with_revision": true,
+        "signed_delta": 0.0,
+        "size_mm": 6.4,
+        "stroke_mm": 0.8,
+        "surface_description": "integral outboard side coupon badge; original +Z print pose, matched receiver nominal .25, not actual insert pilot",
+        "tracking_mm": 0.8,
+        "x_dir": [
+          1,
+          0,
+          0
+        ]
+      },
+      "printed_lines": [
+        "TMK-9006",
+        "R03 NOM .25 S"
+      ]
+    },
+    "physical_status": "pending",
+    "release": false,
+    "source": {
+      "commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+      "object_sha": "fe462741e0a7befd3f159f128bc8be358989502b",
+      "path": "cad/v22/dec26-tmk9006-r03-measured6/source/v3_measured_candidate.py",
+      "sha256": "8cf5df747e326a9f145c5b783c35179a5ba11ed16e778b03716be8fa92f95850"
+    }
+  },
+  {
+    "artifact_sha256s": {
+      "TMK-9006-R04-compact.step": "bf7cb5e78a4b3e0651637eb17dda361a1eae8f7e909062008f9d0cba06a42b08",
+      "TMK-9006-R04-compact.stl": "16662470ff16010ce2d6886fe7fa625be269c24d10f7762237420a17157b1ab9"
+    },
+    "audit": {
+      "commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+      "object_sha": "f0939c327c16ebc8c06ea0c56f96db0247c2d6ec",
+      "path": "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/proof/TMK-9006-R04-audit.json",
+      "sha256": "411346d0bb27d3a6463bdb329b84aa7c91af0bde94ba0486349afb7578abfd99"
+    },
+    "identity": "TMK-9006 R04",
+    "mark": {
+      "depth_mm": 0.5,
+      "fit_basis": "matched receiver clearance; not pilot size",
+      "fit_nominal_mm": 0.25,
+      "font": "native primitive strokes, not TTF",
+      "format": "historical_native_monoline",
+      "gap_mm": 0.9,
+      "glyph_mm": [
+        2.8,
+        4.4,
+        0.86
+      ],
+      "placement": {
+        "print_orientation": "bed down as documented; exact print matrix not present in compact audit",
+        "tag": false,
+        "tool_bounds": [
+          1.174999899999995,
+          10.875000100000006,
+          -6.700000100000003,
+          7.200000100000005,
+          22.499999899999995,
+          23.100000100000006
+        ]
+      },
+      "printed_lines": [
+        "9006",
+        "R04"
+      ]
+    },
+    "physical_status": "pending",
+    "release": false,
+    "source": {
+      "commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+      "object_sha": "92b48c0f8f5666b31a61515367d3463c790c35f8",
+      "path": "cad/v22/dec26-tmk9005-r02-9006-r04-tagless/compact.py",
+      "sha256": "ae9ef34220f6d83127cfd931d540ec26a11960abbdc6ffe400eb30ea5ca02dd9"
+    }
+  },
+  {
+    "artifact_sha256s": {
+      "TMK-9006-R05-compact.step": "66a3dfbbf1d2b3337d179ba8ab702ea0b818816727cb40c5d72820243aee5471",
+      "TMK-9006-R05-compact.stl": "09dbf2dd7a0e3cca9db0623aae1ddda06ae70b2edf767f56a7b1b3b2831374d2"
+    },
+    "audit": {
+      "commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+      "object_sha": "dca02092da3b350c4cd7d0d372e925a7dbefb0f7",
+      "path": "cad/v22/dec26-tmk9006-r05-edge/proof/TMK-9006-R05-audit.json",
+      "sha256": "f9a3e2dc18c8baaa8aa511aabb19e3ed375e87103dff997c33355c720751ccd8"
+    },
+    "identity": "TMK-9006 R05",
+    "mark": {
+      "depth_mm": 0.5,
+      "fit_basis": "matched receiver clearance; not pilot size",
+      "fit_nominal_mm": 0.25,
+      "font": "native primitive strokes, not TTF",
+      "format": "historical_native_monoline",
+      "gap_mm": 0.9,
+      "glyph_mm": [
+        2.8,
+        4.4,
+        0.86
+      ],
+      "placement": {
+        "print_orientation": "bed down as documented; exact print matrix not present in compact audit",
+        "tag": false,
+        "tool_bounds": [
+          1.174999899999995,
+          10.875000100000006,
+          -6.700000100000003,
+          7.200000100000005,
+          22.499999899999995,
+          23.100000100000006
+        ]
+      },
+      "printed_lines": [
+        "9006",
+        "R05"
+      ]
+    },
+    "physical_status": "pending",
+    "release": false,
+    "source": {
+      "commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+      "object_sha": "9e2745de0015859419fdad540f179bd77a5d7bd9",
+      "path": "cad/v22/dec26-tmk9006-r05-edge/edge_successor.py",
+      "sha256": "dbabe16d155da21d8e424fc15daeecba9c05fb34582c88d8afcb3f7607465328"
+    }
+  }
+]
