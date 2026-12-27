@@ -18,6 +18,18 @@ The CAD, manufacturing, firmware, and presentation branches start from `e97e3485
 
 The feature remote advanced independently to `bf9752d` during dispatch. Its `dec26-porta42-detachable-harness-plan` proposes a 10-net pass-through and 12- and 14-position connectors, with up to three additional right-column contacts conditional on the source switch ownership. The plan was sent to CAD as an interface reference. Its geometry and assumptions require checks against the pinned assembly. Dot owns Mac corner, macro palm sculpt, joint and single-port geometry. Any shared-file integration requires coordination with Dot.
 
+## Exact native CAD inputs
+
+The exact-base [Native Porta John CAD proof run](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52038115222) succeeded. I downloaded each archive, verified its GitHub SHA-256, then replayed `verify_canonical_payload` against `e97e3485e274074e3a7dd338a504ae193193461f`. It verified 30 files across the three part manifests. The raw mesh auditor independently passed all five printable STLs.
+
+| Artifact | ID | Archive SHA-256 | Mesh triangles |
+| --- | --- | --- | --- |
+| `native-proof-left` | `17946908771` | `31b12e2b216661a4c10ec4bd6b2dca51588ad40e396a122dc62c7f9d557f1a6e` | Left 775,898 |
+| `native-proof-right` | `17947706859` | `a931843c8c3721d82b07ac33af9073858053fd78e69f2eed6885f6bf13863a7f` | Right 757,622 |
+| `native-proof-center` | `17946933296` | `2c630f50022ea78610c1732dab641d4ed39ed94fadd444b92c9bda61b5051fd1` | Center 125,840, power holder 7,284, power grip 67,658 |
+
+Both hand manifests report 21 completed native lower cuts, one valid reloaded solid and zero added or removed cap material in the lower-cut proof. The center manifest covers native crossover. The power holder and grip are separately modeled part candidates. I shared these artifact IDs with CAD, manufacturing, and presentation.
+
 ## Integration boundary
 
 The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.
