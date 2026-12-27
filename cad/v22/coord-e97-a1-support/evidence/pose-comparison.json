@@ -1,0 +1,238 @@
+{
+  "right": {
+    "pose": "X180",
+    "baseline": {
+      "sha256": "fe469d636a32cf342c9fcfc7e3f741960a18c73018a2e3b1586225d44288c902",
+      "bridge_sections": 303,
+      "floating_vertical_shell_sections": 561,
+      "overhang_wall_sections": 362,
+      "slice_metadata": {
+        "prediction": "13087",
+        "weight": "119.70",
+        "support_used": "false"
+      },
+      "warnings_in_3mf": [
+        "not_support_traditional_timelapse",
+        "not_support_traditional_timelapse"
+      ],
+      "settings": {
+        "printer_settings_id": "Bambu Lab A1 0.4 nozzle",
+        "print_settings_id": "0.20mm Standard @BBL A1",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL A1"
+        ],
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "256",
+        "enable_support": "0",
+        "layer_height": "0.2",
+        "wall_loops": "2",
+        "sparse_infill_density": "15%",
+        "filament_density": [
+          "1.26"
+        ]
+      }
+    },
+    "candidate": {
+      "sha256": "fb999fa015d8a675c4934e195f4063b04ceb7eb2ff91c802504a7d5210d52c40",
+      "bridge_sections": 336,
+      "floating_vertical_shell_sections": 513,
+      "overhang_wall_sections": 276,
+      "slice_metadata": {
+        "prediction": "13780",
+        "weight": "117.73",
+        "support_used": "false"
+      },
+      "warnings_in_3mf": [
+        "not_support_traditional_timelapse",
+        "not_support_traditional_timelapse"
+      ],
+      "settings": {
+        "printer_settings_id": "Bambu Lab A1 0.4 nozzle",
+        "print_settings_id": "0.20mm Standard @BBL A1",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL A1"
+        ],
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "256",
+        "enable_support": "0",
+        "layer_height": "0.2",
+        "wall_loops": "2",
+        "sparse_infill_density": "15%",
+        "filament_density": [
+          "1.26"
+        ]
+      }
+    },
+    "unchanged_triangle_indices": 757622,
+    "max_component_vertex_delta_mm": 7.70000001182325e-06,
+    "cli_warning_messages_if_saved": [
+      "It seems object right-full-lower.stl has floating regions. Please re-orient the object or enable support generation."
+    ]
+  },
+  "center": {
+    "pose": "X180",
+    "baseline": {
+      "sha256": "af46f9a79a9938b2f71d501873fda9b6ade5198e2350cbadda3729946c7e32cb",
+      "bridge_sections": 32,
+      "floating_vertical_shell_sections": 126,
+      "overhang_wall_sections": 57,
+      "slice_metadata": {
+        "prediction": "7464",
+        "weight": "106.24",
+        "support_used": "false"
+      },
+      "warnings_in_3mf": [
+        "not_support_traditional_timelapse",
+        "not_support_traditional_timelapse"
+      ],
+      "settings": {
+        "printer_settings_id": "Bambu Lab A1 0.4 nozzle",
+        "print_settings_id": "0.20mm Standard @BBL A1",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL A1"
+        ],
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "256",
+        "enable_support": "0",
+        "layer_height": "0.2",
+        "wall_loops": "2",
+        "sparse_infill_density": "15%",
+        "filament_density": [
+          "1.26"
+        ]
+      }
+    },
+    "candidate": {
+      "sha256": "66a566f4e577e6cb16ad6089016b1d65578bd9debaa02d2cd2f560c201c112bc",
+      "bridge_sections": 32,
+      "floating_vertical_shell_sections": 165,
+      "overhang_wall_sections": 33,
+      "slice_metadata": {
+        "prediction": "7630",
+        "weight": "106.97",
+        "support_used": "false"
+      },
+      "warnings_in_3mf": [
+        "not_support_traditional_timelapse",
+        "not_support_traditional_timelapse"
+      ],
+      "settings": {
+        "printer_settings_id": "Bambu Lab A1 0.4 nozzle",
+        "print_settings_id": "0.20mm Standard @BBL A1",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL A1"
+        ],
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "256",
+        "enable_support": "0",
+        "layer_height": "0.2",
+        "wall_loops": "2",
+        "sparse_infill_density": "15%",
+        "filament_density": [
+          "1.26"
+        ]
+      }
+    },
+    "unchanged_triangle_indices": 125840,
+    "max_component_vertex_delta_mm": 0.0,
+    "cli_warning_messages_if_saved": []
+  },
+  "power-holder": {
+    "pose": "X90",
+    "baseline": {
+      "sha256": "773fabad89926fec9dc627c98e64aad238820c571c6adc634f9cac97191ed472",
+      "bridge_sections": 7,
+      "floating_vertical_shell_sections": 0,
+      "overhang_wall_sections": 20,
+      "slice_metadata": {
+        "prediction": "386",
+        "weight": "0.88",
+        "support_used": "false"
+      },
+      "warnings_in_3mf": [
+        "not_support_traditional_timelapse",
+        "not_support_traditional_timelapse"
+      ],
+      "settings": {
+        "printer_settings_id": "Bambu Lab A1 0.4 nozzle",
+        "print_settings_id": "0.20mm Standard @BBL A1",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL A1"
+        ],
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "256",
+        "enable_support": "0",
+        "layer_height": "0.2",
+        "wall_loops": "2",
+        "sparse_infill_density": "15%",
+        "filament_density": [
+          "1.26"
+        ]
+      }
+    },
+    "candidate": {
+      "sha256": "8cb68e02f36926a8193a8a519589bfa583b52fa830b32d9aeb74e973cb0e11ea",
+      "bridge_sections": 1,
+      "floating_vertical_shell_sections": 0,
+      "overhang_wall_sections": 1,
+      "slice_metadata": {
+        "prediction": "331",
+        "weight": "0.64",
+        "support_used": "false"
+      },
+      "warnings_in_3mf": [
+        "not_support_traditional_timelapse",
+        "not_support_traditional_timelapse"
+      ],
+      "settings": {
+        "printer_settings_id": "Bambu Lab A1 0.4 nozzle",
+        "print_settings_id": "0.20mm Standard @BBL A1",
+        "filament_settings_id": [
+          "Bambu PLA Basic @BBL A1"
+        ],
+        "printable_area": [
+          "0x0",
+          "256x0",
+          "256x256",
+          "0x256"
+        ],
+        "printable_height": "256",
+        "enable_support": "0",
+        "layer_height": "0.2",
+        "wall_loops": "2",
+        "sparse_infill_density": "15%",
+        "filament_density": [
+          "1.26"
+        ]
+      }
+    },
+    "unchanged_triangle_indices": 7284,
+    "max_component_vertex_delta_mm": 0.0,
+    "cli_warning_messages_if_saved": []
+  }
+}
