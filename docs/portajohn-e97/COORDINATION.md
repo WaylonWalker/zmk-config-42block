@@ -34,6 +34,18 @@ Independent CadQuery import of the three CI case STEP files found one valid soli
 
 The base's [ZMK CI run](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52038115522) passed all eight existing artifact entries, including Porta John and Macro15 calibration. These were historical personal and calibration builds. Product-branch builds are tracked separately.
 
+## Independent native center rebuild
+
+The clean-source `center --scope full` build exited successfully with Python 3.12 and the pinned requirements. Its two directed BRep equivalence differences were 0 mm³. The final center, power holder and grip each passed raw topology. The holder and grip STL SHA-256 values matched CI. The center had the same 125,840 triangles and a signed-volume difference below 0.00000001 mm³. Two of 62,922 unique vertices had nonzero nearest-vertex distance in each direction, with a maximum of 0.02710 mm. Keep using the CI archive for comparisons that require identical triangulation bytes.
+
+```sh
+GITHUB_SHA=e97e3485e274074e3a7dd338a504ae193193461f OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 \
+  uv run --python 3.12 --no-project --with-requirements cad/v22/native-proof-ci/requirements.txt \
+  python cad/v22/native-proof-ci/build_component.py center --scope full --output /tmp/portajohn-e97-center-replay
+```
+
+I also inspected the CI hand marker evidence for all 42 V9a sites. Each hand had 21 retained marker guards and zero recorded marker or seat overlap from the thumb-routing tool. The maximum relative lower-cut marker error was below `6.3e-15`.
+
 ## Presentation review
 
 Presentation was pushed to [`coord/portajohn-e97-presentation`](https://github.com/WaylonWalker/zmk-config-42block/tree/coord/portajohn-e97-presentation) at `88eb26271e5d487748ef890416ef3e04e222441f`. I verified exact base ancestry and a workstream-only diff. The workstream verifier passed. I independently matched the six STEP/STL byte counts and hashes to the verified CI archives, checked all three PNGs are 1280 × 960, parsed the wiring SVG, and inspected the center render. The presentation covers three separate case parts and the firmware-declared matrix. It carries no assembled geometry or physical harness validation.
