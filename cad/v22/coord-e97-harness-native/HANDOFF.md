@@ -1,6 +1,6 @@
 # CAD escalation handoff
 
-**Implementation/evidence payload commit:** `9ad904be4d362310a47acfec010d46f659bca747` (`Add native full-42 detachable harness fit screen`). This SHA is the payload commit; this handoff is a following status record so the evidence reference does not depend on its own commit SHA.
+**Implementation/evidence commits:** `9ad904be4d362310a47acfec010d46f659bca747` (`Add native full-42 detachable harness fit screen`) and `ea3f73fdf8921a37eec1dea7c1691b8c5382c93d` (`Include installed center power parts in harness screen`). These payload SHAs precede this handoff status record, so the evidence reference does not depend on its own commit SHA.
 
 **Branch/base:** `coord/portajohn-e97-cad-native` at exact base `e97e3485e274074e3a7dd338a504ae193193461f`. The work is in the task's T3-provisioned checkout and only under `cad/v22/coord-e97-harness-native/`.
 
@@ -8,9 +8,11 @@
 
 - Downloaded exact `native-proof-left`, `native-proof-right`, and `native-proof-center` outputs from successful GitHub Actions run `52038115222` at the exact `e97e348` source commit. Artifact IDs: left `17946908771`, right `17947706859`, center `17946933296`.
 - Rechecked each native STEP and STL SHA-256 against the matching full-scope build metadata. Rechecked the three raw-mesh report hashes and required each `topology_pass` to be true. The 42-key input proofs state 21 lower keys per hand.
+- Rechecked the installed center power holder/grip STL and raw-mesh proof hashes and included both as separate obstacle meshes. Their full source-native triangle bounds are in the report.
 - Ran `native_screen.py` over the exact native STL facets. It screened 12-way/14-way connector envelopes at 19 elevations, candidate passive carriers and strain reliefs, 10- and 13-wire guards, 0–25 mm plug withdrawal poses, and a bounded front-joint M4 driver approach envelope.
 - Source-native unit check passed: `uv run --python 3.12 --no-project --with-requirements cad/v22/native-proof-ci/requirements.txt python -m unittest discover -s cad/v22/dec26-source-access-plugs-support -p test_source.py -v` (2 tests).
 - CAD fixture screen passed as a computation and wrote `native-screen-report.json`; its geometric results are negative for the proposed interface, documented below.
+- `sha256sum -c cad/v22/coord-e97-harness-native/input-artifact-hashes.sha256` passed for all 12 downloaded native STEP/STL files.
 
 ## Exact geometric findings
 
