@@ -1,0 +1,31 @@
+item,installed,pilot_quantity,stage,dimension_or_part,low_usd,high_usd
+Case shells,3,3,usb,"Left, center, right pinned source STLs",6.96,6.96
+Power holder and grip,2,2,usb,One of each pinned part included in 347.80 g above,0,0
+Keycaps,42,45,usb,36 standard and 6 saddle plus 2 standard and 1 saddle spare,2,5
+Bottom service plates,2,2,usb,2 mm panel from matching paired aperture variant,2,5
+Battery service door,1,1,usb,2 mm visible panel paired with service plates,0.30,1
+Harness carrier and keeper,4,4,usb,2 carrier frames and 2 matching keepers provisional,0.30,1.50
+Controller mount and retainer,1,1,usb,One installed carrier with retention provision pending fit,0.20,1
+MX switches,42,45,usb,Akko V3 Creamy Yellow Pro 5 pin sample,8.99,15
+MX hot-swap sockets,42,50,usb,DUROCK MX exact V9a-compatible lot to confirm,6,12
+Switch diodes,42,50,usb,Vishay 1N4148-TAP axial DO-35 cut tape,5.59,5.59
+Controller,1,1,usb,nice!nano v2.0 genuine reference candidate nRF52840,25,30
+Matched controller sockets and pins,2 sets,2 sets,usb,Two 1x12 at 2.54 mm provisional installed stack,3,8
+Momentary reset actuator,1,2,usb,Normally open 6x6 mm reference body and unverified stem/lead geometry,1,4
+Left GH housing,1,2,usb,GHR-12V-S width 16.25 mm,0.50,2
+Left GH header,1,2,usb,SM12B-GHS-TB width 18.25 mm horizontal SMT,1,4
+Right GH housing,1,2,usb,GHR-14V-S width 18.75 mm,0.50,2
+Right GH header,1,2,usb,SM14B-GHS-TB width 20.75 mm horizontal SMT,1,4
+GH crimp contacts,20 or 23,30,usb,SSHL-002T-P0.2 at 26–30 AWG and OD 0.76–1.00 mm,3,10.50
+Passive breakout PCBs,2,2,usb,One per header and provisional 1.6 mm thickness,4,12
+Flexible stranded signal wire,up to 6.665 m allowance,10 m,usb,28 AWG with 0.76–1.00 mm verified insulation OD for GH terminals,5,14
+Bare matrix bus wire,see wire report,3 m,usb,24 AWG dead-soft copper nominal diameter 0.511 mm,3,8
+Sleeve labels and insulating consumables,1 lot,1 lot,usb,42 diode joints plus harness labels and independent strain restraint,3,8
+M4 socket head screws,10 planned,12,usb,M4x0.7x8 mm candidate for 4 seam and 5 plate and 1 door stations,3,8
+M4 inserts,10 receivers planned,12 assorted after measurement,usb,Keep printed seam revision specific and verify short plate/door seats separately,4,10
+Keeper screws and locking nuts,4 pairs,6 pairs,usb,M2 hardware test only length and capture stack TBD after physical measurement,2,6
+Low-profile feet,4 planned,6,usb,Measure underside envelope and keeper protrusion before picking height,2,6
+Battery pack,1,1,battery,Protected leaded EEMB LP653042 reference verify configuration,8,18
+Battery connector mating pair,1 pair,2 pairs,battery,Select part and polarity from exact protected pack and controller,2,6
+Battery disconnect switch,1,2,battery,Reference SPDT slide and measure body actuator and terminal footprint,2,6
+Battery insulation and restraint,1 lot,1 lot,battery,Removable noncompressive retention and insulated lead restraint,2,6
