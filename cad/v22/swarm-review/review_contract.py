@@ -3,7 +3,15 @@ from dataclasses import dataclass
 from pathlib import Path
 import hashlib
 
-TARGETS = ("joined42", "joined36-compact", "joined36-narrow", "macro15", "calibration")
+MACRO9_PARTS = {
+    "macro9-usb": ("case", "bottom-cover"),
+    "macro9-wireless-modular": ("upper-key-module", "lower-electronics-base",
+                               "bottom-cover", "battery-door", "barrier-envelope"),
+}
+BATTERY_EXIT_LEADS = ("battery-negative-direct", "battery-positive-feed")
+BATTERY_EXIT_MODELS = ("guard", "nominal")
+TARGETS = ("joined42", "joined36-compact", "joined36-narrow", "macro15", "calibration",
+           *MACRO9_PARTS, "battery-exit", "configurator-coupon")
 PARTS = ("left", "right", "center")
 MACRO_PARTS = ("case", "bottom-cover", "battery-door")
 GAP_TAGS = ("0p15", "0p2", "0p25")
@@ -43,6 +51,24 @@ def expected_geometry(target):
         for part in MACRO_PARTS:
             pair(f"cad/{part}")
             stl(f"print/{part}-PRINT")
+    elif target in MACRO9_PARTS:
+        for part in MACRO9_PARTS[target]:
+            if part == "barrier-envelope":
+                pair(f"components/{part}")
+            else:
+                pair(f"cad/{part}")
+                stl(f"print/{part}-PRINT")
+        out["cad/mechanical-housing-assembly.step"] = Model(
+            "step", 2 if target == "macro9-usb" else 4,
+        )
+    elif target == "configurator-coupon":
+        for pitch in (21, 24):
+            pair(f"cad/pitch-{pitch}")
+    elif target == "battery-exit":
+        for model in BATTERY_EXIT_MODELS:
+            out[f"cad/battery-exit-{model}.step"] = Model("step", 2)
+            for lead in BATTERY_EXIT_LEADS:
+                stl(f"cad/battery-exit-{model}-{lead}-RAW")
     else:
         pair("print/calibration/START-HERE-native-fit-plate", 5)
         pair("print/calibration/SECOND-front-lap-fit-plate", 2)
@@ -73,6 +99,7 @@ def validate_geometry_inventory(target, actual):
 # the actual review/check logic used at build and index time.
 REVIEW_CODE = (
     "cad/v22/swarm-review/build_product.py",
+    "cad/v22/swarm-review/check_joined42_markers.py",
     "cad/v22/swarm-review/review_contract.py",
     "cad/v22/swarm-review/validation_policy.py",
     "cad/v22/swarm-review/review_index.py",

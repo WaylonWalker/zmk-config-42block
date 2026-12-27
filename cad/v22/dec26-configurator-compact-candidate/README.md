@@ -65,3 +65,19 @@ Actual CAD may take minutes. Upper seat/cap proof is not a completed keyboard: l
 
 ## Isolated compact joined candidate
 A separate 36 · Compact candidate selector shows the exact source-native 289mm stock footprint and −16.5mm rigid move per hand (107mm shoulder opening). The old canonical narrow 322mm build preset remains unchanged. The candidate is preview-only and cannot send a backend build request. Hidden in standalone mode, which retains only 36/42/54 canonical choices. Native source stock, seams and representative cuts are independently proven; final full hardware/wires/M4 integration and physical print are pending. Actual viewport geometry source parity and mocked UI no-POST guard tested, not browser screenshot claim. `preview-proof/emit.cjs` emits exact viewport proxy triangles for rendering the comparison only.
+
+## Editable two-key rounded coupon
+
+Under **42 · Original**, select **Advanced proof models → Rounded upper · two-key coupon**. Set **Key pitch** to 21–24 mm and use **Build CAD**. The builder places two native MX upper seats and their R4 cap wells at X = ±pitch/2 in a fixed 50 × 30 mm blank. This coupon covers only the two upper seats. The full **Rounded upper** target still uses the nominal original layout, and **36 · Compact candidate** remains a layout preview.
+
+The coupon accepts `POST /api/coupon` with a numeric `pitch_mm`. It exports `plate.step`, binary `plate.stl`, and `result.json`. From this directory with the pinned Python requirements available, run a direct build or replay both loopback builds:
+
+```sh
+out=$(mktemp -d)
+printf '{"pitch_mm":21}\n' > "$out/input.json"
+python generate_coupon.py "$out/input.json" "$out"
+python tests/verify_coupon.py --out "$out/http-proof"
+node tests/ui-smoke.cjs
+```
+
+The replay imports each STEP as one valid solid and reads each raw STL directly. In both formats, it checks that the lower seat and upper well centers move from ±10.5 mm to ±12 mm while the outer blank dimensions stay fixed. Each raw mesh passes the crossing screen and the independent manifold and vertex-link audit. The replay also checks that six unsupported requests are rejected before a job is created.

@@ -13,7 +13,7 @@ def work(path,raw):
     try:
         status(path,state="generating")
         with (path/"generate.log").open("w") as f:
-            p=subprocess.run([sys.executable,str(ROOT/{"macro":"generate_macro.py","outer":"generate_outer.py","outer-seats":"generate_outer.py","solid":"generate_solid.py","seam":"generate_seam.py","rounded":"generate_rounded.py","family":"generate_family.py"}.get(raw.get("mode"),"generate.py")),str(path/"input.json"),str(path)],stdout=f,stderr=subprocess.STDOUT,timeout=300)
+            p=subprocess.run([sys.executable,str(ROOT/{"macro":"generate_macro.py","outer":"generate_outer.py","outer-seats":"generate_outer.py","solid":"generate_solid.py","seam":"generate_seam.py","rounded":"generate_rounded.py","coupon":"generate_coupon.py","family":"generate_family.py"}.get(raw.get("mode"),"generate.py")),str(path/"input.json"),str(path)],stdout=f,stderr=subprocess.STDOUT,timeout=300)
         if p.returncode: raise RuntimeError((path/"generate.log").read_text()[-1500:])
         status(path,state="ready",result=json.loads((path/"result.json").read_text()))
     except Exception as e: status(path,state="failed",error=str(e))
@@ -48,12 +48,15 @@ class Handler(SimpleHTTPRequestHandler):
             size=int(self.headers.get("Content-Length","0"))
             if not 0<size<256000:return self.send_json({"error":"Invalid request size"},400)
             data=json.loads(self.rfile.read(size))
-            if self.path in ("/api/generate","/api/example","/api/outer","/api/outer-seats","/api/solid","/api/seam","/api/rounded","/api/family"):
-                data["mode"]={"/api/generate":"plate","/api/example":"macro","/api/outer":"outer","/api/outer-seats":"outer-seats","/api/solid":"solid","/api/seam":"seam","/api/rounded":"rounded","/api/family":"family"}[self.path]
+            if self.path in ("/api/generate","/api/example","/api/outer","/api/outer-seats","/api/solid","/api/seam","/api/rounded","/api/coupon","/api/family"):
+                data["mode"]={"/api/generate":"plate","/api/example":"macro","/api/outer":"outer","/api/outer-seats":"outer-seats","/api/solid":"solid","/api/seam":"seam","/api/rounded":"rounded","/api/coupon":"coupon","/api/family":"family"}[self.path]
                 if data["mode"] in ("plate","outer-seats","macro","solid"):validate(data)
                 if data["mode"]=="rounded":
                     from generate_rounded import validate as validate_rounded
                     validate_rounded(data)
+                if data["mode"]=="coupon":
+                    from generate_coupon import validate as validate_coupon
+                    validate_coupon(data)
                 if data["mode"]=="family":
                     from generate_family import validate as validate_family
                     validate_family(data)
@@ -74,5 +77,6 @@ class Handler(SimpleHTTPRequestHandler):
         except Exception as e:self.send_json({"error":str(e)},400)
 if __name__=="__main__":
     ap=argparse.ArgumentParser();ap.add_argument("--port",type=int,default=8765);args=ap.parse_args()
-    print(f"Porta John local configurator at http://127.0.0.1:{args.port}",flush=True)
-    ThreadingHTTPServer(("127.0.0.1",args.port),Handler).serve_forever()
+    with ThreadingHTTPServer(("127.0.0.1",args.port),Handler) as server:
+        print(f"Porta John local configurator at http://127.0.0.1:{server.server_port}",flush=True)
+        server.serve_forever()
