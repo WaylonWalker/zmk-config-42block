@@ -30,6 +30,10 @@ The exact-base [Native Porta John CAD proof run](https://github.com/WaylonWalker
 
 Both hand manifests report 21 completed native lower cuts, one valid reloaded solid and zero added or removed cap material in the lower-cut proof. The center manifest covers native crossover. The power holder and grip are separately modeled part candidates. I shared these artifact IDs with CAD, manufacturing, and presentation.
 
+Independent CadQuery import of the three CI case STEP files found one valid solid per part. At the literal source poses `center.intersect(left)` and `center.intersect(right)` each returned 0 mm³. This checks static case volumes. Hardware, local seam gaps, mating motion, and shell tolerance are separate checks.
+
+The base's [ZMK CI run](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52038115522) passed all eight existing artifact entries, including Porta John and Macro15 calibration. These were historical personal and calibration builds. Product-branch builds are tracked separately.
+
 ## Integration boundary
 
 The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.
