@@ -123,6 +123,15 @@ The support work reused the original three 3MFs and mapped Bambu `Z_HEIGHT` comm
 
 The CAD review independently intersected each Ø1 mm vertical jacket guard at `x=±18.5` and `z=0..5 mm` with the owner-measured EEMB LP653042 native `pack`, `clearance`, `terminal_guard` and `plug_guard_service` placed by the existing `measured_eemb.py` world transform. All ten left and thirteen right stubs intersect the pack by 2.866703 mm³ each. The [exact intersection ledger](cad-review/battery-interference.json) pins the source audit and battery generator hashes. No installed hardware or physical service pass is implied. Moving the ingress clear of the battery still requires stock, latch, driver, cover and strain-slack verification and a measured positive terminal map.
 
+A coarse finite mesh grid then tested 353 left and 341 right battery-AABB-clear portal positions. Exact OCC confirmed the shared Y=25 mm solution at X=±24 mm using 1 mm × 12.25 mm (left) and 1 mm × 16.0 mm (right) vertical jacket guards from Z−0.1 to 5.0 mm. Each has zero intersection with native center stock, the owner-measured pouch and its clearance, terminal and detached plug-service guards. The closest native case distances are 1.414214 mm (left) and 0.500000 mm (right). Each has 1.35 mm to the battery clearance guard and 1.75 mm to the pack. The grid and exact result are retained locally in this branch, along with the reproduced OCC command. [Mesh grid](cad-review/portal-grid.json) · [Exact solid checks](cad-review/portal-occ.json) · [Replay script](cad-review/verify_portals.py)
+
+```sh
+uv run --python 3.12 --no-project --with-requirements cad/v22/native-proof-ci/requirements.txt \
+  python docs/portajohn-e97/cad-review/verify_portals.py /path/to/pinned-center.step
+```
+
+The repositioned portal work is limited to its tested vertical span and uses the exact unchanged center. Both bays still need a complete tested assembly with defined retaining hardware, physical connector latch and lead bend/slack, real terminal ownership, measured driver motion and cover/desk constraints.
+
 ## Integration boundary
 
 The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.

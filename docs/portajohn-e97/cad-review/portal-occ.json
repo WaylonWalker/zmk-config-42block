@@ -1,0 +1,73 @@
+{
+  "baseline_center_step_sha256": "16e6bfd0dcdd24231e0fe6eba027906f4ee975989a416c1b25855e2291e1808c",
+  "portals": {
+    "left": {
+      "min_xyz_mm": [
+        -24.5,
+        18.875,
+        -0.1
+      ],
+      "size_xyz_mm": [
+        1,
+        12.25,
+        5.1
+      ],
+      "checks": {
+        "center": {
+          "overlap_mm3": 0,
+          "minimum_distance_mm": 1.414214
+        },
+        "pack": {
+          "overlap_mm3": 0,
+          "minimum_distance_mm": 1.75
+        },
+        "clearance": {
+          "overlap_mm3": 0,
+          "minimum_distance_mm": 1.35
+        },
+        "terminal_guard": {
+          "overlap_mm3": 0,
+          "minimum_distance_mm": 1.35
+        },
+        "plug_guard_service": {
+          "overlap_mm3": 0,
+          "minimum_distance_mm": 3.707309
+        }
+      }
+    },
+    "right": {
+      "min_xyz_mm": [
+        23.5,
+        17.0,
+        -0.1
+      ],
+      "size_xyz_mm": [
+        1,
+        16.0,
+        5.1
+      ],
+      "checks": {
+        "center": {
+          "overlap_mm3": 0,
+          "minimum_distance_mm": 0.5
+        },
+        "pack": {
+          "overlap_mm3": 0,
+          "minimum_distance_mm": 1.75
+        },
+        "clearance": {
+          "overlap_mm3": 0,
+          "minimum_distance_mm": 1.35
+        },
+        "terminal_guard": {
+          "overlap_mm3": 0,
+          "minimum_distance_mm": 39.85
+        },
+        "plug_guard_service": {
+          "overlap_mm3": 0,
+          "minimum_distance_mm": 51.385
+        }
+      }
+    }
+  }
+}
