@@ -2,7 +2,7 @@
 
 Actual source-generated CAD. Engineering previews, not released print kits.
 
-Last evaluated source: [`a242a0cdf61f`](https://github.com/WaylonWalker/zmk-config-42block/commit/a242a0cdf61f07d3b69b580426f8b16c69a7cf43). Each image names its own last successful source commit.
+Last evaluated source: [`76565caf5c1d`](https://github.com/WaylonWalker/zmk-config-42block/commit/76565caf5c1df980bafb6ac0e981fd181f7a2420). Each image names its own last successful source commit.
 
 ## Fully populated native variants
 
@@ -13,9 +13,9 @@ Every lower switch position is cut. Final fastening, full electrical routing, ph
 
 [Top](./joined42/top.png) · [Underside](./joined42/bottom.png) · [Proof manifest](./joined42/manifest.json)
 
-360 × 185 mm. 42/42 native lower cuts; center hardware proof, not integrated assembly. Source [`a242a0cdf61f`](https://github.com/WaylonWalker/zmk-config-42block/commit/a242a0cdf61f07d3b69b580426f8b16c69a7cf43).
+360 × 185 mm. 42/42 native lower cuts; center hardware proof, not integrated assembly. Source [`76565caf5c1d`](https://github.com/WaylonWalker/zmk-config-42block/commit/76565caf5c1df980bafb6ac0e981fd181f7a2420).
 
-[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534/artifacts/17953996582) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534).
+[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832/artifacts/17954653794) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832).
 
 ### Monoblock 36 narrow
 ![Actual native Monoblock 36 narrow](./joined36-narrow/iso.png)
@@ -48,44 +48,44 @@ Monoblock 36 wide · Monoblock 54 · Standalone split 36 · Standalone split 42 
 
 [Top](./joined36-wide/top.png) · [Underside](./joined36-wide/bottom.png) · [Proof manifest](./joined36-wide/manifest.json)
 
-360 × 185 mm. 6/36 native lower cuts; representative seats and rim; center stock only. Source [`a242a0cdf61f`](https://github.com/WaylonWalker/zmk-config-42block/commit/a242a0cdf61f07d3b69b580426f8b16c69a7cf43).
+360 × 185 mm. 6/36 native lower cuts; representative seats and rim; center stock only. Source [`76565caf5c1d`](https://github.com/WaylonWalker/zmk-config-42block/commit/76565caf5c1df980bafb6ac0e981fd181f7a2420).
 
-[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534/artifacts/17953139124) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534).
+[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832/artifacts/17954431793) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832).
 
 ### Monoblock 54
 ![Actual native Monoblock 54](./joined54/iso.png)
 
 [Top](./joined54/top.png) · [Underside](./joined54/bottom.png) · [Proof manifest](./joined54/manifest.json)
 
-360 × 204 mm. 6/54 native lower cuts; representative seats and rim; center stock only. Source [`a242a0cdf61f`](https://github.com/WaylonWalker/zmk-config-42block/commit/a242a0cdf61f07d3b69b580426f8b16c69a7cf43).
+360 × 204 mm. 6/54 native lower cuts; representative seats and rim; center stock only. Source [`76565caf5c1d`](https://github.com/WaylonWalker/zmk-config-42block/commit/76565caf5c1df980bafb6ac0e981fd181f7a2420).
 
-[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534/artifacts/17954140845) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534).
+[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832/artifacts/17954821289) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832).
 
 ### Standalone split 36
 ![Actual native Standalone split 36](./split36/iso.png)
 
 [Top](./split36/top.png) · [Underside](./split36/bottom.png) · [Proof manifest](./split36/manifest.json)
 
-128.84 × 173.78 mm each. 6/36 native lower cuts; representative seats and rim. Source [`a242a0cdf61f`](https://github.com/WaylonWalker/zmk-config-42block/commit/a242a0cdf61f07d3b69b580426f8b16c69a7cf43).
+128.84 × 173.78 mm each. 6/36 native lower cuts; representative seats and rim. Source [`76565caf5c1d`](https://github.com/WaylonWalker/zmk-config-42block/commit/76565caf5c1df980bafb6ac0e981fd181f7a2420).
 
-[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534/artifacts/17952898891) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534).
+[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832/artifacts/17954910443) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832).
 
 ### Standalone split 42
 ![Actual native Standalone split 42](./split42/iso.png)
 
 [Top](./split42/top.png) · [Underside](./split42/bottom.png) · [Proof manifest](./split42/manifest.json)
 
-147.84 × 173.78 mm each. 6/42 native lower cuts; representative seats and rim. Source [`a242a0cdf61f`](https://github.com/WaylonWalker/zmk-config-42block/commit/a242a0cdf61f07d3b69b580426f8b16c69a7cf43).
+147.84 × 173.78 mm each. 6/42 native lower cuts; representative seats and rim. Source [`76565caf5c1d`](https://github.com/WaylonWalker/zmk-config-42block/commit/76565caf5c1df980bafb6ac0e981fd181f7a2420).
 
-[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534/artifacts/17953631779) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534).
+[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832/artifacts/17954657620) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832).
 
 ### Standalone split 54
 ![Actual native Standalone split 54](./split54/iso.png)
 
 [Top](./split54/top.png) · [Underside](./split54/bottom.png) · [Proof manifest](./split54/manifest.json)
 
-147.84 × 192.78 mm each. 6/54 native lower cuts; representative seats and rim. Source [`a242a0cdf61f`](https://github.com/WaylonWalker/zmk-config-42block/commit/a242a0cdf61f07d3b69b580426f8b16c69a7cf43).
+147.84 × 192.78 mm each. 6/54 native lower cuts; representative seats and rim. Source [`76565caf5c1d`](https://github.com/WaylonWalker/zmk-config-42block/commit/76565caf5c1df980bafb6ac0e981fd181f7a2420).
 
-[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534/artifacts/17954025965) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52054082534).
+[Download engineering proof STEP/STL ZIP](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832/artifacts/17954194813) — temporary Actions artifact; expires 2027-01-10 UTC, GitHub sign-in may be required. [Run details](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52056333832).
 
 Proof geometry, wiring and firmware are separate. A representative part must not be printed as a full keyboard.
