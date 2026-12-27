@@ -38,4 +38,4 @@ The base's [ZMK CI run](https://github.com/WaylonWalker/zmk-config-42block/actio
 
 The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.
 
-The primary checkout has untracked `justfile` and `post.md`. Branches and worktrees remain available locally for review. No integration, push, release, or repository migration was performed.
+The primary checkout has untracked `justfile` and `post.md`. Integration, release and migration remain pending. The user authorized normal pushes to dedicated checkpoint branches. See the [handoff](../../HANDOFF.md) for branch and evidence commit IDs.
