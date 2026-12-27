@@ -1,0 +1,9 @@
+{
+  "cadquery": "2.7.0",
+  "OCP_binding": "7.8.1.1",
+  "OCP_distribution": "7.8.1.1.post1",
+  "OCCT_linked_TKernel_version": "7.8.1",
+  "OCCT_linked_TKernel_filename": "libTKernel-a0a37e48.so.7.8.1",
+  "OCCT_linked_TKernel_sha256": "683e1577206f6d3cea64ffb2f18d2de52e30ee9ae4a511f684274b746c023ee5",
+  "python": "3.12.16"
+}

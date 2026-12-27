@@ -1,0 +1,8 @@
+replicated original default {'pre': 183.08351137110955, 'removed': 183.0835006654379, 'delta': 1.0705671655841797e-05, 'pilot_residual': 0.0}
+LOCAL SIGNED MATERIAL {'BRep_integration_relative_tolerance': 1e-07, 'actual_removed_mm3': 183.0835113711096, 'expected_mm3': 183.08351137110952, 'volume_balance_delta_mm3': 8.526512829121202e-14, 'added_mm3': 0, 'removed_outside_source_mm3': 0, 'missing_expected_mm3': 0, 'local_before_minus_after_mm3': 183.08351137110958}
+LOCAL SIGNED MATERIAL {'BRep_integration_relative_tolerance': 1e-09, 'actual_removed_mm3': 183.08351137110964, 'expected_mm3': 183.08351137110955, 'volume_balance_delta_mm3': 8.526512829121202e-14, 'added_mm3': 0, 'removed_outside_source_mm3': 0, 'missing_expected_mm3': 0, 'local_before_minus_after_mm3': 183.08351137110958}
+LOCAL SIGNED MATERIAL {'BRep_integration_relative_tolerance': 1e-11, 'actual_removed_mm3': 183.08351137110967, 'expected_mm3': 183.0835113711096, 'volume_balance_delta_mm3': 5.684341886080802e-14, 'added_mm3': 0, 'removed_outside_source_mm3': 0, 'missing_expected_mm3': 0, 'local_before_minus_after_mm3': 183.0835113711098}
+WHOLE ADAPTIVE {'BRep_integration_relative_tolerance': 1e-07, 'whole_difference_mm3': 183.08355901413597, 'expected_mm3': 183.08351137110952, 'delta_mm3': 4.764302644844065e-05}
+WHOLE ADAPTIVE {'BRep_integration_relative_tolerance': 1e-09, 'whole_difference_mm3': 183.08351056140964, 'expected_mm3': 183.08351137110955, 'delta_mm3': 8.096999124518334e-07}
+WHOLE ADAPTIVE {'BRep_integration_relative_tolerance': 1e-11, 'whole_difference_mm3': 183.08351138317084, 'expected_mm3': 183.0835113711096, 'delta_mm3': 1.2061235565852257e-08}
+LOCAL DIAGNOSTIC PASS

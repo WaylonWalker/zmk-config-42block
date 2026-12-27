@@ -1,0 +1,25 @@
+prior hashes and raw PASS
+reload raw {'triangles': 315324, 'vertices': 157562, 'degenerate': 0, 'boundary_edges': 0, 'nonmanifold_edges': 0, 'winding_conflict_edges': 0, 'connected_components': 1, 'mesh_signed_volume_mm3': 94077.83139111828, 'topology_pass': True, 'sha256': '9109aa50f53a41715aadea4026dae9c39904a81a9942809ec611b01520dfb18c'}
+WORLD NATIVE CHECKPOINT {'translation_mm': [0, 0, 11], 'bounds_mm': [-46.0000001, 46.0000001, -42.0000001, 42.0000001, 10.999999899995924, 29.0], 'volume_mm3': 94072.42349386068, 'volume_delta_mm3': 1.6007106751203537e-10, 'sha256': 'b34b3bdb6ea35bf4b6abffe341bd28be3b773949fa244a2b34b888c29925bbe7'}
+native bay stock overlap 2571.1312915797403
+WORLD BAY CHECKPOINT {'source_box_bounds_mm': [-44.0, -22.0, -42.0, -3.0, -0.1, 14.0], 'positive_native_stock_before_cut_mm3': 2571.1312915797403, 'post_markers_mm3': [], 'all_nine_source_cutter_residual_mm3': [], 'actual_removed_mm3': 2571.131283077397, 'positive_bay_residual_mm3': 0.0, 'native_bounds_mm': [-46.0000001, 46.0000001, -42.0000001, 42.0000001, 10.999999899995924, 29.0], 'step_sha256': '1e9abc9ec270aabad1375e8ab9274793933b4318d446fe6ecc1d2d18b3650fa6', 'native_volume_mm3': 91501.29221078329}
+DIRECT BAY RAW {'triangles': 315344, 'vertices': 157572, 'degenerate': 0, 'boundary_edges': 0, 'nonmanifold_edges': 0, 'winding_conflict_edges': 0, 'connected_components': 1, 'mesh_signed_volume_mm3': 91506.71681555228, 'topology_pass': True, 'sha256': '06c0a439e4cc65cd332703e2c577f6f765a05b7b13fc68e568afb3338c0c66bd'}
+marker (-10, -19) 0.000981747704246807
+marker (9, -19) 0.000981747704246807
+marker (28, -19) 0.000981747704246803
+marker (-10, 0) 0.0009817477042468074
+marker (9, 0) 0.0009817477042468074
+marker (28, 0) 0.0009817477042468035
+marker (-10, 19) 0.000981747704246814
+marker (9, 19) 0.000981747704246814
+marker (28, 19) 0.0009817477042468102
+cutter residual (-10, -19) 0.0
+cutter residual (9, -19) 0.0
+cutter residual (28, -19) 0.0
+cutter residual (-10, 0) 0.0
+cutter residual (9, 0) 0.0
+cutter residual (28, 0) 0.0
+cutter residual (-10, 19) 0.0
+cutter residual (9, 19) 0.0
+cutter residual (28, 19) 0.0
+WORLD BAY GATES PASS

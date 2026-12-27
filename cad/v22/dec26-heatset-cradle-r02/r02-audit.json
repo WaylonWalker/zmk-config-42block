@@ -1,0 +1,393 @@
+{
+  "scope": "R02 partial-keyed anti-error engineering candidate; no universal mistake-proof, no physical test or heating",
+  "source_id": "TMK-9006-R04",
+  "source_sha256": "bf7cb5e78a4b3e0651637eb17dda361a1eae8f7e909062008f9d0cba06a42b08",
+  "fences": [
+    {
+      "name": "left guard/sight fence",
+      "correct_clearance_mm": 0.3226932435541414,
+      "added_mm3": 1183.6999999999998,
+      "bbox_mm": [
+        -18.0,
+        -13.55,
+        -6.0,
+        13.0,
+        0.0,
+        24.0
+      ]
+    },
+    {
+      "name": "front keyed fence",
+      "correct_clearance_mm": 0.3628592872582601,
+      "added_mm3": 399.6,
+      "bbox_mm": [
+        -8.0,
+        -2.0,
+        -10.0,
+        -4.45,
+        0.0,
+        22.0
+      ]
+    }
+  ],
+  "fixture_bbox": [
+    -18.00000010000002,
+    18.00000010000002,
+    -24.00000010000001,
+    15.000000100000225,
+    -1.0000001776356839e-07,
+    24.0000001
+  ],
+  "contacts": {
+    "X": {
+      "before": 113.57002550184171,
+      "after": 113.57002550184171
+    },
+    "Y": {
+      "before": 48.616855341824056,
+      "after": 48.616855341824056
+    },
+    "Z": {
+      "before": 82.23832341176029,
+      "after": 82.23832341176029
+    }
+  },
+  "actual_part_overlap_mm3": 0,
+  "approach_overlap_mm3": 0,
+  "lift": [
+    {
+      "z": 0.25,
+      "overlap_mm3": 0
+    },
+    {
+      "z": 1,
+      "overlap_mm3": 0
+    },
+    {
+      "z": 3,
+      "overlap_mm3": 0
+    },
+    {
+      "z": 10,
+      "overlap_mm3": 0
+    },
+    {
+      "z": 25,
+      "overlap_mm3": 0
+    },
+    {
+      "z": 40,
+      "overlap_mm3": 0
+    }
+  ],
+  "bore_axis": [
+    0.0,
+    8.881784197001252e-16,
+    0.9999999999999929
+  ],
+  "orientation_rows": [
+    {
+      "pose": "X-Y-Z+",
+      "correct": false,
+      "corner": [
+        -9.95,
+        -9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 238.52724652338787,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "X-Y+Z-",
+      "correct": false,
+      "corner": [
+        -9.95,
+        9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 248.08104427180461,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "X+Y-Z-",
+      "correct": false,
+      "corner": [
+        12.0,
+        -9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 0,
+      "blocked_at_nominal_registration": false
+    },
+    {
+      "pose": "X+Y+Z+",
+      "correct": true,
+      "corner": [
+        12.0,
+        9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 0,
+      "blocked_at_nominal_registration": false
+    },
+    {
+      "pose": "X-Z-Y-",
+      "correct": false,
+      "corner": [
+        -9.95,
+        -9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 306.04082449374204,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "X-Z+Y+",
+      "correct": false,
+      "corner": [
+        -9.95,
+        9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 297.5090057826045,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "X+Z-Y+",
+      "correct": false,
+      "corner": [
+        12.0,
+        9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 20.23012604165953,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "X+Z+Y-",
+      "correct": false,
+      "corner": [
+        12.0,
+        -9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 6.435920721911746,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Y-X-Z-",
+      "correct": false,
+      "corner": [
+        -9.95,
+        -9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 47.32685529156628,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Y-X+Z+",
+      "correct": false,
+      "corner": [
+        12.0,
+        -9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 33.271216539850705,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Y+X-Z+",
+      "correct": false,
+      "corner": [
+        -9.95,
+        9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 47.64904472396434,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Y+X+Z-",
+      "correct": false,
+      "corner": [
+        12.0,
+        9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 33.044294076308844,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Y-Z-X+",
+      "correct": false,
+      "corner": [
+        12.0,
+        -9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 77.97607145805911,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Y-Z+X-",
+      "correct": false,
+      "corner": [
+        -9.95,
+        -9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 7.6952214044335046,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Y+Z-X-",
+      "correct": false,
+      "corner": [
+        -9.95,
+        9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 3.898630500902006,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Y+Z+X+",
+      "correct": false,
+      "corner": [
+        12.0,
+        9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 74.45662843123476,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Z-X-Y+",
+      "correct": false,
+      "corner": [
+        -9.95,
+        9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 262.4366650739522,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Z-X+Y-",
+      "correct": false,
+      "corner": [
+        12.0,
+        -9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 207.43857604718465,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Z+X-Y-",
+      "correct": false,
+      "corner": [
+        -9.95,
+        -9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 242.17702034628343,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Z+X+Y+",
+      "correct": false,
+      "corner": [
+        12.0,
+        9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 171.40332637784712,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Z-Y-X-",
+      "correct": false,
+      "corner": [
+        -9.95,
+        -9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 3.924359969587187,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Z-Y+X+",
+      "correct": false,
+      "corner": [
+        12.0,
+        9.0,
+        0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 299.52333708824096,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Z+Y-X+",
+      "correct": false,
+      "corner": [
+        12.0,
+        -9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 308.63128013736264,
+      "blocked_at_nominal_registration": true
+    },
+    {
+      "pose": "Z+Y+X-",
+      "correct": false,
+      "corner": [
+        -9.95,
+        9.0,
+        23.0
+      ],
+      "original_overlap_mm3": 0,
+      "new_overlap_mm3": 3.9087665636255586,
+      "blocked_at_nominal_registration": true
+    }
+  ],
+  "blocked_wrong_count": 22,
+  "remaining_unblocked": [
+    "X+Y-Z-"
+  ],
+  "raw": {
+    "triangles": 16240,
+    "degenerate": 0,
+    "boundary": 0,
+    "nonmanifold": 0,
+    "winding": 0,
+    "components": 1,
+    "volume": 12290.406564605271,
+    "pass": true
+  },
+  "notes": "Vertical side fences have no undercut; one or more wrong registered poses may still seat. Use FRONT and bore-up left-of-center witness. Real correct heat-set tool, no rocking etc remain owner checks."
+}

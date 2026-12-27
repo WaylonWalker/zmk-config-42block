@@ -1,0 +1,70 @@
+{
+  "scope": "Nominal cold native no-rocking constraint at fixed height/corner, not physical printed tolerance. One remaining registered wrong orientation bore points down rather than up.",
+  "fixed_height_lateral_0p1mm": [
+    {
+      "dx_mm": 0.1,
+      "dy_mm": 0.0,
+      "same_height_overlap_mm3": 8.684330988362586
+    },
+    {
+      "dx_mm": 0.07071067811865477,
+      "dy_mm": 0.07071067811865475,
+      "same_height_overlap_mm3": 8.034955785615676
+    },
+    {
+      "dx_mm": 6.123233995736766e-18,
+      "dy_mm": 0.1,
+      "same_height_overlap_mm3": 3.8647082162539466
+    },
+    {
+      "dx_mm": -0.07071067811865475,
+      "dy_mm": 0.07071067811865477,
+      "same_height_overlap_mm3": 4.368900407848431
+    },
+    {
+      "dx_mm": -0.1,
+      "dy_mm": 1.2246467991473533e-17,
+      "same_height_overlap_mm3": 6.189701235967766
+    },
+    {
+      "dx_mm": -0.07071067811865477,
+      "dy_mm": -0.07071067811865475,
+      "same_height_overlap_mm3": 6.77573010686048
+    },
+    {
+      "dx_mm": -1.8369701987210297e-17,
+      "dy_mm": -0.1,
+      "same_height_overlap_mm3": 4.5834945948618255
+    },
+    {
+      "dx_mm": 0.07071067811865474,
+      "dy_mm": -0.07071067811865477,
+      "same_height_overlap_mm3": 6.649291231744409
+    }
+  ],
+  "fixed_corner_yaw": [
+    {
+      "yaw_deg": -1,
+      "at_fixed_corner_overlap_mm3": 9.277687157473421
+    },
+    {
+      "yaw_deg": -0.5,
+      "at_fixed_corner_overlap_mm3": 4.6710682299961075
+    },
+    {
+      "yaw_deg": 0.5,
+      "at_fixed_corner_overlap_mm3": 3.715662034049958
+    },
+    {
+      "yaw_deg": 1,
+      "at_fixed_corner_overlap_mm3": 7.408931509784124
+    }
+  ],
+  "remaining_wrong_pose": "X+Y-Z-",
+  "wrong_bore_local": [
+    -0.8830222215594841,
+    -0.4545194776720427,
+    -0.11697777844051416
+  ],
+  "wrong_bore_angle_from_up_deg": 96.71771346418063
+}

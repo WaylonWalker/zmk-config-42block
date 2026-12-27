@@ -1,0 +1,149 @@
+{
+  "scope": "exact original controller bay and world +11mm only, no hardware pilot/service cuts or closure",
+  "source_ref": "a81859721aafe54ada5b6a251cc27f06bfeef9bd",
+  "prior_source_ref": "88043f6b2a4048cebbdfbab2e7b7a0cf70fe7db2",
+  "cadquery_version": "2.7.0",
+  "print_release": false,
+  "status": "native world + original bay digital geometry PASS; pilot/closure/mating and print release pending",
+  "source_hashes": {
+    "socket_profile.py": "64f04e67a594aa22f77c21620941656722931c69bf5204775c2a1f1541860114",
+    "seat_upper.py": "1e872eb571da27152dab84a53798d91d1400c6c6c496d3bf2a725e2ada90ebd5",
+    "socket_junctions_v5.py": "eb09adb8eab7ef9ba1d4bd499752ad7ed3c239e5d6b8c0e6834f005715811a35",
+    "wire_exit.py": "29bfee0eb23d979b173c6021d50d95770df52b3ba8b97b35c8cee3e058c87c69",
+    "assemble_negative_v9.py": "f196f6a30ad958c89efb6eb2572e8f83e56f44e5a6694e3cddd9534a76d4a882",
+    "socket_base.py": "edd15316cc51334e17983e11b69ab4976ee1a17b3ab25cfafac633c56d14a211",
+    "serial_ops.py": "ca666ec170d5e9cf5f619aa5e8c80ae183258ae00ed352fb914afe6955327a79",
+    "pin_tools.py": "02c3f9acf1062cbfd3f31dd0232925b880adb2cc8e00852dda313a4c050852e7",
+    "rail_web_v9.py": "707dd978cc3c3353bd0e1f8b32e9ecdb136b993b05617d4cd14856bcbbe8c9e9"
+  },
+  "preflight": {
+    "input_step_sha256": "924839abf056e446236886acac15f00c20e86fd527732b1796d3866daea073ea",
+    "input_raw_sha256": "26b93f10ed527c404978cafd8beb441db2222e5f0bcaf8ac5608ef116358d151",
+    "input_cutter_sha256": "e831de56b74287bd972920415a01c3029bfac42a610eae381ce4b158ed915319",
+    "strict_original_direct_raw": {
+      "triangles": 315318,
+      "vertices": 157559,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 94077.83148830103,
+      "topology_pass": true
+    },
+    "source_prior_all_nine_residual_mm3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "original_modular_source_sha256": "fbe78107a90c5b211be4e51b6283bd901277dfb26a50cc2388e89304aedbc445",
+    "reload_volume_mm3": 94072.42349386052,
+    "reload_volume_delta_mm3": 3.1200761441141367e-07,
+    "native_cutter_nominal_delta_mm3": 1.1650845408439636e-06,
+    "marker_expected_mm3": 0.0009817477042468104,
+    "existing_markers_mm3": [
+      0.0009817477042468085,
+      0.0009817477042468085,
+      0.0009817477042468048,
+      0.000981747704246809,
+      0.000981747704246809,
+      0.0009817477042468052,
+      0.0009817477042468156,
+      0.0009817477042468156,
+      0.000981747704246812
+    ],
+    "reload_raw": {
+      "triangles": 315324,
+      "vertices": 157562,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 94077.83139111828,
+      "topology_pass": true,
+      "sha256": "9109aa50f53a41715aadea4026dae9c39904a81a9942809ec611b01520dfb18c"
+    }
+  },
+  "world": {
+    "translation_mm": [
+      0,
+      0,
+      11
+    ],
+    "bounds_mm": [
+      -46.0000001,
+      46.0000001,
+      -42.0000001,
+      42.0000001,
+      10.999999899995924,
+      29.0
+    ],
+    "volume_mm3": 94072.42349386068,
+    "volume_delta_mm3": 1.6007106751203537e-10,
+    "sha256": "b34b3bdb6ea35bf4b6abffe341bd28be3b773949fa244a2b34b888c29925bbe7"
+  },
+  "bay": {
+    "source_box_bounds_mm": [
+      -44.0,
+      -22.0,
+      -42.0,
+      -3.0,
+      -0.1,
+      14.0
+    ],
+    "positive_native_stock_before_cut_mm3": 2571.1312915797403,
+    "post_markers_mm3": [
+      0.000981747704246807,
+      0.000981747704246807,
+      0.000981747704246803,
+      0.0009817477042468074,
+      0.0009817477042468074,
+      0.0009817477042468035,
+      0.000981747704246814,
+      0.000981747704246814,
+      0.0009817477042468102
+    ],
+    "all_nine_source_cutter_residual_mm3": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "actual_removed_mm3": 2571.131283077397,
+    "positive_bay_residual_mm3": 0.0,
+    "native_bounds_mm": [
+      -46.0000001,
+      46.0000001,
+      -42.0000001,
+      42.0000001,
+      10.999999899995924,
+      29.0
+    ],
+    "step_sha256": "1e9abc9ec270aabad1375e8ab9274793933b4318d446fe6ecc1d2d18b3650fa6",
+    "native_volume_mm3": 91501.29221078329
+  },
+  "raw": {
+    "triangles": 315344,
+    "vertices": 157572,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 91506.71681555228,
+    "topology_pass": true,
+    "sha256": "06c0a439e4cc65cd332703e2c577f6f765a05b7b13fc68e568afb3338c0c66bd"
+  }
+}

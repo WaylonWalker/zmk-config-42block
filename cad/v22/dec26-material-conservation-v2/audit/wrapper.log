@@ -1,0 +1,33 @@
+{'name': 'actual-runtime-linked-occt-identity', 'expected_pass': True, 'actual_pass': True}
+{'name': 'raw-canonical-order-winding-invariance', 'expected_pass': True, 'actual_pass': True}
+{'name': 'raw-canonical-multiplicity', 'expected_pass': True, 'actual_pass': True}
+{'name': 'raw-pose-bounds', 'expected_pass': True, 'actual_pass': True}
+{'name': 'bad-raw-pose', 'expected_pass': False, 'actual_pass': False, 'failure': 'print/world bounds mismatch: bad pose'}
+{'name': 'truncated-binary-raw', 'expected_pass': False, 'actual_pass': False, 'failure': 'invalid binary STL length/count'}
+{'name': 'nonfinite-binary-raw', 'expected_pass': False, 'actual_pass': False, 'failure': 'nonfinite raw triangles'}
+{'name': 'synthetic-independently-pinned-capture', 'expected_pass': True, 'actual_pass': True}
+{'name': 'wrong-out-of-band-pin', 'expected_pass': False, 'actual_pass': False, 'failure': 'independent SHA mismatch: trust.json'}
+{'name': 'self-reissued-trust-wrong-external-pin', 'expected_pass': False, 'actual_pass': False, 'failure': 'independent SHA mismatch: trust.json'}
+{'name': 'tampered-actual-producer-source', 'expected_pass': False, 'actual_pass': False, 'failure': 'independent SHA mismatch: producer_source.fixture'}
+{'name': 'tampered-producer-dependency', 'expected_pass': False, 'actual_pass': False, 'failure': 'independent SHA mismatch: capture_evidence.py'}
+{'name': 'tampered-manifest', 'expected_pass': False, 'actual_pass': False, 'failure': 'independent SHA mismatch: manifest.json'}
+{'name': 'tampered-original-capture-log', 'expected_pass': False, 'actual_pass': False, 'failure': 'independent SHA mismatch: log.json'}
+{'name': 'substituted-direct-raw-even-canonical-same', 'expected_pass': False, 'actual_pass': False, 'failure': 'independent SHA mismatch: a.stl'}
+{'name': 'bad-pinned-canonical-raw', 'expected_pass': False, 'actual_pass': False, 'failure': 'independent canonical raw pin mismatch'}
+{'name': 'wrong-units', 'expected_pass': False, 'actual_pass': False, 'failure': 'units/pose/profile mismatch'}
+{'name': 'wrong-pose', 'expected_pass': False, 'actual_pass': False, 'failure': 'units/pose/profile mismatch'}
+{'name': 'wrong-runtime', 'expected_pass': False, 'actual_pass': False, 'failure': 'actual capture/runtime identity mismatch'}
+{'name': 'wrong-print-translation', 'expected_pass': False, 'actual_pass': False, 'failure': 'units/pose/profile mismatch'}
+{'name': 'historic-red-erased', 'expected_pass': False, 'actual_pass': False, 'failure': 'historical red failure altered'}
+{'name': 'wrong-native-mass', 'expected_pass': False, 'actual_pass': False, 'failure': 'native capture mass mismatch'}
+{'name': 'wrong-independent-producer-source-pin', 'expected_pass': False, 'actual_pass': False, 'failure': 'manifest differs from independent pin: producer_source_sha256'}
+{'name': 'old-default-failure-mislabeled', 'expected_pass': False, 'actual_pass': False, 'failure': 'default balance pass flag mismatch'}
+{'name': 'dual-marker-valid', 'expected_pass': True, 'actual_pass': True}
+{'name': 'default-marker-fails-adaptive-passes', 'expected_pass': False, 'actual_pass': False, 'failure': 'original default marker mismatch'}
+{'name': 'adaptive-marker-fails-default-passes', 'expected_pass': False, 'actual_pass': False, 'failure': 'adaptive marker mismatch'}
+{'name': 'default-cavity-fails-adaptive-passes', 'expected_pass': False, 'actual_pass': False, 'failure': 'original default cavity residual exceeds unchanged gate'}
+{'name': 'adaptive-cavity-fails-default-passes', 'expected_pass': False, 'actual_pass': False, 'failure': 'adaptive cavity residual exceeds unchanged gate'}
+{'name': 'default-pilot-fails-adaptive-passes', 'expected_pass': False, 'actual_pass': False, 'failure': 'original default pilot residual exceeds unchanged gate'}
+{'name': 'adaptive-pilot-fails-default-passes', 'expected_pass': False, 'actual_pass': False, 'failure': 'adaptive pilot residual exceeds unchanged gate'}
+{'name': 'nonfinite-default', 'expected_pass': False, 'actual_pass': False, 'failure': 'nonfinite/negative original or adaptive guard'}
+ALL WRAPPER EXPECTATIONS PASSED 32

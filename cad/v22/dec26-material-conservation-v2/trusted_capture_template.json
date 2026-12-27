@@ -1,0 +1,26 @@
+{
+  "scope": "root-independent-first-pilot-diagnostic-capture-pin",
+  "wrapper_version": "material-conservation-v2-prospective-wrapper-2",
+  "source_ref": "a81859721aafe54ada5b6a251cc27f06bfeef9bd",
+  "capture_manifest_sha256": "ROOT_INDEPENDENTLY_OBSERVED_SHA",
+  "producer_source_sha256": "ROOT_PREAPPROVED_EXACT_CAPTURE_SOURCE_SHA",
+  "producer_dependency_sha256s": {
+    "capture_evidence.py": "ROOT_PREAPPROVED_SHA",
+    "material_v2.py": "ROOT_PREAPPROVED_SHA",
+    "raw_mesh_audit_vector.py": "ROOT_PREAPPROVED_SHA",
+    "serial_ops.py": "ROOT_PREAPPROVED_SHA"
+  },
+  "producer_log_sha256": "ROOT_INDEPENDENTLY_OBSERVED_SHA",
+  "before_step_sha256": "1e9abc9ec270aabad1375e8ab9274793933b4318d446fe6ecc1d2d18b3650fa6",
+  "after_step_sha256": "ROOT_INDEPENDENTLY_OBSERVED_SHA",
+  "direct_raw_sha256": "ROOT_INDEPENDENTLY_OBSERVED_SHA",
+  "raw_canonical_triangle_vertex_multiset_sha256": "ROOT_INDEPENDENTLY_VERIFIED_CANONICAL_SHA",
+  "reviewed_source_sha256": "878285c498f45c6c805a1fe62d980e96ceddab52af1edfcaac42b753942260a7",
+  "serial_source_sha256": "ca666ec170d5e9cf5f619aa5e8c80ae183258ae00ed352fb914afe6955327a79",
+  "generic_cutter_sha256": "e831de56b74287bd972920415a01c3029bfac42a610eae381ce4b158ed915319",
+  "runtime": "REPLACE_WITH_ROOT_INDEPENDENTLY_VERIFIED_CAPTURE_RUNTIME_OBJECT",
+  "units": "mm",
+  "fixed_source_pose": [-38,34],
+  "source_pilot_profile": [[0,10.9],[2.8,10.9],[2.8,17.5],[0.05,20.25],[0,20.25]],
+  "print_translation_mm": [0,0,-11]
+}
