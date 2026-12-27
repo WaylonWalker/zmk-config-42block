@@ -1,0 +1,125 @@
+{
+  "synthetic_only": true,
+  "actual_project_CAD_loaded": false,
+  "count": 7,
+  "all_expected": true,
+  "cases": [
+    {
+      "name": "actual synthetic native cut with trace",
+      "expected_pass": true,
+      "actual_pass": true,
+      "error": null,
+      "events": 50,
+      "last_event": {
+        "event": "operation-success",
+        "operation_id": 1,
+        "report": {
+          "alarms": 0,
+          "completed": true,
+          "failures": 0,
+          "has_errors": false,
+          "has_warnings": false,
+          "label": "synthetic cut",
+          "native_default_fuzzy": 1e-07,
+          "native_final_fuzzy": 1e-07,
+          "operation": "cut",
+          "parallel": false,
+          "result_classification": "solid",
+          "result_contact_types": [],
+          "result_solids": 1,
+          "status_api": "BOPAlgo_BOP.Perform + HasErrors/HasWarnings/GetReport + non-null Shape (binding has no IsDone)",
+          "warning_count": 0
+        },
+        "sequence": 49,
+        "source_identity_sha256": "abdeb4f5a74b17b821c8be6e2abf4c7c0a49918fc6731b958ea79d22422be60e",
+        "stage": "complete"
+      }
+    },
+    {
+      "name": "actual synthetic open shell input",
+      "expected_pass": false,
+      "actual_pass": false,
+      "error": "unsupported/open non-solid result: TopAbs_ShapeEnum.TopAbs_SHELL",
+      "events": 9,
+      "last_event": {
+        "event": "operation-exception",
+        "exception_message": "unsupported/open non-solid result: TopAbs_ShapeEnum.TopAbs_SHELL",
+        "exception_type": "Reject",
+        "last_completed_observation": "input-a",
+        "operation_id": 1,
+        "sequence": 8,
+        "source_identity_sha256": "abdeb4f5a74b17b821c8be6e2abf4c7c0a49918fc6731b958ea79d22422be60e",
+        "stage": "exception"
+      }
+    },
+    {
+      "name": "synthetic injected result shell closure false",
+      "expected_pass": false,
+      "actual_pass": false,
+      "error": "open or missing shell",
+      "events": 35,
+      "last_event": {
+        "event": "operation-exception",
+        "exception_message": "open or missing shell",
+        "exception_type": "Reject",
+        "last_completed_observation": "result-classification",
+        "operation_id": 1,
+        "sequence": 34,
+        "source_identity_sha256": "abdeb4f5a74b17b821c8be6e2abf4c7c0a49918fc6731b958ea79d22422be60e",
+        "stage": "exception"
+      }
+    },
+    {
+      "name": "synthetic positive difference rejects strict emptiness",
+      "expected_pass": false,
+      "actual_pass": false,
+      "error": "synthetic candidate missing: unexpected solid material",
+      "events": 62,
+      "last_event": {
+        "contact_types": [],
+        "event": "require-empty-before-gate",
+        "operation_id": 1,
+        "sequence": 61,
+        "solid_count": 1,
+        "source_identity_sha256": "abdeb4f5a74b17b821c8be6e2abf4c7c0a49918fc6731b958ea79d22422be60e",
+        "stage": "require-empty:synthetic candidate missing"
+      }
+    },
+    {
+      "name": "synthetic empty source operation",
+      "expected_pass": true,
+      "actual_pass": true,
+      "error": null,
+      "events": 19,
+      "last_event": {
+        "event": "operation-success",
+        "operation_id": 1,
+        "report": {
+          "input_contact_counts": [
+            0,
+            0
+          ],
+          "label": "synthetic empty expected",
+          "operation": "common",
+          "result": 0,
+          "status": "explicit empty-material algebra"
+        },
+        "sequence": 18,
+        "source_identity_sha256": "abdeb4f5a74b17b821c8be6e2abf4c7c0a49918fc6731b958ea79d22422be60e",
+        "stage": "empty-algebra-output"
+      }
+    },
+    {
+      "name": "complete synthetic seven-cell trace",
+      "expected_pass": true,
+      "actual_pass": true,
+      "events": 2749,
+      "method_status": "PROSPECTIVE MATERIAL DIAGNOSTIC PASS; NOT SOURCE OR PRODUCT RELEASE"
+    },
+    {
+      "name": "immutable trace refuses overwrite",
+      "expected_pass": false,
+      "actual_pass": false
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{'name': 'actual synthetic native cut with trace', 'expected_pass': True, 'actual_pass': True, 'error': None, 'events': 31, 'last_event': {'event': 'operation-success', 'operation_id': 1, 'report': {'alarms': 0, 'completed': True, 'failures': 0, 'has_errors': False, 'has_warnings': False, 'label': 'synthetic cut', 'native_default_fuzzy': 1e-07, 'native_final_fuzzy': 1e-07, 'operation': 'cut', 'parallel': False, 'result_classification': 'solid', 'result_contact_types': [], 'result_solids': 1, 'status_api': 'BOPAlgo_BOP.Perform + HasErrors/HasWarnings/GetReport + non-null Shape (binding has no IsDone)', 'warning_count': 0}, 'sequence': 30, 'source_identity_sha256': 'abdeb4f5a74b17b821c8be6e2abf4c7c0a49918fc6731b958ea79d22422be60e', 'stage': 'complete'}}
+Traceback (most recent call last):
+  File "<local-trace-dir>/source/test_native_trace.py", line 26, in <module>
+    assert any(e.get('event')=='classify-shell-closure' and e.get('stage')=='result-classification' and e['shell_closed_flags']==[True]for e in rows)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

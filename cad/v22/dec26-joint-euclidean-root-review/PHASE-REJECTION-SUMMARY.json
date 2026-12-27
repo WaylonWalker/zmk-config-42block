@@ -1,0 +1,75 @@
+{
+  "adoption": false,
+  "stations": [
+    {
+      "phase_summary": [
+        {
+          "center_max_mm2": 0.11350103722121144,
+          "center_strict_pass": false,
+          "phase": 0.0,
+          "side_max_mm2": 0,
+          "side_strict_pass": true
+        },
+        {
+          "center_max_mm2": 0.11340043522755765,
+          "center_strict_pass": false,
+          "phase": 0.05,
+          "side_max_mm2": 0,
+          "side_strict_pass": true
+        },
+        {
+          "center_max_mm2": 0.09517464490980612,
+          "center_strict_pass": false,
+          "phase": 0.1,
+          "side_max_mm2": 0,
+          "side_strict_pass": true
+        },
+        {
+          "center_max_mm2": 0.09824965728993519,
+          "center_strict_pass": false,
+          "phase": 0.15,
+          "side_max_mm2": 0,
+          "side_strict_pass": false
+        }
+      ],
+      "station": 0,
+      "strict_geometry_pass": true,
+      "strict_section_pass": false
+    },
+    {
+      "phase_summary": [
+        {
+          "center_max_mm2": 0.11350103722237272,
+          "center_strict_pass": false,
+          "phase": 0.0,
+          "side_max_mm2": 0,
+          "side_strict_pass": true
+        },
+        {
+          "center_max_mm2": 0.1134004352254167,
+          "center_strict_pass": false,
+          "phase": 0.05,
+          "side_max_mm2": 0,
+          "side_strict_pass": true
+        },
+        {
+          "center_max_mm2": 0.09517464490682098,
+          "center_strict_pass": false,
+          "phase": 0.1,
+          "side_max_mm2": 0,
+          "side_strict_pass": true
+        },
+        {
+          "center_max_mm2": 0.09824965729327864,
+          "center_strict_pass": false,
+          "phase": 0.15,
+          "side_max_mm2": 0,
+          "side_strict_pass": false
+        }
+      ],
+      "station": 1,
+      "strict_geometry_pass": true,
+      "strict_section_pass": false
+    }
+  ]
+}

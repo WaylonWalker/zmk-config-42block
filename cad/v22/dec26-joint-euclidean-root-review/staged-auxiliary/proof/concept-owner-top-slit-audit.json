@@ -1,0 +1,20 @@
+[
+  {
+    "station": 0,
+    "center_top_source_missing_mm3": 0.34260524645564233,
+    "center_top_extra_mm3": 0,
+    "side_top_source_missing_mm3": 0,
+    "side_top_extra_mm3": 0,
+    "top_slab_thickness_mm": 0.01,
+    "scope": "conceptual rectangular top owner only (not actual source cap material); confirms native old receiver remnant, not full exterior release"
+  },
+  {
+    "station": 1,
+    "center_top_source_missing_mm3": 0.3426052464326627,
+    "center_top_extra_mm3": 0,
+    "side_top_source_missing_mm3": 0,
+    "side_top_extra_mm3": 0,
+    "top_slab_thickness_mm": 0.01,
+    "scope": "conceptual rectangular top owner only (not actual source cap material); confirms native old receiver remnant, not full exterior release"
+  }
+]

@@ -1,0 +1,43 @@
+{'name': '01-intended-native-frustum', 'expected_pass': True, 'actual_pass': True, 'status': 'PROSPECTIVE MATERIAL DIAGNOSTIC PASS; NOT SOURCE OR PRODUCT RELEASE', 'failure': None, 'operations': 84}
+{'name': '01b-shifted-native-frustum', 'expected_pass': True, 'actual_pass': True, 'status': 'PROSPECTIVE MATERIAL DIAGNOSTIC PASS; NOT SOURCE OR PRODUCT RELEASE', 'failure': None, 'operations': 84}
+{'name': '01c-trimmed-curved-half-cylinder', 'expected_pass': True, 'actual_pass': True, 'status': 'PROSPECTIVE MATERIAL DIAGNOSTIC PASS; NOT SOURCE OR PRODUCT RELEASE', 'failure': None, 'operations': 84}
+{'name': '01d-wrong-analytic-witness', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: analytic material mismatch', 'operations': 7}
+{'name': '02-identical-empty-target', 'expected_pass': True, 'actual_pass': True, 'status': 'PROSPECTIVE MATERIAL DIAGNOSTIC PASS; NOT SOURCE OR PRODUCT RELEASE', 'failure': None, 'operations': 83}
+{'name': '02b-omitted-source-marker', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: local excess: unexpected solid material', 'operations': 14}
+{'name': '02c-tiny-missed-material-below-residual-limit', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: local missing: unexpected solid material', 'operations': 14}
+{'name': '03-missed-material', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: pilot residual exceeds unchanged gate', 'operations': 7}
+{'name': '04-shifted-same-volume', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: pilot residual exceeds unchanged gate', 'operations': 7}
+{'name': '050-outside-remove-x-low', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: x-low excess: unexpected solid material', 'operations': 21}
+{'name': '051-outside-remove-x-high', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: x-high excess: unexpected solid material', 'operations': 28}
+{'name': '052-outside-remove-y-low', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: y-low excess: unexpected solid material', 'operations': 35}
+{'name': '053-outside-remove-y-high', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: y-high excess: unexpected solid material', 'operations': 42}
+{'name': '054-outside-remove-z-low', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: z-low excess: unexpected solid material', 'operations': 49}
+{'name': '055-outside-remove-z-high', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: z-high excess: unexpected solid material', 'operations': 56}
+{'name': '060-outside-add-x-low', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: x-low added: unexpected solid material', 'operations': 21}
+{'name': '061-outside-add-x-high', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: x-high added: unexpected solid material', 'operations': 28}
+{'name': '062-outside-add-y-low', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: y-low added: unexpected solid material', 'operations': 35}
+{'name': '063-outside-add-y-high', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: y-high added: unexpected solid material', 'operations': 42}
+{'name': '064-outside-add-z-low', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: z-low added: unexpected solid material', 'operations': 49}
+{'name': '065-outside-add-z-high', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: z-high added: unexpected solid material', 'operations': 56}
+{'name': '07-offsetting-add-remove', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: x-low added: unexpected solid material', 'operations': 21}
+{'name': '08-local-excess', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: local excess: unexpected solid material', 'operations': 14}
+{'name': '09-target-outside-source', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: target outside tool: unexpected solid material', 'operations': 3}
+{'name': '10-invalid-open-face', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: expected single coherent closed solid', 'operations': 0}
+{'name': '11-multisolid', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: expected single coherent closed solid', 'operations': 0}
+{'name': '12-crop-omits-tool', 'expected_pass': False, 'actual_pass': False, 'status': 'FAIL CLOSED', 'failure': 'Reject: source tool/target not strictly in crop', 'operations': 0}
+{'name': '13-partition-gap', 'expected_pass': False, 'actual_pass': False, 'failure': 'partition gap/coverage mismatch'}
+{'name': '14-partition-overlap', 'expected_pass': False, 'actual_pass': False, 'failure': 'partition positive overlap'}
+{'name': '15-nonfinite-mass', 'expected_pass': False, 'actual_pass': False, 'failure': 'invalid/nonfinite/unreasonable native integration estimate'}
+{'name': '16-negative-estimate', 'expected_pass': False, 'actual_pass': False, 'failure': 'invalid/nonfinite/unreasonable native integration estimate'}
+{'name': '17-unreasonable-estimate', 'expected_pass': False, 'actual_pass': False, 'failure': 'invalid/nonfinite/unreasonable native integration estimate'}
+{'name': '18-nonfinite-estimate', 'expected_pass': False, 'actual_pass': False, 'failure': 'invalid/nonfinite/unreasonable native integration estimate'}
+{'name': '19-error-report', 'expected_pass': False, 'actual_pass': False, 'failure': 'native Boolean error/warning/noncompletion'}
+{'name': '20-warning-report', 'expected_pass': False, 'actual_pass': False, 'failure': 'native Boolean error/warning/noncompletion'}
+{'name': '20b-actual-invalid-occt-report', 'expected_pass': False, 'actual_pass': False, 'failure': 'native Boolean error/warning/noncompletion'}
+{'name': '21-incomplete-report', 'expected_pass': False, 'actual_pass': False, 'failure': 'native Boolean error/warning/noncompletion'}
+{'name': '22-aggregate-budget', 'expected_pass': False, 'actual_pass': False, 'failure': 'aggregate material deviation over same absolute limit'}
+{'name': '23-error-budget', 'expected_pass': False, 'actual_pass': False, 'failure': 'tight estimated error plus delta exceeds same absolute limit'}
+{'name': '24-convergence-instability', 'expected_pass': False, 'actual_pass': False, 'failure': 'unstable tight signed changes'}
+{'name': '25-not-cherry-pick-tight-precision', 'expected_pass': False, 'actual_pass': False, 'failure': 'both tight global balance checks required'}
+{'name': '26-wrong-hash', 'expected_pass': False, 'actual_pass': False, 'failure': 'input SHA mismatch: synthetic'}
+ALL SYNTHETIC EXPECTATIONS PASSED 42

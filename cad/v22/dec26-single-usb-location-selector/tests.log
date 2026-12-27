@@ -1,0 +1,16 @@
+test_alternate_screen (__main__.Tests.test_alternate_screen) ... ok
+test_blocked (__main__.Tests.test_blocked) ... ok
+test_catalog_ids_pending (__main__.Tests.test_catalog_ids_pending) ... ok
+test_compact_289_distinct (__main__.Tests.test_compact_289_distinct) ... ok
+test_default_unchanged (__main__.Tests.test_default_unchanged) ... ok
+test_exact_audit_hash (__main__.Tests.test_exact_audit_hash) ... ok
+test_invalid_native_manifest (__main__.Tests.test_invalid_native_manifest) ... ok
+test_other_variant_unchanged (__main__.Tests.test_other_variant_unchanged) ... ok
+test_plan_no_native (__main__.Tests.test_plan_no_native) ... ok
+test_reject_dual_blank_z (__main__.Tests.test_reject_dual_blank_z) ... ok
+test_schema (__main__.Tests.test_schema) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.046s
+
+OK

@@ -1,0 +1,8 @@
+{
+  "schema_version":1,
+  "variant":"joined42",
+  "controller":"single_nrf_sled",
+  "location":"source-default",
+  "case_strategy":"single_opening",
+  "intent":"mechanical_review_only"
+}

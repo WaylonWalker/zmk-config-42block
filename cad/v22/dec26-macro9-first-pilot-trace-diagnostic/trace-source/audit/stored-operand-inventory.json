@@ -1,0 +1,43 @@
+{
+  "scope": "stored operand archive and STEP textual entity inventory only; no actual project CAD import or computation",
+  "archive_sha256": {
+    "TMK-Macro9-first-pilot-pinned-replay-FAIL-CLOSED.zip": "f47eea0c038ee0cfc6e17462b5ac2d7f97b2ba24ae2ab85ee2957e138450d2ad",
+    "TMK-Macro9-first-pilot-replay-artifact-gate-interim.zip": "e06cca43e8ab39d61d4b7ffbe3072fee2eef43f5379b91394fe89550578903e6",
+    "TMK-material-conservation-v2-wrapper-rev2-source.zip": "9efc03aabc24df397c827305683a67f522d4f5d851dd47dc166c8edbc9dff6ea"
+  },
+  "final_interim_artifact_gate_equal": true,
+  "final_interim_original_capture_evidence_equal": true,
+  "actual_reload_STL_bytes_sha256": "63613cfbc36f7fdffc69250f6c2c1c557b598a1320682017a33a33f43822f84d",
+  "stored_operands": [
+    {
+      "archive_sha256": "5eaf4ee99a4f3c9028bb1826482d4b01059cce949ba8a7ab43dc29c1d1bd3c1c",
+      "entry": "out/upper-world-bay.step",
+      "sha256": "1e9abc9ec270aabad1375e8ab9274793933b4318d446fe6ecc1d2d18b3650fa6",
+      "bytes": 7660800,
+      "STEP_text_entity_counts": {
+        "MANIFOLD_SOLID_BREP": 1,
+        "CLOSED_SHELL": 1,
+        "OPEN_SHELL": 0,
+        "ADVANCED_FACE": 1428,
+        "ORIENTED_EDGE": 7800,
+        "EDGE_CURVE": 3900,
+        "BREP_WITH_VOIDS": 0
+      }
+    },
+    {
+      "archive_sha256": "3f21c590201b52e84f681ddb8f817456b39656e0a3a5fbc76668417320670b15",
+      "entry": "captured/first-pilot-diagnostic.step",
+      "sha256": "d1c3fbe1ed143b43b38a2dee3c21b1e24b46e469471b1929c2a52246c723ae64",
+      "bytes": 7667598,
+      "STEP_text_entity_counts": {
+        "MANIFOLD_SOLID_BREP": 1,
+        "CLOSED_SHELL": 1,
+        "OPEN_SHELL": 0,
+        "ADVANCED_FACE": 1431,
+        "ORIENTED_EDGE": 7810,
+        "EDGE_CURVE": 3905,
+        "BREP_WITH_VOIDS": 0
+      }
+    }
+  ]
+}

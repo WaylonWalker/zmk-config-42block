@@ -1,0 +1,15 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"TickleMyKeys single native USB-port mechanical review request",
+ "type":"object",
+ "additionalProperties":false,
+ "required":["schema_version","variant","controller","location","case_strategy","intent"],
+ "properties":{
+  "schema_version":{"const":1},
+  "variant":{"enum":["joined42","joined36-wide","joined36-narrow","joined36-compact","joined54","split36","split42","split54","macro15","macro9-usb","macro9-wireless"]},
+  "controller":{"const":"single_nrf_sled"},
+  "location":{"enum":["source-default","right-outer","left-outer","front-right","front-left","rear-right","rear-left","rear-center","front-center"]},
+  "case_strategy":{"const":"single_opening"},
+  "intent":{"const":"mechanical_review_only"}
+ }
+}

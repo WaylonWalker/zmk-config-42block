@@ -1,0 +1,148 @@
+--- original/material_v2.py	2026-12-26 19:04:02.070450278 -0600
++++ source/material_v2_trace.py	2026-12-26 19:06:08.598318298 -0600
+@@ -32,22 +32,43 @@
+     if s.ShapeType() in (TopAbs_COMPOUND,TopAbs_COMPSOLID):
+         for ch in children(s):yield from leaf_shapes(ch)
+     else:yield s
+-def classify(q, *,single=False,allow_contact=False):
++def classify(q, *,single=False,allow_contact=False,trace=None,op_id=None,stage="classify"):
+     """Return actual native closed solid leaves, explicitly classify empty/contact."""
+-    must(q is not None and not q.wrapped.IsNull(),'null shape')
++    def evidence(event,**kw):
++        if trace is not None:trace.emit(event,op_id,stage,**kw)
++    present=q is not None and not q.wrapped.IsNull()
++    evidence('classify-begin',non_null=present,single_required=single,allow_contact=allow_contact)
++    must(present,'null shape')
+     leaves=list(leaf_shapes(q.wrapped));solids=[];contacts=[]
+-    if leaves:must(BRepCheck_Analyzer(q.wrapped,True).IsValid(),'invalid native aggregate')
+-    for l in leaves:
++    evidence('classify-topology',shape_type=str(q.wrapped.ShapeType()),leaf_types=[str(l.ShapeType())for l in leaves],leaf_count=len(leaves))
++    if leaves:
++        evidence('classify-before-aggregate-validity')
++        av=BRepCheck_Analyzer(q.wrapped,True).IsValid()
++        evidence('classify-aggregate-validity',valid=bool(av))
++        must(av,'invalid native aggregate')
++    for i,l in enumerate(leaves):
+         kind=l.ShapeType()
+-        must(BRepCheck_Analyzer(l,True).IsValid(),'invalid native leaf')
++        evidence('classify-before-leaf-validity',leaf_index=i,leaf_type=str(kind))
++        lv=BRepCheck_Analyzer(l,True).IsValid()
++        evidence('classify-leaf-validity',leaf_index=i,leaf_type=str(kind),valid=bool(lv))
++        must(lv,'invalid native leaf')
+         if kind==TopAbs_SOLID:
+             s=cq.Shape.cast(l)
+-            shells=s.Shells();must(bool(shells) and all(BRep_Tool.IsClosed_s(x.wrapped) for x in shells),'open or missing shell')
++            evidence('classify-before-shell-enumeration',leaf_index=i)
++            shells=s.Shells();closed=[]
++            # Preserve original all(...) short-circuit behavior on first open shell.
++            for j,x in enumerate(shells):
++                evidence('classify-before-shell-closure',leaf_index=i,shell_index=j,shell_count=len(shells))
++                closed.append(bool(BRep_Tool.IsClosed_s(x.wrapped)))
++                if not closed[-1]:break
++            evidence('classify-shell-closure',leaf_index=i,shell_count=len(shells),shell_closed_flags=closed,unexamined_shell_count=len(shells)-len(closed))
++            must(bool(shells) and all(closed),'open or missing shell')
+             solids.append(s)
+         elif kind in (TopAbs_FACE,TopAbs_EDGE,TopAbs_VERTEX):
+             contacts.append(str(kind))
+         else:
+             raise Reject('unsupported/open non-solid result: '+str(kind))
++    evidence('classify-final-counts',solid_count=len(solids),contact_types=contacts)
+     if single:must(len(solids)==1 and not contacts,'expected single coherent closed solid')
+     if contacts:must(allow_contact and not solids,'unexpected/mixed lower-dimensional result')
+     return solids,contacts
+@@ -56,48 +77,62 @@
+ def validate_mass(m,err,eps,positive):
+     must(finite(m,err) and err>=0 and err<=10*eps,'invalid/nonfinite/unreasonable native integration estimate')
+     must(m>0 if positive else m==0,'nonpositive orientation or unexpected empty mass')
+-def measure(q,eps,allow_contact=False):
+-    ss,cc=classify(q,allow_contact=allow_contact)
++def measure(q,eps,allow_contact=False,trace=None,op_id=None,stage="measure"):
++    ss,cc=classify(q,allow_contact=allow_contact,trace=trace,op_id=op_id,stage=stage)
+     values=[];errsum=0.;masssum=0.
+     for s in ss:
++        if trace is not None:trace.emit('measure-start',op_id,stage,eps=eps)
+         prop=GProp_GProps();err=BRepGProp.VolumeProperties_s(s.wrapped,prop,eps,True,False);m=prop.Mass()
++        if trace is not None:trace.emit('measure-before-mass-gate',op_id,stage,eps=eps,mass_mm3=m if math.isfinite(m) else str(m),relative_error=err if math.isfinite(err) else str(err))
+         validate_mass(m,err,eps,True)
+         values.append({'mass_mm3':m,'relative_error_estimate':err,'abs_error_estimate_mm3':abs(m)*err})
+         masssum+=m;errsum+=abs(m)*err
+     must(finite(masssum,errsum),'nonfinite sum')
+     return {'mass_mm3':masssum,'abs_error_estimate_mm3':errsum,'solid_count':len(ss),'contact_types':cc,'components':values}
+-def require_empty(q,name,contact=False):
+-    s,c=classify(q,allow_contact=contact)
++def require_empty(q,name,contact=False,trace=None,op_id=None):
++    s,c=classify(q,allow_contact=contact,trace=trace,op_id=op_id,stage="require-empty:"+name)
++    if trace is not None:trace.emit('require-empty-before-gate',op_id,'require-empty:'+name,solid_count=len(s),contact_types=c)
+     must(not s,f'{name}: unexpected solid material')
+     return {'solids':0,'contact_types':c,'classification':'contact-only' if c else 'empty'}
+ def empty():return cq.Compound.makeCompound([])
+ def solids(q):return bool(classify(q,allow_contact=True)[0])
+ class Native:
+-    def __init__(self):self.reports=[]
++    def __init__(self,trace=None,context="native"):self.reports=[];self.trace=trace;self.context=context;self.last_op_id=None
+     def op(self,kind,a,b,label):
++        op_id=self.trace.begin(kind,label,self.context)if self.trace is not None else None
++        self.last_op_id=op_id
++        try:return self._op(kind,a,b,label,op_id)
++        except Exception as e:
++            if self.trace is not None:self.trace.exception(op_id,e)
++            raise
++    def _op(self,kind,a,b,label,op_id):
++        def evidence(event,stage,**kw):
++            if self.trace is not None:self.trace.emit(event,op_id,stage,**kw)
+         # Explicit empty set algebra, with no fake native operation.
+-        aa,ac=classify(a,allow_contact=True);bb,bc=classify(b,allow_contact=True)
++        aa,ac=classify(a,allow_contact=True,trace=self.trace,op_id=op_id,stage="input-a");bb,bc=classify(b,allow_contact=True,trace=self.trace,op_id=op_id,stage="input-b")
+         if not aa or not bb:
+             if kind=='common' or (kind=='cut' and not aa):q=empty()
+             elif kind=='cut':q=a
+             else:q=a if aa else b
+-            info={'label':label,'operation':kind,'status':'explicit empty-material algebra','input_contact_counts':[len(ac),len(bc)],'result':classify(q,allow_contact=True)[0].__len__()}
+-            self.reports.append(info);return q
++            info={'label':label,'operation':kind,'status':'explicit empty-material algebra','input_contact_counts':[len(ac),len(bc)],'result':classify(q,allow_contact=True,trace=self.trace,op_id=op_id,stage='empty-algebra-output')[0].__len__()}
++            self.reports.append(info);evidence("operation-success","empty-algebra-output",report=info);return q
+         must(not ac and not bc,'mixed material/contact input')
+         args,tools=TopTools_ListOfShape(),TopTools_ListOfShape();args.Append(a.wrapped);tools.Append(b.wrapped)
+         algo=BOPAlgo_BOP();algo.SetArguments(args);algo.SetTools(tools);algo.SetOperation({'cut':BOPAlgo_Operation.BOPAlgo_CUT,'common':BOPAlgo_Operation.BOPAlgo_COMMON,'fuse':BOPAlgo_Operation.BOPAlgo_FUSE}[kind]);algo.SetRunParallel(False)
+         initial_fuzzy=algo.FuzzyValue()
++        evidence("native-perform-start","perform",native_default_fuzzy=initial_fuzzy)
+         try:algo.Perform()
+         except Exception as e:
+-            self.reports.append({'label':label,'operation':kind,'completed':False,'exception':str(e)});raise Reject('native Boolean exception') from e
++            self.reports.append({'label':label,'operation':kind,'completed':False,'exception':str(e)});evidence("native-perform-exception","perform",exception_type=type(e).__name__,exception_message=str(e));raise Reject('native Boolean exception') from e
+         rep=algo.GetReport()
+         info={'label':label,'operation':kind,'completed':True,'status_api':'BOPAlgo_BOP.Perform + HasErrors/HasWarnings/GetReport + non-null Shape (binding has no IsDone)','has_errors':algo.HasErrors(),'has_warnings':algo.HasWarnings(),'warning_count':rep.GetAlerts(Message_Gravity.Message_Warning).Extent(),'alarms':rep.GetAlerts(Message_Gravity.Message_Alarm).Extent(),'failures':rep.GetAlerts(Message_Gravity.Message_Fail).Extent(),'native_default_fuzzy':initial_fuzzy,'native_final_fuzzy':algo.FuzzyValue(),'parallel':False}
+-        self.reports.append(info);validate_report(info)
++        self.reports.append(info);evidence("native-report-before-gate","native-report",report=info);validate_report(info)
+         must(info['native_default_fuzzy']==info['native_final_fuzzy'],'fuzzy tolerance changed')
+-        out=algo.Shape();must(not out.IsNull(),'native Boolean null result')
+-        q=cq.Shape.cast(out);ss,cc=classify(q,allow_contact=(kind=='common'))
+-        if ss:measure(q,EPS[-1])
++        out=algo.Shape();evidence("native-result-before-cast","native-shape",non_null=not out.IsNull());must(not out.IsNull(),'native Boolean null result')
++        q=cq.Shape.cast(out);ss,cc=classify(q,allow_contact=(kind=='common'),trace=self.trace,op_id=op_id,stage="result-classification")
++        if ss:measure(q,EPS[-1],trace=self.trace,op_id=op_id,stage="result-mass-reclassification")
+         info.update(result_solids=len(ss),result_contact_types=cc,result_classification='solid' if ss else ('contact-only' if cc else 'empty'))
++        evidence('operation-success','complete',report=info)
+         return q
+     def cut(self,a,b,label):return self.op('cut',a,b,label)
+     def common(self,a,b,label):return self.op('common',a,b,label)
+@@ -159,11 +194,11 @@
+         exact=measure(q,eps,allow_contact=True)['mass_mm3'];rows.append({'eps':eps,'cell_sum_mm3':total,'whole_mm3':exact,'delta_mm3':abs(total-exact)})
+     must(all(x['delta_mm3']<ABS_LIMIT for x in rows[-2:]),name+' reconstruction numeric discrepancy')
+     return rows
+-def verify(before,after,tool,target,K,D=None,analytic_expected=None,require_analytic=False):
++def verify(before,after,tool,target,K,D=None,analytic_expected=None,require_analytic=False,trace=None):
+     """Native geometry evidence only. Caller must separately enforce source marker,
+     actual raw/STEP roundtrip, station/hardware guards, and approved source identity.
+     """
+-    N=Native();report={'version':VERSION,'threshold_mm3':ABS_LIMIT,'pilot_residual_threshold_mm3':RESIDUAL_LIMIT,'status':'INCOMPLETE','operations':N.reports}
++    N=Native(trace=trace,context='seven-cell-material');report={'version':VERSION,'threshold_mm3':ABS_LIMIT,'pilot_residual_threshold_mm3':RESIDUAL_LIMIT,'status':'INCOMPLETE','operations':N.reports}
+     try:
+         classify(before,single=True);classify(after,single=True);classify(tool,single=True);classify(target,single=True)
+         for n,q in [('before',before),('after',after),('tool',tool),('target',target)]:measure(q,EPS[-1])
+@@ -208,4 +243,5 @@
+         report['status']='PROSPECTIVE MATERIAL DIAGNOSTIC PASS; NOT SOURCE OR PRODUCT RELEASE'
+     except Exception as e:
+         report['status']='FAIL CLOSED';report['failure']=f'{type(e).__name__}: {e}'
++        if trace is not None:trace.emit('verification-failed-closed',N.last_op_id,'seven-cell-exception',exception_type=type(e).__name__,exception_message=str(e))
+     return report

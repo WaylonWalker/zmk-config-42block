@@ -1,0 +1,19 @@
+{
+  "actual_status": "FAIL CLOSED",
+  "events": 152,
+  "failed_op": 3,
+  "observed_flags": [
+    true,
+    false
+  ],
+  "operation4_executed": false,
+  "print_release": false,
+  "scope": "Independent read-only actual trace JSONL audit; full verbose trace withheld from source commit, no replay",
+  "sequential": true,
+  "seven_cell_reached": false,
+  "shell_count": 19,
+  "source_identity_count": 1,
+  "summary_events_exact": true,
+  "trace_sha256": "9a375286f69d4b938e4a62e85c05d5d137e38130b170ce8ecd82d38625df0545",
+  "unexamined_shells": 17
+}

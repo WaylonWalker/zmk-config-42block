@@ -1,0 +1,111 @@
+{
+  "scope": "one first hidden M4 pilot diagnostic only",
+  "wrapper_version": "material-conservation-v2-prospective-wrapper-2",
+  "source_ref": "a81859721aafe54ada5b6a251cc27f06bfeef9bd",
+  "runtime": {
+    "cadquery": "2.7.0",
+    "OCP_binding": "7.8.1.1",
+    "OCP_distribution": "7.8.1.1.post1",
+    "OCCT_linked_TKernel_version": "7.8.1",
+    "OCCT_linked_TKernel_filename": "libTKernel-a0a37e48.so.7.8.1",
+    "OCCT_linked_TKernel_sha256": "683e1577206f6d3cea64ffb2f18d2de52e30ee9ae4a511f684274b746c023ee5",
+    "python": "3.12.16"
+  },
+  "producer_source_sha256": "224baf05a48650dba8bc3c80b2cd8eb276f68001a8ef55c060426bdc81a1e147",
+  "producer_dependency_sha256s": {
+    "capture_evidence.py": "9f7d156b427c162280e62e9fc02f082efcc8b682c37ebc7476d533afb00eccda",
+    "material_v2.py": "6e1491c4b43ced9af1b1764d6bb56245d0d5b75a9e298e3b8bf6fafdb694e935",
+    "raw_mesh_audit_vector.py": "0f2b295e2dea61a449ddd3501548cd4d1ba197ebced3d44aa46a9f0d9b06a381",
+    "serial_ops.py": "ca666ec170d5e9cf5f619aa5e8c80ae183258ae00ed352fb914afe6955327a79"
+  },
+  "before_step_sha256": "1e9abc9ec270aabad1375e8ab9274793933b4318d446fe6ecc1d2d18b3650fa6",
+  "reviewed_source_sha256": "878285c498f45c6c805a1fe62d980e96ceddab52af1edfcaac42b753942260a7",
+  "serial_source_sha256": "ca666ec170d5e9cf5f619aa5e8c80ae183258ae00ed352fb914afe6955327a79",
+  "generic_cutter_sha256": "e831de56b74287bd972920415a01c3029bfac42a610eae381ce4b158ed915319",
+  "after_step_sha256": "d1c3fbe1ed143b43b38a2dee3c21b1e24b46e469471b1929c2a52246c723ae64",
+  "direct_raw_sha256": "17a87d9069e3f6d2d405a58544022ef37431471157160c8bc39e6dff2fb9ba2e",
+  "units": "mm",
+  "fixed_source_pose": [
+    -38,
+    34
+  ],
+  "source_pilot_profile": [
+    [
+      0,
+      10.9
+    ],
+    [
+      2.8,
+      10.9
+    ],
+    [
+      2.8,
+      17.5
+    ],
+    [
+      0.05,
+      20.25
+    ],
+    [
+      0,
+      20.25
+    ]
+  ],
+  "print_translation_mm": [
+    0,
+    0,
+    -11
+  ],
+  "original_native_default": {
+    "before_mm3": 91501.29221078334,
+    "expected_pre_mm3": 183.08351137110955,
+    "after_mm3": 91318.2087101179,
+    "residual_mm3": 0.0,
+    "removed_mm3": 183.0835006654379,
+    "delta_mm3": 1.0705671655841797e-05,
+    "pass": false
+  },
+  "historical_default_failure": {
+    "before_pre_mm3": 183.08351137110955,
+    "removed_mm3": 183.0835006654379,
+    "delta_mm3": 1.0705671655841797e-05,
+    "residual_mm3": 0.0,
+    "pass": false
+  },
+  "original_candidate_native_volume_mm3": 91318.2087101179,
+  "native_world_bounds_mm": [
+    -46.0000001,
+    46.0000001,
+    -42.0000001,
+    42.0000001,
+    10.999999899995924,
+    29.0
+  ],
+  "raw_identity": {
+    "sha256": "17a87d9069e3f6d2d405a58544022ef37431471157160c8bc39e6dff2fb9ba2e",
+    "canonical_triangle_vertex_multiset_sha256": "f59089034799a6586bd8e5d8af749ed109391b6f2856f0ca72020864f334ac0a",
+    "canonical_version": "f32le numeric lex vertices/triangles,+0,multiplicity retained; winding/normals excluded",
+    "triangles": 316856,
+    "bounds_mm": [
+      -46.0,
+      46.0,
+      -42.0,
+      42.0,
+      0.0,
+      18.0
+    ]
+  },
+  "original_direct_raw_topology": {
+    "triangles": 316856,
+    "vertices": 158328,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 91323.73027773673,
+    "topology_pass": true
+  },
+  "status": "diagnostic native capture only; no release or trusted pin",
+  "producer_log_sha256": "eb8c3d39c3c8259c833009c155003f06434869624fab512bd875abeea114fc34"
+}

@@ -1,0 +1,195 @@
+{
+  "blank_strategy": "not admitted; separate keyed blank/case proof pending",
+  "catalog": {
+    "case_location_successor": {
+      "part_number": null,
+      "revision": null,
+      "status": "distinct candidate identity/revision requires catalog review"
+    },
+    "existing_controlled_references": [
+      {
+        "part_number": "TMK-1031",
+        "revision": "R01",
+        "role": "existing controlled case record; do not infer new opening geometry"
+      },
+      {
+        "part_number": "TMK-1032",
+        "revision": "R01",
+        "role": "existing controlled case record; do not infer new opening geometry"
+      },
+      {
+        "part_number": "TMK-1033",
+        "revision": "R01",
+        "role": "existing controlled case record; do not infer new opening geometry"
+      },
+      {
+        "part_number": "TMK-3001",
+        "revision": "R01",
+        "role": "native holder source benchmark"
+      },
+      {
+        "part_number": "TMK-3011",
+        "revision": "R01",
+        "role": "removable sled core candidate"
+      },
+      {
+        "part_number": "TMK-3012",
+        "revision": "R01",
+        "role": "sled keeper candidate"
+      },
+      {
+        "part_number": "TMK-9024",
+        "revision": "R01",
+        "role": "header physical calibration coupon"
+      }
+    ],
+    "new_cartridge_and_blank": {
+      "part_number": null,
+      "revision": null,
+      "status": "unallocated_native_design_pending"
+    },
+    "release": false
+  },
+  "default": "source-default",
+  "locations": [
+    {
+      "edge": "front",
+      "evidence": {
+        "git_blob_sha": "621624211d208da632536fbf5e38c97446cb5cd8",
+        "row": {
+          "candidate_d_mm": 16.5,
+          "center_hardware": [
+            {
+              "center_missing_mm3": 0.0,
+              "component": "source_transverse_battery",
+              "lateral_guard_1mm_missing_mm3": 0.0
+            },
+            {
+              "center_missing_mm3": 0.0,
+              "component": "native_reset",
+              "lateral_guard_1mm_missing_mm3": 0.0
+            },
+            {
+              "center_missing_mm3": 0.0,
+              "component": "native_power",
+              "lateral_guard_1mm_missing_mm3": 1.3642420526593924e-12
+            },
+            {
+              "center_missing_mm3": 0.0,
+              "component": "native_front_insert",
+              "lateral_guard_1mm_missing_mm3": 0.0
+            },
+            {
+              "center_missing_mm3": 0.0,
+              "component": "new_M4_battery_tool",
+              "lateral_guard_1mm_missing_mm3": 0.0
+            }
+          ],
+          "front_pocket_center_hardware_overlap_mm3": 0.0,
+          "front_pocket_full_switch_overlap": [],
+          "nrf_front_pocket_in_right_mm3": 21305.959776780313,
+          "nrf_front_pocket_whole_stock_mm3": 21305.959776780313,
+          "width_mm": 289.0
+        },
+        "sha256": "a0eed22bb43f596ef8371998e127d7a12dc3cb86c7c5b20ef8e0948d244c89cb"
+      },
+      "full_case_hardware_integrated": false,
+      "geometry_status": "isolated_compact_front_pocket_screen_clear",
+      "hand": "right",
+      "historical_original_holder_integrated": false,
+      "id": "front-right",
+      "native_preflight_available": false,
+      "physical_fit_verified": false,
+      "pose": {
+        "rotation_z_deg": -90,
+        "translation_mm": [
+          99.5,
+          -108,
+          0
+        ]
+      },
+      "scope": "native stock/right source and exact key/center common only; isolated compact candidate, full retained body/controller/service integration pending",
+      "selectable_review": true
+    },
+    {
+      "full_case_hardware_integrated": false,
+      "geometry_status": "variant_not_screened",
+      "historical_original_holder_integrated": false,
+      "id": "right-outer",
+      "native_preflight_available": false,
+      "physical_fit_verified": false,
+      "pose": null,
+      "scope": "No location-specific native proof for this variant. Do not reuse 42 placement.",
+      "selectable_review": false
+    },
+    {
+      "full_case_hardware_integrated": false,
+      "geometry_status": "variant_not_screened",
+      "historical_original_holder_integrated": false,
+      "id": "left-outer",
+      "native_preflight_available": false,
+      "physical_fit_verified": false,
+      "pose": null,
+      "scope": "No location-specific native proof for this variant. Do not reuse 42 placement.",
+      "selectable_review": false
+    },
+    {
+      "full_case_hardware_integrated": false,
+      "geometry_status": "variant_not_screened",
+      "historical_original_holder_integrated": false,
+      "id": "front-left",
+      "native_preflight_available": false,
+      "physical_fit_verified": false,
+      "pose": null,
+      "scope": "No location-specific native proof for this variant. Do not reuse 42 placement.",
+      "selectable_review": false
+    },
+    {
+      "full_case_hardware_integrated": false,
+      "geometry_status": "variant_not_screened",
+      "historical_original_holder_integrated": false,
+      "id": "rear-right",
+      "native_preflight_available": false,
+      "physical_fit_verified": false,
+      "pose": null,
+      "scope": "No location-specific native proof for this variant. Do not reuse 42 placement.",
+      "selectable_review": false
+    },
+    {
+      "full_case_hardware_integrated": false,
+      "geometry_status": "variant_not_screened",
+      "historical_original_holder_integrated": false,
+      "id": "rear-left",
+      "native_preflight_available": false,
+      "physical_fit_verified": false,
+      "pose": null,
+      "scope": "No location-specific native proof for this variant. Do not reuse 42 placement.",
+      "selectable_review": false
+    },
+    {
+      "full_case_hardware_integrated": false,
+      "geometry_status": "variant_not_screened",
+      "historical_original_holder_integrated": false,
+      "id": "rear-center",
+      "native_preflight_available": false,
+      "physical_fit_verified": false,
+      "pose": null,
+      "scope": "No location-specific native proof for this variant. Do not reuse 42 placement.",
+      "selectable_review": false
+    },
+    {
+      "full_case_hardware_integrated": false,
+      "geometry_status": "variant_not_screened",
+      "historical_original_holder_integrated": false,
+      "id": "front-center",
+      "native_preflight_available": false,
+      "physical_fit_verified": false,
+      "pose": null,
+      "scope": "No location-specific native proof for this variant. Do not reuse 42 placement.",
+      "selectable_review": false
+    }
+  ],
+  "physical_release": false,
+  "source_ref": "a9865cd4f59451c70fafc9dae446404912346128",
+  "variant": "joined36-compact"
+}

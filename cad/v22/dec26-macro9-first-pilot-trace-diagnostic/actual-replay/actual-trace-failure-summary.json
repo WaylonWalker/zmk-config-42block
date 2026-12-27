@@ -1,0 +1,164 @@
+{
+  "scope": "actual one root-pinned trace-only replay, unresolved directed intermediate; no acceptance",
+  "trace_sha256": "9a375286f69d4b938e4a62e85c05d5d137e38130b170ce8ecd82d38625df0545",
+  "event_count": 152,
+  "sequential_events": true,
+  "all_source_identity_same": true,
+  "root_pin_sha256": "41eb0eb4e221bfbd82d7d2fbbb3f0b1d280d69e0360a576c1f0930733f1555f2",
+  "successful_operations": [
+    {
+      "event": "operation-success",
+      "operation_id": 1,
+      "report": {
+        "alarms": 0,
+        "completed": true,
+        "failures": 0,
+        "has_errors": false,
+        "has_warnings": false,
+        "label": "original source target clip",
+        "native_default_fuzzy": 1e-07,
+        "native_final_fuzzy": 1e-07,
+        "operation": "common",
+        "parallel": false,
+        "result_classification": "solid",
+        "result_contact_types": [],
+        "result_solids": 1,
+        "status_api": "BOPAlgo_BOP.Perform + HasErrors/HasWarnings/GetReport + non-null Shape (binding has no IsDone)",
+        "warning_count": 0
+      },
+      "sequence": 68,
+      "source_identity_sha256": "1f2fa8c3dd5e1e188cfdf921fa30794b4b766431ca9ced3dd19849ba3f7083d9",
+      "stage": "complete"
+    },
+    {
+      "event": "operation-success",
+      "operation_id": 2,
+      "report": {
+        "alarms": 0,
+        "completed": true,
+        "failures": 0,
+        "has_errors": false,
+        "has_warnings": false,
+        "label": "same original first pilot direct report-aware replay",
+        "native_default_fuzzy": 1e-07,
+        "native_final_fuzzy": 1e-07,
+        "operation": "cut",
+        "parallel": false,
+        "result_classification": "solid",
+        "result_contact_types": [],
+        "result_solids": 1,
+        "status_api": "BOPAlgo_BOP.Perform + HasErrors/HasWarnings/GetReport + non-null Shape (binding has no IsDone)",
+        "warning_count": 0
+      },
+      "sequence": 115,
+      "source_identity_sha256": "1f2fa8c3dd5e1e188cfdf921fa30794b4b766431ca9ced3dd19849ba3f7083d9",
+      "stage": "complete"
+    }
+  ],
+  "actual_first_failure_operation_start": {
+    "context": "source-directed-replay",
+    "event": "operation-start",
+    "label": "candidate missing direct replay",
+    "operation": "cut",
+    "operation_id": 3,
+    "sequence": 116,
+    "source_identity_sha256": "1f2fa8c3dd5e1e188cfdf921fa30794b4b766431ca9ced3dd19849ba3f7083d9",
+    "stage": "before-input-classification"
+  },
+  "native_report_before_failure": {
+    "event": "native-report-before-gate",
+    "operation_id": 3,
+    "report": {
+      "alarms": 0,
+      "completed": true,
+      "failures": 0,
+      "has_errors": false,
+      "has_warnings": false,
+      "label": "candidate missing direct replay",
+      "native_default_fuzzy": 1e-07,
+      "native_final_fuzzy": 1e-07,
+      "operation": "cut",
+      "parallel": false,
+      "status_api": "BOPAlgo_BOP.Perform + HasErrors/HasWarnings/GetReport + non-null Shape (binding has no IsDone)",
+      "warning_count": 0
+    },
+    "sequence": 138,
+    "source_identity_sha256": "1f2fa8c3dd5e1e188cfdf921fa30794b4b766431ca9ced3dd19849ba3f7083d9",
+    "stage": "native-report"
+  },
+  "native_shape_before_cast": {
+    "event": "native-result-before-cast",
+    "non_null": true,
+    "operation_id": 3,
+    "sequence": 139,
+    "source_identity_sha256": "1f2fa8c3dd5e1e188cfdf921fa30794b4b766431ca9ced3dd19849ba3f7083d9",
+    "stage": "native-shape"
+  },
+  "result_topology": {
+    "event": "classify-topology",
+    "leaf_count": 1,
+    "leaf_types": [
+      "TopAbs_ShapeEnum.TopAbs_SOLID"
+    ],
+    "operation_id": 3,
+    "sequence": 141,
+    "shape_type": "TopAbs_ShapeEnum.TopAbs_COMPOUND",
+    "source_identity_sha256": "1f2fa8c3dd5e1e188cfdf921fa30794b4b766431ca9ced3dd19849ba3f7083d9",
+    "stage": "result-classification"
+  },
+  "aggregate_validity": {
+    "event": "classify-aggregate-validity",
+    "operation_id": 3,
+    "sequence": 143,
+    "source_identity_sha256": "1f2fa8c3dd5e1e188cfdf921fa30794b4b766431ca9ced3dd19849ba3f7083d9",
+    "stage": "result-classification",
+    "valid": true
+  },
+  "leaf_validity": {
+    "event": "classify-leaf-validity",
+    "leaf_index": 0,
+    "leaf_type": "TopAbs_ShapeEnum.TopAbs_SOLID",
+    "operation_id": 3,
+    "sequence": 145,
+    "source_identity_sha256": "1f2fa8c3dd5e1e188cfdf921fa30794b4b766431ca9ced3dd19849ba3f7083d9",
+    "stage": "result-classification",
+    "valid": true
+  },
+  "shell_closure": {
+    "event": "classify-shell-closure",
+    "leaf_index": 0,
+    "operation_id": 3,
+    "sequence": 149,
+    "shell_closed_flags": [
+      true,
+      false
+    ],
+    "shell_count": 19,
+    "source_identity_sha256": "1f2fa8c3dd5e1e188cfdf921fa30794b4b766431ca9ced3dd19849ba3f7083d9",
+    "stage": "result-classification",
+    "unexamined_shell_count": 17
+  },
+  "exception": {
+    "event": "operation-exception",
+    "exception_message": "open or missing shell",
+    "exception_type": "Reject",
+    "last_completed_observation": "result-classification",
+    "operation_id": 3,
+    "sequence": 150,
+    "source_identity_sha256": "1f2fa8c3dd5e1e188cfdf921fa30794b4b766431ca9ced3dd19849ba3f7083d9",
+    "stage": "exception"
+  },
+  "wrapper_stop": {
+    "event": "replay-failed-closed",
+    "exception_message": "open or missing shell",
+    "exception_type": "Reject",
+    "operation_id": 3,
+    "sequence": 151,
+    "source_identity_sha256": "1f2fa8c3dd5e1e188cfdf921fa30794b4b766431ca9ced3dd19849ba3f7083d9",
+    "stage": "wrapper-exception"
+  },
+  "operation4_executed": false,
+  "seven_cell_report_reached": false,
+  "original_default_failure_preserved": true,
+  "print_release": false
+}

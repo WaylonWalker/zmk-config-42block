@@ -1,0 +1,113 @@
+{
+  "case_opening_count_requested": 1,
+  "catalog": {
+    "case_location_successor": {
+      "part_number": null,
+      "revision": null,
+      "status": "distinct candidate identity/revision requires catalog review"
+    },
+    "existing_controlled_references": [
+      {
+        "part_number": "TMK-1001",
+        "revision": "R01",
+        "role": "existing controlled case record; do not infer new opening geometry"
+      },
+      {
+        "part_number": "TMK-1002",
+        "revision": "R01",
+        "role": "existing controlled case record; do not infer new opening geometry"
+      },
+      {
+        "part_number": "TMK-1003",
+        "revision": "R01",
+        "role": "existing controlled case record; do not infer new opening geometry"
+      },
+      {
+        "part_number": "TMK-3001",
+        "revision": "R01",
+        "role": "native holder source benchmark"
+      },
+      {
+        "part_number": "TMK-3011",
+        "revision": "R01",
+        "role": "removable sled core candidate"
+      },
+      {
+        "part_number": "TMK-3012",
+        "revision": "R01",
+        "role": "sled keeper candidate"
+      },
+      {
+        "part_number": "TMK-9024",
+        "revision": "R01",
+        "role": "header physical calibration coupon"
+      }
+    ],
+    "new_cartridge_and_blank": {
+      "part_number": null,
+      "revision": null,
+      "status": "unallocated_native_design_pending"
+    },
+    "release": false
+  },
+  "controller_count_requested": 1,
+  "native_geometry_generated": false,
+  "next_gate": "retain existing source case and controller; no new opening",
+  "physical_release": false,
+  "port_count_per_controller": 1,
+  "request": {
+    "case_strategy": "single_opening",
+    "controller": "single_nrf_sled",
+    "intent": "mechanical_review_only",
+    "location": "source-default",
+    "schema_version": 1,
+    "variant": "joined42"
+  },
+  "schema_version": 1,
+  "selected_location": {
+    "edge": "right",
+    "evidence": {
+      "git_blob_sha": "2dcddda85c93c46750a245bf6992c0afeb8da2a5",
+      "row": {
+        "center_hardware_overlaps_mm3": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "edge": "right",
+        "key_bbox_overlaps": [],
+        "material_inside_native_stock_mm3": 21305.959689981217,
+        "name": "original-right",
+        "required_outside_stock_mm3": 0.0,
+        "required_z0_23_volume_mm3": 21305.959689981217,
+        "side": "right",
+        "translation_mm": [
+          180,
+          -60,
+          0
+        ]
+      },
+      "sha256": "ee9986c4b14638dd374208f2ece9bf4ed9458d52614a4d4887f9110e40e5343b"
+    },
+    "full_case_hardware_integrated": false,
+    "geometry_status": "original_right_static_native_holder_review",
+    "hand": "right",
+    "historical_original_holder_integrated": true,
+    "id": "right-outer",
+    "native_preflight_available": true,
+    "physical_fit_verified": false,
+    "pose": {
+      "rotation_z_deg": 0,
+      "translation_mm": [
+        180,
+        -60,
+        0
+      ]
+    },
+    "scope": "native stock and center exact BRep common; key conservative bbox only; no electrical or physical fit certification",
+    "selectable_review": true
+  },
+  "source_default_unchanged": true,
+  "source_ref": "a9865cd4f59451c70fafc9dae446404912346128",
+  "status": "preserve_original_case_no_cut"
+}

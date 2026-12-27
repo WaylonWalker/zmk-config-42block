@@ -1,0 +1,35 @@
+{
+  "candidate_d_mm": 16.5,
+  "width_mm": 289.0,
+  "center_hardware": [
+    {
+      "component": "source_transverse_battery",
+      "center_missing_mm3": 0.0,
+      "lateral_guard_1mm_missing_mm3": 0.0
+    },
+    {
+      "component": "native_reset",
+      "center_missing_mm3": 0.0,
+      "lateral_guard_1mm_missing_mm3": 0.0
+    },
+    {
+      "component": "native_power",
+      "center_missing_mm3": 0.0,
+      "lateral_guard_1mm_missing_mm3": 1.3642420526593924e-12
+    },
+    {
+      "component": "native_front_insert",
+      "center_missing_mm3": 0.0,
+      "lateral_guard_1mm_missing_mm3": 0.0
+    },
+    {
+      "component": "new_M4_battery_tool",
+      "center_missing_mm3": 0.0,
+      "lateral_guard_1mm_missing_mm3": 0.0
+    }
+  ],
+  "nrf_front_pocket_whole_stock_mm3": 21305.959776780313,
+  "nrf_front_pocket_in_right_mm3": 21305.959776780313,
+  "front_pocket_center_hardware_overlap_mm3": 0.0,
+  "front_pocket_full_switch_overlap": []
+}

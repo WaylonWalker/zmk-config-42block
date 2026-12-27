@@ -1,0 +1,144 @@
+{
+  "method_version": "material-conservation-v2-prospective-1",
+  "trace_version": "native-op-trace-prospective-1",
+  "scope": "future first hidden pilot diagnostic only; no geometry candidate production, no release",
+  "status": "FAIL CLOSED",
+  "wrapper_version": "material-conservation-v2-prospective-wrapper-2",
+  "original_default_failure_must_remain": true,
+  "original_in_memory_capture_evidence": {
+    "trusted_pin_sha256": "41eb0eb4e221bfbd82d7d2fbbb3f0b1d280d69e0360a576c1f0930733f1555f2",
+    "capture_manifest_sha256": "ed61a46d91bea8b1d7b0a9794c4955dbba951c0fd51e792bc53de565004730c7",
+    "capture_log_sha256": "eb8c3d39c3c8259c833009c155003f06434869624fab512bd875abeea114fc34",
+    "producer_source_sha256": "224baf05a48650dba8bc3c80b2cd8eb276f68001a8ef55c060426bdc81a1e147",
+    "original_in_memory_default": {
+      "before_mm3": 91501.29221078334,
+      "expected_pre_mm3": 183.08351137110955,
+      "after_mm3": 91318.2087101179,
+      "residual_mm3": 0.0,
+      "removed_mm3": 183.0835006654379,
+      "delta_mm3": 1.0705671655841797e-05,
+      "pass": false
+    },
+    "historical_default_failure": {
+      "before_pre_mm3": 183.08351137110955,
+      "removed_mm3": 183.0835006654379,
+      "delta_mm3": 1.0705671655841797e-05,
+      "residual_mm3": 0.0,
+      "pass": false
+    },
+    "runtime": {
+      "cadquery": "2.7.0",
+      "OCP_binding": "7.8.1.1",
+      "OCP_distribution": "7.8.1.1.post1",
+      "OCCT_linked_TKernel_version": "7.8.1",
+      "OCCT_linked_TKernel_filename": "libTKernel-a0a37e48.so.7.8.1",
+      "OCCT_linked_TKernel_sha256": "683e1577206f6d3cea64ffb2f18d2de52e30ee9ae4a511f684274b746c023ee5",
+      "python": "3.12.16"
+    },
+    "original_direct_raw_identity": {
+      "sha256": "17a87d9069e3f6d2d405a58544022ef37431471157160c8bc39e6dff2fb9ba2e",
+      "canonical_triangle_vertex_multiset_sha256": "f59089034799a6586bd8e5d8af749ed109391b6f2856f0ca72020864f334ac0a",
+      "canonical_version": "f32le numeric lex vertices/triangles,+0,multiplicity retained; winding/normals excluded",
+      "triangles": 316856,
+      "bounds_mm": [
+        -46.0,
+        46.0,
+        -42.0,
+        42.0,
+        0.0,
+        18.0
+      ]
+    }
+  },
+  "artifact_gate": {
+    "original_direct_raw": {
+      "triangles": 316856,
+      "vertices": 158328,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 91323.73027773673,
+      "topology_pass": true
+    },
+    "candidate_STEP_reload_raw": {
+      "triangles": 316856,
+      "vertices": 158328,
+      "degenerate": 0,
+      "boundary_edges": 0,
+      "nonmanifold_edges": 0,
+      "winding_conflict_edges": 0,
+      "connected_components": 1,
+      "mesh_signed_volume_mm3": 91323.73027764063,
+      "topology_pass": true
+    },
+    "candidate_STEP_reload_identity": {
+      "sha256": "63613cfbc36f7fdffc69250f6c2c1c557b598a1320682017a33a33f43822f84d",
+      "canonical_triangle_vertex_multiset_sha256": "0cc29eff3cc8e8f4d1be0c29e2cb85219fdfad52c1f7cd40d546f2b706cd1f77",
+      "canonical_version": "f32le numeric lex vertices/triangles,+0,multiplicity retained; winding/normals excluded",
+      "triangles": 316856,
+      "bounds_mm": [
+        -46.0,
+        46.0,
+        -42.0,
+        42.0,
+        0.0,
+        18.0
+      ]
+    },
+    "step_reload_volume_delta_mm3": 1.6007106751203537e-10,
+    "distinction": "original in-memory source candidate direct STL captured and pinned independently; candidate STEP reimport and fresh raw triangulation are separate. Canonical raw hash may differ across tessellation; neither topology nor canonical equality proves material or self-intersection free."
+  },
+  "failure": "Reject: open or missing shell",
+  "source_boolean_replay_partial_reports": [
+    {
+      "label": "original source target clip",
+      "operation": "common",
+      "completed": true,
+      "status_api": "BOPAlgo_BOP.Perform + HasErrors/HasWarnings/GetReport + non-null Shape (binding has no IsDone)",
+      "has_errors": false,
+      "has_warnings": false,
+      "warning_count": 0,
+      "alarms": 0,
+      "failures": 0,
+      "native_default_fuzzy": 1e-07,
+      "native_final_fuzzy": 1e-07,
+      "parallel": false,
+      "result_solids": 1,
+      "result_contact_types": [],
+      "result_classification": "solid"
+    },
+    {
+      "label": "same original first pilot direct report-aware replay",
+      "operation": "cut",
+      "completed": true,
+      "status_api": "BOPAlgo_BOP.Perform + HasErrors/HasWarnings/GetReport + non-null Shape (binding has no IsDone)",
+      "has_errors": false,
+      "has_warnings": false,
+      "warning_count": 0,
+      "alarms": 0,
+      "failures": 0,
+      "native_default_fuzzy": 1e-07,
+      "native_final_fuzzy": 1e-07,
+      "parallel": false,
+      "result_solids": 1,
+      "result_contact_types": [],
+      "result_classification": "solid"
+    },
+    {
+      "label": "candidate missing direct replay",
+      "operation": "cut",
+      "completed": true,
+      "status_api": "BOPAlgo_BOP.Perform + HasErrors/HasWarnings/GetReport + non-null Shape (binding has no IsDone)",
+      "has_errors": false,
+      "has_warnings": false,
+      "warning_count": 0,
+      "alarms": 0,
+      "failures": 0,
+      "native_default_fuzzy": 1e-07,
+      "native_final_fuzzy": 1e-07,
+      "parallel": false
+    }
+  ]
+}
