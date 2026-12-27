@@ -1,0 +1,71 @@
+{
+  "run_id": 52038115222,
+  "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52038115222",
+  "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+  "inputs": [
+    {
+      "part": "left",
+      "artifact_id": 17946908771,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "native_step": {
+        "path": "input-artifacts/native-proof-left/left.step",
+        "sha256": "cc30fd7d5f6d1678a6f0562b735124ea750150d334049c21d4c801e82f956309"
+      },
+      "native_stl": {
+        "path": "input-artifacts/native-proof-left/left.stl",
+        "sha256": "b0782180980647e1283a7d7a146317f252948ee2b8950becca00b66a4f969fdb"
+      },
+      "raw_mesh_proof": {
+        "path": "input-artifacts/native-proof-left/left-raw-mesh.json",
+        "sha256": "04749aeb310b6c3f2b86193f26727080f7a06f401a0524ee015f55c4bc403f2c",
+        "topology_pass": true,
+        "triangles": 775898
+      },
+      "build_metadata_sha256": "4f09eb6c0d92f94457f68decc0843d32c333780d1168fb01575fa27b4bc0f2f0"
+    },
+    {
+      "part": "center",
+      "artifact_id": 17946933296,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "native_step": {
+        "path": "input-artifacts/native-proof-center/center.step",
+        "sha256": "16e6bfd0dcdd24231e0fe6eba027906f4ee975989a416c1b25855e2291e1808c"
+      },
+      "native_stl": {
+        "path": "input-artifacts/native-proof-center/center.stl",
+        "sha256": "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8"
+      },
+      "raw_mesh_proof": {
+        "path": "input-artifacts/native-proof-center/center-raw-mesh.json",
+        "sha256": "489c5daca54000c0851d9ea9f38d2bd1da9c262325eac12490d540701ce026e1",
+        "topology_pass": true,
+        "triangles": 125840
+      },
+      "build_metadata_sha256": "b21308ddeae5d1adb2dd3b6fcf71c957ccd981dd767852e7dd40da849da707db"
+    },
+    {
+      "part": "right",
+      "artifact_id": 17947706859,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "native_step": {
+        "path": "input-artifacts/native-proof-right/right.step",
+        "sha256": "9c4bd6c92e80c2b06a1e3836d609e63015db8fb7026106401fb451bff9011c0d"
+      },
+      "native_stl": {
+        "path": "input-artifacts/native-proof-right/right.stl",
+        "sha256": "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad"
+      },
+      "raw_mesh_proof": {
+        "path": "input-artifacts/native-proof-right/right-raw-mesh.json",
+        "sha256": "1cd977cebe598b8d8b379139453ee780ec210527ef8e31866ef04d4176de3545",
+        "topology_pass": true,
+        "triangles": 757622
+      },
+      "build_metadata_sha256": "7a77329dd06993b97c461db7ff87b1e08714cf8b07ada7cefeae5bcbcb25d6a4"
+    }
+  ],
+  "verification": "Each native STEP and STL SHA-256 was rechecked against its artifact's build metadata before any collision queries."
+}

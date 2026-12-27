@@ -1,0 +1,36 @@
+{
+  "schema": "coord-e97-detachable-harness-pin-map-v1",
+  "source_overlay": "config/boards/shields/42block/42block.overlay",
+  "status": "candidate logical net mapping; connector hardware, continuity, and board pin-1 orientation not physically verified",
+  "connector_candidates": {
+    "left": "J-L: JST GHR-12V-S + SM12B-GHS-TB",
+    "right": "J-R: JST GHR-14V-S + SM14B-GHS-TB"
+  },
+  "common_positions": {
+    "1": {"net": "R0", "overlay_gpio": "P0.10"},
+    "2": {"net": "R1", "overlay_gpio": "P0.09"},
+    "3": {"net": "R2", "overlay_gpio": "P1.04"},
+    "4": {"net": "R3", "overlay_gpio": "P1.06"},
+    "5": {"net": "C0", "overlay_gpio": "P1.11"},
+    "6": {"net": "C1", "overlay_gpio": "P1.13"},
+    "7": {"net": "C2", "overlay_gpio": "P1.15"},
+    "8": {"net": "C3", "overlay_gpio": "P0.02"},
+    "9": {"net": "C4", "overlay_gpio": "P0.29"},
+    "10": {"net": "C5", "overlay_gpio": "P0.31"}
+  },
+  "left_optional_positions": {
+    "11": "NC",
+    "12": "NC"
+  },
+  "right_optional_positions": {
+    "11": {"net": "C6", "overlay_gpio": "P0.17", "condition": "only if physical socket/diode ownership proves center placement"},
+    "12": {"net": "C7", "overlay_gpio": "P0.20", "condition": "only if physical socket/diode ownership proves center placement"},
+    "13": {"net": "C8", "overlay_gpio": "P0.22", "condition": "only if physical socket/diode ownership proves center placement"},
+    "14": "NC"
+  },
+  "wiring_rules": [
+    "Preserve the same one-to-one R0-R3 and C0-C5 mapping through center; do not common rows or columns together.",
+    "Keep right-local C6-C11 on the right section unless ownership evidence changes the interface requirement.",
+    "No battery, reset, USB, or power net is assigned to either matrix connector."
+  ]
+}

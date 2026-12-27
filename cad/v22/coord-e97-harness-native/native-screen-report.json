@@ -1,0 +1,3237 @@
+{
+  "schema": "coord-e97-native-harness-screen-v1",
+  "source": "GitHub Actions Native Porta John CAD proof run 52038115222, exact e97e3485e274074e3a7dd338a504ae193193461f; full scope artifacts",
+  "verified_source_artifacts": [
+    {
+      "part": "left",
+      "artifact_id": 17946908771,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "native_step": {
+        "path": "input-artifacts/native-proof-left/left.step",
+        "sha256": "cc30fd7d5f6d1678a6f0562b735124ea750150d334049c21d4c801e82f956309"
+      },
+      "native_stl": {
+        "path": "input-artifacts/native-proof-left/left.stl",
+        "sha256": "b0782180980647e1283a7d7a146317f252948ee2b8950becca00b66a4f969fdb"
+      },
+      "raw_mesh_proof": {
+        "path": "input-artifacts/native-proof-left/left-raw-mesh.json",
+        "sha256": "04749aeb310b6c3f2b86193f26727080f7a06f401a0524ee015f55c4bc403f2c",
+        "topology_pass": true,
+        "triangles": 775898
+      },
+      "build_metadata_sha256": "4f09eb6c0d92f94457f68decc0843d32c333780d1168fb01575fa27b4bc0f2f0"
+    },
+    {
+      "part": "center",
+      "artifact_id": 17946933296,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "native_step": {
+        "path": "input-artifacts/native-proof-center/center.step",
+        "sha256": "16e6bfd0dcdd24231e0fe6eba027906f4ee975989a416c1b25855e2291e1808c"
+      },
+      "native_stl": {
+        "path": "input-artifacts/native-proof-center/center.stl",
+        "sha256": "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8"
+      },
+      "raw_mesh_proof": {
+        "path": "input-artifacts/native-proof-center/center-raw-mesh.json",
+        "sha256": "489c5daca54000c0851d9ea9f38d2bd1da9c262325eac12490d540701ce026e1",
+        "topology_pass": true,
+        "triangles": 125840
+      },
+      "build_metadata_sha256": "b21308ddeae5d1adb2dd3b6fcf71c957ccd981dd767852e7dd40da849da707db"
+    },
+    {
+      "part": "right",
+      "artifact_id": 17947706859,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "native_step": {
+        "path": "input-artifacts/native-proof-right/right.step",
+        "sha256": "9c4bd6c92e80c2b06a1e3836d609e63015db8fb7026106401fb451bff9011c0d"
+      },
+      "native_stl": {
+        "path": "input-artifacts/native-proof-right/right.stl",
+        "sha256": "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad"
+      },
+      "raw_mesh_proof": {
+        "path": "input-artifacts/native-proof-right/right-raw-mesh.json",
+        "sha256": "1cd977cebe598b8d8b379139453ee780ec210527ef8e31866ef04d4176de3545",
+        "topology_pass": true,
+        "triangles": 757622
+      },
+      "build_metadata_sha256": "7a77329dd06993b97c461db7ff87b1e08714cf8b07ada7cefeae5bcbcb25d6a4"
+    }
+  ],
+  "method": "exact binary native STL facet coordinates; vectorized triangle/AABB separating-axis surface test plus closed-mesh odd/even center-ray containment; drawing-envelope fixtures only",
+  "connector_envelope_source": {
+    "manufacturer": "J.S.T. Mfg. Co., Ltd., GH series",
+    "official_drawing": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+    "official_product_page": "https://www.jst-mfg.com/product/index.php?lang=2&series=105",
+    "candidate_left": {
+      "housing": "GHR-12V-S",
+      "header": "SM12B-GHS-TB",
+      "housing_width_mm": 16.25,
+      "header_width_mm": 18.25
+    },
+    "candidate_right": {
+      "housing": "GHR-14V-S",
+      "header": "SM14B-GHS-TB",
+      "housing_width_mm": 18.75,
+      "header_width_mm": 20.75
+    },
+    "shared_envelope_mm": {
+      "depth": 7.15,
+      "width": 20.75,
+      "height": 5.7
+    },
+    "drawing_pitch_mm": 1.25,
+    "wire_insulation_diameter_range_mm": [
+      0.76,
+      1.0
+    ],
+    "fixture_scope": "maximum rectangular assembly envelope from vendor housing/header drawings; not imported vendor STEP and no contact geometry claim"
+  },
+  "bounds": {
+    "left": {
+      "triangles": 775898,
+      "min_mm": [
+        -180.0,
+        -108.0,
+        -1.6660284263281255e-14
+      ],
+      "max_mm": [
+        -45.32429122924805,
+        77.0,
+        23.0
+      ]
+    },
+    "center": {
+      "triangles": 125840,
+      "min_mm": [
+        -108.53782653808594,
+        -48.0,
+        0.0
+      ],
+      "max_mm": [
+        108.53782653808594,
+        77.0,
+        23.0
+      ]
+    },
+    "right": {
+      "triangles": 757622,
+      "min_mm": [
+        45.32429122924805,
+        -108.0,
+        -5.428296701026625e-14
+      ],
+      "max_mm": [
+        180.0,
+        77.0,
+        23.0
+      ]
+    }
+  },
+  "fixtures": [
+    {
+      "fixture": "left-12way-vendor-envelope-z0.8",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          2.4000000000000004
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          8.100000000000001
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-passive-carrier-26.75x12x1.6-z0.8",
+      "bounds_mm": {
+        "min": [
+          -36.0,
+          -47.375,
+          0.8
+        ],
+        "max": [
+          -24.0,
+          -20.625,
+          2.4000000000000004
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-keeper-strain-relief-z0.8",
+      "bounds_mm": {
+        "min": [
+          -38.0,
+          -41.125,
+          2.9000000000000004
+        ],
+        "max": [
+          -35.0,
+          -26.875,
+          6.9
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z0.8",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          2.4000000000000004
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          8.100000000000001
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-passive-carrier-26.75x12x1.6-z0.8",
+      "bounds_mm": {
+        "min": [
+          24.0,
+          -47.375,
+          0.8
+        ],
+        "max": [
+          36.0,
+          -20.625,
+          2.4000000000000004
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-keeper-strain-relief-z0.8",
+      "bounds_mm": {
+        "min": [
+          35.0,
+          -43.0,
+          2.9000000000000004
+        ],
+        "max": [
+          38.0,
+          -25.0,
+          6.9
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z1.6",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          3.2
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          8.9
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-passive-carrier-26.75x12x1.6-z1.6",
+      "bounds_mm": {
+        "min": [
+          -36.0,
+          -47.375,
+          1.6
+        ],
+        "max": [
+          -24.0,
+          -20.625,
+          3.2
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-keeper-strain-relief-z1.6",
+      "bounds_mm": {
+        "min": [
+          -38.0,
+          -41.125,
+          3.7
+        ],
+        "max": [
+          -35.0,
+          -26.875,
+          7.7
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z1.6",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          3.2
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          8.9
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-passive-carrier-26.75x12x1.6-z1.6",
+      "bounds_mm": {
+        "min": [
+          24.0,
+          -47.375,
+          1.6
+        ],
+        "max": [
+          36.0,
+          -20.625,
+          3.2
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-keeper-strain-relief-z1.6",
+      "bounds_mm": {
+        "min": [
+          35.0,
+          -43.0,
+          3.7
+        ],
+        "max": [
+          38.0,
+          -25.0,
+          7.7
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z2.4",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          4.0
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          9.7
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-passive-carrier-26.75x12x1.6-z2.4",
+      "bounds_mm": {
+        "min": [
+          -36.0,
+          -47.375,
+          2.4
+        ],
+        "max": [
+          -24.0,
+          -20.625,
+          4.0
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-keeper-strain-relief-z2.4",
+      "bounds_mm": {
+        "min": [
+          -38.0,
+          -41.125,
+          4.5
+        ],
+        "max": [
+          -35.0,
+          -26.875,
+          8.5
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z2.4",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          4.0
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          9.7
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-passive-carrier-26.75x12x1.6-z2.4",
+      "bounds_mm": {
+        "min": [
+          24.0,
+          -47.375,
+          2.4
+        ],
+        "max": [
+          36.0,
+          -20.625,
+          4.0
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-keeper-strain-relief-z2.4",
+      "bounds_mm": {
+        "min": [
+          35.0,
+          -43.0,
+          4.5
+        ],
+        "max": [
+          38.0,
+          -25.0,
+          8.5
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z3.2",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          4.800000000000001
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          10.5
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-passive-carrier-26.75x12x1.6-z3.2",
+      "bounds_mm": {
+        "min": [
+          -36.0,
+          -47.375,
+          3.2
+        ],
+        "max": [
+          -24.0,
+          -20.625,
+          4.800000000000001
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-keeper-strain-relief-z3.2",
+      "bounds_mm": {
+        "min": [
+          -38.0,
+          -41.125,
+          5.300000000000001
+        ],
+        "max": [
+          -35.0,
+          -26.875,
+          9.3
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z3.2",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          4.800000000000001
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          10.5
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-passive-carrier-26.75x12x1.6-z3.2",
+      "bounds_mm": {
+        "min": [
+          24.0,
+          -47.375,
+          3.2
+        ],
+        "max": [
+          36.0,
+          -20.625,
+          4.800000000000001
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-keeper-strain-relief-z3.2",
+      "bounds_mm": {
+        "min": [
+          35.0,
+          -43.0,
+          5.300000000000001
+        ],
+        "max": [
+          38.0,
+          -25.0,
+          9.3
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z4",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          5.6
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          11.3
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-passive-carrier-26.75x12x1.6-z4",
+      "bounds_mm": {
+        "min": [
+          -36.0,
+          -47.375,
+          4.0
+        ],
+        "max": [
+          -24.0,
+          -20.625,
+          5.6
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-keeper-strain-relief-z4",
+      "bounds_mm": {
+        "min": [
+          -38.0,
+          -41.125,
+          6.1
+        ],
+        "max": [
+          -35.0,
+          -26.875,
+          10.1
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z4",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          5.6
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          11.3
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-passive-carrier-26.75x12x1.6-z4",
+      "bounds_mm": {
+        "min": [
+          24.0,
+          -47.375,
+          4.0
+        ],
+        "max": [
+          36.0,
+          -20.625,
+          5.6
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-keeper-strain-relief-z4",
+      "bounds_mm": {
+        "min": [
+          35.0,
+          -43.0,
+          6.1
+        ],
+        "max": [
+          38.0,
+          -25.0,
+          10.1
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z4.8",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          6.4
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          12.100000000000001
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z4.8",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          6.4
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          12.100000000000001
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z5.6",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          7.199999999999999
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          12.899999999999999
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z5.6",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          7.199999999999999
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          12.899999999999999
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z6.4",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          8.0
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          13.7
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z6.4",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          8.0
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          13.7
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z7.2",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          8.8
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          14.5
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z7.2",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          8.8
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          14.5
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z8",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          9.6
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          15.3
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z8",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          9.6
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          15.3
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z8.8",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          10.4
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          16.1
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z8.8",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          10.4
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          16.1
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z9.6",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          11.2
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          16.9
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z9.6",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          11.2
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          16.9
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z10.4",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          12.0
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          17.7
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z10.4",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          12.0
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          17.7
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z11.2",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          12.799999999999999
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          18.5
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z11.2",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          12.799999999999999
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          18.5
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z12",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          13.6
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          19.3
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z12",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          13.6
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          19.3
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z12.8",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          14.4
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          20.1
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z12.8",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          14.4
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          20.1
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z13.6",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          15.2
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          20.9
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z13.6",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          15.2
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          20.9
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z14.4",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          16.0
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          21.7
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z14.4",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          16.0
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          21.7
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-12way-vendor-envelope-z15.2",
+      "bounds_mm": {
+        "min": [
+          -33.575,
+          -43.125,
+          16.8
+        ],
+        "max": [
+          -26.425,
+          -24.875,
+          22.5
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "right-14way-vendor-envelope-z15.2",
+      "bounds_mm": {
+        "min": [
+          26.425,
+          -44.375,
+          16.8
+        ],
+        "max": [
+          33.575,
+          -23.625,
+          22.5
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "center"
+      ],
+      "part_checks": {
+        "center": {
+          "collision": true,
+          "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        }
+      }
+    },
+    {
+      "fixture": "left-m4-3mm-hex-blade-approach",
+      "bounds_mm": {
+        "min": [
+          -59.007,
+          -44.23,
+          12.5
+        ],
+        "max": [
+          -55.547000000000004,
+          -40.77,
+          23.0
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "left",
+        "center"
+      ],
+      "part_checks": {
+        "left": {
+          "collision": true,
+          "reason": "triangle/AABB SAT surface intersection",
+          "triangle_index": 108299
+        },
+        "center": {
+          "collision": true,
+          "reason": "triangle/AABB SAT surface intersection",
+          "triangle_index": 17655
+        }
+      }
+    },
+    {
+      "fixture": "left-m4-6mm-tool-barrel-approach",
+      "bounds_mm": {
+        "min": [
+          -60.277,
+          -45.5,
+          12.5
+        ],
+        "max": [
+          -54.277,
+          -39.5,
+          23.0
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "left",
+        "center"
+      ],
+      "part_checks": {
+        "left": {
+          "collision": true,
+          "reason": "triangle/AABB SAT surface intersection",
+          "triangle_index": 108295
+        },
+        "center": {
+          "collision": true,
+          "reason": "triangle/AABB SAT surface intersection",
+          "triangle_index": 17651
+        }
+      }
+    },
+    {
+      "fixture": "right-m4-3mm-hex-blade-approach",
+      "bounds_mm": {
+        "min": [
+          55.547000000000004,
+          -44.23,
+          12.5
+        ],
+        "max": [
+          59.007,
+          -40.77,
+          23.0
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "right",
+        "center"
+      ],
+      "part_checks": {
+        "right": {
+          "collision": true,
+          "reason": "triangle/AABB SAT surface intersection",
+          "triangle_index": 372087
+        },
+        "center": {
+          "collision": true,
+          "reason": "triangle/AABB SAT surface intersection",
+          "triangle_index": 17460
+        }
+      }
+    },
+    {
+      "fixture": "right-m4-6mm-tool-barrel-approach",
+      "bounds_mm": {
+        "min": [
+          54.277,
+          -45.5,
+          12.5
+        ],
+        "max": [
+          60.277,
+          -39.5,
+          23.0
+        ]
+      },
+      "collision": true,
+      "colliding_native_parts": [
+        "right",
+        "center"
+      ],
+      "part_checks": {
+        "right": {
+          "collision": true,
+          "reason": "triangle/AABB SAT surface intersection",
+          "triangle_index": 372084
+        },
+        "center": {
+          "collision": true,
+          "reason": "triangle/AABB SAT surface intersection",
+          "triangle_index": 17456
+        }
+      }
+    },
+    {
+      "fixture": "left-10-wire-straight-outboard-bundle-z1.6",
+      "wire_count": 10,
+      "wire_pitch_mm": 1.25,
+      "wire_guard_od_mm": 1.0,
+      "individual_wire_checks": [
+        {
+          "fixture": "left-signal-01-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              -55.5,
+              -40.125,
+              5.550000000000001
+            ],
+            "max": [
+              -33.575,
+              -39.125,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          }
+        },
+        {
+          "fixture": "left-signal-02-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              -55.5,
+              -38.875,
+              5.550000000000001
+            ],
+            "max": [
+              -33.575,
+              -37.875,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          }
+        },
+        {
+          "fixture": "left-signal-03-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              -55.5,
+              -37.625,
+              5.550000000000001
+            ],
+            "max": [
+              -33.575,
+              -36.625,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          }
+        },
+        {
+          "fixture": "left-signal-04-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              -55.5,
+              -36.375,
+              5.550000000000001
+            ],
+            "max": [
+              -33.575,
+              -35.375,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17666
+            }
+          }
+        },
+        {
+          "fixture": "left-signal-05-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              -55.5,
+              -35.125,
+              5.550000000000001
+            ],
+            "max": [
+              -33.575,
+              -34.125,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "left",
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 9224
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17666
+            }
+          }
+        },
+        {
+          "fixture": "left-signal-06-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              -55.5,
+              -33.875,
+              5.550000000000001
+            ],
+            "max": [
+              -33.575,
+              -32.875,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "left",
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 9224
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17666
+            }
+          }
+        },
+        {
+          "fixture": "left-signal-07-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              -55.5,
+              -32.625,
+              5.550000000000001
+            ],
+            "max": [
+              -33.575,
+              -31.625,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "left",
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 9224
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17666
+            }
+          }
+        },
+        {
+          "fixture": "left-signal-08-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              -55.5,
+              -31.375,
+              5.550000000000001
+            ],
+            "max": [
+              -33.575,
+              -30.375,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "left",
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 9224
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17666
+            }
+          }
+        },
+        {
+          "fixture": "left-signal-09-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              -55.5,
+              -30.125,
+              5.550000000000001
+            ],
+            "max": [
+              -33.575,
+              -29.125,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "left",
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 9224
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17671
+            }
+          }
+        },
+        {
+          "fixture": "left-signal-10-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              -55.5,
+              -28.875,
+              5.550000000000001
+            ],
+            "max": [
+              -33.575,
+              -27.875,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "left",
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 9224
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17671
+            }
+          }
+        }
+      ],
+      "collision": true,
+      "colliding_wire_ids": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10"
+      ]
+    },
+    {
+      "fixture": "right-13-wire-straight-outboard-bundle-z1.6",
+      "wire_count": 13,
+      "wire_pitch_mm": 1.25,
+      "wire_guard_od_mm": 1.0,
+      "individual_wire_checks": [
+        {
+          "fixture": "right-signal-01-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -42.0,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -41.0,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-02-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -40.75,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -39.75,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-03-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -39.5,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -38.5,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-04-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -38.25,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -37.25,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-05-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -37.0,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -36.0,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-06-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -35.75,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -34.75,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "right",
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 130746
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17471
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-07-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -34.5,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -33.5,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "right",
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 130746
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17471
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-08-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -33.25,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -32.25,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "right",
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 130746
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17471
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-09-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -32.0,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -31.0,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "right",
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 130746
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17471
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-10-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -30.75,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -29.75,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "right",
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 130746
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17471
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-11-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -29.5,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -28.5,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "right",
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 130746
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17476
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-12-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -28.25,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -27.25,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "right",
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 130746
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17476
+            }
+          }
+        },
+        {
+          "fixture": "right-signal-13-jacket-guard-z1.6",
+          "bounds_mm": {
+            "min": [
+              33.575,
+              -27.0,
+              5.550000000000001
+            ],
+            "max": [
+              55.5,
+              -26.0,
+              6.550000000000001
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "right",
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 130706
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17396
+            }
+          }
+        }
+      ],
+      "collision": true,
+      "colliding_wire_ids": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13"
+      ]
+    },
+    {
+      "fixture": "left-plug-extraction-sweep-z1.6",
+      "release_screen_stroke_mm": 5,
+      "seam_withdrawal_screen_mm": 25,
+      "collision": true,
+      "first_collision_travel_mm": 0,
+      "poses": [
+        {
+          "fixture": "left-plug-extraction-0mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              -33.575,
+              -43.125,
+              3.2000000000000006
+            ],
+            "max": [
+              -26.425,
+              -24.875,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 0,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "left-plug-extraction-1mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              -34.575,
+              -43.125,
+              3.2000000000000006
+            ],
+            "max": [
+              -27.425,
+              -24.875,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 1,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "left-plug-extraction-2mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              -35.575,
+              -43.125,
+              3.2000000000000006
+            ],
+            "max": [
+              -28.425,
+              -24.875,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 2,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "left-plug-extraction-3mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              -36.575,
+              -43.125,
+              3.2000000000000006
+            ],
+            "max": [
+              -29.425,
+              -24.875,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 3,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "left-plug-extraction-4mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              -37.575,
+              -43.125,
+              3.2000000000000006
+            ],
+            "max": [
+              -30.425,
+              -24.875,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 4,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "left-plug-extraction-5mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              -38.575,
+              -43.125,
+              3.2000000000000006
+            ],
+            "max": [
+              -31.425,
+              -24.875,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 5,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "left-plug-extraction-10mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              -43.575,
+              -43.125,
+              3.2000000000000006
+            ],
+            "max": [
+              -36.425,
+              -24.875,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 10,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "left-plug-extraction-15mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              -48.575,
+              -43.125,
+              3.2000000000000006
+            ],
+            "max": [
+              -41.425,
+              -24.875,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 15,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "left-plug-extraction-20mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              -53.575,
+              -43.125,
+              3.2000000000000006
+            ],
+            "max": [
+              -46.425,
+              -24.875,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "left",
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 9224
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17671
+            }
+          },
+          "travel_mm": 20,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "left-plug-extraction-25mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              -58.575,
+              -43.125,
+              3.2000000000000006
+            ],
+            "max": [
+              -51.425,
+              -24.875,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "left",
+            "center"
+          ],
+          "part_checks": {
+            "left": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 9224
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17666
+            }
+          },
+          "travel_mm": 25,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        }
+      ]
+    },
+    {
+      "fixture": "right-plug-extraction-sweep-z1.6",
+      "release_screen_stroke_mm": 5,
+      "seam_withdrawal_screen_mm": 25,
+      "collision": true,
+      "first_collision_travel_mm": 0,
+      "poses": [
+        {
+          "fixture": "right-plug-extraction-0mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              26.425,
+              -44.375,
+              3.2000000000000006
+            ],
+            "max": [
+              33.575,
+              -23.625,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 0,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "right-plug-extraction-1mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              27.425,
+              -44.375,
+              3.2000000000000006
+            ],
+            "max": [
+              34.575,
+              -23.625,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 1,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "right-plug-extraction-2mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              28.425,
+              -44.375,
+              3.2000000000000006
+            ],
+            "max": [
+              35.575,
+              -23.625,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 2,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "right-plug-extraction-3mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              29.425,
+              -44.375,
+              3.2000000000000006
+            ],
+            "max": [
+              36.575,
+              -23.625,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 3,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "right-plug-extraction-4mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              30.425,
+              -44.375,
+              3.2000000000000006
+            ],
+            "max": [
+              37.575,
+              -23.625,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 4,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "right-plug-extraction-5mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              31.425,
+              -44.375,
+              3.2000000000000006
+            ],
+            "max": [
+              38.575,
+              -23.625,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 5,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "right-plug-extraction-10mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              36.425,
+              -44.375,
+              3.2000000000000006
+            ],
+            "max": [
+              43.575,
+              -23.625,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            }
+          },
+          "travel_mm": 10,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "right-plug-extraction-15mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              41.425,
+              -44.375,
+              3.2000000000000006
+            ],
+            "max": [
+              48.575,
+              -23.625,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17183
+            }
+          },
+          "travel_mm": 15,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "right-plug-extraction-20mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              46.425,
+              -44.375,
+              3.2000000000000006
+            ],
+            "max": [
+              53.575,
+              -23.625,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "right",
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 130465
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17183
+            }
+          },
+          "travel_mm": 20,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        },
+        {
+          "fixture": "right-plug-extraction-25mm-z1.6",
+          "bounds_mm": {
+            "min": [
+              51.425,
+              -44.375,
+              3.2000000000000006
+            ],
+            "max": [
+              58.575,
+              -23.625,
+              8.9
+            ]
+          },
+          "collision": true,
+          "colliding_native_parts": [
+            "right",
+            "center"
+          ],
+          "part_checks": {
+            "right": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 130465
+            },
+            "center": {
+              "collision": true,
+              "reason": "triangle/AABB SAT surface intersection",
+              "triangle_index": 17380
+            }
+          },
+          "travel_mm": 25,
+          "assumption": "side-entry housing translates along outboard X; 5 mm is a screen stroke, 25 mm reaches the seam datum approximately"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Connector fixtures use manufacturer overall dimension envelopes; no contact or solder-tail shape is modeled.",
+    "No physical switch/socket/diode ownership or board-specific positive terminals are inferred.",
+    "Mesh collision screen does not establish physical fit, strain relief force, electrical continuity, or printable support quality.",
+    "The M4 tool is a bounded hex-shank envelope; exact purchased driver and insert assembly geometry are unknown."
+  ]
+}
