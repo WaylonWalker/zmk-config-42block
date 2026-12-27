@@ -1,0 +1,75 @@
+{
+  "scope": "nominal native pair interaction, original source 2mm plate outline/boss and battery conservative area only, no final cover aperture/retention release; same frozen local dimensions, shifted internal datum and opposing yaw; secondary hard guide remains in this screen and still needs longitudinal float; driver must access when cover removed",
+  "station_xy_mm": [
+    [
+      54.69932386346057,
+      15.309942439796451
+    ],
+    [
+      52.73276925985291,
+      34.02045965764894
+    ]
+  ],
+  "separation_mm": 18.81357997746641,
+  "cross_station_hits": [],
+  "positive_tongue_min_distance_mm": 4.061113609753402,
+  "receiver_min_distance_mm": 3.5767378722032532,
+  "driver_to_driver_distance_mm": 17.348277851509316,
+  "screw_min_distance_mm": 11.062803957400963,
+  "cover": [
+    {
+      "station": 0,
+      "access_mouth_bbox": [
+        36.098492482062994,
+        48.109980255157296,
+        6.157912534569496,
+        15.897429934716124,
+        -0.05000000000000071,
+        0.0
+      ],
+      "mouth_volume_mm3": 4.399009469309084,
+      "source2mm_plate_coverage_pct": 100.0,
+      "mouth_battery_reserved_overlap_mm3": 1.1267298361534974,
+      "seated_screw_cover_overlap_mm3": 0.0,
+      "seated_screw_battery_reserved_overlap_mm3": 0.0,
+      "boss_overlaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seated_screw_battery_full_mm3": 0.0,
+      "driver_battery_full_mm3": 84.7173326614505,
+      "heater_battery_full_mm3": 3.882115710525729,
+      "driver_removed_cover_required": true
+    },
+    {
+      "station": 1,
+      "access_mouth_bbox": [
+        33.49644042332297,
+        45.945928534951925,
+        29.116478109889197,
+        38.28531273893029,
+        -0.05000000000000071,
+        0.0
+      ],
+      "mouth_volume_mm3": 4.399009469417244,
+      "source2mm_plate_coverage_pct": 100.0,
+      "mouth_battery_reserved_overlap_mm3": 2.2125194054363155,
+      "seated_screw_cover_overlap_mm3": 0.0,
+      "seated_screw_battery_reserved_overlap_mm3": 0.0,
+      "boss_overlaps": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seated_screw_battery_full_mm3": 0.0,
+      "driver_battery_full_mm3": 120.02727046679327,
+      "heater_battery_full_mm3": 55.733324569606296,
+      "driver_removed_cover_required": true
+    }
+  ]
+}

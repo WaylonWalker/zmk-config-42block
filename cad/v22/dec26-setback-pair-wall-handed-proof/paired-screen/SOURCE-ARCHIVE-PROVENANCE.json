@@ -1,0 +1,171 @@
+{
+  "archive_name": "TMK-tested-joint-paired-setback-source-evidence.zip",
+  "archive_sha256": "410590f60246d3744e15efaadf5493d31454e2bc6aa5b83b250b092756eb102e",
+  "files": [
+    {
+      "bytes": 5773,
+      "original_manifest_listed": true,
+      "original_member": "station_search.py",
+      "original_sha256": "07124d4ff9bbfa0015acd6b38fc49a9ba8b668f7eafd5c5d1c2a5eaff35fc55e",
+      "redaction": null,
+      "relative_path": "station_search.py",
+      "staged_sha256": "07124d4ff9bbfa0015acd6b38fc49a9ba8b668f7eafd5c5d1c2a5eaff35fc55e"
+    },
+    {
+      "bytes": 2155,
+      "original_manifest_listed": true,
+      "original_member": "setback-full.log",
+      "original_sha256": "37d71365d0d707a8552334f9d9cbc4aeaf1ea0bedde5333e94ba37ff18cb4b38",
+      "redaction": null,
+      "relative_path": "setback-full.log",
+      "staged_sha256": "37d71365d0d707a8552334f9d9cbc4aeaf1ea0bedde5333e94ba37ff18cb4b38"
+    },
+    {
+      "bytes": 5036,
+      "original_manifest_listed": true,
+      "original_member": "setback_full_positive.py",
+      "original_sha256": "9208280d197930d6e39dbbb2c817291539d0a22fe87f921a5f28d0d4c7f9b69f",
+      "redaction": null,
+      "relative_path": "setback_full_positive.py",
+      "staged_sha256": "9208280d197930d6e39dbbb2c817291539d0a22fe87f921a5f28d0d4c7f9b69f"
+    },
+    {
+      "bytes": 2001,
+      "original_manifest_listed": true,
+      "original_member": "setback.log",
+      "original_sha256": "012e852f46efb35d782a7594c4f384d458668330585dfedf0e76b8c164c8743b",
+      "redaction": null,
+      "relative_path": "setback.log",
+      "staged_sha256": "012e852f46efb35d782a7594c4f384d458668330585dfedf0e76b8c164c8743b"
+    },
+    {
+      "bytes": 5809,
+      "original_manifest_listed": true,
+      "original_member": "README.md",
+      "original_sha256": "7eb82ec258302d071058648a71ddf1cacdccc8aac1c41c95cab5db6b3833fc6a",
+      "redaction": null,
+      "relative_path": "README.md",
+      "staged_sha256": "7eb82ec258302d071058648a71ddf1cacdccc8aac1c41c95cab5db6b3833fc6a"
+    },
+    {
+      "bytes": 1562,
+      "original_manifest_listed": false,
+      "original_member": "SHA256SUMS",
+      "original_sha256": "1bdd603b40f0a316d8fa9a7cde6b2bd17e21d0f4f2f94afcad9dd5c8f9a24fb8",
+      "redaction": null,
+      "relative_path": "ORIGINAL-archive-SHA256SUMS.txt",
+      "staged_sha256": "1bdd603b40f0a316d8fa9a7cde6b2bd17e21d0f4f2f94afcad9dd5c8f9a24fb8"
+    },
+    {
+      "bytes": 5923,
+      "original_manifest_listed": true,
+      "original_member": "contact_guard_search.py",
+      "original_sha256": "695afb16ef207fe5265c8ccc21011b83efeaa102a1ee921e9427d60080285189",
+      "redaction": null,
+      "relative_path": "contact_guard_search.py",
+      "staged_sha256": "695afb16ef207fe5265c8ccc21011b83efeaa102a1ee921e9427d60080285189"
+    },
+    {
+      "bytes": 2009,
+      "original_manifest_listed": true,
+      "original_member": "search.log",
+      "original_sha256": "c7b46bdbc712a47ab87d65a0d6bbf1e1f7b006dc9d6a7f2145d59bde314c72fe",
+      "redaction": null,
+      "relative_path": "search.log",
+      "staged_sha256": "c7b46bdbc712a47ab87d65a0d6bbf1e1f7b006dc9d6a7f2145d59bde314c72fe"
+    },
+    {
+      "bytes": 2335,
+      "original_manifest_listed": true,
+      "original_member": "setback-pair.log",
+      "original_sha256": "549b00da368c6714b930a70a2b6111f2c30d7d5fac7e82012525a8da2e2f6c55",
+      "redaction": null,
+      "relative_path": "setback-pair.log",
+      "staged_sha256": "549b00da368c6714b930a70a2b6111f2c30d7d5fac7e82012525a8da2e2f6c55"
+    },
+    {
+      "bytes": 4170,
+      "original_manifest_listed": true,
+      "original_member": "setback_pair.py",
+      "original_sha256": "c7379f59d2d72cb66bdf6bca34928822d29944914095d4d03d8aff9b2c8ac0ef",
+      "redaction": null,
+      "relative_path": "setback_pair.py",
+      "staged_sha256": "c7379f59d2d72cb66bdf6bca34928822d29944914095d4d03d8aff9b2c8ac0ef"
+    },
+    {
+      "bytes": 2334,
+      "original_manifest_listed": true,
+      "original_member": "proof/setback-pair-interaction.json",
+      "original_sha256": "aeb6a37a6be89e9113d013c1bb8bb85d5c0c106eaed261c6503147affb323493",
+      "redaction": null,
+      "relative_path": "proof/setback-pair-interaction.json",
+      "staged_sha256": "aeb6a37a6be89e9113d013c1bb8bb85d5c0c106eaed261c6503147affb323493"
+    },
+    {
+      "bytes": 3962,
+      "original_manifest_listed": true,
+      "original_member": "proof/setback-full-positive-native-guard.json",
+      "original_sha256": "cb08d44905b5c3ac71b1b4d895c2a539b2aae814fc258ecf19e3fb33d4d3057d",
+      "redaction": null,
+      "relative_path": "proof/setback-full-positive-native-guard.json",
+      "staged_sha256": "cb08d44905b5c3ac71b1b4d895c2a539b2aae814fc258ecf19e3fb33d4d3057d"
+    },
+    {
+      "bytes": 5475,
+      "original_manifest_listed": true,
+      "original_member": "proof/internal-setback-mandatory-map.json",
+      "original_sha256": "a53501e664cd55fd08e21990e14a5faa5d39cef526d1e0335f51e0b47c4c6f58",
+      "redaction": null,
+      "relative_path": "proof/internal-setback-mandatory-map.json",
+      "staged_sha256": "a53501e664cd55fd08e21990e14a5faa5d39cef526d1e0335f51e0b47c4c6f58"
+    },
+    {
+      "bytes": 11102,
+      "original_manifest_listed": true,
+      "original_member": "proof/native-station-map.json",
+      "original_sha256": "f4c4f32fd887597f8af169dd67d9250dae257f91b7ce876a07f8d1573630a6d6",
+      "redaction": null,
+      "relative_path": "proof/native-station-map.json",
+      "staged_sha256": "f4c4f32fd887597f8af169dd67d9250dae257f91b7ce876a07f8d1573630a6d6"
+    },
+    {
+      "bytes": 13140,
+      "original_manifest_listed": true,
+      "original_member": "proof/mandatory-contact-station-map.json",
+      "original_sha256": "412c19ddb40b88a09742d50ac83c691bac55eaf6b87ab173e54f0e98f2c32226",
+      "redaction": null,
+      "relative_path": "proof/mandatory-contact-station-map.json",
+      "staged_sha256": "412c19ddb40b88a09742d50ac83c691bac55eaf6b87ab173e54f0e98f2c32226"
+    },
+    {
+      "bytes": 6987,
+      "original_manifest_listed": true,
+      "original_member": "internal_setback_search.py",
+      "original_sha256": "b6c85aa88e8b19477104bba0e3f228e011a1bb59ef10c546c85c5422f670c128",
+      "redaction": null,
+      "relative_path": "internal_setback_search.py",
+      "staged_sha256": "b6c85aa88e8b19477104bba0e3f228e011a1bb59ef10c546c85c5422f670c128"
+    },
+    {
+      "bytes": 4139,
+      "original_manifest_listed": true,
+      "original_member": "contact-map.log",
+      "original_sha256": "b4978340690987c31c380b696c681e02211a4acac96d533027dc4c2203aeb24e",
+      "redaction": null,
+      "relative_path": "contact-map.log",
+      "staged_sha256": "b4978340690987c31c380b696c681e02211a4acac96d533027dc4c2203aeb24e"
+    },
+    {
+      "bytes": 2180,
+      "original_manifest_listed": true,
+      "original_member": "reusable_joint.py",
+      "original_sha256": "aa1be50ca61f852b29b8677bf2cd57cf7fd77013a4ec78b0161a5e8d8dcee800",
+      "redaction": null,
+      "relative_path": "reusable_joint.py",
+      "staged_sha256": "aa1be50ca61f852b29b8677bf2cd57cf7fd77013a4ec78b0161a5e8d8dcee800"
+    }
+  ],
+  "omitted_native_binary": [],
+  "original_manifest_verified_count": 17,
+  "scope": "nominal pair screening only; actual source U route/access and root blocked"
+}

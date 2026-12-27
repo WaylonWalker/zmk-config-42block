@@ -1,0 +1,35 @@
+STATIONS 33
+station 1 0.125 route reject {'exact-authored-front-groove': 82.20260247723562}
+station 1 0.375 route reject {'battery-diagonal': 20.248464757492364}
+station 1 0.625 route reject {'battery-diagonal': 91.23487624884426}
+station 1 0.875 key reject {'key21-cap20': 176.48786694077546}
+station 2 0.5 key reject {'key21-cap20': 102.94529486161285}
+station 3 0.5 key reject {'key21-cap20': 37.05444352147457}
+station 4 0.25 key reject {'key21-cap20': 9.221619955160765}
+station 4 0.75 key reject {'key21-cap20': 9.235938599519109}
+station 5 0.5 key reject {'key21-cap20': 37.582233434231526}
+station 6 0.25 key reject {'key21-cap20': 8.782166024762848}
+station 6 0.75 key reject {'key16-cap20': 41.005881259085534}
+station 7 0.5 key reject {'key16-cap20': 160.2789910882882}
+station 8 0.062 key reject {'key16-cap20': 9.199722241492523}
+station 8 0.188 key reject {'key10-cap20': 0.9896419366475229}
+station 8 0.312 key reject {'key10-cap20': 5.034561631801423}
+station 8 0.438 key reject {'key10-cap20': 9.079481326955822}
+station 8 0.562 key reject {'key4-cap20': 0.8694010221131158}
+station 8 0.688 key reject {'key4-cap20': 4.914320717266695}
+station 8 0.812 key reject {'key4-cap20': 8.959240412419161}
+station 8 0.938 key reject {'key4-cap20': 9.323398447089337}
+station 9 0.5 key reject {'key4-cap20': 37.58223343423011}
+station 10 0.1 key reject {'key4-cap20': 9.221619955146268}
+station 10 0.3 key reject {'key3-cap20': 0.8366199551558174}
+station 10 0.5 key reject {'key3-cap20': 4.706619955149865}
+station 10 0.7 key reject {'key3-cap20': 8.576619955144658}
+station 10 0.9 key reject {'key1-cap20': 2.7414322799883792}
+station 11 0.5 key reject {'key1-cap20': 161.98415766586402}
+station 12 0.5 key reject {'key1-cap20': 37.58223343422906}
+station 13 0.25 stock reject 0.17323668749327226
+station 13 0.75 stock reject 9.55547029993727
+station 14 0.5 stock reject 13.402317322894305
+station 15 0.125 stock reject 94.48844812313314
+station 15 0.375 stock reject 755.2332083550247
+COMPLETE 33 0

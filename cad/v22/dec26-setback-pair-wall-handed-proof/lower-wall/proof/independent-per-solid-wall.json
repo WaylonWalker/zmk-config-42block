@@ -1,0 +1,255 @@
+{
+  "scope": "Independent per-solid native replay from saved source-generated local BReps; no actual upper case, hole or root integration. Error rows invalidate exact proof.",
+  "solids": {
+    "old_center": 1,
+    "old_side": 4,
+    "new_center": 1,
+    "new_side": 4,
+    "raw": 4
+  },
+  "volumes": {
+    "old_center": 1989.9901589034855,
+    "old_side": 94.27055061122373,
+    "new_center": 1488.80469401398,
+    "new_side": 581.5472572730971,
+    "raw": 2097.983756571089
+  },
+  "walls": [
+    {
+      "row": 0,
+      "center": {
+        "source_common_mm3": 190.56377384209998,
+        "new_common_mm3": 190.56377384205666,
+        "source_common": [
+          {
+            "volume_mm3": 190.56377384209998,
+            "solids": 1,
+            "first": 0,
+            "second": 0
+          }
+        ],
+        "new_common": [
+          {
+            "volume_mm3": 190.56377384205666,
+            "solids": 1,
+            "first": 0,
+            "second": 0
+          }
+        ],
+        "source_minus_new": [
+          {
+            "source": 0,
+            "remaining_mm3": 0
+          }
+        ],
+        "new_minus_source": [
+          {
+            "source": 0,
+            "remaining_mm3": 0
+          }
+        ]
+      },
+      "side": {
+        "source_common_mm3": 0,
+        "new_common_mm3": 0,
+        "source_common": [
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 0,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 1,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 2,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 3,
+            "second": 0
+          }
+        ],
+        "new_common": [
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 0,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 1,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 2,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 3,
+            "second": 0
+          }
+        ],
+        "source_minus_new": [],
+        "new_minus_source": []
+      }
+    },
+    {
+      "row": 1,
+      "center": {
+        "source_common_mm3": 73.12727964826469,
+        "new_common_mm3": 73.12727964825021,
+        "source_common": [
+          {
+            "volume_mm3": 73.12727964826469,
+            "solids": 1,
+            "first": 0,
+            "second": 0
+          }
+        ],
+        "new_common": [
+          {
+            "volume_mm3": 73.12727964825021,
+            "solids": 1,
+            "first": 0,
+            "second": 0
+          }
+        ],
+        "source_minus_new": [
+          {
+            "source": 0,
+            "remaining_mm3": 0
+          }
+        ],
+        "new_minus_source": [
+          {
+            "source": 0,
+            "remaining_mm3": 0
+          }
+        ]
+      },
+      "side": {
+        "source_common_mm3": 0,
+        "new_common_mm3": 0,
+        "source_common": [
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 0,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 1,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 2,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 3,
+            "second": 0
+          }
+        ],
+        "new_common": [
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 0,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 1,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 2,
+            "second": 0
+          },
+          {
+            "volume_mm3": 0,
+            "solids": 0,
+            "first": 3,
+            "second": 0
+          }
+        ],
+        "source_minus_new": [],
+        "new_minus_source": []
+      }
+    }
+  ],
+  "new_parts_common_rows": [
+    {
+      "volume_mm3": 0,
+      "solids": 0,
+      "first": 0,
+      "second": 0
+    },
+    {
+      "volume_mm3": 0,
+      "solids": 0,
+      "first": 0,
+      "second": 1
+    },
+    {
+      "volume_mm3": 0,
+      "solids": 0,
+      "first": 0,
+      "second": 2
+    },
+    {
+      "volume_mm3": 0,
+      "solids": 0,
+      "first": 0,
+      "second": 3
+    }
+  ],
+  "new_center_outside_source": [
+    {
+      "source": 0,
+      "remaining_mm3": 0
+    }
+  ],
+  "new_side_outside_source": [
+    {
+      "source": 0,
+      "remaining_mm3": 0
+    },
+    {
+      "source": 1,
+      "remaining_mm3": 0
+    },
+    {
+      "source": 2,
+      "remaining_mm3": 0
+    },
+    {
+      "source": 3,
+      "remaining_mm3": 0
+    }
+  ]
+}

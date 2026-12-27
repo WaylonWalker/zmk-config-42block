@@ -1,0 +1,39 @@
+CONTACT Z [{'axis': 'Z', 'area': 1.2599999999999734, 'center': [-2.999999999999999, -5.25, 4.6], 'bounds': [-3.3499999999999996, -2.65, -6.15, -4.35, 4.595, 4.6], 'volume': 0.0062999999999998665}, {'axis': 'Z', 'area': 1.2599999999999734, 'center': [-2.999999999999999, 5.25, 4.6000000000000005], 'bounds': [-3.3499999999999996, -2.65, 4.35, 6.15, 4.595, 4.6], 'volume': 0.0062999999999998665}, {'axis': 'Z', 'area': 0.7000000000001094, 'center': [-7.900000000000001, -4.8500000000000005, 9.500000000000002], 'bounds': [-8.25, -7.55, -5.35, -4.35, 9.495, 9.5], 'volume': 0.0035000000000005474}]
+CONTACT X [{'axis': 'X', 'area': 2.7899999999999996, 'center': [0.05, -8.399999999999999, 9.4], 'bounds': [0.045, 0.05, -8.85, -7.95, 7.8500000000000005, 10.950000000000001], 'volume': 0.013949999999999999}, {'axis': 'X', 'area': 2.790000000000001, 'center': [0.05, 8.399999999999999, 9.4], 'bounds': [0.045, 0.05, 7.949999999999999, 8.850000000000001, 7.8500000000000005, 10.950000000000001], 'volume': 0.013950000000000004}]
+CONTACT Y [{'axis': 'Y', 'area': 2.429999999999948, 'center': [-1.3249999999999995, -7.449999999999998, 6.699999999999999], 'bounds': [-2.0, -0.6499999999999999, -7.455, -7.45, 5.8, 7.6], 'volume': 0.012149999999999741}]
+CONTACT COUNTS {'X': 2, 'Y': 1, 'Z': 3}
+WRENCH 6 [0.2417345183870428, 0.3041654000361909, 0.16120686276331347, 0.2809129683739798, 0.38355005601469483, 0.24184476264797522] 4.002966042486721e-16 True
+CONTACT reject 1 0.125 {'datum-Z1': {'exact-authored-front-groove': 12.340922345277113}}
+CONTACT reject 1 0.375 {'datum-Z1': {'battery-diagonal': 4.21478889452623}}
+CONTACT reject 1 0.625 {'datum-Z0': {'exact-authored-front-groove': 10.679684198260958}}
+CONTACT reject 1 0.875 {'datum-Z0': {'battery-diagonal': 2.377124134967081}}
+CONTACT reject 2 0.5 {'datum-Z0': {'exact-authored-front-groove': 12.551100000000007}}
+CONTACT reject 3 0.5 {'datum-Z0': {'battery-diagonal': 2.566615423756013}}
+CONTACT reject 4 0.25 {'datum-Z0': {'battery-diagonal': 4.205572055931987}}
+CONTACT reject 4 0.75 {'datum-Z2': {'battery-diagonal': 3.7879031504595435}}
+MANDATORY 5 0.5 False [{'yaw': 20, 'hits': {'insert_positive_guard': {'key21-cap20': 20.619790711403553}}}, {'yaw': -20, 'hits': {'insert_positive_guard': {'key21-cap20': 19.14985449417673}}}]
+CONTACT reject 6 0.25 {'datum-X4': {'key21-cap20': 3.5062499999998282}}
+CONTACT reject 6 0.75 {'datum-X3': {'key21-cap20': 3.5062499999998566}}
+CONTACT reject 7 0.5 {'datum-X3': {'key21-cap20': 6.620625000000011}}
+CONTACT reject 8 0.062 {'datum-X3': {'key21-cap20': 6.620625000000007}}
+CONTACT reject 8 0.188 {'datum-X3': {'key16-cap20': 3.5062500000000014}}
+CONTACT reject 8 0.312 {'datum-X3': {'key16-cap20': 3.5062499999999712}}
+CONTACT reject 8 0.438 {'datum-X3': {'key16-cap20': 3.506249999999953}}
+CONTACT reject 8 0.562 {'datum-X3': {'key10-cap20': 3.5062499999999455}}
+CONTACT reject 8 0.688 {'datum-X3': {'key10-cap20': 3.506249999999942}}
+CONTACT reject 8 0.812 {'datum-X3': {'key10-cap20': 3.5062499999999046}}
+CONTACT reject 8 0.938 {'datum-X3': {'key4-cap20': 3.5062499999998864}}
+MANDATORY 9 0.5 False [{'yaw': 20, 'hits': {'insert_positive_guard': {'key4-cap20': 20.61979071140385}}}, {'yaw': -20, 'hits': {'insert_positive_guard': {'key4-cap20': 19.14985449417322}}}]
+CONTACT reject 10 0.1 {'datum-X4': {'key4-cap20': 3.5062499999997456}}
+CONTACT reject 10 0.3 {'datum-X3': {'key4-cap20': 3.5062499999998025}}
+CONTACT reject 10 0.5 {'datum-X3': {'key4-cap20': 3.5062499999997603}}
+CONTACT reject 10 0.7 {'datum-X3': {'key4-cap20': 3.506249999999778}}
+CONTACT reject 10 0.9 {'datum-X3': {'key3-cap20': 3.506249999999701}}
+CONTACT reject 11 0.5 {'datum-X3': {'key3-cap20': 6.62062500000002}}
+CONTACT reject 12 0.5 {'datum-X3': {'key3-cap20': 0.5864881741941274}}
+CONTACT reject 13 0.25 {'datum-X4': {'key1-cap20': 3.506249999999631}}
+CONTACT reject 13 0.75 {'datum-X3': {'key1-cap20': 3.506249999999684}}
+CONTACT reject 14 0.5 {'datum-Z0': {'key1-installed14': 0.0005694625529285366}}
+CONTACT reject 15 0.125 {'datum-Z0': {'key1-installed14': 0.4993663187831939}}
+CONTACT reject 15 0.375 {'datum-Z1': {'stock_bound': 'outside'}}
+COMPLETE 33 0

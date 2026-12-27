@@ -1,0 +1,133 @@
+{
+  "scope": "actual frozen positive/native tools and source stock+native 21 right V9a negatives+nominal cap and true source routes. No actual local root transition, no native body cut; void-vs-void overlaps not automatically a material failure. No final support/coverage.",
+  "stations": [
+    {
+      "station_xy": [
+        54.69932386346057,
+        15.309942439796451
+      ],
+      "yaw": 6.0000000000000275,
+      "setback": -4.0,
+      "placements": [
+        {
+          "name": "side_positive",
+          "stock_missing_mm3": 0.0,
+          "overlaps_mm3": {
+            "center-regular-U0-0.8wall": 0.39706982898514864
+          }
+        },
+        {
+          "name": "center_positive",
+          "stock_missing_mm3": 0.0,
+          "overlaps_mm3": {}
+        },
+        {
+          "name": "insert_positive_guard",
+          "stock_missing_mm3": 0.0,
+          "overlaps_mm3": {}
+        },
+        {
+          "name": "bearing_positive_guard",
+          "stock_missing_mm3": 0.0,
+          "overlaps_mm3": {}
+        },
+        {
+          "name": "roof_guard",
+          "stock_missing_mm3": 0.0,
+          "overlaps_mm3": {}
+        },
+        {
+          "name": "center_receiver_cut",
+          "stock_missing_mm3": "void may open to underside; not positive stock guard",
+          "overlaps_mm3": {
+            "center-regular-U0-0.8wall": 1.6253900317121324
+          }
+        },
+        {
+          "name": "access_cut",
+          "stock_missing_mm3": "void may open to underside; not positive stock guard",
+          "overlaps_mm3": {
+            "center-battery-reserved": 504.18543733864846
+          }
+        },
+        {
+          "name": "shaft_cut",
+          "stock_missing_mm3": "void may open to underside; not positive stock guard",
+          "overlaps_mm3": {}
+        },
+        {
+          "name": "insert_pilot_cut",
+          "stock_missing_mm3": "void may open to underside; not positive stock guard",
+          "overlaps_mm3": {
+            "center-battery-reserved": 73.01141311952865
+          }
+        }
+      ]
+    },
+    {
+      "station_xy": [
+        52.73276925985291,
+        34.02045965764894
+      ],
+      "yaw": 6.0000000000000275,
+      "setback": -4.0,
+      "placements": [
+        {
+          "name": "side_positive",
+          "stock_missing_mm3": 0.0,
+          "overlaps_mm3": {
+            "center-regular-U1-0.8wall": 0.39706982898523313
+          }
+        },
+        {
+          "name": "center_positive",
+          "stock_missing_mm3": 0.0,
+          "overlaps_mm3": {}
+        },
+        {
+          "name": "insert_positive_guard",
+          "stock_missing_mm3": 0.0,
+          "overlaps_mm3": {}
+        },
+        {
+          "name": "bearing_positive_guard",
+          "stock_missing_mm3": 0.0,
+          "overlaps_mm3": {}
+        },
+        {
+          "name": "roof_guard",
+          "stock_missing_mm3": 0.0,
+          "overlaps_mm3": {}
+        },
+        {
+          "name": "center_receiver_cut",
+          "stock_missing_mm3": "void may open to underside; not positive stock guard",
+          "overlaps_mm3": {
+            "center-regular-U1-0.8wall": 1.6253900317123633
+          }
+        },
+        {
+          "name": "access_cut",
+          "stock_missing_mm3": "void may open to underside; not positive stock guard",
+          "overlaps_mm3": {
+            "center-regular-U0-0.8wall": 39.111002635936174,
+            "center-battery-reserved": 788.794222627794
+          }
+        },
+        {
+          "name": "shaft_cut",
+          "stock_missing_mm3": "void may open to underside; not positive stock guard",
+          "overlaps_mm3": {}
+        },
+        {
+          "name": "insert_pilot_cut",
+          "stock_missing_mm3": "void may open to underside; not positive stock guard",
+          "overlaps_mm3": {
+            "center-regular-U0-0.8wall": 9.546426577537343,
+            "center-battery-reserved": 192.60134960754039
+          }
+        }
+      ]
+    }
+  ]
+}

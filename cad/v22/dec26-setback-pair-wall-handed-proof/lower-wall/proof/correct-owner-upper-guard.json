@@ -1,0 +1,47 @@
+{
+  "scope": "conceptual root only; side/center appropriate owner, not actual case source wall; secondary yaw alone may fail frozen source original ownership. No case cut.",
+  "owners": [
+    {
+      "station": 0,
+      "owner": "side",
+      "name": "insert_positive_guard",
+      "frozen_param_local_pre_hole_missing_mm3": 0,
+      "new_concept_owner_missing_mm3": 0
+    },
+    {
+      "station": 0,
+      "owner": "side",
+      "name": "roof_guard",
+      "frozen_param_local_pre_hole_missing_mm3": 0,
+      "new_concept_owner_missing_mm3": 3.002451821666447
+    },
+    {
+      "station": 0,
+      "owner": "center",
+      "name": "bearing_positive_guard",
+      "frozen_param_local_pre_hole_missing_mm3": 0,
+      "new_concept_owner_missing_mm3": 0
+    },
+    {
+      "station": 1,
+      "owner": "side",
+      "name": "insert_positive_guard",
+      "frozen_param_local_pre_hole_missing_mm3": 6.025955907000567,
+      "new_concept_owner_missing_mm3": 6.025955907000567
+    },
+    {
+      "station": 1,
+      "owner": "side",
+      "name": "roof_guard",
+      "frozen_param_local_pre_hole_missing_mm3": 5.157915605700302,
+      "new_concept_owner_missing_mm3": 8.160367418345377
+    },
+    {
+      "station": 1,
+      "owner": "center",
+      "name": "bearing_positive_guard",
+      "frozen_param_local_pre_hole_missing_mm3": 0,
+      "new_concept_owner_missing_mm3": 0
+    }
+  ]
+}

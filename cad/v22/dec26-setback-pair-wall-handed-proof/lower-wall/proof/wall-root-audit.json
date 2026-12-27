@@ -1,0 +1,230 @@
+{
+  "scope": "bounded source-native lower-slab ownership and authored U0/U1 material-sleeve proof with native 45 root MASK only; no upper case, screw bores, rear access or physical release",
+  "stages": [
+    {
+      "wall": "U0-radius1.8",
+      "center_original_material_mm3": 190.56377338795377,
+      "side_original_material_mm3": 0,
+      "guard_original_union_mm3": 190.56377338795377
+    },
+    {
+      "wall": "U1-radius1.8",
+      "center_original_material_mm3": 73.12727962530107,
+      "side_original_material_mm3": 0,
+      "guard_original_union_mm3": 73.12727962530107
+    },
+    {
+      "station": 0,
+      "positive_auxiliary_removed_mm3": 0.3970698275762525,
+      "receiver_cutter_excluded_mm3": 1.1629600073904929,
+      "protected_contact_guide_hardware_loss_mm3": {
+        "datum-0-Z": 0.0,
+        "datum-1-Z": 0.0,
+        "datum-2-Z": 0.0,
+        "datum-3-X": 0.0,
+        "datum-4-X": 0.0,
+        "datum-5-Y": 0.0,
+        "whole-guide": 0.0,
+        "insert_positive_guard": 0.0,
+        "bearing_positive_guard": 0.0,
+        "roof_guard": 0.0
+      },
+      "protected_contact_guide_hardware_receiver_change_mm3": {
+        "datum-0-Z": 0.0,
+        "datum-1-Z": 0.0,
+        "datum-2-Z": 0.0,
+        "datum-3-X": 0.0,
+        "datum-4-X": 0.0,
+        "datum-5-Y": 0.0,
+        "whole-guide": 0.0,
+        "insert_positive_guard": 0.0,
+        "bearing_positive_guard": 0.0,
+        "roof_guard": 0.0
+      },
+      "relieved_positive_solids": 1,
+      "receiver_solids": 1
+    },
+    {
+      "station": 1,
+      "positive_auxiliary_removed_mm3": 0.3970698275747946,
+      "receiver_cutter_excluded_mm3": 1.1629600068306079,
+      "protected_contact_guide_hardware_loss_mm3": {
+        "datum-0-Z": 0.0,
+        "datum-1-Z": 0.0,
+        "datum-2-Z": 0.0,
+        "datum-3-X": 0.0,
+        "datum-4-X": 0.0,
+        "datum-5-Y": 0.0,
+        "whole-guide": 0.0,
+        "insert_positive_guard": 0.0,
+        "bearing_positive_guard": 0.0,
+        "roof_guard": 0.0
+      },
+      "protected_contact_guide_hardware_receiver_change_mm3": {
+        "datum-0-Z": 0.0,
+        "datum-1-Z": 0.0,
+        "datum-2-Z": 0.0,
+        "datum-3-X": 0.0,
+        "datum-4-X": 0.0,
+        "datum-5-Y": 0.0,
+        "whole-guide": 0.0,
+        "insert_positive_guard": 0.0,
+        "bearing_positive_guard": 0.0,
+        "roof_guard": 0.0
+      },
+      "relieved_positive_solids": 1,
+      "receiver_solids": 1
+    }
+  ],
+  "source_roi": {
+    "local_mm": [
+      -12,
+      5.2,
+      -13,
+      31.81357997746641,
+      0,
+      3.2
+    ],
+    "missing_from_native_stock_mm3": 0.0,
+    "stations": [
+      {
+        "edge": 8,
+        "frac": 0.3125,
+        "xy_mm": [
+          54.69932386346057,
+          15.309942439796451
+        ],
+        "yaw": 6.0000000000000275,
+        "setback_mm": -4.0,
+        "contact_guard_hits": {},
+        "hardware": [
+          {
+            "yaw": 20,
+            "hits": {}
+          },
+          {
+            "yaw": -20,
+            "hits": {}
+          }
+        ],
+        "conditional_survivor": true
+      },
+      {
+        "edge": 8,
+        "frac": 0.6875,
+        "xy_mm": [
+          52.73276925985291,
+          34.02045965764894
+        ],
+        "yaw": 6.0000000000000275,
+        "setback_mm": -4.0,
+        "contact_guard_hits": {},
+        "hardware": [
+          {
+            "yaw": 20,
+            "hits": {}
+          },
+          {
+            "yaw": -20,
+            "hits": {}
+          }
+        ],
+        "conditional_survivor": true
+      }
+    ],
+    "source_pair_sep_mm": 18.81357997746641
+  },
+  "original_clipped_tools": [
+    {
+      "name": "center-U0",
+      "tool_common_mm3": 115.05880484304716,
+      "removed_mm3": 115.05880500476405
+    },
+    {
+      "name": "right-row0",
+      "tool_common_mm3": 6.165733493414048,
+      "removed_mm3": 6.165733583548899
+    },
+    {
+      "name": "center-U1",
+      "tool_common_mm3": 44.15286924896863,
+      "removed_mm3": 44.1528692740053
+    },
+    {
+      "name": "right-row1",
+      "tool_common_mm3": 6.16573349341401,
+      "removed_mm3": 6.1657335249919925
+    },
+    {
+      "name": "center-thumb-U",
+      "tool_common_mm3": 133.4589436229262,
+      "removed_mm3": 133.4589433508736
+    },
+    {
+      "name": "right-thumb-col-0",
+      "tool_common_mm3": 0.8295518322974756,
+      "removed_mm3": 0.8295500247249947
+    },
+    {
+      "name": "right-key4-native-negative",
+      "tool_common_mm3": 25.14113842439426,
+      "removed_mm3": 25.141139102603574
+    },
+    {
+      "name": "right-key10-native-negative",
+      "tool_common_mm3": 35.93162268580603,
+      "removed_mm3": 26.146713160234412
+    },
+    {
+      "name": "right-key16-native-negative",
+      "tool_common_mm3": 21.2867675889306,
+      "removed_mm3": 11.436199677035802
+    }
+  ],
+  "source_material_valid": true,
+  "source_material_solids": 4,
+  "new_local_parts": {
+    "center_solids": 1,
+    "side_solids": 4,
+    "common_mm3": 0.0,
+    "new_part_center_volume": 1488.804692979792,
+    "new_part_side_volume": 581.5472577530593
+  },
+  "wall_exact": [
+    {
+      "name": "U0-radius1.8",
+      "center_directional_wall_mm3": [
+        0,
+        0
+      ],
+      "side_directional_wall_mm3": [
+        0,
+        0
+      ],
+      "source_guard_union_volume_mm3": 190.56377338795377,
+      "new_guard_union_volume_mm3": 0.0
+    },
+    {
+      "name": "U1-radius1.8",
+      "center_directional_wall_mm3": [
+        0,
+        0
+      ],
+      "side_directional_wall_mm3": [
+        0,
+        0
+      ],
+      "source_guard_union_volume_mm3": 73.12727962530107,
+      "new_guard_union_volume_mm3": 0.0
+    }
+  ],
+  "actual_route_residual_mm3": {
+    "center-U0": 0.0,
+    "right-row0": 0.0,
+    "center-U1": 0.0,
+    "right-row1": 0.0,
+    "center-U2": 0.0,
+    "right-row2": 0.0,
+    "center-thumb-U": 0.0
+  }
+}

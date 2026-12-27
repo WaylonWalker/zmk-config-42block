@@ -1,0 +1,8 @@
+{
+  "trusted_pin_sha256": "41eb0eb4e221bfbd82d7d2fbbb3f0b1d280d69e0360a576c1f0930733f1555f2",
+  "capture_manifest_sha256": "ed61a46d91bea8b1d7b0a9794c4955dbba951c0fd51e792bc53de565004730c7",
+  "common_pin_fields_match": true,
+  "replay_status": "FAIL CLOSED",
+  "failure": "Reject: open or missing shell",
+  "scope": "metadata and archived hash verification only; no raw source geometry or CAD replay promoted"
+}

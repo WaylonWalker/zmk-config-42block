@@ -1,0 +1,247 @@
+{
+  "scope": "offset internal new ownership datum plane (not true slit surface). Necessary contact/guide and measured hardware-only source-native guard test. .8 expanded native six actual datum window bbox and full native Y guide protected, actual g/bg/roof protected. Nominal key upper allowances conservative. Source route tools exact per known authorship, not full case guard. No case cut, no auxiliary material removal. Rejected station cannot claim preserved load path. Absence only candidate for further stock/physical checks.",
+  "native_contact_audit": {
+    "rows": [
+      {
+        "axis": "Z",
+        "area": 1.2599999999999734,
+        "center": [
+          -2.999999999999999,
+          -5.25,
+          4.6
+        ],
+        "bounds": [
+          -3.3499999999999996,
+          -2.65,
+          -6.15,
+          -4.35,
+          4.595,
+          4.6
+        ],
+        "volume": 0.0062999999999998665
+      },
+      {
+        "axis": "Z",
+        "area": 1.2599999999999734,
+        "center": [
+          -2.999999999999999,
+          5.25,
+          4.6000000000000005
+        ],
+        "bounds": [
+          -3.3499999999999996,
+          -2.65,
+          4.35,
+          6.15,
+          4.595,
+          4.6
+        ],
+        "volume": 0.0062999999999998665
+      },
+      {
+        "axis": "Z",
+        "area": 0.7000000000001094,
+        "center": [
+          -7.900000000000001,
+          -4.8500000000000005,
+          9.500000000000002
+        ],
+        "bounds": [
+          -8.25,
+          -7.55,
+          -5.35,
+          -4.35,
+          9.495,
+          9.5
+        ],
+        "volume": 0.0035000000000005474
+      },
+      {
+        "axis": "X",
+        "area": 2.7899999999999996,
+        "center": [
+          0.05,
+          -8.399999999999999,
+          9.4
+        ],
+        "bounds": [
+          0.045,
+          0.05,
+          -8.85,
+          -7.95,
+          7.8500000000000005,
+          10.950000000000001
+        ],
+        "volume": 0.013949999999999999
+      },
+      {
+        "axis": "X",
+        "area": 2.790000000000001,
+        "center": [
+          0.05,
+          8.399999999999999,
+          9.4
+        ],
+        "bounds": [
+          0.045,
+          0.05,
+          7.949999999999999,
+          8.850000000000001,
+          7.8500000000000005,
+          10.950000000000001
+        ],
+        "volume": 0.013950000000000004
+      },
+      {
+        "axis": "Y",
+        "area": 2.429999999999948,
+        "center": [
+          -1.3249999999999995,
+          -7.449999999999998,
+          6.699999999999999
+        ],
+        "bounds": [
+          -2.0,
+          -0.6499999999999999,
+          -7.455,
+          -7.45,
+          5.8,
+          7.6
+        ],
+        "volume": 0.012149999999999741
+      }
+    ],
+    "counts": {
+      "X": 2,
+      "Y": 1,
+      "Z": 3
+    },
+    "rank": 6,
+    "reaction_fractions": [
+      0.2417345183870428,
+      0.3041654000361909,
+      0.16120686276331347,
+      0.2809129683739798,
+      0.38355005601469483,
+      0.24184476264797522
+    ],
+    "wrench_residual": 4.002966042486721e-16,
+    "force_components": [
+      0.6644630243886747,
+      0.24184476264797522,
+      0.7071067811865476
+    ],
+    "insert_centroid": [
+      -2.8487588292792774,
+      0.7429133385358266,
+      10.749747468305832
+    ],
+    "all_compressive": true
+  },
+  "stations": [
+    {
+      "edge": 8,
+      "frac": 0.3125,
+      "xy_mm": [
+        56.688367654197116,
+        15.518999366331759
+      ],
+      "yaw": 6.0000000000000275,
+      "setback_mm": -2.0,
+      "contact_guard_hits": {},
+      "hardware": [
+        {
+          "yaw": 20,
+          "hits": {
+            "insert_positive_guard": {
+              "key10-cap20": 0.15751339807918285
+            }
+          }
+        },
+        {
+          "yaw": -20,
+          "hits": {
+            "insert_positive_guard": {
+              "key16-cap20": 0.18965865901392512
+            }
+          }
+        }
+      ],
+      "conditional_survivor": false
+    },
+    {
+      "edge": 8,
+      "frac": 0.3125,
+      "xy_mm": [
+        54.69932386346057,
+        15.309942439796451
+      ],
+      "yaw": 6.0000000000000275,
+      "setback_mm": -4.0,
+      "contact_guard_hits": {},
+      "hardware": [
+        {
+          "yaw": 20,
+          "hits": {}
+        },
+        {
+          "yaw": -20,
+          "hits": {}
+        }
+      ],
+      "conditional_survivor": true
+    },
+    {
+      "edge": 8,
+      "frac": 0.6875,
+      "xy_mm": [
+        54.721813050589454,
+        34.229516584184246
+      ],
+      "yaw": 6.0000000000000275,
+      "setback_mm": -2.0,
+      "contact_guard_hits": {},
+      "hardware": [
+        {
+          "yaw": 20,
+          "hits": {
+            "insert_positive_guard": {
+              "key4-cap20": 0.13742961289771247
+            }
+          }
+        },
+        {
+          "yaw": -20,
+          "hits": {
+            "insert_positive_guard": {
+              "key10-cap20": 0.18965865901393092
+            }
+          }
+        }
+      ],
+      "conditional_survivor": false
+    },
+    {
+      "edge": 8,
+      "frac": 0.6875,
+      "xy_mm": [
+        52.73276925985291,
+        34.02045965764894
+      ],
+      "yaw": 6.0000000000000275,
+      "setback_mm": -4.0,
+      "contact_guard_hits": {},
+      "hardware": [
+        {
+          "yaw": 20,
+          "hits": {}
+        },
+        {
+          "yaw": -20,
+          "hits": {}
+        }
+      ],
+      "conditional_survivor": true
+    }
+  ]
+}

@@ -1,0 +1,432 @@
+{
+  "scope": "native source station rejection map; positive feature/native guards vs broad stock, source nominal keys, actual original broad groove/access67/battery tools and right row .8 walls. Exact native collision evidence, no full case acceptance. No original reference or full body cut. Samples are not exhaustive continuous yaw/pose search.",
+  "source_groove_method": {
+    "method": "native source sweep, genuine BRep Chamfer3 4mm and Fillet9 R1 all six long section edges",
+    "chamfer_edges": 2,
+    "fillet_edges": 6
+  },
+  "stations": [
+    {
+      "edge": 1,
+      "frac": 0.125,
+      "xy_mm": [
+        57.518637715546966,
+        -43.46848499995871
+      ],
+      "local_yaw_deg": 13.991694714711922,
+      "tongue_key_hit": {},
+      "tongue_route_hit": {
+        "exact-authored-front-groove": 82.20260247723562
+      },
+      "reject": "frozen side-positive tongue intersects authored source wiring"
+    },
+    {
+      "edge": 1,
+      "frac": 0.375,
+      "xy_mm": [
+        56.32385959857167,
+        -38.67360579033938
+      ],
+      "local_yaw_deg": 13.992110243465389,
+      "tongue_key_hit": {},
+      "tongue_route_hit": {
+        "battery-diagonal": 20.248464757492364
+      },
+      "reject": "frozen side-positive tongue intersects authored source wiring"
+    },
+    {
+      "edge": 1,
+      "frac": 0.625,
+      "xy_mm": [
+        55.129047910381054,
+        -33.87873494604962
+      ],
+      "local_yaw_deg": 13.99249702500856,
+      "tongue_key_hit": {},
+      "tongue_route_hit": {
+        "battery-diagonal": 91.23487624884426
+      },
+      "reject": "frozen side-positive tongue intersects authored source wiring"
+    },
+    {
+      "edge": 1,
+      "frac": 0.875,
+      "xy_mm": [
+        53.934205056790006,
+        -29.08387186782802
+      ],
+      "local_yaw_deg": 13.992855059030559,
+      "tongue_key_hit": {
+        "key21-cap20": 176.48786694077546
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 2,
+      "frac": 0.5,
+      "xy_mm": [
+        52.96714389851682,
+        -26.128769557514307
+      ],
+      "local_yaw_deg": 53.08021145699803,
+      "tongue_key_hit": {
+        "key21-cap20": 102.94529486161285
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 3,
+      "frac": 0.5,
+      "xy_mm": [
+        49.77476050660648,
+        -25.129879060017732
+      ],
+      "local_yaw_deg": 53.08369980918329,
+      "tongue_key_hit": {
+        "key21-cap20": 37.05444352147457
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 4,
+      "frac": 0.25,
+      "xy_mm": [
+        47.570402734350395,
+        -19.988624218076147
+      ],
+      "local_yaw_deg": 14.000000000000078,
+      "tongue_key_hit": {
+        "key21-cap20": 9.221619955160765
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 4,
+      "frac": 0.75,
+      "xy_mm": [
+        46.11887136075238,
+        -14.166849860420164
+      ],
+      "local_yaw_deg": 14.000000000000078,
+      "tongue_key_hit": {
+        "key21-cap20": 9.235938599519109
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 5,
+      "frac": 0.5,
+      "xy_mm": [
+        45.84561937624892,
+        -8.2281227995533
+      ],
+      "local_yaw_deg": -30.999999999999986,
+      "tongue_key_hit": {
+        "key21-cap20": 37.582233434231526
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 6,
+      "frac": 0.25,
+      "xy_mm": [
+        50.556402484710425,
+        -5.846153682279955
+      ],
+      "local_yaw_deg": -75.99999999999996,
+      "tongue_key_hit": {
+        "key21-cap20": 8.782166024762848
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 6,
+      "frac": 0.75,
+      "xy_mm": [
+        55.05600546081389,
+        -4.72427665866084
+      ],
+      "local_yaw_deg": -75.99999999999996,
+      "tongue_key_hit": {
+        "key16-cap20": 41.005881259085534
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 7,
+      "frac": 0.5,
+      "xy_mm": [
+        59.61472754362295,
+        -2.5764609871514796
+      ],
+      "local_yaw_deg": -34.99999999999997,
+      "tongue_key_hit": {
+        "key16-cap20": 160.2789910882882
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 8,
+      "frac": 0.0625,
+      "xy_mm": [
+        59.988447847338776,
+        3.2543781476320732
+      ],
+      "local_yaw_deg": 6.0000000000000275,
+      "tongue_key_hit": {
+        "key16-cap20": 9.199722241492523
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 8,
+      "frac": 0.1875,
+      "xy_mm": [
+        59.33292964613622,
+        9.49121722024957
+      ],
+      "local_yaw_deg": 6.0000000000000275,
+      "tongue_key_hit": {
+        "key10-cap20": 0.9896419366475229
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 8,
+      "frac": 0.3125,
+      "xy_mm": [
+        58.67741144493366,
+        15.728056292867066
+      ],
+      "local_yaw_deg": 6.0000000000000275,
+      "tongue_key_hit": {
+        "key10-cap20": 5.034561631801423
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 8,
+      "frac": 0.4375,
+      "xy_mm": [
+        58.02189324373111,
+        21.964895365484562
+      ],
+      "local_yaw_deg": 6.0000000000000275,
+      "tongue_key_hit": {
+        "key10-cap20": 9.079481326955822
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 8,
+      "frac": 0.5625,
+      "xy_mm": [
+        57.36637504252855,
+        28.20173443810206
+      ],
+      "local_yaw_deg": 6.0000000000000275,
+      "tongue_key_hit": {
+        "key4-cap20": 0.8694010221131158
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 8,
+      "frac": 0.6875,
+      "xy_mm": [
+        56.710856841326,
+        34.43857351071956
+      ],
+      "local_yaw_deg": 6.0000000000000275,
+      "tongue_key_hit": {
+        "key4-cap20": 4.914320717266695
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 8,
+      "frac": 0.8125,
+      "xy_mm": [
+        56.05533864012344,
+        40.67541258333706
+      ],
+      "local_yaw_deg": 6.0000000000000275,
+      "tongue_key_hit": {
+        "key4-cap20": 8.959240412419161
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 8,
+      "frac": 0.9375,
+      "xy_mm": [
+        55.399820438920884,
+        46.91225165595455
+      ],
+      "local_yaw_deg": 6.0000000000000275,
+      "tongue_key_hit": {
+        "key4-cap20": 9.323398447089337
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 9,
+      "frac": 0.5,
+      "xy_mm": [
+        55.94156507396484,
+        52.966066609533236
+      ],
+      "local_yaw_deg": -39.00000000000005,
+      "tongue_key_hit": {
+        "key4-cap20": 37.58223343423011
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 10,
+      "frac": 0.1,
+      "xy_mm": [
+        61.61560075282692,
+        54.74045801660996
+      ],
+      "local_yaw_deg": -83.99999999999996,
+      "tongue_key_hit": {
+        "key4-cap20": 9.221619955146268
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 10,
+      "frac": 0.3,
+      "xy_mm": [
+        67.58273212503656,
+        55.36762879621588
+      ],
+      "local_yaw_deg": -83.99999999999996,
+      "tongue_key_hit": {
+        "key3-cap20": 0.8366199551558174
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 10,
+      "frac": 0.5,
+      "xy_mm": [
+        73.5498634972462,
+        55.994799575821816
+      ],
+      "local_yaw_deg": -83.99999999999996,
+      "tongue_key_hit": {
+        "key3-cap20": 4.706619955149865
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 10,
+      "frac": 0.7,
+      "xy_mm": [
+        79.51699486945584,
+        56.621970355427734
+      ],
+      "local_yaw_deg": -83.99999999999996,
+      "tongue_key_hit": {
+        "key3-cap20": 8.576619955144658
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 10,
+      "frac": 0.9,
+      "xy_mm": [
+        85.48412624166548,
+        57.24914113503367
+      ],
+      "local_yaw_deg": -83.99999999999996,
+      "tongue_key_hit": {
+        "key1-cap20": 2.7414322799883792
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 11,
+      "frac": 0.5,
+      "xy_mm": [
+        91.15816192052756,
+        59.02353254211035
+      ],
+      "local_yaw_deg": -39.00000000000007,
+      "tongue_key_hit": {
+        "key1-cap20": 161.98415766586402
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 12,
+      "frac": 0.5,
+      "xy_mm": [
+        92.897169391818,
+        64.89432337665028
+      ],
+      "local_yaw_deg": -38.999999999999865,
+      "tongue_key_hit": {
+        "key1-cap20": 37.58223343422906
+      },
+      "reject": "frozen side-positive tongue intersects nominal key or marker"
+    },
+    {
+      "edge": 13,
+      "frac": 0.25,
+      "xy_mm": [
+        98.61381852521598,
+        66.67319363827802
+      ],
+      "local_yaw_deg": -83.99999999999997,
+      "reject": "source stock maximum",
+      "outside_mm3": 0.17323668749327226
+    },
+    {
+      "edge": 13,
+      "frac": 0.75,
+      "xy_mm": [
+        104.66617680649743,
+        67.30932212698599
+      ],
+      "local_yaw_deg": -83.99999999999997,
+      "reject": "source stock maximum",
+      "outside_mm3": 9.55547029993727
+    },
+    {
+      "edge": 14,
+      "frac": 0.5,
+      "xy_mm": [
+        108.33097230934791,
+        67.9527776603494
+      ],
+      "local_yaw_deg": -41.999999999999595,
+      "reject": "source stock maximum",
+      "outside_mm3": 13.402317322894305
+    },
+    {
+      "edge": 15,
+      "frac": 0.125,
+      "xy_mm": [
+        108.58782748387053,
+        71.20439204192569
+      ],
+      "local_yaw_deg": -0.0,
+      "reject": "source stock maximum",
+      "outside_mm3": 94.48844812313314
+    },
+    {
+      "edge": 15,
+      "frac": 0.375,
+      "xy_mm": [
+        108.58782748387053,
+        76.36935959236055
+      ],
+      "local_yaw_deg": -0.0,
+      "reject": "source stock maximum",
+      "outside_mm3": 755.2332083550247
+    }
+  ]
+}

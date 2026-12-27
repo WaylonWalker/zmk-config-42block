@@ -1,0 +1,203 @@
+{
+  "scope": "independent exact local-floor per-solid material-loss/gain audit plus separate conceptual 45deg root mask and mandatory upper guard test. No full case or drilled geometry.",
+  "net_source_loss_rows": [
+    {
+      "source": 0,
+      "remaining_mm3": 27.60037660127252
+    },
+    {
+      "source": 1,
+      "remaining_mm3": 0
+    },
+    {
+      "source": 2,
+      "remaining_mm3": 0
+    },
+    {
+      "source": 3,
+      "remaining_mm3": 0
+    },
+    {
+      "source": 4,
+      "remaining_mm3": 0
+    }
+  ],
+  "net_source_gain_rows": [
+    {
+      "source": 0,
+      "remaining_mm3": 0
+    },
+    {
+      "source": 1,
+      "remaining_mm3": 13.69161829559469
+    },
+    {
+      "source": 2,
+      "remaining_mm3": 0
+    },
+    {
+      "source": 3,
+      "remaining_mm3": 0
+    },
+    {
+      "source": 4,
+      "remaining_mm3": 0
+    }
+  ],
+  "net_loss_mm3": 27.60037660127252,
+  "net_gain_mm3": 13.69161829559469,
+  "source_volume": 2084.260709514709,
+  "new_volume": 2070.351951287077,
+  "route_intrusion_per_owner": {
+    "center-U0": {
+      "center": 0,
+      "side": 0
+    },
+    "center-U1": {
+      "center": 0,
+      "side": 0
+    },
+    "center-U2": {
+      "center": 0,
+      "side": 0
+    },
+    "right-row0": {
+      "center": 0,
+      "side": 0
+    },
+    "right-row1": {
+      "center": 0,
+      "side": 0
+    },
+    "right-row2": {
+      "center": 0,
+      "side": 0
+    },
+    "center-thumb-U": {
+      "center": 0,
+      "side": 0
+    }
+  },
+  "root_section": [
+    {
+      "z": 0.2,
+      "x_min": 0.04999999999463214,
+      "x_max": 4.149999999994794
+    },
+    {
+      "z": 2.8,
+      "x_min": 0.04999999999463214,
+      "x_max": 4.149999999994794
+    },
+    {
+      "z": 18.5,
+      "x_min": 0.04999999999463241,
+      "x_max": 4.149999999994794
+    },
+    {
+      "z": 18.7,
+      "x_min": 0.2499999999950031,
+      "x_max": 4.149999999994794
+    },
+    {
+      "z": 19.3,
+      "x_min": 0.8499999999957293,
+      "x_max": 4.149999999994794
+    },
+    {
+      "z": 20.3,
+      "x_min": 1.8499999999969372,
+      "x_max": 4.149999999994794
+    },
+    {
+      "z": 21.3,
+      "x_min": 2.849999999998145,
+      "x_max": 4.149999999994794
+    },
+    {
+      "z": 22.3,
+      "x_min": 3.849999999999353,
+      "x_max": 4.149999999994794
+    },
+    {
+      "z": 22.49,
+      "x_min": 4.03999999999958,
+      "x_max": 4.149999999994794
+    }
+  ],
+  "max_root_x_growth_per_z": 1.0000000000018572,
+  "upper_root_hardware_guard_witness": [
+    {
+      "station": 0,
+      "name": "insert_positive_guard",
+      "missing_native_material_mm3": 0,
+      "rows": [
+        {
+          "source": 0,
+          "remaining_mm3": 0
+        }
+      ],
+      "top_aux_trim_overlap": 0
+    },
+    {
+      "station": 0,
+      "name": "bearing_positive_guard",
+      "missing_native_material_mm3": 39.02329314656561,
+      "rows": [
+        {
+          "source": 0,
+          "remaining_mm3": 39.02329314656561
+        }
+      ],
+      "top_aux_trim_overlap": 0
+    },
+    {
+      "station": 0,
+      "name": "roof_guard",
+      "missing_native_material_mm3": 3.002451821666447,
+      "rows": [
+        {
+          "source": 0,
+          "remaining_mm3": 3.002451821666447
+        }
+      ],
+      "top_aux_trim_overlap": 0
+    },
+    {
+      "station": 1,
+      "name": "insert_positive_guard",
+      "missing_native_material_mm3": 6.025955907000567,
+      "rows": [
+        {
+          "source": 0,
+          "remaining_mm3": 6.025955907000567
+        }
+      ],
+      "top_aux_trim_overlap": 0
+    },
+    {
+      "station": 1,
+      "name": "bearing_positive_guard",
+      "missing_native_material_mm3": 39.02329314656561,
+      "rows": [
+        {
+          "source": 0,
+          "remaining_mm3": 39.02329314656561
+        }
+      ],
+      "top_aux_trim_overlap": 0
+    },
+    {
+      "station": 1,
+      "name": "roof_guard",
+      "missing_native_material_mm3": 8.160367418345377,
+      "rows": [
+        {
+          "source": 0,
+          "remaining_mm3": 8.160367418345377
+        }
+      ],
+      "top_aux_trim_overlap": 0
+    }
+  ]
+}

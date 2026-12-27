@@ -1,0 +1,608 @@
+{
+  "scope": "frozen source local fully handed Y reflection and conceptual existing upper root guard; no case edit and no secondary Y-float qualification, no physical approval of new reflection",
+  "retained_lower_floor_sha256": {
+    "source-original-center-floor.step": "c97c43e32a6fd5b9ad20617c03938fe8ebe6bca49062828412f4c65f977644c7",
+    "source-original-side-floor.step": "92ec49f458ab7498067b92af6a1bbd1fdf2ce46c432a12026e2105734f0818ca",
+    "center-floor-revised-LOCAL.step": "70f776510d7f26b0099221422910214fa5ee7760b0947f5662aab7f8254060ff",
+    "side-floor-revised-LOCAL.step": "01d9ac44649c67395a2f301e5847bca7b91eb8887b64d6c75e40c2213961a8fd",
+    "independent-per-solid-wall.json": "7cf96302eae4e341423bdab6000feb760fbd3f044a8f040759c6a6838f9be334",
+    "union-root-proof.json": "61d61c9db6dacd2172bff81778e94418bd90ae8dcc22b6e3c5bf3f59e464b114"
+  },
+  "reflection_tools": {
+    "center_positive": {
+      "original_volume": 0.5580000000000012,
+      "mirrored_volume": 0.5580000000000012,
+      "volume_delta": 0.0,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    },
+    "side_positive": {
+      "original_volume": 1683.439054746281,
+      "mirrored_volume": 1683.439054746281,
+      "volume_delta": 0.0,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    },
+    "center_receiver_cut": {
+      "original_volume": 1795.5741656485109,
+      "mirrored_volume": 1795.5741656485109,
+      "volume_delta": 0.0,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    },
+    "side_receiver_cut": {
+      "original_volume": 0.0,
+      "mirrored_volume": 0.0,
+      "roundtrip_directed_mm3": [
+        0.0,
+        0.0
+      ]
+    },
+    "access_cut": {
+      "original_volume": 1493.0733245450856,
+      "mirrored_volume": 1493.0733245450854,
+      "volume_delta": -2.2737367544323206e-13,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    },
+    "shaft_cut": {
+      "original_volume": 104.36692808472287,
+      "mirrored_volume": 104.36692808472289,
+      "volume_delta": 1.4210854715202004e-14,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    },
+    "insert_pilot_cut": {
+      "original_volume": 805.364457739096,
+      "mirrored_volume": 805.3644577390959,
+      "volume_delta": -1.1368683772161603e-13,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    },
+    "insert_positive_guard": {
+      "original_volume": 357.5011488468022,
+      "mirrored_volume": 357.5011488468022,
+      "volume_delta": 0.0,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    },
+    "bearing_positive_guard": {
+      "original_volume": 39.02329314656561,
+      "mirrored_volume": 39.02329314656561,
+      "volume_delta": 0.0,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    },
+    "roof_guard": {
+      "original_volume": 225.8396142179247,
+      "mirrored_volume": 225.83961421792475,
+      "volume_delta": 5.684341886080802e-14,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    },
+    "screw_positive": {
+      "original_volume": 264.29716339826354,
+      "mirrored_volume": 264.2971633982636,
+      "volume_delta": 5.684341886080802e-14,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    },
+    "driver_access": {
+      "original_volume": 245.81217137447626,
+      "mirrored_volume": 245.81217137447638,
+      "volume_delta": 1.1368683772161603e-13,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    },
+    "insert_tool_access": {
+      "original_volume": 410.4878788607782,
+      "mirrored_volume": 410.4878788607782,
+      "volume_delta": 0.0,
+      "roundtrip_directed_mm3": [
+        0,
+        0
+      ]
+    }
+  },
+  "source_pose": {
+    "seat_original": [
+      -7.5,
+      -0.95,
+      5.8
+    ],
+    "axis_original": [
+      0.6644630243886747,
+      0.24184476264797522,
+      0.7071067811865476
+    ],
+    "seat_reflected": [
+      -7.5,
+      0.95,
+      5.8
+    ],
+    "axis_reflected": [
+      0.6644630243886747,
+      -0.24184476264797522,
+      0.7071067811865476
+    ],
+    "grip": 4.0,
+    "insert_len": 6.0,
+    "insert_od": 6.01,
+    "pilot_r": 2.8,
+    "shaft_r": 2.85,
+    "tip_extra": 1.4
+  },
+  "native_prehole_guard": {
+    "insert_positive_guard": {
+      "owner": "side",
+      "baseline_missing_mm3": 0,
+      "reflected_missing_mm3": 0
+    },
+    "roof_guard": {
+      "owner": "side",
+      "baseline_missing_mm3": 0,
+      "reflected_missing_mm3": 0
+    },
+    "bearing_positive_guard": {
+      "owner": "center",
+      "baseline_missing_mm3": 0,
+      "reflected_missing_mm3": 0
+    }
+  },
+  "drilled_reflection_equivalence_mm3": {
+    "center": [
+      0,
+      0
+    ],
+    "side": [
+      0,
+      0
+    ]
+  },
+  "hardware_collisions_mm3": {
+    "mate": 0,
+    "screw_center": 0,
+    "screw_side": 0,
+    "driver": 0,
+    "insert_tool": 0
+  },
+  "reflected_datum": {
+    "counts": {
+      "X": 2,
+      "Y": 1,
+      "Z": 3
+    },
+    "rank": 6,
+    "rows": [
+      {
+        "axis": "Z",
+        "normal": [
+          0.0,
+          0.0,
+          1
+        ],
+        "area_mm2": 1.259999999999973,
+        "centroid_mm": [
+          -2.999999999999999,
+          5.25,
+          4.6000000000000005
+        ],
+        "bounds_mm": [
+          -3.3499999999999996,
+          -2.65,
+          4.35,
+          6.15,
+          4.595,
+          4.6
+        ],
+        "volume_mm3": 0.006299999999999865
+      },
+      {
+        "axis": "Z",
+        "normal": [
+          0.0,
+          0.0,
+          1
+        ],
+        "area_mm2": 1.2599999999999731,
+        "centroid_mm": [
+          -2.999999999999999,
+          -5.25,
+          4.6
+        ],
+        "bounds_mm": [
+          -3.3499999999999996,
+          -2.65,
+          -6.15,
+          -4.35,
+          4.595,
+          4.6
+        ],
+        "volume_mm3": 0.006299999999999866
+      },
+      {
+        "axis": "Z",
+        "normal": [
+          0.0,
+          0.0,
+          1
+        ],
+        "area_mm2": 0.7000000000001094,
+        "centroid_mm": [
+          -7.900000000000001,
+          4.8500000000000005,
+          9.500000000000002
+        ],
+        "bounds_mm": [
+          -8.25,
+          -7.55,
+          4.35,
+          5.35,
+          9.495,
+          9.5
+        ],
+        "volume_mm3": 0.0035000000000005474
+      },
+      {
+        "axis": "X",
+        "normal": [
+          1,
+          0.0,
+          0.0
+        ],
+        "area_mm2": 2.789999999999999,
+        "centroid_mm": [
+          0.05,
+          8.399999999999999,
+          9.4
+        ],
+        "bounds_mm": [
+          0.045,
+          0.05,
+          7.95,
+          8.85,
+          7.8500000000000005,
+          10.950000000000001
+        ],
+        "volume_mm3": 0.013949999999999997
+      },
+      {
+        "axis": "X",
+        "normal": [
+          1,
+          0.0,
+          0.0
+        ],
+        "area_mm2": 2.79,
+        "centroid_mm": [
+          0.049999999999999996,
+          -8.399999999999999,
+          9.4
+        ],
+        "bounds_mm": [
+          0.045,
+          0.05,
+          -8.850000000000001,
+          -7.949999999999999,
+          7.8500000000000005,
+          10.950000000000001
+        ],
+        "volume_mm3": 0.01395
+      },
+      {
+        "axis": "Y",
+        "normal": [
+          0.0,
+          -1,
+          0.0
+        ],
+        "area_mm2": 2.429999999999948,
+        "centroid_mm": [
+          -1.3249999999999995,
+          7.449999999999998,
+          6.699999999999999
+        ],
+        "bounds_mm": [
+          -2.0,
+          -0.6499999999999999,
+          7.45,
+          7.455,
+          5.8,
+          7.6
+        ],
+        "volume_mm3": 0.012149999999999741
+      }
+    ],
+    "reaction_fractions": [
+      0.2417345183870428,
+      0.3041654000361909,
+      0.16120686276331347,
+      0.2809129683739798,
+      0.38355005601469483,
+      0.24184476264797522
+    ],
+    "wrench_residual": 4.002966042486721e-16,
+    "all_compressive": true,
+    "scope": "native infinitesimal contacts/frictionless ideal, not physical strength"
+  },
+  "existing_root": [
+    {
+      "station": 0,
+      "hand": "original",
+      "guards": {
+        "insert_positive_guard": {
+          "owner": "side",
+          "existing_mask_missing_mm3": 0,
+          "optimistic_full_height_45_missing_mm3": 0
+        },
+        "roof_guard": {
+          "owner": "side",
+          "existing_mask_missing_mm3": 3.002451821666447,
+          "optimistic_full_height_45_missing_mm3": 1.1417898233868466,
+          "missing_bbox_mm": [
+            0.04999989999015436,
+            1.3610174055229396,
+            -0.5364412605424361,
+            3.9510967243791453,
+            18.499999898148072,
+            19.811017405526663
+          ],
+          "necessary_45_return_z_sample_max": 23.308456533982554,
+          "native_section_witness": [
+            {
+              "z": 10.262358946188765,
+              "x_min": 0.7742474173813312,
+              "required_return_z": 13.538111528807434
+            },
+            {
+              "z": 10.764919917732865,
+              "x_min": 0.04999989999999627,
+              "required_return_z": 14.76492001773287
+            },
+            {
+              "z": 11.267480889276964,
+              "x_min": 0.04999989999999582,
+              "required_return_z": 15.267480989276969
+            },
+            {
+              "z": 11.770041860821063,
+              "x_min": 0.04999989999999849,
+              "required_return_z": 15.770041960821064
+            },
+            {
+              "z": 12.272602832365163,
+              "x_min": 0.049999899999999375,
+              "required_return_z": 16.272602932365164
+            },
+            {
+              "z": 12.775163803909262,
+              "x_min": 0.0499998999999996,
+              "required_return_z": 16.775163903909263
+            },
+            {
+              "z": 13.277724775453361,
+              "x_min": 0.04999989999999971,
+              "required_return_z": 17.277724875453362
+            },
+            {
+              "z": 13.78028574699746,
+              "x_min": 0.049999899999988606,
+              "required_return_z": 17.780285846997472
+            },
+            {
+              "z": 14.28284671854156,
+              "x_min": 0.04999989999998983,
+              "required_return_z": 18.28284681854157
+            },
+            {
+              "z": 14.785407690085659,
+              "x_min": 0.049999899999997155,
+              "required_return_z": 18.785407790085664
+            },
+            {
+              "z": 15.287968661629758,
+              "x_min": 0.04999989999999427,
+              "required_return_z": 19.287968761629763
+            },
+            {
+              "z": 15.790529633173858,
+              "x_min": 0.0499999,
+              "required_return_z": 19.790529733173855
+            },
+            {
+              "z": 16.293090604717957,
+              "x_min": 0.0499999,
+              "required_return_z": 20.293090704717955
+            },
+            {
+              "z": 16.795651576262056,
+              "x_min": 0.0499999,
+              "required_return_z": 20.795651676262054
+            },
+            {
+              "z": 17.298212547806155,
+              "x_min": 0.04999989999999915,
+              "required_return_z": 21.298212647806157
+            },
+            {
+              "z": 17.800773519350255,
+              "x_min": 0.04999989999999915,
+              "required_return_z": 21.800773619350256
+            },
+            {
+              "z": 18.303334490894354,
+              "x_min": 0.04999989999999915,
+              "required_return_z": 22.303334590894355
+            },
+            {
+              "z": 18.805895462438453,
+              "x_min": 0.04999989999999915,
+              "required_return_z": 22.805895562438455
+            },
+            {
+              "z": 19.308456433982553,
+              "x_min": 0.049999899999999486,
+              "required_return_z": 23.308456533982554
+            }
+          ]
+        },
+        "bearing_positive_guard": {
+          "owner": "center",
+          "existing_mask_missing_mm3": 0,
+          "optimistic_full_height_45_missing_mm3": "not tested center against optimistic root"
+        }
+      }
+    },
+    {
+      "station": 1,
+      "hand": "reflected-Y",
+      "guards": {
+        "insert_positive_guard": {
+          "owner": "side",
+          "existing_mask_missing_mm3": 0,
+          "optimistic_full_height_45_missing_mm3": 0
+        },
+        "roof_guard": {
+          "owner": "side",
+          "existing_mask_missing_mm3": 3.0024518216650575,
+          "optimistic_full_height_45_missing_mm3": 1.1417898233868446,
+          "missing_bbox_mm": [
+            0.04999989998742753,
+            1.3610174055219835,
+            -3.9510967243792643,
+            0.5364412605425374,
+            18.499999898147802,
+            19.811017405526666
+          ],
+          "necessary_45_return_z_sample_max": 23.308456533982554,
+          "native_section_witness": [
+            {
+              "z": 10.262358946188765,
+              "x_min": 0.7742474173813313,
+              "required_return_z": 13.538111528807434
+            },
+            {
+              "z": 10.764919917732865,
+              "x_min": 0.049999899999994046,
+              "required_return_z": 14.76492001773287
+            },
+            {
+              "z": 11.267480889276964,
+              "x_min": 0.049999899999994935,
+              "required_return_z": 15.267480989276969
+            },
+            {
+              "z": 11.770041860821063,
+              "x_min": 0.04999989999999649,
+              "required_return_z": 15.770041960821066
+            },
+            {
+              "z": 12.272602832365163,
+              "x_min": 0.0499999,
+              "required_return_z": 16.27260293236516
+            },
+            {
+              "z": 12.775163803909262,
+              "x_min": 0.04999989999999982,
+              "required_return_z": 16.775163903909263
+            },
+            {
+              "z": 13.277724775453361,
+              "x_min": 0.049999899999999375,
+              "required_return_z": 17.277724875453362
+            },
+            {
+              "z": 13.78028574699746,
+              "x_min": 0.04999989999999238,
+              "required_return_z": 17.78028584699747
+            },
+            {
+              "z": 14.28284671854156,
+              "x_min": 0.04999989999999005,
+              "required_return_z": 18.28284681854157
+            },
+            {
+              "z": 14.785407690085659,
+              "x_min": 0.049999899999994935,
+              "required_return_z": 18.785407790085664
+            },
+            {
+              "z": 15.287968661629758,
+              "x_min": 0.04999989999999893,
+              "required_return_z": 19.28796876162976
+            },
+            {
+              "z": 15.790529633173858,
+              "x_min": 0.0499999,
+              "required_return_z": 19.790529733173855
+            },
+            {
+              "z": 16.293090604717957,
+              "x_min": 0.0499999,
+              "required_return_z": 20.293090704717955
+            },
+            {
+              "z": 16.795651576262056,
+              "x_min": 0.0499999,
+              "required_return_z": 20.795651676262054
+            },
+            {
+              "z": 17.298212547806155,
+              "x_min": 0.04999989999999915,
+              "required_return_z": 21.298212647806157
+            },
+            {
+              "z": 17.800773519350255,
+              "x_min": 0.04999989999999915,
+              "required_return_z": 21.800773619350256
+            },
+            {
+              "z": 18.303334490894354,
+              "x_min": 0.04999989999999915,
+              "required_return_z": 22.303334590894355
+            },
+            {
+              "z": 18.805895462438453,
+              "x_min": 0.049999899999999264,
+              "required_return_z": 22.805895562438455
+            },
+            {
+              "z": 19.308456433982553,
+              "x_min": 0.049999899999999375,
+              "required_return_z": 23.308456533982554
+            }
+          ]
+        },
+        "bearing_positive_guard": {
+          "owner": "center",
+          "existing_mask_missing_mm3": 0,
+          "optimistic_full_height_45_missing_mm3": "not tested center against optimistic root"
+        }
+      }
+    }
+  ],
+  "secondary_Y_float": "not attempted: conceptual upper root still fails at least one positive guard; preserve fixed physical source geometry",
+  "full_root_adoption": false
+}

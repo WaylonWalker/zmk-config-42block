@@ -1,0 +1,34 @@
+corner edges 8
+outer socket 1
+native socket junction fillets 1
+upper seat 2
+peg_left 1
+peg_right 1
+contact_a 1
+contact_b 1
+center_annulus 1
+left contact pad 1
+right contact pad 1
+wire exit 1
+native lower reinforcing loft 1
+native tapered upper gusset 1
+rail ellipse (original feature chronology) 1
+SETBACK 54.699 15.31 side_positive stock 0.0 hits {'center-regular-U0-0.8wall': 0.39706982898514864}
+SETBACK 54.699 15.31 center_positive stock 0.0 hits {}
+SETBACK 54.699 15.31 insert_positive_guard stock 0.0 hits {}
+SETBACK 54.699 15.31 bearing_positive_guard stock 0.0 hits {}
+SETBACK 54.699 15.31 roof_guard stock 0.0 hits {}
+SETBACK 54.699 15.31 center_receiver_cut stock void may open to underside; not positive stock guard hits {'center-regular-U0-0.8wall': 1.6253900317121324}
+SETBACK 54.699 15.31 access_cut stock void may open to underside; not positive stock guard hits {'center-battery-reserved': 504.18543733864846}
+SETBACK 54.699 15.31 shaft_cut stock void may open to underside; not positive stock guard hits {}
+SETBACK 54.699 15.31 insert_pilot_cut stock void may open to underside; not positive stock guard hits {'center-battery-reserved': 73.01141311952865}
+SETBACK 52.733 34.02 side_positive stock 0.0 hits {'center-regular-U1-0.8wall': 0.39706982898523313}
+SETBACK 52.733 34.02 center_positive stock 0.0 hits {}
+SETBACK 52.733 34.02 insert_positive_guard stock 0.0 hits {}
+SETBACK 52.733 34.02 bearing_positive_guard stock 0.0 hits {}
+SETBACK 52.733 34.02 roof_guard stock 0.0 hits {}
+SETBACK 52.733 34.02 center_receiver_cut stock void may open to underside; not positive stock guard hits {'center-regular-U1-0.8wall': 1.6253900317123633}
+SETBACK 52.733 34.02 access_cut stock void may open to underside; not positive stock guard hits {'center-regular-U0-0.8wall': 39.111002635936174, 'center-battery-reserved': 788.794222627794}
+SETBACK 52.733 34.02 shaft_cut stock void may open to underside; not positive stock guard hits {}
+SETBACK 52.733 34.02 insert_pilot_cut stock void may open to underside; not positive stock guard hits {'center-regular-U0-0.8wall': 9.546426577537343, 'center-battery-reserved': 192.60134960754039}
+COMPLETE 2

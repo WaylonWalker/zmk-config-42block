@@ -1,0 +1,79 @@
+{
+  "archive_name": "TMK-Macro9-first-pilot-pinned-replay-FAIL-CLOSED.zip",
+  "archive_sha256": "f47eea0c038ee0cfc6e17462b5ac2d7f97b2ba24ae2ab85ee2957e138450d2ad",
+  "files": [
+    {
+      "bytes": 3716,
+      "original_manifest_listed": true,
+      "original_member": "prospective-replay/actual-first-pilot-prospective-review.json",
+      "original_sha256": "29149ef93b43b3279f32f118a45060f8a8c5efc2cecc0be758dbe24ea598c554",
+      "redaction": null,
+      "relative_path": "prospective-replay/actual-first-pilot-prospective-review.json",
+      "staged_sha256": "29149ef93b43b3279f32f118a45060f8a8c5efc2cecc0be758dbe24ea598c554"
+    },
+    {
+      "bytes": 1479,
+      "original_manifest_listed": false,
+      "original_member": "REPLAY-STATUS.md",
+      "original_sha256": "d71b445a0a74a063c93fa96d857c3fae75e500deb333f0b44dc39bbce58b9c4a",
+      "redaction": null,
+      "relative_path": "REPLAY-STATUS.md",
+      "staged_sha256": "d71b445a0a74a063c93fa96d857c3fae75e500deb333f0b44dc39bbce58b9c4a"
+    },
+    {
+      "bytes": 12,
+      "original_manifest_listed": false,
+      "original_member": "prospective-replay-stdout.log",
+      "original_sha256": "eababece75ea3bf1540f200aa0980a2c8324dc7c066da4638675d31106f0eee3",
+      "redaction": null,
+      "relative_path": "prospective-replay-stdout.log",
+      "staged_sha256": "eababece75ea3bf1540f200aa0980a2c8324dc7c066da4638675d31106f0eee3"
+    },
+    {
+      "bytes": 1915,
+      "original_manifest_listed": false,
+      "original_member": "replay-input-verification.log",
+      "original_sha256": "541401e36f74b0c81848fc3749af539fe1c8a3e955fc96aa8d02b2c3c8e26d15",
+      "redaction": null,
+      "relative_path": "replay-input-verification.log",
+      "staged_sha256": "541401e36f74b0c81848fc3749af539fe1c8a3e955fc96aa8d02b2c3c8e26d15"
+    },
+    {
+      "bytes": 251,
+      "original_manifest_listed": false,
+      "original_member": "replay-actual-SHA256SUMS",
+      "original_sha256": "6d4ae676727cd118608b587891374f0a51447d4509375fe6441f6e450abda854",
+      "redaction": null,
+      "relative_path": "ORIGINAL-archive-SHA256SUMS.txt",
+      "staged_sha256": "6d4ae676727cd118608b587891374f0a51447d4509375fe6441f6e450abda854"
+    },
+    {
+      "bytes": 3538,
+      "original_manifest_listed": false,
+      "original_member": "captured/capture-manifest.json",
+      "original_sha256": "ed61a46d91bea8b1d7b0a9794c4955dbba951c0fd51e792bc53de565004730c7",
+      "redaction": null,
+      "relative_path": "captured/capture-manifest.json",
+      "staged_sha256": "ed61a46d91bea8b1d7b0a9794c4955dbba951c0fd51e792bc53de565004730c7"
+    },
+    {
+      "bytes": 3445,
+      "original_manifest_listed": false,
+      "original_member": "captured/capture-log.json",
+      "original_sha256": "eb8c3d39c3c8259c833009c155003f06434869624fab512bd875abeea114fc34",
+      "redaction": null,
+      "relative_path": "captured/capture-log.json",
+      "staged_sha256": "eb8c3d39c3c8259c833009c155003f06434869624fab512bd875abeea114fc34"
+    }
+  ],
+  "omitted_native_binary": [
+    {
+      "bytes": 15842884,
+      "relative_path": "prospective-replay/candidate-reload-PRINT-RAW-REVIEW.stl",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "63613cfbc36f7fdffc69250f6c2c1c557b598a1320682017a33a33f43822f84d"
+    }
+  ],
+  "original_manifest_verified_count": 2,
+  "scope": "prospective immutable Macro9 replay FAIL CLOSED; no candidate adoption"
+}

@@ -1,0 +1,37 @@
+corner edges 8
+outer socket 1
+native socket junction fillets 1
+upper seat 2
+peg_left 1
+peg_right 1
+contact_a 1
+contact_b 1
+center_annulus 1
+left contact pad 1
+right contact pad 1
+wire exit 1
+native lower reinforcing loft 1
+native tapered upper gusset 1
+rail ellipse (original feature chronology) 1
+SOURCE SLAB 2097.983755256969 4 [{'name': 'center-U0', 'tool_common_mm3': 115.05880484304716, 'removed_mm3': 115.05880500476405}, {'name': 'right-row0', 'tool_common_mm3': 6.165733493414048, 'removed_mm3': 6.165733583548899}, {'name': 'center-U1', 'tool_common_mm3': 44.15286924896863, 'removed_mm3': 44.1528692740053}, {'name': 'right-row1', 'tool_common_mm3': 6.16573349341401, 'removed_mm3': 6.1657335249919925}, {'name': 'center-thumb-U', 'tool_common_mm3': 133.4589436229262, 'removed_mm3': 133.4589433508736}, {'name': 'right-thumb-col-0', 'tool_common_mm3': 0.8295518322974756, 'removed_mm3': 0.8295500247249947}, {'name': 'right-key4-native-negative', 'tool_common_mm3': 25.14113842439426, 'removed_mm3': 25.141139102603574}, {'name': 'right-key10-native-negative', 'tool_common_mm3': 35.93162268580603, 'removed_mm3': 26.146713160234412}, {'name': 'right-key16-native-negative', 'tool_common_mm3': 21.2867675889306, 'removed_mm3': 11.436199677035802}]
+CONTACT Z [{'axis': 'Z', 'area': 1.2599999999999734, 'center': [-2.999999999999999, -5.25, 4.6], 'bounds': [-3.3499999999999996, -2.65, -6.15, -4.35, 4.595, 4.6], 'volume': 0.0062999999999998665}, {'axis': 'Z', 'area': 1.2599999999999734, 'center': [-2.999999999999999, 5.25, 4.6000000000000005], 'bounds': [-3.3499999999999996, -2.65, 4.35, 6.15, 4.595, 4.6], 'volume': 0.0062999999999998665}, {'axis': 'Z', 'area': 0.7000000000001094, 'center': [-7.900000000000001, -4.8500000000000005, 9.500000000000002], 'bounds': [-8.25, -7.55, -5.35, -4.35, 9.495, 9.5], 'volume': 0.0035000000000005474}]
+CONTACT X [{'axis': 'X', 'area': 2.7899999999999996, 'center': [0.05, -8.399999999999999, 9.4], 'bounds': [0.045, 0.05, -8.85, -7.95, 7.8500000000000005, 10.950000000000001], 'volume': 0.013949999999999999}, {'axis': 'X', 'area': 2.790000000000001, 'center': [0.05, 8.399999999999999, 9.4], 'bounds': [0.045, 0.05, 7.949999999999999, 8.850000000000001, 7.8500000000000005, 10.950000000000001], 'volume': 0.013950000000000004}]
+CONTACT Y [{'axis': 'Y', 'area': 2.429999999999948, 'center': [-1.3249999999999995, -7.449999999999998, 6.699999999999999], 'bounds': [-2.0, -0.6499999999999999, -7.455, -7.45, 5.8, 7.6], 'volume': 0.012149999999999741}]
+CONTACT COUNTS {'X': 2, 'Y': 1, 'Z': 3}
+WRENCH 6 [0.2417345183870428, 0.3041654000361909, 0.16120686276331347, 0.2809129683739798, 0.38355005601469483, 0.24184476264797522] 4.002966042486721e-16 True
+STATION LOSSES {'station': 0, 'positive_auxiliary_removed_mm3': 0.3970698275762525, 'receiver_cutter_excluded_mm3': 1.1629600073904929, 'protected_contact_guide_hardware_loss_mm3': {'datum-0-Z': 0.0, 'datum-1-Z': 0.0, 'datum-2-Z': 0.0, 'datum-3-X': 0.0, 'datum-4-X': 0.0, 'datum-5-Y': 0.0, 'whole-guide': 0.0, 'insert_positive_guard': 0.0, 'bearing_positive_guard': 0.0, 'roof_guard': 0.0}, 'protected_contact_guide_hardware_receiver_change_mm3': {'datum-0-Z': 0.0, 'datum-1-Z': 0.0, 'datum-2-Z': 0.0, 'datum-3-X': 0.0, 'datum-4-X': 0.0, 'datum-5-Y': 0.0, 'whole-guide': 0.0, 'insert_positive_guard': 0.0, 'bearing_positive_guard': 0.0, 'roof_guard': 0.0}, 'relieved_positive_solids': 1, 'receiver_solids': 1}
+STATION LOSSES {'station': 1, 'positive_auxiliary_removed_mm3': 0.3970698275747946, 'receiver_cutter_excluded_mm3': 1.1629600068306079, 'protected_contact_guide_hardware_loss_mm3': {'datum-0-Z': 0.0, 'datum-1-Z': 0.0, 'datum-2-Z': 0.0, 'datum-3-X': 0.0, 'datum-4-X': 0.0, 'datum-5-Y': 0.0, 'whole-guide': 0.0, 'insert_positive_guard': 0.0, 'bearing_positive_guard': 0.0, 'roof_guard': 0.0}, 'protected_contact_guide_hardware_receiver_change_mm3': {'datum-0-Z': 0.0, 'datum-1-Z': 0.0, 'datum-2-Z': 0.0, 'datum-3-X': 0.0, 'datum-4-X': 0.0, 'datum-5-Y': 0.0, 'whole-guide': 0.0, 'insert_positive_guard': 0.0, 'bearing_positive_guard': 0.0, 'roof_guard': 0.0}, 'relieved_positive_solids': 1, 'receiver_solids': 1}
+WALL EXACT {'name': 'U0-radius1.8', 'center_directional_wall_mm3': [0, 0], 'side_directional_wall_mm3': [0, 0], 'source_guard_union_volume_mm3': 190.56377338795377, 'new_guard_union_volume_mm3': 0.0}
+WALL EXACT {'name': 'U1-radius1.8', 'center_directional_wall_mm3': [0, 0], 'side_directional_wall_mm3': [0, 0], 'source_guard_union_volume_mm3': 73.12727962530107, 'new_guard_union_volume_mm3': 0.0}
+ROUTES {'center-U0': 0.0, 'right-row0': 0.0, 'center-U1': 0.0, 'right-row1': 0.0, 'center-U2': 0.0, 'right-row2': 0.0, 'center-thumb-U': 0.0}
+Traceback (most recent call last):
+  File "<local-proof-dir>/wall_root.py", line 184, in <module>
+    rep['union_changes']={'original_mm3':vol(original_union),'new_mm3':vol(new_union),'added_outside_source_unsplit_material_mm3':vol(minus(new_union,src,'source union outside known material'))}
+                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<local-proof-dir>/wall_root.py", line 44, in minus
+    q=checked(cut(a,b).clean(),label)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<local-proof-dir>/wall_root.py", line 34, in checked
+    if not q.isValid()or(one and len(q.Solids())!=1):raise RuntimeError((what,'invalid native result',len(q.Solids())))
+                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: ('source union outside known material', 'invalid native result', 2)

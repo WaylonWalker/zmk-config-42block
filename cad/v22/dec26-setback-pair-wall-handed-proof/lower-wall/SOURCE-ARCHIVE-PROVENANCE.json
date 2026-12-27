@@ -1,0 +1,238 @@
+{
+  "archive_name": "TMK-setback-native-U-wall-local-proof.zip",
+  "archive_sha256": "9d8f9067a6118196e200c4ba70e19b133a4d8b45afbb03fe8fd6d82200338cb1",
+  "files": [
+    {
+      "bytes": 3495,
+      "original_manifest_listed": true,
+      "original_member": "independent_wall_check.py",
+      "original_sha256": "86c84d5296457b524b7b2ef1a04411d26ff66be4b612fed5d0b70e9546110816",
+      "redaction": null,
+      "relative_path": "independent_wall_check.py",
+      "staged_sha256": "86c84d5296457b524b7b2ef1a04411d26ff66be4b612fed5d0b70e9546110816"
+    },
+    {
+      "bytes": 2203,
+      "original_manifest_listed": true,
+      "original_member": "independent.log",
+      "original_sha256": "90a08607db0aa17db7ef95608159f95aec7818d38e92fd5ddf041bfeced9b442",
+      "redaction": null,
+      "relative_path": "independent.log",
+      "staged_sha256": "90a08607db0aa17db7ef95608159f95aec7818d38e92fd5ddf041bfeced9b442"
+    },
+    {
+      "bytes": 5667,
+      "original_manifest_listed": true,
+      "original_member": "run.log",
+      "original_sha256": "93ed119c71fb6961b7f27fab771790b669e4ac55081d316e6ffebff301e942da",
+      "redaction": "local traceback path prefix only",
+      "relative_path": "run.log",
+      "staged_sha256": "b2881ecbcbbf2215800fb44b9f69b8ad8c7989c49bfdda7cacaddb4b17f2cf26"
+    },
+    {
+      "bytes": 6176,
+      "original_manifest_listed": true,
+      "original_member": "union_root_check.py",
+      "original_sha256": "66bc0fb16937f0a504155488d17000eff90a3a2b8719a3b12c1d88c0b88fafe7",
+      "redaction": null,
+      "relative_path": "union_root_check.py",
+      "staged_sha256": "66bc0fb16937f0a504155488d17000eff90a3a2b8719a3b12c1d88c0b88fafe7"
+    },
+    {
+      "bytes": 4935,
+      "original_manifest_listed": true,
+      "original_member": "README.md",
+      "original_sha256": "1017f07034e2310c9f813e6f476d75ad9a2d9836dead5bdc6fb895ce68405f88",
+      "redaction": null,
+      "relative_path": "README.md",
+      "staged_sha256": "1017f07034e2310c9f813e6f476d75ad9a2d9836dead5bdc6fb895ce68405f88"
+    },
+    {
+      "bytes": 2763,
+      "original_manifest_listed": true,
+      "original_member": "union-root.log",
+      "original_sha256": "5d0349048c046a5d2244ed07931138adda26c03ae710b4f8bcfbd961dc200392",
+      "redaction": null,
+      "relative_path": "union-root.log",
+      "staged_sha256": "5d0349048c046a5d2244ed07931138adda26c03ae710b4f8bcfbd961dc200392"
+    },
+    {
+      "bytes": 3054,
+      "original_manifest_listed": false,
+      "original_member": "SHA256SUMS",
+      "original_sha256": "aca0fcccd60daa54ef99a15b62e3b1047dd68d8edde6ff51d4239cd6cfdd11ca",
+      "redaction": null,
+      "relative_path": "ORIGINAL-archive-SHA256SUMS.txt",
+      "staged_sha256": "aca0fcccd60daa54ef99a15b62e3b1047dd68d8edde6ff51d4239cd6cfdd11ca"
+    },
+    {
+      "bytes": 13659,
+      "original_manifest_listed": true,
+      "original_member": "wall_root.py",
+      "original_sha256": "fec75e630b0e1cc1fa78d7846b2f0de24eea7e90abb45c7e5d20cddf116531c0",
+      "redaction": null,
+      "relative_path": "wall_root.py",
+      "staged_sha256": "fec75e630b0e1cc1fa78d7846b2f0de24eea7e90abb45c7e5d20cddf116531c0"
+    },
+    {
+      "bytes": 946,
+      "original_manifest_listed": true,
+      "original_member": "guard-owner.log",
+      "original_sha256": "91a162922d66aed8b5bba803b9a470fed07d66da861e896d1db5adca2d425e62",
+      "redaction": null,
+      "relative_path": "guard-owner.log",
+      "staged_sha256": "91a162922d66aed8b5bba803b9a470fed07d66da861e896d1db5adca2d425e62"
+    },
+    {
+      "bytes": 5835,
+      "original_manifest_listed": true,
+      "original_member": "proof/wall-root-audit.json",
+      "original_sha256": "375da77f4d1f87caae746fe3d1066056038a52c73a2b1802b9b1014b813d8138",
+      "redaction": null,
+      "relative_path": "proof/wall-root-audit.json",
+      "staged_sha256": "375da77f4d1f87caae746fe3d1066056038a52c73a2b1802b9b1014b813d8138"
+    },
+    {
+      "bytes": 5220,
+      "original_manifest_listed": true,
+      "original_member": "proof/independent-per-solid-wall.json",
+      "original_sha256": "7cf96302eae4e341423bdab6000feb760fbd3f044a8f040759c6a6838f9be334",
+      "redaction": null,
+      "relative_path": "proof/independent-per-solid-wall.json",
+      "staged_sha256": "7cf96302eae4e341423bdab6000feb760fbd3f044a8f040759c6a6838f9be334"
+    },
+    {
+      "bytes": 4057,
+      "original_manifest_listed": true,
+      "original_member": "proof/union-root-proof.json",
+      "original_sha256": "61d61c9db6dacd2172bff81778e94418bd90ae8dcc22b6e3c5bf3f59e464b114",
+      "redaction": null,
+      "relative_path": "proof/union-root-proof.json",
+      "staged_sha256": "61d61c9db6dacd2172bff81778e94418bd90ae8dcc22b6e3c5bf3f59e464b114"
+    },
+    {
+      "bytes": 1384,
+      "original_manifest_listed": true,
+      "original_member": "proof/correct-owner-upper-guard.json",
+      "original_sha256": "965310a383d55c54bdf37b47052423ea241320c4ad8afc07c25402df678d5465",
+      "redaction": null,
+      "relative_path": "proof/correct-owner-upper-guard.json",
+      "staged_sha256": "965310a383d55c54bdf37b47052423ea241320c4ad8afc07c25402df678d5465"
+    },
+    {
+      "bytes": 2637,
+      "original_manifest_listed": true,
+      "original_member": "owner_guard_compare.py",
+      "original_sha256": "e488c28a52519c4c2d450055f732c10f15b06e4ef035fe9ec535e40918c0230d",
+      "redaction": null,
+      "relative_path": "owner_guard_compare.py",
+      "staged_sha256": "e488c28a52519c4c2d450055f732c10f15b06e4ef035fe9ec535e40918c0230d"
+    }
+  ],
+  "omitted_native_binary": [
+    {
+      "bytes": 40653,
+      "relative_path": "proof/U1-radius1.8-center-original-wall.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "d514041c7021c21695372edf16ec5ae6d0e542b5d6173ce4fe46186d1a728a9f"
+    },
+    {
+      "bytes": 38538,
+      "relative_path": "proof/independent-actual-floor-net-gain.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "d6543908a8bb7a2e63a3d8c0407ac6509e3cc1f50051644d665f9518e3403257"
+    },
+    {
+      "bytes": 40143,
+      "relative_path": "proof/U0-radius1.8-center-original-wall.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "eab16d077c21338b15416ac849113adb855063760a053b66179461e3eb3160c7"
+    },
+    {
+      "bytes": 711345,
+      "relative_path": "proof/source-local-unsplit-floor.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "669fdbe53bf1a77dde622a480e7d13f42188f477d55c227fda0eb4cf604393c6"
+    },
+    {
+      "bytes": 25725,
+      "relative_path": "proof/prospective-45deg-root-center-transfer-mask.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "3d1905bb59aaffd27ff849a4a5ef79175f068e1f5b94a51efb98904f156b8387"
+    },
+    {
+      "bytes": 49476,
+      "relative_path": "proof/station0-receiver-wall-excluded-floor.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "0edeca14b30a9d07e26e5d68add3df383c29c1819073e854bfbe1a9615a23ed8"
+    },
+    {
+      "bytes": 180302,
+      "relative_path": "proof/independent-actual-floor-net-loss.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "0d7fbf0bbe1c30b5e510cde7263fbb54ee0ea981c8396552a6c8935c961a0dac"
+    },
+    {
+      "bytes": 27248,
+      "relative_path": "proof/station1-aux-relieved-positive-floor.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "4261db54799b02bf6aa8327a88bc952dbde0d5e2effef03eac044e3a3dfeae6e"
+    },
+    {
+      "bytes": 767941,
+      "relative_path": "proof/side-floor-revised-LOCAL.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "01d9ac44649c67395a2f301e5847bca7b91eb8887b64d6c75e40c2213961a8fd"
+    },
+    {
+      "bytes": 21641,
+      "relative_path": "proof/original-U1-guard-local.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "3df09a46b87fd81341869715402c41b92b41980abb5b9a8f48ccd17bf684173b"
+    },
+    {
+      "bytes": 174704,
+      "relative_path": "proof/center-floor-revised-LOCAL.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "70f776510d7f26b0099221422910214fa5ee7760b0947f5662aab7f8254060ff"
+    },
+    {
+      "bytes": 69317,
+      "relative_path": "proof/source-original-center-floor.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "c97c43e32a6fd5b9ad20617c03938fe8ebe6bca49062828412f4c65f977644c7"
+    },
+    {
+      "bytes": 27079,
+      "relative_path": "proof/station0-aux-relieved-positive-floor.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "e5157c01e8946454053ebf9948d225a64e7caad6a70f89d30e7a88147150b358"
+    },
+    {
+      "bytes": 49664,
+      "relative_path": "proof/station1-receiver-wall-excluded-floor.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "887b386c6daac158c3ba2341cc757dfed034f6f74ba767651c42f234a889139e"
+    },
+    {
+      "bytes": 25771,
+      "relative_path": "proof/prospective-45deg-root-positive-mask.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "17ba860a88ea233f801a1b59634f8bd85a08cbab095f3cc44ba119e58f4e541b"
+    },
+    {
+      "bytes": 685591,
+      "relative_path": "proof/source-original-side-floor.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "92ec49f458ab7498067b92af6a1bbd1fdf2ce46c432a12026e2105734f0818ca"
+    },
+    {
+      "bytes": 21649,
+      "relative_path": "proof/original-U0-guard-local.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "39c742140890325a76be6f6f41ca8b2c1f9664ee6c507b0ef06af908c21ea51d"
+    }
+  ],
+  "original_manifest_verified_count": 30,
+  "scope": "actual bounded lower-floor wall preservation proof; original failed compound Boolean and rejected upper root retained"
+}

@@ -1,0 +1,214 @@
+{
+  "archive_name": "TMK-handed-native-mirror-roof-hip-proof.zip",
+  "archive_sha256": "617b189d6c4f5b024083268e82263c1f72f23b2f4664025e89eb86da5c15d9d9",
+  "files": [
+    {
+      "bytes": 4081,
+      "original_manifest_listed": true,
+      "original_member": "roof_hip_diagnostic.py",
+      "original_sha256": "5df77d1d14b61f45853ba46d7e36a211001a694db3083e92982f39d607da0785",
+      "redaction": null,
+      "relative_path": "roof_hip_diagnostic.py",
+      "staged_sha256": "5df77d1d14b61f45853ba46d7e36a211001a694db3083e92982f39d607da0785"
+    },
+    {
+      "bytes": 5535,
+      "original_manifest_listed": true,
+      "original_member": "run.log",
+      "original_sha256": "a50fe4b4461d02c0beefa6576d2c015a599beb8c6f99f44b2ebf0f1a3e7fa7ba",
+      "redaction": null,
+      "relative_path": "run.log",
+      "staged_sha256": "a50fe4b4461d02c0beefa6576d2c015a599beb8c6f99f44b2ebf0f1a3e7fa7ba"
+    },
+    {
+      "bytes": 3543,
+      "original_manifest_listed": true,
+      "original_member": "README.md",
+      "original_sha256": "b6090ce83b693258f10d205a5ccf81c9ab398281b1706f86b884589274694aab",
+      "redaction": null,
+      "relative_path": "README.md",
+      "staged_sha256": "b6090ce83b693258f10d205a5ccf81c9ab398281b1706f86b884589274694aab"
+    },
+    {
+      "bytes": 9542,
+      "original_manifest_listed": true,
+      "original_member": "handed.py",
+      "original_sha256": "e863aa031bff7a23a06bf1ca374333f795779d20d1cc80d200f14e723e4ecb09",
+      "redaction": null,
+      "relative_path": "handed.py",
+      "staged_sha256": "e863aa031bff7a23a06bf1ca374333f795779d20d1cc80d200f14e723e4ecb09"
+    },
+    {
+      "bytes": 2996,
+      "original_manifest_listed": false,
+      "original_member": "SHA256SUMS",
+      "original_sha256": "85159c7cf0658fd7686724d8d6cbb9adca20360a9ed9a78d55674b60fe898ab7",
+      "redaction": null,
+      "relative_path": "ORIGINAL-archive-SHA256SUMS.txt",
+      "staged_sha256": "85159c7cf0658fd7686724d8d6cbb9adca20360a9ed9a78d55674b60fe898ab7"
+    },
+    {
+      "bytes": 5671,
+      "original_manifest_listed": true,
+      "original_member": "proof/45-roof-hip-diagnostic.json",
+      "original_sha256": "90a01b6a0336f48e2fcf9cb55f41dc2f89a47eee376943f5769ba2dc886b7092",
+      "redaction": null,
+      "relative_path": "proof/45-roof-hip-diagnostic.json",
+      "staged_sha256": "90a01b6a0336f48e2fcf9cb55f41dc2f89a47eee376943f5769ba2dc886b7092"
+    },
+    {
+      "bytes": 16505,
+      "original_manifest_listed": true,
+      "original_member": "proof/handed-root-audit.json",
+      "original_sha256": "3c3e56f6685c50303f668945fb2bcde713a086a894141a5052b3a091ca87817f",
+      "redaction": null,
+      "relative_path": "proof/handed-root-audit.json",
+      "staged_sha256": "3c3e56f6685c50303f668945fb2bcde713a086a894141a5052b3a091ca87817f"
+    },
+    {
+      "bytes": 3745,
+      "original_manifest_listed": true,
+      "original_member": "hip.log",
+      "original_sha256": "2c8c515f2a07bddc57fcfc4a53ec05c75ad53b1f2f5d7ef81873ee4148d67680",
+      "redaction": null,
+      "relative_path": "hip.log",
+      "staged_sha256": "2c8c515f2a07bddc57fcfc4a53ec05c75ad53b1f2f5d7ef81873ee4148d67680"
+    }
+  ],
+  "omitted_native_binary": [
+    {
+      "bytes": 12874,
+      "relative_path": "proof/station-0-concept-45-Y-hip.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "e9516b55c2e27dde384fc07c627083d62da18aa8d65c5f58748293d293ce961c"
+    },
+    {
+      "bytes": 34461,
+      "relative_path": "proof/station-1-roof-support-requiring-root.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "42f87319cba78bc9d13eb50c0de3c46a3992d90970091cd2eba3ed546fa8f73c"
+    },
+    {
+      "bytes": 189884,
+      "relative_path": "proof/reflected-center-before-hole.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "bac017a0f938f3f4412971c7a759921f2db315a110a6a3c886639ff030b3c949"
+    },
+    {
+      "bytes": 33208,
+      "relative_path": "proof/reflected-center_positive.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "7d2e3151ec77edb460f54c6f9eb249f71fda97f1cf787d6e5e1834eb653f3784"
+    },
+    {
+      "bytes": 35759,
+      "relative_path": "proof/station-1-roof_guard-existing-root-missing.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "9a0ef3e287ad27348ab995d91614a3d51aa2185834d4ace5ddff66ee7935ed2e"
+    },
+    {
+      "bytes": 33394,
+      "relative_path": "proof/station-0-roof-support-requiring-root.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "8011842db413f3f1b21bdc44c734ed2179fab20b4ccd2c894beda38a570380fe"
+    },
+    {
+      "bytes": 93143,
+      "relative_path": "proof/reflected-side-before-hole.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "7179f01f4b44a015467178db1e907a57656b9aeba7436f99643df9613cbbda47"
+    },
+    {
+      "bytes": 34481,
+      "relative_path": "proof/station-0-roof_guard-existing-root-missing.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "027ef808670913a8f63edef75c9dba0417b4340e93d56672d5d274f5db71193f"
+    },
+    {
+      "bytes": 7382,
+      "relative_path": "proof/reflected-bearing_positive_guard.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "301d66e8eb80ed4af13d08830d9f50573808503ee9089ed4b3af8e1a1f089d5c"
+    },
+    {
+      "bytes": 12880,
+      "relative_path": "proof/station-1-concept-45-Y-hip.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "55b6b039545093a27d4f3c06f6d530b1a45f6ffc267af00a0e9a6d91d39bf4e2"
+    },
+    {
+      "bytes": 111746,
+      "relative_path": "proof/reflected-side-local-drilled-witness.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "4bba925c434f4a3513a5367eb9143f8e6a5a0505cb98d4fa79b5bcdc92825734"
+    },
+    {
+      "bytes": 146424,
+      "relative_path": "proof/reflected-center_receiver_cut.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "0041c7988f507f6ce531eba62c881bb946628ef15f00d36c880e668b6cc578a3"
+    },
+    {
+      "bytes": 7445,
+      "relative_path": "proof/reflected-access_cut.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "76d9dc529b5057a29da101d3911f8fec77bdce5f87664b29a20c3cfe942db2e8"
+    },
+    {
+      "bytes": 12917,
+      "relative_path": "proof/reflected-screw_positive.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "212aa763638666661b84bf5c39d9a8ed4564d334b5b2afab6e7160848b0447bb"
+    },
+    {
+      "bytes": 7562,
+      "relative_path": "proof/reflected-insert_positive_guard.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "26e95642e02de0882dfad5924d339c045fa683b233075383b6732b12dd3b9138"
+    },
+    {
+      "bytes": 79018,
+      "relative_path": "proof/reflected-side_positive.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "5851692551e7dda13dfa271f403f59f98bef5bc18a48d206c2572f706de11257"
+    },
+    {
+      "bytes": 203147,
+      "relative_path": "proof/reflected-center-local-drilled-witness.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "ca7a8200ce7fc26edf023b80f67e8c3ddad4fb4d0fb3de75b610dd1041ae6c1e"
+    },
+    {
+      "bytes": 7553,
+      "relative_path": "proof/reflected-driver_access.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "4261f7006c19f3cee94393b111fbc781cb9f67cf0199c89d30157bddd1c39641"
+    },
+    {
+      "bytes": 7548,
+      "relative_path": "proof/reflected-insert_tool_access.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "66e3f6fac7e9c5f541fbc88c109dcef91e818929fbc4862f2a9f93600a8b6702"
+    },
+    {
+      "bytes": 18289,
+      "relative_path": "proof/reflected-insert_pilot_cut.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "fa83c9debb48ae73977b00cca5d65e3cfd37932849c87ea7afe26b0ce5ab588c"
+    },
+    {
+      "bytes": 7530,
+      "relative_path": "proof/reflected-shaft_cut.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "a7b7c596caa00dcc346502898626c61547cb9be8478fd06e862733bcfebd9fcb"
+    },
+    {
+      "bytes": 12699,
+      "relative_path": "proof/reflected-roof_guard.step",
+      "scope": "native witness withheld from GitHub source-only checkpoint",
+      "sha256": "89e96938041a3173630486a9efb7c0b8302b2c99ecf3ac419be1ff0ef8d6dae0"
+    }
+  ],
+  "original_manifest_verified_count": 29,
+  "scope": "full local native mirror proof passes; upper root and Y-hip strict geometric layer-growth fail"
+}
