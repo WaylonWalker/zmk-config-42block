@@ -1,0 +1,53 @@
+{
+  "source_commit": "292068269377e65fe2867020d0273df28f8c79d2",
+  "design": "canonical joined Porta John 42",
+  "part": "right",
+  "scope": "full",
+  "lower_keys_per_side": 21,
+  "source_only": true,
+  "routing_stage": "regular and stacked thumb",
+  "status": "native engineering proof, NOT manufacturing release",
+  "limitations": "wire routing, controller, fasteners, covers, physical printing and fit not fully integrated; topology is not an exhaustive self-intersection test",
+  "artifacts": [
+    {
+      "name": "right-cut-proof.json",
+      "bytes": 7925,
+      "sha256": "8195e0d48a13ef72fcc2a9e0e4727044b11c061a46e6f6ac87ce661c041e87f6"
+    },
+    {
+      "name": "right-markers.json",
+      "bytes": 3863,
+      "sha256": "18e415dddfc553c88051661a3e75faf9adef93176dec91dc12a9eb3b368a1175"
+    },
+    {
+      "name": "right-raw-mesh.json",
+      "bytes": 430,
+      "sha256": "1cd977cebe598b8d8b379139453ee780ec210527ef8e31866ef04d4176de3545"
+    },
+    {
+      "name": "right-regular-routing-proof.json",
+      "bytes": 9267,
+      "sha256": "4bc05f0d57328b993bd9fe0f51cccaa8f81807f8ca6e7bbe1a40b66d084f3b5d"
+    },
+    {
+      "name": "right-rim-proof.json",
+      "bytes": 664,
+      "sha256": "f617393fb94a2722c4d0baa1f42222ac43eb5312a8a54aec184a28434a71560c"
+    },
+    {
+      "name": "right-thumb-routing-proof.json",
+      "bytes": 1784,
+      "sha256": "0d317e5f75899b0776bef44aefe6b381920d29bd4731aefc4b367d7ab1849c35"
+    },
+    {
+      "name": "right.step",
+      "bytes": 23755886,
+      "sha256": "c5aee37ff1d8109c72629686725941f23be5d1ed965ab6067850cd4296acc64d"
+    },
+    {
+      "name": "right.stl",
+      "bytes": 37881184,
+      "sha256": "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad"
+    }
+  ]
+}

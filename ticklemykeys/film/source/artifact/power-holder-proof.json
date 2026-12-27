@@ -1,0 +1,356 @@
+{
+  "status": "NATIVE HOLDER AND TRACTION ACTUATOR + DIMENSIONED SWITCH ENVELOPE; physical part not confirmed",
+  "holder": {
+    "body_w": 12,
+    "body_h": 6,
+    "body_r": 1,
+    "body_depth": 12,
+    "flange_w": 16,
+    "flange_h": 10,
+    "flange_r": 3,
+    "flange_thickness": 1,
+    "flange_chamfer": 0.5,
+    "shoulder_depth": 2,
+    "shoulder_chamfer": 1.5,
+    "slot_w": 5,
+    "slot_h": 2.5,
+    "recess_w": 12,
+    "recess_h": 7,
+    "recess_depth": 3,
+    "recess_chamfer": 0.5,
+    "capture_w": 9.2,
+    "capture_h": 4.4,
+    "capture_start": 4,
+    "capture_depth": 3.5,
+    "rear_w": 8.8,
+    "rear_h": 4.1,
+    "rear_start": 5.5,
+    "rear_draft": 3,
+    "pocket_r": 0.2
+  },
+  "switch_placeholder": {
+    "width": 8.5,
+    "height": 4.2,
+    "depth": 3.5,
+    "front_z": 4.1,
+    "stem_width": 1.25,
+    "stem_length": 3,
+    "pin_pitch": 2.54,
+    "pin_width": 0.6,
+    "pin_length": 3,
+    "travel_half": 1
+  },
+  "grip": {
+    "width": 8,
+    "height": 6,
+    "blank_depth": 5,
+    "socket_nominal": 1.25,
+    "socket_allowance": 0.1,
+    "socket_depth": 2,
+    "grip_base_local_z": 2.9,
+    "relief_offset": 1.1,
+    "relief_radius": 0.5
+  },
+  "world_datum_mm": [
+    0,
+    -48,
+    6
+  ],
+  "holder_outside_native_cutter_mm3": 0.0,
+  "holder_center_overlap_mm3": 0.0,
+  "travel_half_mm": 1,
+  "stem_nominal_engagement_mm": 1.8000000000000003,
+  "travel_samples": [
+    {
+      "x_mm": -1,
+      "holder_body": 0.0,
+      "holder_stem": 0.0,
+      "holder_grip": 0.0,
+      "grip_stem": 0.0,
+      "grip_body": 0.0,
+      "holder_pins": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_center_grip": 0.0,
+      "actual_center_body": 0.0,
+      "actual_center_stem": 0.0
+    },
+    {
+      "x_mm": -0.75,
+      "holder_body": 0.0,
+      "holder_stem": 0.0,
+      "holder_grip": 0.0,
+      "grip_stem": 0.0,
+      "grip_body": 0.0,
+      "holder_pins": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_center_grip": 0.0,
+      "actual_center_body": 0.0,
+      "actual_center_stem": 0.0
+    },
+    {
+      "x_mm": -0.5,
+      "holder_body": 0.0,
+      "holder_stem": 0.0,
+      "holder_grip": 0.0,
+      "grip_stem": 0.0,
+      "grip_body": 0.0,
+      "holder_pins": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_center_grip": 0.0,
+      "actual_center_body": 0.0,
+      "actual_center_stem": 0.0
+    },
+    {
+      "x_mm": -0.25,
+      "holder_body": 0.0,
+      "holder_stem": 0.0,
+      "holder_grip": 0.0,
+      "grip_stem": 0.0,
+      "grip_body": 0.0,
+      "holder_pins": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_center_grip": 0.0,
+      "actual_center_body": 0.0,
+      "actual_center_stem": 0.0
+    },
+    {
+      "x_mm": 0,
+      "holder_body": 0.0,
+      "holder_stem": 0.0,
+      "holder_grip": 0.0,
+      "grip_stem": 0.0,
+      "grip_body": 0.0,
+      "holder_pins": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_center_grip": 0.0,
+      "actual_center_body": 0.0,
+      "actual_center_stem": 0.0
+    },
+    {
+      "x_mm": 0.25,
+      "holder_body": 0.0,
+      "holder_stem": 0.0,
+      "holder_grip": 0.0,
+      "grip_stem": 0.0,
+      "grip_body": 0.0,
+      "holder_pins": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_center_grip": 0.0,
+      "actual_center_body": 0.0,
+      "actual_center_stem": 0.0
+    },
+    {
+      "x_mm": 0.5,
+      "holder_body": 0.0,
+      "holder_stem": 0.0,
+      "holder_grip": 0.0,
+      "grip_stem": 0.0,
+      "grip_body": 0.0,
+      "holder_pins": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_center_grip": 0.0,
+      "actual_center_body": 0.0,
+      "actual_center_stem": 0.0
+    },
+    {
+      "x_mm": 0.75,
+      "holder_body": 0.0,
+      "holder_stem": 0.0,
+      "holder_grip": 0.0,
+      "grip_stem": 0.0,
+      "grip_body": 0.0,
+      "holder_pins": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_center_grip": 0.0,
+      "actual_center_body": 0.0,
+      "actual_center_stem": 0.0
+    },
+    {
+      "x_mm": 1,
+      "holder_body": 0.0,
+      "holder_stem": 0.0,
+      "holder_grip": 0.0,
+      "grip_stem": 0.0,
+      "grip_body": 0.0,
+      "holder_pins": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "actual_center_grip": 0.0,
+      "actual_center_body": 0.0,
+      "actual_center_stem": 0.0
+    }
+  ],
+  "holder_axial_insertion_samples": [
+    {
+      "local_axial_offset_mm": -14,
+      "overlap_mm3": 0.0
+    },
+    {
+      "local_axial_offset_mm": -12,
+      "overlap_mm3": 0.0
+    },
+    {
+      "local_axial_offset_mm": -10,
+      "overlap_mm3": 0.0
+    },
+    {
+      "local_axial_offset_mm": -8,
+      "overlap_mm3": 0.0
+    },
+    {
+      "local_axial_offset_mm": -6,
+      "overlap_mm3": 0.0
+    },
+    {
+      "local_axial_offset_mm": -4,
+      "overlap_mm3": 0.0
+    },
+    {
+      "local_axial_offset_mm": -2,
+      "overlap_mm3": 0.0
+    },
+    {
+      "local_axial_offset_mm": -1,
+      "overlap_mm3": 0.0
+    },
+    {
+      "local_axial_offset_mm": 0,
+      "overlap_mm3": 0.0
+    }
+  ],
+  "switch_rear_insertion_samples": [
+    {
+      "offset_mm": 10,
+      "holder_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "offset_mm": 8,
+      "holder_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "offset_mm": 6,
+      "holder_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "offset_mm": 4,
+      "holder_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "offset_mm": 3,
+      "holder_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "offset_mm": 2,
+      "holder_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "offset_mm": 1,
+      "holder_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "offset_mm": 0,
+      "holder_overlap_mm3": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "holder_raw_mesh": {
+    "triangles": 7284,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 522.40833252506,
+    "topology_pass": true
+  },
+  "grip_raw_mesh": {
+    "triangles": 67658,
+    "degenerate": 0,
+    "boundary_edges": 0,
+    "nonmanifold_edges": 0,
+    "winding_conflict_edges": 0,
+    "connected_components": 1,
+    "mesh_signed_volume_mm3": 98.17268684667543,
+    "topology_pass": true
+  },
+  "limitations": [
+    "No exact positive original holder STEP; source-native dimensions and feature reconstruction, exact edge assignments not all confirmed",
+    "Purchased switch dimensions and travel unknown; envelope only, pin pitch and length illustrative from old review",
+    "No verified retention force, physical insertion, electrical behavior or actual printer fit",
+    "Square grip socket nominal1.25 with intentional +.1 total clearance; source grooves reconstructed using mirrored 180deg pattern, not claimed exact",
+    "No M4 fastener appears in original holder source; source-style holder fit/retention not certified"
+  ]
+}

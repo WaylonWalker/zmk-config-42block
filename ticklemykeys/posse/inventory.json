@@ -1,0 +1,1900 @@
+{
+  "generated_at": "2026-12-27T01:27:13Z",
+  "purpose": "TickleMyKeys media inventory. Every media item is linked to a Dropper URL and its POSSE post.",
+  "counts": {
+    "items": 109,
+    "twitter_posts": 47,
+    "twitter_posts_with_media": 36,
+    "twitter_media": 39,
+    "twitter_unique_dropper_uploads": 37,
+    "waylonwalker_pages": 62,
+    "waylonwalker_media": 76,
+    "unique_dropper_urls": 108
+  },
+  "items": [
+    {
+      "source": "twitter",
+      "id": "1815744911590731816",
+      "url": "https://x.com/XTicklemykeys/status/1815744911590731816",
+      "posted_at": "Tue Jul 23 13:44:56 +0000 2024",
+      "text": "tickling keys",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-07-23-1815744911590731816.md",
+      "media": []
+    },
+    {
+      "source": "twitter",
+      "id": "1816485927776129209",
+      "url": "https://x.com/XTicklemykeys/status/1816485927776129209",
+      "posted_at": "Thu Jul 25 14:49:28 +0000 2024",
+      "text": ". @1337keyboards has the cleanest builds, now even cusom cables!",
+      "post_kind": "quote",
+      "posse_post": "posts/twitter/2024-07-25-1816485927776129209.md",
+      "media": []
+    },
+    {
+      "source": "twitter",
+      "id": "1816486800661107118",
+      "url": "https://x.com/XTicklemykeys/status/1816486800661107118",
+      "posted_at": "Thu Jul 25 14:52:56 +0000 2024",
+      "text": "Beautiful Walnut plates on these @1337keyboards",
+      "post_kind": "quote",
+      "posse_post": "posts/twitter/2024-07-25-1816486800661107118.md",
+      "media": []
+    },
+    {
+      "source": "twitter",
+      "id": "1816992135394263319",
+      "url": "https://x.com/XTicklemykeys/status/1816992135394263319",
+      "posted_at": "Sat Jul 27 00:20:57 +0000 2024",
+      "text": "Our order process is more like getting a high end tattoo, we want your story, what inspires you, how you plan to use your keeb, and what we can to to make it exactly what you need.",
+      "post_kind": "quote",
+      "posse_post": "posts/twitter/2024-07-27-1816992135394263319.md",
+      "media": []
+    },
+    {
+      "source": "twitter",
+      "id": "1817216801698120172",
+      "url": "https://x.com/XTicklemykeys/status/1817216801698120172",
+      "posted_at": "Sat Jul 27 15:13:42 +0000 2024",
+      "text": "Is it bad to teach your kids to type on a 40% split ergo board?",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-07-27-1817216801698120172.md",
+      "media": []
+    },
+    {
+      "source": "twitter",
+      "id": "1817946097093878119",
+      "url": "https://x.com/XTicklemykeys/status/1817946097093878119",
+      "posted_at": "Mon Jul 29 15:31:40 +0000 2024",
+      "text": "slinging 40%",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-07-29-1817946097093878119.md",
+      "media": []
+    },
+    {
+      "source": "twitter",
+      "id": "1824233326380720282",
+      "url": "https://x.com/XTicklemykeys/status/1824233326380720282",
+      "posted_at": "Thu Aug 15 23:54:52 +0000 2024",
+      "text": "Working on 3d printing design for threaded inserts in mechanical keyboards",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-08-15-1824233326380720282.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GVD6h3lWsAASx2g.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/a5a5acf4-5669-482d-a95a-7427ec44d16f.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1829558180310897052",
+      "url": "https://x.com/XTicklemykeys/status/1829558180310897052",
+      "posted_at": "Fri Aug 30 16:33:56 +0000 2024",
+      "text": "New build on the printer",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-08-30-1829558180310897052.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GWPld_WXUAEw4iW.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/1702cd82-7f5d-4338-a437-4f763fddd31d.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1829678237351571873",
+      "url": "https://x.com/XTicklemykeys/status/1829678237351571873",
+      "posted_at": "Sat Aug 31 00:31:00 +0000 2024",
+      "text": "We are getting low",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-08-31-1829678237351571873.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GWRSqSHXEAAWWUg.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/e0cfe27b-7868-4074-bc2e-cbf6b25f4621.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1829678407892025391",
+      "url": "https://x.com/XTicklemykeys/status/1829678407892025391",
+      "posted_at": "Sat Aug 31 00:31:40 +0000 2024",
+      "text": "Halfway there, so cool to see the traces form in a new design",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-08-31-1829678407892025391.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GWRS0K4XQAAnRPP.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/1702cd82-7f5d-4338-a437-4f763fddd31d.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1829685410655527062",
+      "url": "https://x.com/XTicklemykeys/status/1829685410655527062",
+      "posted_at": "Sat Aug 31 00:59:30 +0000 2024",
+      "text": "All the pieces of the latest build are coming together.",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-08-31-1829685410655527062.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://video.twimg.com/ext_tw_video/1829685387700076544/pu/vid/avc1/720x1280/X6ad3WT4JKOXDcCX.mp4?tag=12",
+          "dropper_url": "https://dropper.waylonwalker.com/file/cb833c28-a824-4a9b-84a6-3f3bd2865f06.mp4",
+          "hosted_on": "dropper",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1829685387700076544/pu/img/g9t1skVHx7yYVDo1.jpg"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1829981390600917498",
+      "url": "https://x.com/XTicklemykeys/status/1829981390600917498",
+      "posted_at": "Sat Aug 31 20:35:37 +0000 2024",
+      "text": "Going USB out the right on this build",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-08-31-1829981390600917498.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GWVmYGDXQAASL6z.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/6f54a6f1-84d3-4fa8-bc04-ef16442f9d96.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1832072141593883081",
+      "url": "https://x.com/XTicklemykeys/status/1832072141593883081",
+      "posted_at": "Fri Sep 06 15:03:31 +0000 2024",
+      "text": "I have arrived",
+      "post_kind": "quote",
+      "posse_post": "posts/twitter/2024-09-06-1832072141593883081.md",
+      "media": []
+    },
+    {
+      "source": "twitter",
+      "id": "1837113085431042486",
+      "url": "https://x.com/XTicklemykeys/status/1837113085431042486",
+      "posted_at": "Fri Sep 20 12:54:26 +0000 2024",
+      "text": "This new build has to be my favorite",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-09-20-1837113085431042486.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GX68W4NXgAAbMjX.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/1b0089fd-2835-4414-97b4-104e268029de.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1837204622123094376",
+      "url": "https://x.com/XTicklemykeys/status/1837204622123094376",
+      "posted_at": "Fri Sep 20 18:58:10 +0000 2024",
+      "text": "Hot swap anyone",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-09-20-1837204622123094376.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GX8P3hUWIAEkX3o.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/1f2b6fa4-72e5-407e-ae5d-32f816b42006.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1837475101484126590",
+      "url": "https://x.com/XTicklemykeys/status/1837475101484126590",
+      "posted_at": "Sat Sep 21 12:52:57 +0000 2024",
+      "text": "Small iterations on hot swap socket designs",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-09-21-1837475101484126590.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GYAF3hYXIAARBHd.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/8ce2b396-8338-4769-88c7-b617225eca79.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1837546488974463324",
+      "url": "https://x.com/XTicklemykeys/status/1837546488974463324",
+      "posted_at": "Sat Sep 21 17:36:37 +0000 2024",
+      "text": "Hot swappin",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-09-21-1837546488974463324.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://video.twimg.com/ext_tw_video/1837546470548926465/pu/vid/avc1/720x1280/_Kmlzo539rB26AV-.mp4?tag=12",
+          "dropper_url": "https://dropper.waylonwalker.com/file/edb0c9ca-28da-452c-91d7-4eecbf15ba93.mp4",
+          "hosted_on": "dropper",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1837546470548926465/pu/img/hbLOMSk4hNdk2LOM.jpg"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1837635903344595458",
+      "url": "https://x.com/XTicklemykeys/status/1837635903344595458",
+      "posted_at": "Sat Sep 21 23:31:55 +0000 2024",
+      "text": "First try at traces like this",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-09-21-1837635903344595458.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://video.twimg.com/ext_tw_video/1837635823212044288/pu/vid/avc1/984x720/G6-PHxrq15c4zZit.mp4?tag=12",
+          "dropper_url": "https://dropper.waylonwalker.com/file/06a2a818-0340-4552-a4cd-743f6ef8ed94.mp4",
+          "hosted_on": "dropper",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1837635823212044288/pu/img/G45r5fcXsiE7wYMH.jpg"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1837667569605468212",
+      "url": "https://x.com/XTicklemykeys/status/1837667569605468212",
+      "posted_at": "Sun Sep 22 01:37:45 +0000 2024",
+      "text": "Neat comparison without the sidewalls to protect the keys from being knocked around in bags",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-09-22-1837667569605468212.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GYC06mkWMAAxpn7.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/b68d7504-2508-4871-8a4c-024c719ca078.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1838385575679709521",
+      "url": "https://x.com/XTicklemykeys/status/1838385575679709521",
+      "posted_at": "Tue Sep 24 01:10:51 +0000 2024",
+      "text": "new hotswap build",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-09-24-1838385575679709521.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GYNB3nFXUAAPnyN.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/ab6482a9-0bcf-4bad-aa9a-10110ef8e62d.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GYNB4pRWgAA26WK.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/3d6e3980-aabe-4bad-a054-9231eb04a195.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1840104423508312273",
+      "url": "https://x.com/XTicklemykeys/status/1840104423508312273",
+      "posted_at": "Sat Sep 28 19:00:56 +0000 2024",
+      "text": "working on a new model.\n\n* seams less visible \n* hotswap\n* more room for build",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-09-28-1840104423508312273.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GYlc6wKW8AAc9tE.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/6fa47490-18b1-479a-9b60-273f9ee4df47.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1840116387114561914",
+      "url": "https://x.com/XTicklemykeys/status/1840116387114561914",
+      "posted_at": "Sat Sep 28 19:48:29 +0000 2024",
+      "text": "Trying out homing keys",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-09-28-1840116387114561914.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GYloGWjWwAA8amS.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/3713f37d-614e-42de-8ed3-3e23baf8fa48.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1841265272373514553",
+      "url": "https://x.com/XTicklemykeys/status/1841265272373514553",
+      "posted_at": "Tue Oct 01 23:53:44 +0000 2024",
+      "text": "I solemnly swear I am up to no good",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-10-01-1841265272373514553.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GY18uIXXMAAVKUq.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/96c923b1-cca0-4d88-9d7c-ea68d467a413.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1841646323939864871",
+      "url": "https://x.com/XTicklemykeys/status/1841646323939864871",
+      "posted_at": "Thu Oct 03 01:07:54 +0000 2024",
+      "text": "New cap of my own design",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-10-03-1841646323939864871.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GY7XgBGWUAE0WJk.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/74d1813a-4b34-4df8-a705-c4e1c54ad205.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1841648029255754002",
+      "url": "https://x.com/XTicklemykeys/status/1841648029255754002",
+      "posted_at": "Thu Oct 03 01:14:40 +0000 2024",
+      "text": "Look between q and e on your keyboard",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-10-03-1841648029255754002.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GY7ZH2bXMAA_trU.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/c4324f59-1bb9-43a8-8031-fb6462528256.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1841857741763080311",
+      "url": "https://x.com/XTicklemykeys/status/1841857741763080311",
+      "posted_at": "Thu Oct 03 15:08:00 +0000 2024",
+      "text": "Owning the model gives so much more control.  8/9 came off the bed perfectly, no elephant foot, I've never been able to print more than one simultaneously.\n\nhttps://x.com/XTicklemykeys/status/1841646323939864871",
+      "post_kind": "quote",
+      "posse_post": "posts/twitter/2024-10-03-1841857741763080311.md",
+      "media": []
+    },
+    {
+      "source": "twitter",
+      "id": "1841860763960377732",
+      "url": "https://x.com/XTicklemykeys/status/1841860763960377732",
+      "posted_at": "Thu Oct 03 15:20:00 +0000 2024",
+      "text": "Full size MX caps, printing flawlessly with minimal cleanup required.",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-10-03-1841860763960377732.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GY-amogWEAE9iLy.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/ca3f637b-13ba-4501-af9a-eb388b993b30.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1841968740079915465",
+      "url": "https://x.com/XTicklemykeys/status/1841968740079915465",
+      "posted_at": "Thu Oct 03 22:29:04 +0000 2024",
+      "text": "Third plate of 9/9, getting this down!",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-10-03-1841968740079915465.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GY_8zt6WIAA0Z5H.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/ca3f637b-13ba-4501-af9a-eb388b993b30.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1842371879304077414",
+      "url": "https://x.com/XTicklemykeys/status/1842371879304077414",
+      "posted_at": "Sat Oct 05 01:11:00 +0000 2024",
+      "text": "I'm a big fan of the right to repair, hot swap goes a long ways into making keyboards much more repairable from the average user without any special tools\n\nhttps://x.com/XTicklemykeys/status/1837546488974463324",
+      "post_kind": "quote",
+      "posse_post": "posts/twitter/2024-10-05-1842371879304077414.md",
+      "media": []
+    },
+    {
+      "source": "twitter",
+      "id": "1843458791486173372",
+      "url": "https://x.com/XTicklemykeys/status/1843458791486173372",
+      "posted_at": "Tue Oct 08 01:10:00 +0000 2024",
+      "text": "It's crazy how short these builds are, this picture really gives it justice.\n\nhttps://x.com/XTicklemykeys/status/1837667569605468212",
+      "post_kind": "quote",
+      "posse_post": "posts/twitter/2024-10-08-1843458791486173372.md",
+      "media": []
+    },
+    {
+      "source": "twitter",
+      "id": "1846591659846300122",
+      "url": "https://x.com/XTicklemykeys/status/1846591659846300122",
+      "posted_at": "Wed Oct 16 16:38:54 +0000 2024",
+      "text": "Running some test prints for some low profile hot swaps",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-10-16-1846591659846300122.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GaBpVC6W4AAlgQg.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/cc4113f0-b23f-42e4-9cf1-9b9c2e6320e6.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1847666486246015000",
+      "url": "https://x.com/XTicklemykeys/status/1847666486246015000",
+      "posted_at": "Sat Oct 19 15:49:52 +0000 2024",
+      "text": "plop it and rock it, porta john low profile is ready for you to give it the business.",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-10-19-1847666486246015000.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://video.twimg.com/ext_tw_video/1847666296399310849/pu/vid/avc1/404x718/9qp_lxi5_RSka07O.mp4?tag=12",
+          "dropper_url": "https://dropper.waylonwalker.com/file/71344c58-f90b-4358-8d99-42c3928b9b1a.mp4",
+          "hosted_on": "dropper",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1847666296399310849/pu/img/JUJIPnLOMsBH-KE6.jpg"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1847683115453403465",
+      "url": "https://x.com/XTicklemykeys/status/1847683115453403465",
+      "posted_at": "Sat Oct 19 16:55:57 +0000 2024",
+      "text": "Looks kinda familiar",
+      "post_kind": "quote",
+      "posse_post": "posts/twitter/2024-10-19-1847683115453403465.md",
+      "media": []
+    },
+    {
+      "source": "twitter",
+      "id": "1848180133271581144",
+      "url": "https://x.com/XTicklemykeys/status/1848180133271581144",
+      "posted_at": "Mon Oct 21 01:50:55 +0000 2024",
+      "text": "new blue cap vibe",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-10-21-1848180133271581144.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://video.twimg.com/ext_tw_video/1848180078510735361/pu/vid/avc1/404x718/znc6aJjpJIZdJgBC.mp4?tag=12",
+          "dropper_url": "https://dropper.waylonwalker.com/file/85e9947f-64c6-4081-bd70-ba297f3a961b.mp4",
+          "hosted_on": "dropper",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1848180078510735361/pu/img/oc1C9ARC654PhO6G.jpg"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1850340342593171780",
+      "url": "https://x.com/XTicklemykeys/status/1850340342593171780",
+      "posted_at": "Sun Oct 27 00:54:49 +0000 2024",
+      "text": "Digging the pop of pink",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-10-27-1850340342593171780.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/Ga26vHcXQAA_yiz.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/974159c6-6d99-45b2-bad8-9cab92816bb5.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1850361138791195069",
+      "url": "https://x.com/XTicklemykeys/status/1850361138791195069",
+      "posted_at": "Sun Oct 27 02:17:28 +0000 2024",
+      "text": "Porta john got some pink caps",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-10-27-1850361138791195069.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://video.twimg.com/ext_tw_video/1850361114120335360/pu/vid/avc1/720x1280/yWzA9qhaO94jOfw3.mp4?tag=12",
+          "dropper_url": "https://dropper.waylonwalker.com/file/72866b47-e039-4eb6-89e6-af3f1a310dca.mp4",
+          "hosted_on": "dropper",
+          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/1850361114120335360/pu/img/H4Xx5H9OX-y2ZiDr.jpg"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1860870425967771767",
+      "url": "https://x.com/XTicklemykeys/status/1860870425967771767",
+      "posted_at": "Mon Nov 25 02:17:37 +0000 2024",
+      "text": "legend.... wait for it",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-11-25-1860870425967771767.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GdMjwCpW4AAoM3a.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/b78c8e73-abb0-4878-b4da-464549ede04c.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1861047333573612016",
+      "url": "https://x.com/XTicklemykeys/status/1861047333573612016",
+      "posted_at": "Mon Nov 25 14:00:35 +0000 2024",
+      "text": "Hot off the press",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-11-25-1861047333573612016.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GdPEr-aWUAERQ4u.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/740e6dbb-72e4-485a-a5ba-5456fde4d42a.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1861062746122424543",
+      "url": "https://x.com/XTicklemykeys/status/1861062746122424543",
+      "posted_at": "Mon Nov 25 15:01:50 +0000 2024",
+      "text": "",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-11-25-1861062746122424543.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GdPStH8WwAAjtAo.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/e944f7aa-9aea-4ede-bb92-6fe8b36be231.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1861182219928150219",
+      "url": "https://x.com/XTicklemykeys/status/1861182219928150219",
+      "posted_at": "Mon Nov 25 22:56:34 +0000 2024",
+      "text": "36 keys in",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2024-11-25-1861182219928150219.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GdQ_WLtWwAAR32v.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/e202fced-3e53-47ce-8200-a6f379071a7f.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1874264346379108374",
+      "url": "https://x.com/XTicklemykeys/status/1874264346379108374",
+      "posted_at": "Wed Jan 01 01:20:16 +0000 2025",
+      "text": "White caps feel so classy",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2025-01-01-1874264346379108374.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GgK5fXDW4AADj8t.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/4858843f-82f0-429e-b45c-ae8b4c6e9be8.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GgK5fYLXIAAGvfe.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/a5f45352-2b8c-4f68-afb9-e51b459f4dc8.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1914405358841258310",
+      "url": "https://x.com/XTicklemykeys/status/1914405358841258310",
+      "posted_at": "Mon Apr 21 19:46:20 +0000 2025",
+      "text": "Getting Back into some some modeling.  Any Guesses?",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2025-04-21-1914405358841258310.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GpFVh0pXQAAXUUs.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/4a338a1f-3042-424a-9d9b-9398eb5acd6e.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1921611279203971207",
+      "url": "https://x.com/XTicklemykeys/status/1921611279203971207",
+      "posted_at": "Sun May 11 17:00:05 +0000 2025",
+      "text": "Trying a new cap raft, lets see how it goes",
+      "post_kind": "original",
+      "posse_post": "posts/twitter/2025-05-11-1921611279203971207.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GqrvRojWsAE-ETb.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/18a59884-bf44-4f63-b099-b74fe353ce31.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GqrvRoIW4AAca2C.jpg?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/24d8a665-52bc-463d-9494-12697278f7a7.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1840163188169416988",
+      "url": "https://x.com/XTicklemykeys/status/1840163188169416988",
+      "posted_at": "Sat Sep 28 22:54:27 +0000 2024",
+      "text": "@ENiKS_CZ looks like a perfect setup",
+      "post_kind": "reply",
+      "posse_post": "posts/twitter/2024-09-28-1840163188169416988.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GYmSmeGXUAAxVW-.png?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/21316463-d705-4852-aa9f-00d49c9c8e20.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1840161466940276741",
+      "url": "https://x.com/XTicklemykeys/status/1840161466940276741",
+      "posted_at": "Sat Sep 28 22:47:36 +0000 2024",
+      "text": "@EPICfranky Not a thing",
+      "post_kind": "reply",
+      "posse_post": "posts/twitter/2024-09-28-1840161466940276741.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GYmREDaWQAAYFeH.png?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/11b75f2e-5c9e-48f8-9d9a-f3b224092202.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1840160958934597652",
+      "url": "https://x.com/XTicklemykeys/status/1840160958934597652",
+      "posted_at": "Sat Sep 28 22:45:35 +0000 2024",
+      "text": "@NotionAouab Nothing at all",
+      "post_kind": "reply",
+      "posse_post": "posts/twitter/2024-09-28-1840160958934597652.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GYmQepwXAAAr4Tc.png?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/7d7167ce-4bb1-46e9-9c21-732f34a981a8.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "twitter",
+      "id": "1840144342285009161",
+      "url": "https://x.com/XTicklemykeys/status/1840144342285009161",
+      "posted_at": "Sat Sep 28 21:39:34 +0000 2024",
+      "text": "@rohan_2502 An ergonomic keyboard",
+      "post_kind": "reply",
+      "posse_post": "posts/twitter/2024-09-28-1840144342285009161.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://pbs.twimg.com/media/GYmBbkuW8AALx4M.png?name=orig",
+          "dropper_url": "https://dropper.waylonwalker.com/file/e926bdaf-7776-4117-a814-63b9f5f6faef.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-new-corne-glowing-purple",
+      "url": "https://waylonwalker.com/shots/new-corne-glowing-purple/",
+      "posted_on": "2021-06-23",
+      "title": "New Black Corne with purple glow",
+      "caption": "These kaihl browns, loving them. This is going to be a trip to get used to, I thought typing on a column stagger layout would be hard to get used to, nope, its the symbols, that 4th layer is hard to get rid of.",
+      "posse_post": "posts/waylonwalker/shots-new-corne-glowing-purple.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/0ac13714-bbf4-4dd3-b7e0-c575a4590560.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/0ac13714-bbf4-4dd3-b7e0-c575a4590560.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-corne-keebmaker-palm-rest",
+      "url": "https://waylonwalker.com/shots/corne-keebmaker-palm-rest/",
+      "posted_on": "2023-12-14",
+      "title": "Keebmaker Corne on Leather Palm Rest",
+      "caption": "This leather-topped palm rest was the final home for my keebmaker Corne, perfectly positioning the mouse right in the middle for optimal ergonomics.",
+      "posse_post": "posts/waylonwalker/shots-corne-keebmaker-palm-rest.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/569e5358-57aa-48dc-babe-7ace148ce549.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/569e5358-57aa-48dc-babe-7ace148ce549.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-portajohn-first-test",
+      "url": "https://waylonwalker.com/shots/portajohn-first-test/",
+      "posted_on": "2024-07-13",
+      "title": "Laying down the first test print of a portajohn on a laptop",
+      "caption": "A setup featuring an open laptop running Ubuntu next to a detached, custom mechanical keyboard.",
+      "posse_post": "posts/waylonwalker/shots-portajohn-first-test.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/6b27b8d3-c1d4-4d73-8148-b9b675c8c16d.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/6b27b8d3-c1d4-4d73-8148-b9b675c8c16d.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-portajohn1-wiring",
+      "url": "https://waylonwalker.com/shots/portajohn1-wiring/",
+      "posted_on": "2024-07-13",
+      "title": "Laying some wire in PortaJohn 1",
+      "caption": "Close-up view of a barebones custom mechanical keyboard plate and PCB.",
+      "posse_post": "posts/waylonwalker/shots-portajohn1-wiring.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/8eda5039-3ce5-4929-b104-cff9ee30255d.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/8eda5039-3ce5-4929-b104-cff9ee30255d.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-portajohn-monoblock-keyboard-design",
+      "url": "https://waylonwalker.com/shots/portajohn-monoblock-keyboard-design/",
+      "posted_on": "2024-07-15",
+      "title": "The Portajohn Monoblock Keyboard Design",
+      "caption": "Check out the Portajohn! This custom 42-key monoblock was my first full keyboard build, designed to plop on a laptop, while still exposing the trackpad and able to flip over and toss in a backpack.",
+      "posse_post": "posts/waylonwalker/shots-portajohn-monoblock-keyboard-design.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/0b692cb6-1969-4286-a2ab-8cf4b3a65d77.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/0b692cb6-1969-4286-a2ab-8cf4b3a65d77.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "knock-and-sweep",
+      "url": "https://waylonwalker.com/knock-and-sweep/",
+      "posted_on": "2024-08-03",
+      "title": "Printing 42 keys at once",
+      "caption": "I'm working on creating some gcode to create a whole set of key caps in one print, it is getting tedious to print them one at a time, and my past experience with my printer proves that printing a bunch of separate pieces increases the chances of failure.",
+      "posse_post": "posts/waylonwalker/knock-and-sweep.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/26a0eaf3-fbee-4570-80a7-0c14debf2017.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/26a0eaf3-fbee-4570-80a7-0c14debf2017.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/03dcb61b-79d7-43ab-a1ac-f9503b7b921e.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/03dcb61b-79d7-43ab-a1ac-f9503b7b921e.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/066c28a9-bfd6-4214-83e0-54d2e93e94c9.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/066c28a9-bfd6-4214-83e0-54d2e93e94c9.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/7dacc55a-666f-4592-bc3b-cb46324227f8.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/7dacc55a-666f-4592-bc3b-cb46324227f8.mp4",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "new-caps-for-porta-john",
+      "url": "https://waylonwalker.com/new-caps-for-porta-john/",
+      "posted_on": "2024-08-05",
+      "title": "New-caps-for-porta-john",
+      "caption": "Today I dropped some new caps in the porta-john. I need to do a bunch of posts on zmk and my journey building the porta-john, I've been rocking it for at least two weeks now pretty solid and I am absolutely loving it.",
+      "posse_post": "posts/waylonwalker/new-caps-for-porta-john.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/46c218f4-911c-4083-8ec1-8fe6ae11eb0a.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/46c218f4-911c-4083-8ec1-8fe6ae11eb0a.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/7d2ab237-26dc-42b9-9594-9ee044755bbc.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/7d2ab237-26dc-42b9-9594-9ee044755bbc.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/903ae2e9-411c-4686-bd28-fa0de8571360.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/903ae2e9-411c-4686-bd28-fa0de8571360.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-portajohn2-on-portajohn1",
+      "url": "https://waylonwalker.com/shots/portajohn2-on-portajohn1/",
+      "posted_on": "2024-09-30",
+      "title": "Modular Input Device on Wood",
+      "caption": "Comparing the thickness of the low profile portajohn2 to the portajohn1",
+      "posse_post": "posts/waylonwalker/shots-portajohn2-on-portajohn1.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/c4f56c25-4528-4c07-b492-85ca73e28f58.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/c4f56c25-4528-4c07-b492-85ca73e28f58.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-my-first-printed-keycaps",
+      "url": "https://waylonwalker.com/shots/my-first-printed-keycaps/",
+      "posted_on": "2024-11-25",
+      "title": "My First Printed Keycaps Are Here",
+      "caption": "Completing my first batch of keycaps designed and printed entirely by myself on the Bambu Lab A1.",
+      "posse_post": "posts/waylonwalker/shots-my-first-printed-keycaps.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/661743eb-fe6a-430b-b36a-a0e8bf1b9bb5.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/661743eb-fe6a-430b-b36a-a0e8bf1b9bb5.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-my-first-keycap-symbols",
+      "url": "https://waylonwalker.com/shots/my-first-keycap-symbols/",
+      "posted_on": "2024-11-25",
+      "title": "First Self-Designed Keycaps and Symbols",
+      "caption": "These are more keycaps from my very first set that I designed and printed myself. Some of the symbols are a little wonky, and a few were too thin to print cleanly.",
+      "posse_post": "posts/waylonwalker/shots-my-first-keycap-symbols.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/6e693ed5-846f-4caf-829f-9961f7aca4ae.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/6e693ed5-846f-4caf-829f-9961f7aca4ae.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-test-low-profile-keycaps-abcd",
+      "url": "https://waylonwalker.com/shots/test-low-profile-keycaps-abcd/",
+      "posted_on": "2024-11-25",
+      "title": "My Firs Keycaps with Symbols",
+      "caption": "Finally got my first set of keycaps with letters! These low-profile keys look perfect for customizing my keyboard setup.",
+      "posse_post": "posts/waylonwalker/shots-test-low-profile-keycaps-abcd.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/ca30665f-1a15-453e-aab8-221901c7df99.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/ca30665f-1a15-453e-aab8-221901c7df99.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-2x2-test-board",
+      "url": "https://waylonwalker.com/shots/2x2-test-board/",
+      "posted_on": "2025-05-11",
+      "title": "Custom Keyboard Keycaps",
+      "caption": "A fresh print of caps and a 2x2 test board.",
+      "posse_post": "posts/waylonwalker/shots-2x2-test-board.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/ee3d4a1b-0c44-4011-ba67-8a0a146f6e05.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/ee3d4a1b-0c44-4011-ba67-8a0a146f6e05.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-doing-some-keeb-modeling-and-thought-this-was-cool",
+      "url": "https://waylonwalker.com/shots/doing-some-keeb-modeling-and-thought-this-was-cool/",
+      "posted_on": "2025-08-26",
+      "title": "Doing Some Keeb Modeling And Thought This Was Cool",
+      "caption": "The inside of a keyboard before the tools are used to cut away switch cutouts in the board.",
+      "posse_post": "posts/waylonwalker/shots-doing-some-keeb-modeling-and-thought-this-was-cool.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/615149f8-82ea-4c09-b5c9-36ee8b31c73d.png",
+          "dropper_url": "https://dropper.waylonwalker.com/file/615149f8-82ea-4c09-b5c9-36ee8b31c73d.png",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "keycap-cut-away",
+      "url": "https://waylonwalker.com/keycap-cut-away/",
+      "posted_on": "2025-08-30",
+      "title": "Keycap Cut Away",
+      "caption": "I was curious how/if my custom keycap design was hitting my switches. So I set out to find out what the fitup inside of this assembly looks like, but not theoretically, a fully sliced view into their fit up in the flesh.",
+      "posse_post": "posts/waylonwalker/keycap-cut-away.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/c02aff9d-bb8f-42aa-8dd8-34b391a44547.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/c02aff9d-bb8f-42aa-8dd8-34b391a44547.jpg",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/7b6d0a00-1a4a-4341-b3c9-87d7436fd55a.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/7b6d0a00-1a4a-4341-b3c9-87d7436fd55a.jpg",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/a767d7d4-cd81-44fe-b3a7-2500df2d92df.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/a767d7d4-cd81-44fe-b3a7-2500df2d92df.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-freshly-cut-keycap-cut-away",
+      "url": "https://waylonwalker.com/shots/freshly-cut-keycap-cut-away/",
+      "posted_on": "2025-08-30",
+      "title": "Freshly Cut Keycap Cut Away",
+      "caption": "A keycap glued to a 2x4 freshly turned into a cut away keykap.",
+      "posse_post": "posts/waylonwalker/shots-freshly-cut-keycap-cut-away.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/c02aff9d-bb8f-42aa-8dd8-34b391a44547.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/c02aff9d-bb8f-42aa-8dd8-34b391a44547.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-cutaway-key-cap-up",
+      "url": "https://waylonwalker.com/shots/cutaway-key-cap-up/",
+      "posted_on": "2025-08-30",
+      "title": "Cutaway Key Cap Up",
+      "caption": "A cutaway keycap sitting on a durock lupine switch",
+      "posse_post": "posts/waylonwalker/shots-cutaway-key-cap-up.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/7b6d0a00-1a4a-4341-b3c9-87d7436fd55a.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/7b6d0a00-1a4a-4341-b3c9-87d7436fd55a.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-cut-away-keycap-down",
+      "url": "https://waylonwalker.com/shots/cut-away-keycap-down/",
+      "posted_on": "2025-08-30",
+      "title": "Cut Away Keycap Down",
+      "caption": "A cut away keycap on a Durock lupine switched pressed all the way to bottom out.",
+      "posse_post": "posts/waylonwalker/shots-cut-away-keycap-down.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/a767d7d4-cd81-44fe-b3a7-2500df2d92df.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/a767d7d4-cd81-44fe-b3a7-2500df2d92df.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-first-box-of-caps",
+      "url": "https://waylonwalker.com/shots/first-box-of-caps/",
+      "posted_on": "2025-09-18",
+      "title": "First Box Of Caps",
+      "caption": "A print in place box sitting on the printer bed used as a raft for the 9 caps perectly nestled inside in a 3 by 3 pattern.",
+      "posse_post": "posts/waylonwalker/shots-first-box-of-caps.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/203f0838-be6d-43d6-b88f-430c940cb642.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/203f0838-be6d-43d6-b88f-430c940cb642.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-first-cap-hat--it-s-a-heart",
+      "url": "https://waylonwalker.com/shots/first-cap-hat,-it's-a-heart/",
+      "posted_on": "2025-09-19",
+      "title": "First Cap Hat, It’s A Heart",
+      "caption": "A 3d printed keycap with a heart glued to the top of it. The heart resembles a pixelated game asset.",
+      "posse_post": "posts/waylonwalker/shots-first-cap-hat--it-s-a-heart.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/485cb6ed-520b-46f0-98a0-fed231a8626d.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/485cb6ed-520b-46f0-98a0-fed231a8626d.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-heart-of-a-macropad",
+      "url": "https://waylonwalker.com/shots/heart-of-a-macropad/",
+      "posted_on": "2025-09-19",
+      "title": "Heart Of A Macropad",
+      "caption": "A pixel heart kecap in the center of a macropad, the macropad is admittedly dirty, filled with small bits of fuzz.",
+      "posse_post": "posts/waylonwalker/shots-heart-of-a-macropad.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/c924cd8b-7bfc-411f-af71-4b7c0f2005bc.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/c924cd8b-7bfc-411f-af71-4b7c0f2005bc.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-a-box-of-caps-and-a-macropad",
+      "url": "https://waylonwalker.com/shots/a-box-of-caps-and-a-macropad/",
+      "posted_on": "2025-09-19",
+      "title": "A Box Of Caps And A Macropad",
+      "caption": "A macropad with a pixel heart and mlg glasses sit on a clean white background.",
+      "posse_post": "posts/waylonwalker/shots-a-box-of-caps-and-a-macropad.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/ea421e67-5cb0-4a9f-be14-08a5004df493.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/ea421e67-5cb0-4a9f-be14-08a5004df493.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-cheese-cap-on-a-macropad",
+      "url": "https://waylonwalker.com/shots/cheese-cap-on-a-macropad/",
+      "posted_on": "2025-09-20",
+      "title": "Cheese Cap On A Macropad",
+      "caption": "A cheese keycap placed in the middle of a macropad, currounded by black/purple caps in a blue case.",
+      "posse_post": "posts/waylonwalker/shots-cheese-cap-on-a-macropad.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/4b2c0fb1-3216-4c5c-a659-fbaf9ef189ae.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/4b2c0fb1-3216-4c5c-a659-fbaf9ef189ae.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-printing-a-full-plate-of-cheese-hats",
+      "url": "https://waylonwalker.com/shots/printing-a-full-plate-of-cheese-hats/",
+      "posted_on": "2025-09-20",
+      "title": "Printing A Full Plate Of Cheese Hats",
+      "caption": "A Bambu Lab Printer is working on the first few layers of cheese hats to be placed on top of keycaps.",
+      "posse_post": "posts/waylonwalker/shots-printing-a-full-plate-of-cheese-hats.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/69ce1210-bbff-474f-9507-787d9043dc36.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/69ce1210-bbff-474f-9507-787d9043dc36.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-full-box-of-cheese-caps",
+      "url": "https://waylonwalker.com/shots/full-box-of-cheese-caps/",
+      "posted_on": "2025-09-20",
+      "title": "Full Box Of Cheese Caps",
+      "caption": "A full box of 9 keycaps sit behind a cap placed in front, they are custom wedge of cheese caps.",
+      "posse_post": "posts/waylonwalker/shots-full-box-of-cheese-caps.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/176f26ea-8ed7-46b6-9762-e18a68938caf.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/176f26ea-8ed7-46b6-9762-e18a68938caf.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-a-full-cheese-board",
+      "url": "https://waylonwalker.com/shots/a-full-cheese-board/",
+      "posted_on": "2025-09-20",
+      "title": "A Full Cheese Board",
+      "caption": "A macropad filled with cheese keycaps placed in random orientations.",
+      "posse_post": "posts/waylonwalker/shots-a-full-cheese-board.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/9155b4f8-0028-45e5-a83f-52918174772c.jpg",
+          "dropper_url": "https://dropper.waylonwalker.com/file/9155b4f8-0028-45e5-a83f-52918174772c.jpg",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-kubernetes-keycap-test-print",
+      "url": "https://waylonwalker.com/shots/kubernetes-keycap-test-print/",
+      "posted_on": "2025-09-24",
+      "title": "Kubernetes-Inspired Keycap Test Print",
+      "caption": "This test print features a custom keycap designed with a Kubernetes logo.",
+      "posse_post": "posts/waylonwalker/shots-kubernetes-keycap-test-print.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/aac943d2-70ca-46a5-8656-6705cbe7f1c0.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/aac943d2-70ca-46a5-8656-6705cbe7f1c0.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-custom-keyboard-keycaps-and-3d-printer",
+      "url": "https://waylonwalker.com/shots/custom-keyboard-keycaps-and-3d-printer/",
+      "posted_on": "2025-12-29",
+      "title": "Custom Keyboard Keycaps and 3D Printer",
+      "caption": "Portajohn3 on the printer",
+      "posse_post": "posts/waylonwalker/shots-custom-keyboard-keycaps-and-3d-printer.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/f7fcdb62-b212-484b-978a-6988f1fdde28.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/f7fcdb62-b212-484b-978a-6988f1fdde28.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-portajohn3-plate",
+      "url": "https://waylonwalker.com/shots/portajohn3-plate/",
+      "posted_on": "2026-01-01",
+      "title": "Portajohn3 Keyboard Plate",
+      "caption": "A black keyboard plate with multiple switch sockets, awaiting switches and PCB.",
+      "posse_post": "posts/waylonwalker/shots-portajohn3-plate.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/c01f0997-9a5a-4d8e-b1ad-384ad48f099c.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/c01f0997-9a5a-4d8e-b1ad-384ad48f099c.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-portajohn3-ironing",
+      "url": "https://waylonwalker.com/shots/portajohn3-ironing/",
+      "posted_on": "2026-01-01",
+      "title": "Portajohn3 Ironing Issues",
+      "caption": "I turned on ironing on the Portajohn3 print and it did not turn out good",
+      "posse_post": "posts/waylonwalker/shots-portajohn3-ironing.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/d575f8a8-a9e2-4eef-ab1c-7ff335ff6516.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/d575f8a8-a9e2-4eef-ab1c-7ff335ff6516.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-tmk-portajohn-switches",
+      "url": "https://waylonwalker.com/shots/tmk-portajohn-switches/",
+      "posted_on": "2026-01-03",
+      "title": "A collection of custom mechanical keyboard keycaps, including several sets of purple, white, and other colored keycaps, are arranged on a wooden desk surface",
+      "caption": "A collection of custom mechanical keyboard keycaps, including several sets of purple, white, and other colored keycaps, are arranged on a wooden desk surface.",
+      "posse_post": "posts/waylonwalker/shots-tmk-portajohn-switches.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/2ac24a6b-59a7-4348-af02-e5209f236528.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/2ac24a6b-59a7-4348-af02-e5209f236528.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-i-m-loving-these-akko-creamy-yellow-v3s",
+      "url": "https://waylonwalker.com/shots/i'm-loving-these-akko-creamy-yellow-v3s/",
+      "posted_on": "2026-01-04",
+      "title": "I’m Loving These Akko Creamy Yellow V3s",
+      "caption": "my latest porta john full mx build with Akko Creamy Yellow V3s installed on the right side and a hodge podge of Durock Lupine and kaihl browns on the left.",
+      "posse_post": "posts/waylonwalker/shots-i-m-loving-these-akko-creamy-yellow-v3s.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/cac00007-2c7a-415e-b19e-a327c04c7abd.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/cac00007-2c7a-415e-b19e-a327c04c7abd.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-portajohn-progress-01-10-2026",
+      "url": "https://waylonwalker.com/shots/portajohn-progress-01-10-2026/",
+      "posted_on": "2026-01-10",
+      "title": "Portajohn Progress 01 10 2026",
+      "caption": "A cutaway of the portajohn keyboard progress, it shows the internal trace from the bottom along with built in supports, reset button, power button, microcontroller cutout. I'm getting very happy with the progress. I really like the feel of the latest build, and can't wait to have this solid build out there.",
+      "posse_post": "posts/waylonwalker/shots-portajohn-progress-01-10-2026.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/a6e31df0-b278-457c-9acd-f8ba81afc12b.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/a6e31df0-b278-457c-9acd-f8ba81afc12b.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-gradient-keycaps-in-bambu-studio",
+      "url": "https://waylonwalker.com/shots/gradient-keycaps-in-bambu-studio/",
+      "posted_on": "2026-02-06",
+      "title": "Gradient Keycaps In Bambu Studio",
+      "caption": "I have an idea for gradient keycaps using tri colored filliment, I'm excited to see how it turns out.",
+      "posse_post": "posts/waylonwalker/shots-gradient-keycaps-in-bambu-studio.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/7fd8f2f8-a701-4be9-8289-8f9d3bb3c405.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/7fd8f2f8-a701-4be9-8289-8f9d3bb3c405.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-gradient-keycap-results",
+      "url": "https://waylonwalker.com/shots/gradient-keycap-results/",
+      "posted_on": "2026-02-07",
+      "title": "Gradient Keycap Results",
+      "caption": "The gradient keycaps turned out pretty good, but I'm not sure what I did wrong with the interface between the raft and the caps, that came out ** rough, but the effect works.",
+      "posse_post": "posts/waylonwalker/shots-gradient-keycap-results.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/42e82c07-5380-45a8-8cbd-a1b642dbfb3b.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/42e82c07-5380-45a8-8cbd-a1b642dbfb3b.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-tmk-3x6+3-gaming-promo",
+      "url": "https://waylonwalker.com/shots/tmk-3x6+3-gaming-promo/",
+      "posted_on": "2026-03-06",
+      "title": "Tmk 3x6+3 Gaming Promo",
+      "caption": "Promo video for the tmk 3x5+3 gaming keyboard.",
+      "posse_post": "posts/waylonwalker/shots-tmk-3x6+3-gaming-promo.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/f5769ee4-7094-4527-a27c-c4b9f3d58bc2.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/f5769ee4-7094-4527-a27c-c4b9f3d58bc2.mp4",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-tmk-3x6+3-gaming-keeb-sliced",
+      "url": "https://waylonwalker.com/shots/tmk-3x6+3-gaming-keeb-sliced/",
+      "posted_on": "2026-03-06",
+      "title": "Tmk 3x6+3 Gaming Keeb Sliced",
+      "caption": "Running through the layers of the tmx 3x6+s. gaming keeb.",
+      "posse_post": "posts/waylonwalker/shots-tmk-3x6+3-gaming-keeb-sliced.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/0c4daa3e-8097-4e91-b54a-a3a84e1e0a48.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/0c4daa3e-8097-4e91-b54a-a3a84e1e0a48.mp4",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-gaming-keeb-complete",
+      "url": "https://waylonwalker.com/shots/gaming-keeb-complete/",
+      "posted_on": "2026-04-05",
+      "title": "3x3-3 Gaming Keeb Complete",
+      "caption": "freshly built gaming keyboard for @wyatt sitting on my desk",
+      "posse_post": "posts/waylonwalker/shots-gaming-keeb-complete.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/32510980-2e53-4294-9198-c2fc5a6fb96a.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/32510980-2e53-4294-9198-c2fc5a6fb96a.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-desk-setup-coffee-and-keyboard",
+      "url": "https://waylonwalker.com/shots/desk-setup-coffee-and-keyboard/",
+      "posted_on": "2026-04-28",
+      "title": "Desk Setup with Keepsakes and Tools",
+      "caption": "A cozy blend of work tools and thoughtful mementos, reminding me of good people and moments.",
+      "posse_post": "posts/waylonwalker/shots-desk-setup-coffee-and-keyboard.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/5c6b42a2-636c-43a8-bd65-30047f267c7a.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/5c6b42a2-636c-43a8-bd65-30047f267c7a.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-got-me-my-first-set-of-akko-rosewoods",
+      "url": "https://waylonwalker.com/shots/got-me-my-first-set-of-akko-rosewoods/",
+      "posted_on": "2026-07-07",
+      "title": "got me my first set of akko rosewoods",
+      "caption": "got me my first set of akko rosewoods",
+      "posse_post": "posts/waylonwalker/shots-got-me-my-first-set-of-akko-rosewoods.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/7fe1b96d-e6e2-4e25-a401-cd95daf7972f.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/7fe1b96d-e6e2-4e25-a401-cd95daf7972f.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-caps-app-is-working",
+      "url": "https://waylonwalker.com/shots/caps-app-is-working/",
+      "posted_on": "2026-08-09",
+      "title": "Caps App Is Working",
+      "caption": "First iteration of the caps app is working, I cannot believe it.",
+      "posse_post": "posts/waylonwalker/shots-caps-app-is-working.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/00d1b257-0882-4f5f-9dac-8b5a7e544c4a.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/00d1b257-0882-4f5f-9dac-8b5a7e544c4a.mp4",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-caps-got-good-adhesion",
+      "url": "https://waylonwalker.com/shots/caps-got-good-adhesion/",
+      "posted_on": "2026-08-09",
+      "title": "Caps Got Good Adhesion",
+      "caption": "No raft straight on the bed with a 0.4 mm sink into the plate stuck really well, none fell off mid-print. I've struggled to get grids of caps to print well in the past.",
+      "posse_post": "posts/waylonwalker/shots-caps-got-good-adhesion.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/fb542d6d-0fa2-4d8f-b89f-6826c242403d.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/fb542d6d-0fa2-4d8f-b89f-6826c242403d.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-first-set-of-caps-printed-from-caps.waylonwalker.com",
+      "url": "https://waylonwalker.com/shots/first-set-of-caps-printed-from-caps.waylonwalker.com/",
+      "posted_on": "2026-08-09",
+      "title": "First Set Of Caps Printed From Caps.waylonwalker.com",
+      "caption": "This first set of caps printed for real off my new https://caps.waylonwalker.com app came out really well, I can tell the legend cut is not deep enough and the two colors are mixing too much. I'm actually surprised at how much I like the thinner sets better than the thicker sets, I thought thicker would have done better prints.",
+      "posse_post": "posts/waylonwalker/shots-first-set-of-caps-printed-from-caps.waylonwalker.com.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/2d9bca8e-f976-42ed-8bdf-2f38d9d8801a.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/2d9bca8e-f976-42ed-8bdf-2f38d9d8801a.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-mid-print-on-a-new-set-of-caps",
+      "url": "https://waylonwalker.com/shots/mid-print-on-a-new-set-of-caps/",
+      "posted_on": "2026-08-09",
+      "title": "Mid Print On A New Set Of Caps",
+      "caption": "The legends were cut quite a bit deeper in this set I think the color is going to come out much more vibrant",
+      "posse_post": "posts/waylonwalker/shots-mid-print-on-a-new-set-of-caps.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/757968d2-8733-45ce-b340-33617afe2538.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/757968d2-8733-45ce-b340-33617afe2538.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-comparing-depth-of-color-in-esc-keys",
+      "url": "https://waylonwalker.com/shots/comparing-depth-of-color-in-esc-keys/",
+      "posted_on": "2026-08-09",
+      "title": "Comparing Depth Of Color In Esc Keys",
+      "caption": "Running some test prints on keycaps using some different fonts, the group on the left (top) was done first with 0.4 mm depth and the right (bottom) was done with a 2 mm depth, the colors came out much more vibrant without the black blending in.",
+      "posse_post": "posts/waylonwalker/shots-comparing-depth-of-color-in-esc-keys.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/f96d4df7-0c27-45c6-ba11-98cbf65dea04.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/f96d4df7-0c27-45c6-ba11-98cbf65dea04.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-caps-review-with-individual-key-override",
+      "url": "https://waylonwalker.com/shots/caps-review-with-individual-key-override/",
+      "posted_on": "2026-08-09",
+      "title": "Caps Review With Individual Key Override",
+      "caption": "caps review with individual key override",
+      "posse_post": "posts/waylonwalker/shots-caps-review-with-individual-key-override.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/7959971b-7d0c-4bf7-86ed-57b3c18e618a.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/7959971b-7d0c-4bf7-86ed-57b3c18e618a.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-nvim-cap-installed",
+      "url": "https://waylonwalker.com/shots/nvim-cap-installed/",
+      "posted_on": "2026-08-10",
+      "title": "Nvim Cap Installed",
+      "caption": "Installed a new nvim cap",
+      "posse_post": "posts/waylonwalker/shots-nvim-cap-installed.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/96cb5f79-4c82-4d6b-b5bd-0e21751767f3.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/96cb5f79-4c82-4d6b-b5bd-0e21751767f3.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-caps-themes",
+      "url": "https://waylonwalker.com/shots/caps-themes/",
+      "posted_on": "2026-08-11",
+      "title": "Caps Themes",
+      "caption": "Here's a recording running through caps themes and filament colors, caps is a cap creation site I'm working on.",
+      "posse_post": "posts/waylonwalker/shots-caps-themes.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/183de65f-23dd-49dd-9800-d27f04e0d1d1.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/183de65f-23dd-49dd-9800-d27f04e0d1d1.mp4",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-neovim-cap",
+      "url": "https://waylonwalker.com/shots/neovim-cap/",
+      "posted_on": "2026-08-12",
+      "title": "Neovim Cap",
+      "caption": "custom 3d printed neovim logo keycap",
+      "posse_post": "posts/waylonwalker/shots-neovim-cap.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/017608dd-126f-472d-bfdb-0db762fd6250.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/017608dd-126f-472d-bfdb-0db762fd6250.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-caps-symbols",
+      "url": "https://waylonwalker.com/shots/caps-symbols/",
+      "posted_on": "2026-08-13",
+      "title": "Caps Symbols",
+      "caption": "Here's a recording adding different symbols to caps.",
+      "posse_post": "posts/waylonwalker/shots-caps-symbols.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/c3af1522-137b-4cdc-8ef1-e03d904801b6.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/c3af1522-137b-4cdc-8ef1-e03d904801b6.mp4",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-caps-views",
+      "url": "https://waylonwalker.com/shots/caps-views/",
+      "posted_on": "2026-08-15",
+      "title": "Caps Views",
+      "caption": "Demo of different view modes in caps.",
+      "posse_post": "posts/waylonwalker/shots-caps-views.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/280adcd1-3590-4a66-aef4-f9915aa2169a.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/280adcd1-3590-4a66-aef4-f9915aa2169a.mp4",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-caps-gets-striped-keys",
+      "url": "https://waylonwalker.com/shots/caps-gets-striped-keys/",
+      "posted_on": "2026-08-16",
+      "title": "Caps Gets Striped Keys",
+      "caption": "caps gets striped keys",
+      "posse_post": "posts/waylonwalker/shots-caps-gets-striped-keys.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/27a6d943-71b7-4759-b28c-232638f48b56.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/27a6d943-71b7-4759-b28c-232638f48b56.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/0f7f6ac4-add1-4a89-9084-242594dd8393.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/0f7f6ac4-add1-4a89-9084-242594dd8393.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/6f073148-7a43-4cf4-8f60-eade185304fb.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/6f073148-7a43-4cf4-8f60-eade185304fb.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-caps-fonts",
+      "url": "https://waylonwalker.com/shots/caps-fonts/",
+      "posted_on": "2026-08-17",
+      "title": "Caps Fonts",
+      "caption": "Demo of different fonts in caps.",
+      "posse_post": "posts/waylonwalker/shots-caps-fonts.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/d37fe5b6-f261-45da-b6e2-dabd8402c100.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/d37fe5b6-f261-45da-b6e2-dabd8402c100.mp4",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-cap-sander-v1",
+      "url": "https://waylonwalker.com/shots/cap-sander-v1/",
+      "posted_on": "2026-08-17",
+      "title": "Cap Sander V1",
+      "caption": "cap sander v1",
+      "posse_post": "posts/waylonwalker/shots-cap-sander-v1.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/865aa19e-8bf2-472b-844d-e5ec0813ff02.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/865aa19e-8bf2-472b-844d-e5ec0813ff02.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/dd9e3f43-db0e-41bf-a3b4-ce6863de7c3a.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/dd9e3f43-db0e-41bf-a3b4-ce6863de7c3a.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-any-guesses-what-im-printing",
+      "url": "https://waylonwalker.com/shots/any-guesses-what-im-printing/",
+      "posted_on": "2026-08-18",
+      "title": "Any Guesses What I’M Printing",
+      "caption": "Any Guesses What I'm Printing",
+      "posse_post": "posts/waylonwalker/shots-any-guesses-what-im-printing.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/c92946fe-3e0c-4cda-b4d1-8abb89951bef.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/c92946fe-3e0c-4cda-b4d1-8abb89951bef.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-cracked-caps",
+      "url": "https://waylonwalker.com/shots/cracked-caps/",
+      "posted_on": "2026-08-18",
+      "title": "Cracked Caps",
+      "caption": "I learned that my caps were set to interface fit and most crack on install. Making the + pattern bigger makes them easier to get on and actually hold tighter.",
+      "posse_post": "posts/waylonwalker/shots-cracked-caps.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/b2f38798-a872-4f36-b285-230e66f35af7.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/b2f38798-a872-4f36-b285-230e66f35af7.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-caps-bed-adhesion",
+      "url": "https://waylonwalker.com/shots/caps-bed-adhesion/",
+      "posted_on": "2026-08-19",
+      "title": "Caps Bed Adhesion",
+      "caption": "Bed adhesion options in caps.",
+      "posse_post": "posts/waylonwalker/shots-caps-bed-adhesion.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/2d5547ff-4856-44eb-88a4-eb0ed931c8d6.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/2d5547ff-4856-44eb-88a4-eb0ed931c8d6.mp4",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/f1e1f192-afb0-4d79-a73a-b0ffd843b2d2.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/f1e1f192-afb0-4d79-a73a-b0ffd843b2d2.mp4",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/a5b3307c-27a1-46ee-b2d1-1a3870d7c59b.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/a5b3307c-27a1-46ee-b2d1-1a3870d7c59b.mp4",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-i-came-across-a-welded-in-hot-swap-prototype",
+      "url": "https://waylonwalker.com/shots/i-came-across-a-welded-in-hot-swap-prototype/",
+      "posted_on": "2026-09-28",
+      "title": "I Came Across A Welded In Hot Swap Prototype",
+      "caption": "I came across a welded in hot swap prototype",
+      "posse_post": "posts/waylonwalker/shots-i-came-across-a-welded-in-hot-swap-prototype.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/ab58a5e3-cb73-4d06-9d51-f13d61a1f70e.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/ab58a5e3-cb73-4d06-9d51-f13d61a1f70e.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/a6e31df0-b278-457c-9acd-f8ba81afc12b.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/a6e31df0-b278-457c-9acd-f8ba81afc12b.webp",
+          "hosted_on": "dropper"
+        },
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/8395c79d-6094-4c51-8863-43748376ba9c.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/8395c79d-6094-4c51-8863-43748376ba9c.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-all-hallows-caps",
+      "url": "https://waylonwalker.com/shots/all-hallows-caps/",
+      "posted_on": "2026-10-12",
+      "title": "All Hallows Caps On the Print Bed",
+      "caption": "all hallows caps",
+      "posse_post": "posts/waylonwalker/shots-all-hallows-caps.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/873fc914-3bd5-46f8-a19d-d6fbfc341d56.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/873fc914-3bd5-46f8-a19d-d6fbfc341d56.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-bat-cap",
+      "url": "https://waylonwalker.com/shots/bat-cap/",
+      "posted_on": "2026-10-12",
+      "title": "Bat Cap",
+      "caption": "bat cap",
+      "posse_post": "posts/waylonwalker/shots-bat-cap.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/bfbaec0c-b842-42df-be91-251e3f27bf21.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/bfbaec0c-b842-42df-be91-251e3f27bf21.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-ghost-cap",
+      "url": "https://waylonwalker.com/shots/ghost-cap/",
+      "posted_on": "2026-10-12",
+      "title": "Ghost Cap",
+      "caption": "ghost cap",
+      "posse_post": "posts/waylonwalker/shots-ghost-cap.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/96452478-6642-41ac-a28a-1bd0697f6be0.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/96452478-6642-41ac-a28a-1bd0697f6be0.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "shots-jack-o-lantern-cap",
+      "url": "https://waylonwalker.com/shots/jack-o-lantern-cap/",
+      "posted_on": "2026-10-12",
+      "title": "Jack-O-Lantern Cap",
+      "caption": "jack-o-lantern cap",
+      "posse_post": "posts/waylonwalker/shots-jack-o-lantern-cap.md",
+      "media": [
+        {
+          "kind": "photo",
+          "source_url": "https://dropper.waylonwalker.com/file/8821d407-8812-4d19-b9e0-58b3e6dbb901.webp",
+          "dropper_url": "https://dropper.waylonwalker.com/file/8821d407-8812-4d19-b9e0-58b3e6dbb901.webp",
+          "hosted_on": "dropper"
+        }
+      ]
+    },
+    {
+      "source": "waylonwalker",
+      "id": "a-gaming-keyboard",
+      "url": "https://waylonwalker.com/a-gaming-keyboard/",
+      "posted_on": "2026-03-05",
+      "title": "A Gaming Keyboard",
+      "caption": "Terraria * SilkSong",
+      "posse_post": "posts/waylonwalker/a-gaming-keyboard.md",
+      "media": [
+        {
+          "kind": "video",
+          "source_url": "https://dropper.waylonwalker.com/file/f5769ee4-7094-4527-a27c-c4b9f3d58bc2.mp4",
+          "dropper_url": "https://dropper.waylonwalker.com/file/f5769ee4-7094-4527-a27c-c4b9f3d58bc2.mp4",
+          "hosted_on": "dropper"
+        }
+      ]
+    }
+  ]
+}

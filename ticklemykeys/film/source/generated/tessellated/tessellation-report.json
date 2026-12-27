@@ -1,0 +1,162 @@
+{
+  "nrf-v2-installed-pcb": {
+    "source_step": "/home/waylon/git/ticklemykeys-swarm/overnight-2026-12-25/artifacts/07/source/swarm/recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-installed-pcb.step",
+    "source_sha256": "b9fdee22aa118fc19fa4af0c6e5e0345faa131bad6134a78ed554a1a4d51e37a",
+    "stl": "/home/waylon/ticklemykeys/film/source/generated/tessellated/nrf-v2-installed-pcb.stl",
+    "stl_sha256": "59ac8ed60fd58725495a5c8e7d0d39deedce3011beaa18da43d6cbbfcb74249b",
+    "stl_bytes": 494284,
+    "bbox_mm": [
+      144.4,
+      177.4,
+      -69.0,
+      -51.0,
+      2.6,
+      4.200000000000002
+    ],
+    "note": "display tessellation of native STEP; not the catalog STL hash"
+  },
+  "nrf-v2-installed-gold": {
+    "source_step": "/home/waylon/git/ticklemykeys-swarm/overnight-2026-12-25/artifacts/07/source/swarm/recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-installed-gold.step",
+    "source_sha256": "616c0567447247213b8d00f305b83b3ad64a385687aee7c0f1135ab69214948a",
+    "stl": "/home/waylon/ticklemykeys/film/source/generated/tessellated/nrf-v2-installed-gold.stl",
+    "stl_sha256": "55b2b31b4818e5bd922b5a0a3b28fb7f2acea07faa02fb09e40167c411a6d5eb",
+    "stl_bytes": 2000484,
+    "bbox_mm": [
+      145.98000000000002,
+      176.95,
+      -68.57000000000001,
+      -51.43,
+      2.54,
+      4.26
+    ],
+    "note": "display tessellation of native STEP; not the catalog STL hash"
+  },
+  "nrf-v2-installed-metal": {
+    "source_step": "/home/waylon/git/ticklemykeys-swarm/overnight-2026-12-25/artifacts/07/source/swarm/recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-installed-metal.step",
+    "source_sha256": "dc00da11a4d39cab81ba18047f565301b0b23827494722c160a3927f5ae2d6ad",
+    "stl": "/home/waylon/ticklemykeys/film/source/generated/tessellated/nrf-v2-installed-metal.stl",
+    "stl_sha256": "f3340f2ede56df06b59c08b57da7e481298026283897ab2526ed837f9882e514",
+    "stl_bytes": 201884,
+    "bbox_mm": [
+      149.25,
+      177.7,
+      -65.65,
+      -53.699999999999996,
+      1.8,
+      5.000000000000001
+    ],
+    "note": "display tessellation of native STEP; not the catalog STL hash"
+  },
+  "nrf-v2-installed-chip": {
+    "source_step": "/home/waylon/git/ticklemykeys-swarm/overnight-2026-12-25/artifacts/07/source/swarm/recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-installed-chip.step",
+    "source_sha256": "99414a923c5f932dbac42037b5596c91712b7438c018341fa0ce000d0a62d747",
+    "stl": "/home/waylon/ticklemykeys/film/source/generated/tessellated/nrf-v2-installed-chip.stl",
+    "stl_sha256": "ee6f1a5fb81b296ff67e40d5dc1634ef759db11e2eff0c15305a62b4a57ab96e",
+    "stl_bytes": 63684,
+    "bbox_mm": [
+      149.6,
+      177.2,
+      -65.65,
+      -53.85,
+      1.92,
+      3.650000000000001
+    ],
+    "note": "display tessellation of native STEP; not the catalog STL hash"
+  },
+  "nrf-v2-installed-cream": {
+    "source_step": "/home/waylon/git/ticklemykeys-swarm/overnight-2026-12-25/artifacts/07/source/swarm/recovered-positive-hardware/out/nrf-v2-refined/nrf-v2-installed-cream.step",
+    "source_sha256": "45dec5628c74577b506f0dd49033686c410378ba92be5409bba190b5d51862f6",
+    "stl": "/home/waylon/ticklemykeys/film/source/generated/tessellated/nrf-v2-installed-cream.stl",
+    "stl_sha256": "fe1fa1164a6bdd99315f414d94e0114e7d450336863f6752f6b0a7f68b2de346",
+    "stl_bytes": 40884,
+    "bbox_mm": [
+      149.25,
+      171.725,
+      -66.9,
+      -53.1,
+      2.12,
+      2.6
+    ],
+    "note": "display tessellation of native STEP; not the catalog STL hash"
+  },
+  "nrf-holder-native-positioned": {
+    "source_step": "/home/waylon/git/ticklemykeys-swarm/overnight-2026-12-25/artifacts/07/source/swarm/right-controller/positive-holder/out-v4-fit/nrf-holder-native-positioned.step",
+    "source_sha256": "7c740bea9f0fb2a9adec3b45a490e074783f15e0203e7bdea40e05ac851a60c0",
+    "stl": "/home/waylon/ticklemykeys/film/source/generated/tessellated/nrf-holder-native-positioned.stl",
+    "stl_sha256": "ae330e17a3146df761e6c30cb8ab68b9abd48c73a33465228482a483000dcd78",
+    "stl_bytes": 361984,
+    "bbox_mm": [
+      131.8999999,
+      179.20000009999998,
+      -77.0000001,
+      -42.9999999,
+      0.9999998999999976,
+      8.00000010000009
+    ],
+    "note": "display tessellation of native STEP; not the catalog STL hash"
+  },
+  "controller-positioned": {
+    "source_step": "/home/waylon/git/ticklemykeys-swarm/overnight-2026-12-25/artifacts/07/source/swarm/right-controller/out-v3/controller-positioned.step",
+    "source_sha256": "6d2cf5e1078e1a301fded38966b218aa3bb5402d16f2f7740c2e66707eec6b84",
+    "stl": "/home/waylon/ticklemykeys/film/source/generated/tessellated/controller-positioned.stl",
+    "stl_sha256": "239ea36bf13db233688f0d43f4242b5c836227766ced5abdf26bd9d3d57267f9",
+    "stl_bytes": 573184,
+    "bbox_mm": [
+      117.89999990000001,
+      180.0,
+      -77.10000009999999,
+      -42.8999999,
+      -3.0000001,
+      14.0000001
+    ],
+    "note": "display tessellation of native STEP; not the catalog STL hash"
+  },
+  "battery-foil-local": {
+    "source_step": "/home/waylon/git/ticklemykeys-swarm/overnight-2026-12-25/artifacts/07/source/swarm/center-battery-m4-successor/out-measured-battery/foil-local.step",
+    "source_sha256": "fc7f9b4ae1569d98b189672b0acebeaae1af3408ab4a6248aed8a8b69f0c3c1c",
+    "stl": "/home/waylon/ticklemykeys/film/source/generated/tessellated/battery-foil-local.stl",
+    "stl_sha256": "fd08f2b3ab2848e479b4ad14e26e2f7173fbfd4465c4647a7ba74142b0c84a4d",
+    "stl_bytes": 202284,
+    "bbox_mm": [
+      -14.96,
+      14.96,
+      -16.75,
+      21.75,
+      0.35,
+      6.81
+    ],
+    "note": "display tessellation of native STEP; not the catalog STL hash"
+  },
+  "battery-tape-local": {
+    "source_step": "/home/waylon/git/ticklemykeys-swarm/overnight-2026-12-25/artifacts/07/source/swarm/center-battery-m4-successor/out-measured-battery/tape-local.step",
+    "source_sha256": "c43d0d650a96e7ff265fe8f34f48e39d62f3363c2c0a1a8b0d80ceec2e0d418a",
+    "stl": "/home/waylon/ticklemykeys/film/source/generated/tessellated/battery-tape-local.stl",
+    "stl_sha256": "87c140b5721229f5d88ff3260cd3b9d2332d01464ff8bd6793174bf87a2054a8",
+    "stl_bytes": 202284,
+    "bbox_mm": [
+      -14.96,
+      14.96,
+      -21.75,
+      -16.749999999999996,
+      0.35,
+      6.81
+    ],
+    "note": "display tessellation of native STEP; not the catalog STL hash"
+  },
+  "battery-pack-local": {
+    "source_step": "/home/waylon/git/ticklemykeys-swarm/overnight-2026-12-25/artifacts/07/source/swarm/center-battery-m4-successor/out-measured-battery/pack-local.step",
+    "source_sha256": "b380d6ff6a3bb680fd78d11469963fd1967b86f70786004d660fe67329841c64",
+    "stl": "/home/waylon/ticklemykeys/film/source/generated/tessellated/battery-pack-local.stl",
+    "stl_sha256": "6ca1625e28b3c8c6bc8c3c2163de16bec30cd3b6c11a2b4bdb8f0086cf99360a",
+    "stl_bytes": 387084,
+    "bbox_mm": [
+      -14.96,
+      14.96,
+      -21.75,
+      21.75,
+      0.35,
+      6.81
+    ],
+    "note": "display tessellation of native STEP; not the catalog STL hash"
+  }
+}

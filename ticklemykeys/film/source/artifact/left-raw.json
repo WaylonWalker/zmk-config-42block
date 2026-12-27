@@ -1,0 +1,15 @@
+{
+  "triangles": 775898,
+  "vertices": 387709,
+  "duplicate": 0,
+  "degenerate": 0,
+  "boundary": 0,
+  "nonmanifold": 0,
+  "winding_conflicts": 0,
+  "components": 1,
+  "signed_volume_mm3": 291200.7040663504,
+  "downward_over_45_mm2": 2963.6423841698734,
+  "near_horizontal_roof_mm2": 1452.6544936277423,
+  "scope": "exact raw topology and normal screen; not exhaustive crossings or slicer certification",
+  "topology_pass": true
+}

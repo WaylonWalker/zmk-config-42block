@@ -1,0 +1,8 @@
+{
+  "status": "native source-equivalent reparameterization; actual original benchmark retained",
+  "old_adaptive_volume_mm3": 333720.8363847409,
+  "new_adaptive_volume_mm3": 333720.8364245105,
+  "old_minus_new_mm3": 0.0,
+  "new_minus_old_mm3": 0.0,
+  "both_differences_valid": true
+}

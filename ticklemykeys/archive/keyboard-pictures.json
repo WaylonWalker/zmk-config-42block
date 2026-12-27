@@ -1,0 +1,669 @@
+{
+  "source": "https://waylonwalker.com",
+  "retrieved_on": "2026-12-26",
+  "media_downloaded": false,
+  "note": "Catalog of public page URLs, dates, titles, and captions. Image and video files were not downloaded. Captions and alt text are copied from the fetched pages. Subject tags are inferences from those captions.",
+  "coverage": {
+    "shots_index_pages_checked": [
+      "https://waylonwalker.com/shots/",
+      "https://waylonwalker.com/shots/page/2/",
+      "https://waylonwalker.com/shots/page/3/",
+      "https://waylonwalker.com/shots/page/4/",
+      "https://waylonwalker.com/shots/page/5/",
+      "https://waylonwalker.com/shots/page/6/",
+      "https://waylonwalker.com/shots/page/7/"
+    ],
+    "shots_sitemap": "https://waylonwalker.com/shots/sitemap.xml",
+    "shots_sitemap_url_count": 300,
+    "shots_sitemap_lastmod": "2026-12-12",
+    "sitemap_gap": "The shots sitemap lists 300 URLs and omits some live older shots, including the 2024 Porta John pages, the 2024-11-25 first keycap pages, 2x2-test-board, kubernetes-keycap-test-print, and the two Corne pages. Those pages were found on the shots index and fetched directly.",
+    "item_count": 61,
+    "shot_count": 58,
+    "blog_count": 3
+  },
+  "items": [
+    {
+      "url": "https://waylonwalker.com/shots/new-corne-glowing-purple/",
+      "page_kind": "shot",
+      "posted_on": "2021-06-23",
+      "title": "New Black Corne with purple glow",
+      "caption": "These kaihl browns, loving them. This is going to be a trip to get used to, I thought typing on a column stagger layout would be hard to get used to, nope, its the symbols, that 4th layer is hard to get rid of.",
+      "alt_text": "A Black corne with purple per key lighting sitting on a non-slip drawer liner.",
+      "media_kind": "photo",
+      "subject": "other_keyboard"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/corne-keebmaker-palm-rest/",
+      "page_kind": "shot",
+      "posted_on": "2023-12-14",
+      "title": "Keebmaker Corne on Leather Palm Rest",
+      "caption": "This leather-topped palm rest was the final home for my keebmaker Corne, perfectly positioning the mouse right in the middle for optimal ergonomics.",
+      "alt_text": "A mechanical keyboard setup featuring a Corne resting in the middle of a brown leather palm rest with a mouse placed in the center.",
+      "media_kind": "photo",
+      "subject": "other_keyboard"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/portajohn-first-test/",
+      "page_kind": "shot",
+      "posted_on": "2024-07-13",
+      "title": "Laying down the first test print of a portajohn on a laptop",
+      "caption": "A setup featuring an open laptop running Ubuntu next to a detached, custom mechanical keyboard.",
+      "alt_text": "A laptop displaying Ubuntu next to a custom, black, right half of a segmented mechanical keyboard case.",
+      "media_kind": "photo",
+      "subject": "portajohn"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/portajohn1-wiring/",
+      "page_kind": "shot",
+      "posted_on": "2024-07-13",
+      "title": "Laying some wire in PortaJohn 1",
+      "caption": "Close-up view of a barebones custom mechanical keyboard plate and PCB.",
+      "alt_text": "A custom black keypad with multiple switches resting on a wooden surface.",
+      "media_kind": "photo",
+      "subject": "portajohn",
+      "note": "The page title says wiring. The caption and alt text describe the plate, PCB, and switches."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/portajohn-monoblock-keyboard-design/",
+      "page_kind": "shot",
+      "posted_on": "2024-07-15",
+      "title": "The Portajohn Monoblock Keyboard Design",
+      "caption": "Check out the Portajohn! This custom 42-key monoblock was my first full keyboard build, designed to plop on a laptop, while still exposing the trackpad and able to flip over and toss in a backpack.",
+      "alt_text": "A custom 42-key monoblock keyboard with concavity, sitting on a laptop surface.",
+      "media_kind": "photo",
+      "subject": "portajohn"
+    },
+    {
+      "url": "https://waylonwalker.com/knock-and-sweep/",
+      "page_kind": "blog",
+      "posted_on": "2024-08-03",
+      "title": "Printing 42 keys at once",
+      "caption": "I'm working on creating some gcode to create a whole set of key caps in one print, it is getting tedious to print them one at a time, and my past experience with my printer proves that printing a bunch of separate pieces increases the chances of failure.",
+      "media_kind": "mixed",
+      "subject": "keycaps",
+      "note": "The page shows process photos captioned print head in position to knock, Position before the knock, and Position after the sweep, plus knock-and-sweep.mp4 of 42 black and purple silk caps. This URL is live and was not listed in the blog sitemap fetched on 2026-12-26."
+    },
+    {
+      "url": "https://waylonwalker.com/new-caps-for-porta-john/",
+      "page_kind": "blog",
+      "posted_on": "2024-08-05",
+      "title": "New-caps-for-porta-john",
+      "caption": "Today I dropped some new caps in the porta-john. I need to do a bunch of posts on zmk and my journey building the porta-john, I've been rocking it for at least two weeks now pretty solid and I am absolutely loving it.",
+      "media_kind": "photo",
+      "subject": "portajohn",
+      "note": "The page says the final shots show the porta-john set up with KLP-Lame caps printed in black and purple silk."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/portajohn2-on-portajohn1/",
+      "page_kind": "shot",
+      "posted_on": "2024-09-30",
+      "title": "Modular Input Device on Wood",
+      "caption": "Comparing the thickness of the low profile portajohn2 to the portajohn1",
+      "alt_text": "Two custom keyboards laid on top of each other for a thickness comparison, laying on a light bamboo wood desk top.",
+      "media_kind": "photo",
+      "subject": "portajohn",
+      "note": "The page body also says: Here you can see quite the size difference between the original portajohn1 and the low profile portajohn2."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/my-first-printed-keycaps/",
+      "page_kind": "shot",
+      "posted_on": "2024-11-25",
+      "title": "My First Printed Keycaps Are Here",
+      "caption": "Completing my first batch of keycaps designed and printed entirely by myself on the Bambu Lab A1.",
+      "alt_text": "Nine black keycaps resting on a printer build plate, with symbols visible on the first three.",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/my-first-keycap-symbols/",
+      "page_kind": "shot",
+      "posted_on": "2024-11-25",
+      "title": "First Self-Designed Keycaps and Symbols",
+      "caption": "These are more keycaps from my very first set that I designed and printed myself. Some of the symbols are a little wonky, and a few were too thin to print cleanly.",
+      "alt_text": "Assorted custom keycaps (A, B, C, D, E, F, H) resting on a dark black, textured surface.",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/test-low-profile-keycaps-abcd/",
+      "page_kind": "shot",
+      "posted_on": "2024-11-25",
+      "title": "My Firs Keycaps with Symbols",
+      "caption": "Finally got my first set of keycaps with letters! These low-profile keys look perfect for customizing my keyboard setup.",
+      "alt_text": "A set of low-profile keycaps spelling out A, B, C, and D resting on a black textured mat.",
+      "media_kind": "photo",
+      "subject": "keycaps",
+      "note": "The published title is missing a letter in First."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/2x2-test-board/",
+      "page_kind": "shot",
+      "posted_on": "2025-05-11",
+      "title": "Custom Keyboard Keycaps",
+      "caption": "A fresh print of caps and a 2x2 test board.",
+      "alt_text": "Two sets of custom mechanical keyboard keycaps, one set of four keys and another set of three keys, are displayed on a wooden surface.",
+      "media_kind": "photo",
+      "subject": "keycaps",
+      "note": "The shots index lists this page with the caption A comparison of different custom mechanical keyboard keycap sets. Same calendar date as X post 1921611279203971207."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/doing-some-keeb-modeling-and-thought-this-was-cool/",
+      "page_kind": "shot",
+      "posted_on": "2025-08-26",
+      "title": "Doing Some Keeb Modeling And Thought This Was Cool",
+      "caption": "The inside of a keyboard before the tools are used to cut away switch cutouts in the board.",
+      "alt_text": "Doing some keeb modeling and thought this was cool",
+      "media_kind": "photo",
+      "subject": "keyboard_design"
+    },
+    {
+      "url": "https://waylonwalker.com/keycap-cut-away/",
+      "page_kind": "blog",
+      "posted_on": "2025-08-30",
+      "title": "Keycap Cut Away",
+      "caption": "I was curious how/if my custom keycap design was hitting my switches. So I set out to find out what the fitup inside of this assembly looks like, but not theoretically, a fully sliced view into their fit up in the flesh.",
+      "media_kind": "photo",
+      "subject": "keycaps",
+      "note": "The page labels two result photos Key Up and Key Down."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/freshly-cut-keycap-cut-away/",
+      "page_kind": "shot",
+      "posted_on": "2025-08-30",
+      "title": "Freshly Cut Keycap Cut Away",
+      "caption": "A keycap glued to a 2x4 freshly turned into a cut away keykap.",
+      "alt_text": "freshly cut keycap cut away",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/cutaway-key-cap-up/",
+      "page_kind": "shot",
+      "posted_on": "2025-08-30",
+      "title": "Cutaway Key Cap Up",
+      "caption": "A cutaway keycap sitting on a durock lupine switch",
+      "alt_text": "cutaway key cap up",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/cut-away-keycap-down/",
+      "page_kind": "shot",
+      "posted_on": "2025-08-30",
+      "title": "Cut Away Keycap Down",
+      "caption": "A cut away keycap on a Durock lupine switched pressed all the way to bottom out.",
+      "alt_text": "A cut away keycap split in the middle assembled on a Durock lupine switched pressed all the way to bottom out using a pair of metal pointy tweezers.",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/first-box-of-caps/",
+      "page_kind": "shot",
+      "posted_on": "2025-09-18",
+      "title": "First Box Of Caps",
+      "caption": "A print in place box sitting on the printer bed used as a raft for the 9 caps perectly nestled inside in a 3 by 3 pattern.",
+      "alt_text": "first box of caps",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/first-cap-hat,-it's-a-heart/",
+      "page_kind": "shot",
+      "posted_on": "2025-09-19",
+      "title": "First Cap Hat, It’s A Heart",
+      "caption": "A 3d printed keycap with a heart glued to the top of it. The heart resembles a pixelated game asset.",
+      "alt_text": "First Cap Hat, It’s a heart",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/heart-of-a-macropad/",
+      "page_kind": "shot",
+      "posted_on": "2025-09-19",
+      "title": "Heart Of A Macropad",
+      "caption": "A pixel heart kecap in the center of a macropad, the macropad is admittedly dirty, filled with small bits of fuzz.",
+      "alt_text": "heart of a macropad",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/a-box-of-caps-and-a-macropad/",
+      "page_kind": "shot",
+      "posted_on": "2025-09-19",
+      "title": "A Box Of Caps And A Macropad",
+      "caption": "A macropad with a pixel heart and mlg glasses sit on a clean white background.",
+      "alt_text": "a box of caps and a macropad",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/cheese-cap-on-a-macropad/",
+      "page_kind": "shot",
+      "posted_on": "2025-09-20",
+      "title": "Cheese Cap On A Macropad",
+      "caption": "A cheese keycap placed in the middle of a macropad, currounded by black/purple caps in a blue case.",
+      "alt_text": "Cheese cap on a macropad",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/printing-a-full-plate-of-cheese-hats/",
+      "page_kind": "shot",
+      "posted_on": "2025-09-20",
+      "title": "Printing A Full Plate Of Cheese Hats",
+      "caption": "A Bambu Lab Printer is working on the first few layers of cheese hats to be placed on top of keycaps.",
+      "alt_text": "printing a full plate of cheese hats",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/full-box-of-cheese-caps/",
+      "page_kind": "shot",
+      "posted_on": "2025-09-20",
+      "title": "Full Box Of Cheese Caps",
+      "caption": "A full box of 9 keycaps sit behind a cap placed in front, they are custom wedge of cheese caps.",
+      "alt_text": "full box of cheese caps",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/a-full-cheese-board/",
+      "page_kind": "shot",
+      "posted_on": "2025-09-20",
+      "title": "A Full Cheese Board",
+      "caption": "A macropad filled with cheese keycaps placed in random orientations.",
+      "alt_text": "A full Cheese Board",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/kubernetes-keycap-test-print/",
+      "page_kind": "shot",
+      "posted_on": "2025-09-24",
+      "title": "Kubernetes-Inspired Keycap Test Print",
+      "caption": "This test print features a custom keycap designed with a Kubernetes logo.",
+      "alt_text": "A set of custom keycaps, including one with a Kubernetes logo, displayed in a black 3d printed case.",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/custom-keyboard-keycaps-and-3d-printer/",
+      "page_kind": "shot",
+      "posted_on": "2025-12-29",
+      "title": "Custom Keyboard Keycaps and 3D Printer",
+      "caption": "Portajohn3 on the printer",
+      "alt_text": "A 3d printer printing the body of a keyboard",
+      "media_kind": "photo",
+      "subject": "portajohn",
+      "note": "The page body says: Portajohn3 getting printed on a bambu lab A1 printer"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/portajohn3-plate/",
+      "page_kind": "shot",
+      "posted_on": "2026-01-01",
+      "title": "Portajohn3 Keyboard Plate",
+      "caption": "A black keyboard plate with multiple switch sockets, awaiting switches and PCB.",
+      "alt_text": "A custom mechanical keyboard plate, showing multiple sets of switch holes for hot-swapping.",
+      "media_kind": "photo",
+      "subject": "portajohn"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/portajohn3-ironing/",
+      "page_kind": "shot",
+      "posted_on": "2026-01-01",
+      "title": "Portajohn3 Ironing Issues",
+      "caption": "I turned on ironing on the Portajohn3 print and it did not turn out good",
+      "alt_text": "A photo of a custom mechanical keyboard with colored keycaps. Visible text: (No visible text).",
+      "media_kind": "photo",
+      "subject": "portajohn",
+      "note": "The page body says this is a close-up of portajohn3 during build, with most but not all keycaps installed, and that full size keys are going in."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/tmk-portajohn-switches/",
+      "page_kind": "shot",
+      "posted_on": "2026-01-03",
+      "title": "A collection of custom mechanical keyboard keycaps, including several sets of purple, white, and other colored keycaps, are arranged on a wooden desk surface",
+      "caption": "A collection of custom mechanical keyboard keycaps, including several sets of purple, white, and other colored keycaps, are arranged on a wooden desk surface.",
+      "alt_text": "A collection of custom mechanical keyboard keycaps, including several sets of purple, white, and other colored keycaps, are arranged on a wooden desk surface.",
+      "media_kind": "photo",
+      "subject": "keycaps",
+      "note": "The slug says switches. The title, caption, and alt text describe keycaps."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/i'm-loving-these-akko-creamy-yellow-v3s/",
+      "page_kind": "shot",
+      "posted_on": "2026-01-04",
+      "title": "I’m Loving These Akko Creamy Yellow V3s",
+      "caption": "my latest porta john full mx build with Akko Creamy Yellow V3s installed on the right side and a hodge podge of Durock Lupine and kaihl browns on the left.",
+      "alt_text": "I’m loving these Akko Creamy Yellow V3s",
+      "media_kind": "photo",
+      "subject": "portajohn"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/portajohn-progress-01-10-2026/",
+      "page_kind": "shot",
+      "posted_on": "2026-01-10",
+      "title": "Portajohn Progress 01 10 2026",
+      "caption": "A cutaway of the portajohn keyboard progress, it shows the internal trace from the bottom along with built in supports, reset button, power button, microcontroller cutout. I'm getting very happy with the progress. I really like the feel of the latest build, and can't wait to have this solid build out there.",
+      "alt_text": "portajohn progress 01 10 2026",
+      "media_kind": "photo",
+      "subject": "portajohn"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/gradient-keycaps-in-bambu-studio/",
+      "page_kind": "shot",
+      "posted_on": "2026-02-06",
+      "title": "Gradient Keycaps In Bambu Studio",
+      "caption": "I have an idea for gradient keycaps using tri colored filliment, I'm excited to see how it turns out.",
+      "alt_text": "gradient keycaps in bambu studio",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/gradient-keycap-results/",
+      "page_kind": "shot",
+      "posted_on": "2026-02-07",
+      "title": "Gradient Keycap Results",
+      "caption": "The gradient keycaps turned out pretty good, but I'm not sure what I did wrong with the interface between the raft and the caps, that came out ** rough, but the effect works.",
+      "alt_text": "gradient keycap results",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/tmk-3x6+3-gaming-promo/",
+      "page_kind": "shot",
+      "posted_on": "2026-03-06",
+      "title": "Tmk 3x6+3 Gaming Promo",
+      "caption": "Promo video for the tmk 3x5+3 gaming keyboard.",
+      "media_kind": "video",
+      "subject": "tmk_gaming",
+      "note": "The title says 3x6+3. The caption says 3x5+3."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/tmk-3x6+3-gaming-keeb-sliced/",
+      "page_kind": "shot",
+      "posted_on": "2026-03-06",
+      "title": "Tmk 3x6+3 Gaming Keeb Sliced",
+      "caption": "Running through the layers of the tmx 3x6+s. gaming keeb.",
+      "media_kind": "video",
+      "subject": "tmk_gaming"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/gaming-keeb-complete/",
+      "page_kind": "shot",
+      "posted_on": "2026-04-05",
+      "title": "3x3-3 Gaming Keeb Complete",
+      "caption": "freshly built gaming keyboard for @wyatt sitting on my desk",
+      "alt_text": "3x3-3 gaming keeb complete",
+      "media_kind": "photo",
+      "subject": "tmk_gaming",
+      "note": "The published title says 3x3-3. Nearby TMK pages use 3x6+3 and 3x5+3."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/desk-setup-coffee-and-keyboard/",
+      "page_kind": "shot",
+      "posted_on": "2026-04-28",
+      "title": "Desk Setup with Keepsakes and Tools",
+      "caption": "A cozy blend of work tools and thoughtful mementos, reminding me of good people and moments.",
+      "alt_text": "A desk with a custom keyboard, ceramic mug, seashell, and mouse.",
+      "media_kind": "photo",
+      "subject": "desk",
+      "note": "The alt text names a custom keyboard. The caption does not identify the board."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/got-me-my-first-set-of-akko-rosewoods/",
+      "page_kind": "shot",
+      "posted_on": "2026-07-07",
+      "title": "got me my first set of akko rosewoods",
+      "caption": "got me my first set of akko rosewoods",
+      "alt_text": "Holding a box of Akko Rosewoods 45pcs over a light grey/green background",
+      "media_kind": "photo",
+      "subject": "switches"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/caps-app-is-working/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-09",
+      "title": "Caps App Is Working",
+      "caption": "First iteration of the caps app is working, I cannot believe it.",
+      "media_kind": "video",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/caps-got-good-adhesion/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-09",
+      "title": "Caps Got Good Adhesion",
+      "caption": "No raft straight on the bed with a 0.4 mm sink into the plate stuck really well, none fell off mid-print. I've struggled to get grids of caps to print well in the past.",
+      "alt_text": "caps got good adhesion",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/first-set-of-caps-printed-from-caps.waylonwalker.com/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-09",
+      "title": "First Set Of Caps Printed From Caps.waylonwalker.com",
+      "caption": "This first set of caps printed for real off my new https://caps.waylonwalker.com app came out really well, I can tell the legend cut is not deep enough and the two colors are mixing too much. I'm actually surprised at how much I like the thinner sets better than the thicker sets, I thought thicker would have done better prints.",
+      "alt_text": "first set of caps printed from caps.waylonwalker.com",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/mid-print-on-a-new-set-of-caps/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-09",
+      "title": "Mid Print On A New Set Of Caps",
+      "caption": "The legends were cut quite a bit deeper in this set I think the color is going to come out much more vibrant",
+      "alt_text": "mid print on a new set of caps",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/comparing-depth-of-color-in-esc-keys/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-09",
+      "title": "Comparing Depth Of Color In Esc Keys",
+      "caption": "Running some test prints on keycaps using some different fonts, the group on the left (top) was done first with 0.4 mm depth and the right (bottom) was done with a 2 mm depth, the colors came out much more vibrant without the black blending in.",
+      "alt_text": "comparing depth of color in esc keys",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/caps-review-with-individual-key-override/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-09",
+      "title": "Caps Review With Individual Key Override",
+      "caption": "caps review with individual key override",
+      "alt_text": "caps review with individual key override",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/nvim-cap-installed/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-10",
+      "title": "Nvim Cap Installed",
+      "caption": "Installed a new nvim cap",
+      "alt_text": "nvim cap installed",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/caps-themes/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-11",
+      "title": "Caps Themes",
+      "caption": "Here's a recording running through caps themes and filament colors, caps is a cap creation site I'm working on.",
+      "media_kind": "video",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/neovim-cap/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-12",
+      "title": "Neovim Cap",
+      "caption": "custom 3d printed neovim logo keycap",
+      "alt_text": "Neovim Cap",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/caps-symbols/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-13",
+      "title": "Caps Symbols",
+      "caption": "Here's a recording adding different symbols to caps.",
+      "media_kind": "video",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/caps-views/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-15",
+      "title": "Caps Views",
+      "caption": "Demo of different view modes in caps.",
+      "media_kind": "video",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/caps-gets-striped-keys/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-16",
+      "title": "Caps Gets Striped Keys",
+      "caption": "caps gets striped keys",
+      "alt_text": "caps gets striped keys",
+      "media_kind": "photo",
+      "media_count_on_page": 3,
+      "subject": "keycaps",
+      "note": "The page also captions two more images: Front view on the print bed, and Back view on the print bed. Notice the stem is saved!"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/caps-fonts/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-17",
+      "title": "Caps Fonts",
+      "caption": "Demo of different fonts in caps.",
+      "media_kind": "video",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/cap-sander-v1/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-17",
+      "title": "Cap Sander V1",
+      "caption": "cap sander v1",
+      "alt_text": "Cap Sander V1",
+      "media_kind": "photo",
+      "media_count_on_page": 2,
+      "subject": "keycaps",
+      "note": "The second image is captioned No cap."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/any-guesses-what-im-printing/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-18",
+      "title": "Any Guesses What I’M Printing",
+      "caption": "Any Guesses What I'm Printing",
+      "alt_text": "Any Guesses What I’M Printing",
+      "media_kind": "photo",
+      "subject": "keycaps",
+      "note": "The page answer is Key Cap Sanding jig."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/cracked-caps/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-18",
+      "title": "Cracked Caps",
+      "caption": "I learned that my caps were set to interface fit and most crack on install. Making the + pattern bigger makes them easier to get on and actually hold tighter.",
+      "alt_text": "Cracked Caps",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/caps-bed-adhesion/",
+      "page_kind": "shot",
+      "posted_on": "2026-08-19",
+      "title": "Caps Bed Adhesion",
+      "caption": "Bed adhesion options in caps.",
+      "media_kind": "video",
+      "media_count_on_page": 3,
+      "subject": "keycaps",
+      "note": "The page says: I'm working on a new keyboard for my son and he does not want blank keycaps so I'm vibe coding a new tool. The three videos are captioned Bed adhesion options in caps, Shortened version highlighting a finished sink+crop, and Shortened version highlighting a finished raft."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/i-came-across-a-welded-in-hot-swap-prototype/",
+      "page_kind": "shot",
+      "posted_on": "2026-09-28",
+      "title": "I Came Across A Welded In Hot Swap Prototype",
+      "caption": "I came across a welded in hot swap prototype",
+      "alt_text": "holding up a 3d printed prototype single key board with a hot swap socket welded in with white filament, in the background is 3d printed keyboard",
+      "media_kind": "photo",
+      "media_count_on_page": 3,
+      "subject": "portajohn",
+      "note": "The page body says the image shows hot swap spots with traces for the welded 3d print, then reuses the January 10, 2026 portajohn progress image, then a shot of welded-in sockets in the latest build. A third image block is labeled T Handle Wire Puller in Action."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/all-hallows-caps/",
+      "page_kind": "shot",
+      "posted_on": "2026-10-12",
+      "title": "All Hallows Caps On the Print Bed",
+      "caption": "all hallows caps",
+      "alt_text": "A set of four halloween inspired keycaps freshly printed",
+      "media_kind": "photo",
+      "subject": "keycaps"
+    },
+    {
+      "url": "https://waylonwalker.com/shots/bat-cap/",
+      "page_kind": "shot",
+      "posted_on": "2026-10-12",
+      "title": "Bat Cap",
+      "caption": "bat cap",
+      "alt_text": "Bat Cap",
+      "media_kind": "photo",
+      "subject": "keycaps",
+      "note": "The page body says: I'm working on a set of Halloween caps, here is the bat."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/ghost-cap/",
+      "page_kind": "shot",
+      "posted_on": "2026-10-12",
+      "title": "Ghost Cap",
+      "caption": "ghost cap",
+      "alt_text": "Ghost Cap",
+      "media_kind": "photo",
+      "subject": "keycaps",
+      "note": "The page body says: I'm working on a set of Halloween caps, here is the ghost."
+    },
+    {
+      "url": "https://waylonwalker.com/shots/jack-o-lantern-cap/",
+      "page_kind": "shot",
+      "posted_on": "2026-10-12",
+      "title": "Jack-O-Lantern Cap",
+      "caption": "jack-o-lantern cap",
+      "alt_text": "Jack-O-Lantern Cap",
+      "media_kind": "photo",
+      "subject": "keycaps",
+      "note": "The page body says: I'm working on a set of Halloween caps, here is the jack-o-lantern."
+    }
+  ],
+  "related_pages_without_keyboard_pictures": [
+    {
+      "url": "https://waylonwalker.com/hollow-knight-home-row-layout/",
+      "posted_on": "2025-05-05",
+      "title": "hollow knight home row layout",
+      "note": "The post says the daily driver is a custom 40% monoblock that plops on a laptop. The fetched page embeds gameplay clips. It does not present a keyboard photograph."
+    },
+    {
+      "url": "https://waylonwalker.com/thought-359/",
+      "posted_on": "2024-07-24",
+      "title": "Tickle My Keys",
+      "note": "Announcement of the custom keyboard shop. The fetched page shows the ticklemykeys.com banner, not a keyboard build photo."
+    }
+  ],
+  "excluded_from_keyboard_picture_set": [
+    "Hollow Knight keeb-run shots are gameplay clips or screenshots.",
+    "Shots whose titles contain key, such as Researchers Key Acquired and Surgeons Key, are game items.",
+    "Thought pages that embed @XTicklemykeys posts repeat X media already covered by the X archive."
+  ]
+}

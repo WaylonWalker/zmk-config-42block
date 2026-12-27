@@ -1,0 +1,83 @@
+{
+  "source_commit": "292068269377e65fe2867020d0273df28f8c79d2",
+  "design": "canonical joined Porta John 42",
+  "part": "center",
+  "scope": "full",
+  "lower_keys_per_side": 21,
+  "source_only": true,
+  "routing_stage": "center crossover",
+  "status": "native engineering proof, NOT manufacturing release",
+  "limitations": "wire routing, controller, fasteners, covers, physical printing and fit not fully integrated; topology is not an exhaustive self-intersection test",
+  "artifacts": [
+    {
+      "name": "center-cut-proof.json",
+      "bytes": 603,
+      "sha256": "9eddb0e4dda025958a0cfb973a920c4d01fab788ba26e3ed0e4648f0700df032"
+    },
+    {
+      "name": "center-equivalence.json",
+      "bytes": 283,
+      "sha256": "35ec2276cb09ec8419ac4b5a534318ac25e61a640635f26d7be86d31f79ba37f"
+    },
+    {
+      "name": "center-raw-mesh.json",
+      "bytes": 429,
+      "sha256": "489c5daca54000c0851d9ea9f38d2bd1da9c262325eac12490d540701ce026e1"
+    },
+    {
+      "name": "center.step",
+      "bytes": 2972715,
+      "sha256": "40640a712aec2afa9c6383aae20c70079aa0aba80627a0f0ec3fa16b9924e35b"
+    },
+    {
+      "name": "center.stl",
+      "bytes": 6292084,
+      "sha256": "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8"
+    },
+    {
+      "name": "power-grip-installed.stl",
+      "bytes": 3382984,
+      "sha256": "d0ef4b9acca4a663e79e01ff0b0d2d28fce69b6f4c5a489b587bf4e8149bb488"
+    },
+    {
+      "name": "power-grip-raw-mesh.json",
+      "bytes": 426,
+      "sha256": "6df526e5a67c52db144ae7a016d673f3ecd9bed88a5c2a9e25a02c7a8702b66c"
+    },
+    {
+      "name": "power-grip.step",
+      "bytes": 942108,
+      "sha256": "16626d957194f96f9e2b3d590f192ac5ef20e0e96ab5129333c11634e252b6fd"
+    },
+    {
+      "name": "power-grip.stl",
+      "bytes": 3382984,
+      "sha256": "1dc4f01ac67e6399355a0710f943e9dc769f2113ac9b3f522e22e97b452a33f2"
+    },
+    {
+      "name": "power-holder-installed.stl",
+      "bytes": 364284,
+      "sha256": "d5a29063f4b313e87305c1824f92d7a5e4b62b7fe8cd2899be80a750bc8c5f8a"
+    },
+    {
+      "name": "power-holder-proof.json",
+      "bytes": 7335,
+      "sha256": "796a2693e0de7c92e6ab63cb1386aff07864d094977ba5b65705ff30a2d52ed2"
+    },
+    {
+      "name": "power-holder-raw-mesh.json",
+      "bytes": 424,
+      "sha256": "bb88dd809c0dd350b85491c2d8024c30da36064cd45cb4dd68ef4cd64d76ec70"
+    },
+    {
+      "name": "power-holder.step",
+      "bytes": 217140,
+      "sha256": "0f5317aa11eccadd43ddff4b379998dbdf04227e7b727a5ee79e20c6860b7350"
+    },
+    {
+      "name": "power-holder.stl",
+      "bytes": 364284,
+      "sha256": "776ea2aa65d68a6d50aeb4aa6e9de6d2ce9a7d33d2b99261873a510f4c1965db"
+    }
+  ]
+}

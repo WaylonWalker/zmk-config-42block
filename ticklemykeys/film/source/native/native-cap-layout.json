@@ -1,0 +1,383 @@
+{
+  "scope": "NATIVE VISUAL ASSEMBLY ONLY; source exact XY/yaw; CAP_Z=17 from prior owner assembly proxy, actual sitting datum unverified, no switches and no measured fit; six saddle positive-Y local asymmetry uses native key yaw, no mirror/print tilt",
+  "placements": [
+    {
+      "hand": "left",
+      "key": 1,
+      "profile": "standard",
+      "x": -102.60005538946146,
+      "y": 57.037081219847146,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 2,
+      "profile": "standard",
+      "x": -121.91408525452925,
+      "y": 55.04503444045947,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 3,
+      "profile": "standard",
+      "x": -84.5403670836055,
+      "y": 47.094865254815545,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 4,
+      "profile": "standard",
+      "x": -65.6444510716083,
+      "y": 45.10882445273013,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 5,
+      "profile": "standard",
+      "x": -161.1693157642708,
+      "y": 45.093809509474475,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 6,
+      "profile": "standard",
+      "x": -142.2733997522736,
+      "y": 43.107768707389056,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 7,
+      "profile": "standard",
+      "x": -104.58609619154687,
+      "y": 38.14116520784995,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 8,
+      "profile": "standard",
+      "x": -123.90012605661467,
+      "y": 36.14911842846227,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 9,
+      "profile": "standard",
+      "x": -86.52640788569092,
+      "y": 28.19894924281835,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 10,
+      "profile": "standard",
+      "x": -67.63049187369371,
+      "y": 26.21290844073294,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 11,
+      "profile": "standard",
+      "x": -163.15535656635623,
+      "y": 26.19789349747728,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 12,
+      "profile": "standard",
+      "x": -144.25944055435903,
+      "y": 24.211852695391865,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 13,
+      "profile": "standard",
+      "x": -106.57213699363228,
+      "y": 19.24524919585276,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 14,
+      "profile": "standard",
+      "x": -125.8861668587001,
+      "y": 17.253202416465083,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 15,
+      "profile": "standard",
+      "x": -88.51244868777633,
+      "y": 9.303033230821159,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 16,
+      "profile": "standard",
+      "x": -69.61653267577913,
+      "y": 7.316992428735743,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 17,
+      "profile": "standard",
+      "x": -165.14139736844163,
+      "y": 7.301977485480091,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 18,
+      "profile": "standard",
+      "x": -146.24548135644443,
+      "y": 5.315936683394673,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 19,
+      "profile": "saddle",
+      "x": -96.91406788291287,
+      "y": -10.415830748031086,
+      "rotation": 2,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 20,
+      "profile": "saddle",
+      "x": -76.57518295470591,
+      "y": -11.056281266923182,
+      "rotation": -6,
+      "z": 17.0
+    },
+    {
+      "hand": "left",
+      "key": 21,
+      "profile": "saddle",
+      "x": -56.54759431031135,
+      "y": -14.658518083251508,
+      "rotation": -14,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 1,
+      "profile": "standard",
+      "x": 102.60005538946146,
+      "y": 57.037081219847146,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 2,
+      "profile": "standard",
+      "x": 121.91408525452925,
+      "y": 55.04503444045947,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 3,
+      "profile": "standard",
+      "x": 84.5403670836055,
+      "y": 47.094865254815545,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 4,
+      "profile": "standard",
+      "x": 65.6444510716083,
+      "y": 45.10882445273013,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 5,
+      "profile": "standard",
+      "x": 161.1693157642708,
+      "y": 45.093809509474475,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 6,
+      "profile": "standard",
+      "x": 142.2733997522736,
+      "y": 43.107768707389056,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 7,
+      "profile": "standard",
+      "x": 104.58609619154687,
+      "y": 38.14116520784995,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 8,
+      "profile": "standard",
+      "x": 123.90012605661467,
+      "y": 36.14911842846227,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 9,
+      "profile": "standard",
+      "x": 86.52640788569092,
+      "y": 28.19894924281835,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 10,
+      "profile": "standard",
+      "x": 67.63049187369371,
+      "y": 26.21290844073294,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 11,
+      "profile": "standard",
+      "x": 163.15535656635623,
+      "y": 26.19789349747728,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 12,
+      "profile": "standard",
+      "x": 144.25944055435903,
+      "y": 24.211852695391865,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 13,
+      "profile": "standard",
+      "x": 106.57213699363228,
+      "y": 19.24524919585276,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 14,
+      "profile": "standard",
+      "x": 125.8861668587001,
+      "y": 17.253202416465083,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 15,
+      "profile": "standard",
+      "x": 88.51244868777633,
+      "y": 9.303033230821159,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 16,
+      "profile": "standard",
+      "x": 69.61653267577913,
+      "y": 7.316992428735743,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 17,
+      "profile": "standard",
+      "x": 165.14139736844163,
+      "y": 7.301977485480091,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 18,
+      "profile": "standard",
+      "x": 146.24548135644443,
+      "y": 5.315936683394673,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 19,
+      "profile": "saddle",
+      "x": 96.91406788291287,
+      "y": -10.415830748031086,
+      "rotation": -2,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 20,
+      "profile": "saddle",
+      "x": 76.57518295470591,
+      "y": -11.056281266923182,
+      "rotation": 6,
+      "z": 17.0
+    },
+    {
+      "hand": "right",
+      "key": 21,
+      "profile": "saddle",
+      "x": 56.54759431031135,
+      "y": -14.658518083251508,
+      "rotation": 14,
+      "z": 17.0
+    }
+  ]
+}

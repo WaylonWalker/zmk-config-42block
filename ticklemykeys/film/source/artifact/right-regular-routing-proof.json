@@ -1,0 +1,445 @@
+{
+  "stage_results": [
+    {
+      "row": 2,
+      "removed_mm3": 302.63434528716607,
+      "source_endpoint_local": [
+        173.2,
+        42.0,
+        0.9
+      ],
+      "mouth": {
+        "row": 2,
+        "branch_axis_x": 133.9,
+        "trunk_axis_x": 135.2,
+        "branch_z": 0.8,
+        "trunk_z": 0.9,
+        "radius_mm": 1.0,
+        "source_overlap_y": [
+          48.68,
+          55.68
+        ],
+        "analytic_lower_intersection_z": 0.09394600255085317,
+        "relief_only_below_z": 0.09394600255085317,
+        "method": "explicit mouth bridge cut between exact source axes where original reference shows continuous void; source-informed approximation, not independently recovered FS feature"
+      },
+      "tool_zmin": -0.20000009999999996,
+      "tool_zmax": 1.9000001,
+      "exact_tool_overlap_above_z2_1_mm3": 0.0,
+      "marker_tool_overlap_mm3": [
+        {
+          "key": 1,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 2,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 3,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 4,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 5,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 6,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 7,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 8,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 9,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 10,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 11,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 12,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 13,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 14,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 15,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 16,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 17,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 18,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 19,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 20,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 21,
+          "intrusion_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "row": 1,
+      "removed_mm3": 526.9632658982882,
+      "source_endpoint_local": [
+        175.48949281149098,
+        23.0,
+        0.9
+      ],
+      "mouth": {
+        "row": 1,
+        "branch_axis_x": 133.9,
+        "trunk_axis_x": 135.2,
+        "branch_z": 0.8,
+        "trunk_z": 0.9,
+        "radius_mm": 1.0,
+        "source_overlap_y": [
+          29.68,
+          36.68
+        ],
+        "analytic_lower_intersection_z": 0.09394600255085317,
+        "relief_only_below_z": 0.09394600255085317,
+        "method": "explicit mouth bridge cut between exact source axes where original reference shows continuous void; source-informed approximation, not independently recovered FS feature"
+      },
+      "tool_zmin": -0.20000009999999996,
+      "tool_zmax": 1.9000001,
+      "exact_tool_overlap_above_z2_1_mm3": 0.0,
+      "marker_tool_overlap_mm3": [
+        {
+          "key": 1,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 2,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 3,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 4,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 5,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 6,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 7,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 8,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 9,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 10,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 11,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 12,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 13,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 14,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 15,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 16,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 17,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 18,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 19,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 20,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 21,
+          "intrusion_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "row": 0,
+      "removed_mm3": 519.904097703693,
+      "source_endpoint_local": [
+        173.2,
+        4.0,
+        0.9
+      ],
+      "mouth": {
+        "row": 0,
+        "branch_axis_x": 133.9,
+        "trunk_axis_x": 135.2,
+        "branch_z": 0.8,
+        "trunk_z": 0.9,
+        "radius_mm": 1.0,
+        "source_overlap_y": [
+          10.68,
+          17.68
+        ],
+        "analytic_lower_intersection_z": 0.09394600255085317,
+        "relief_only_below_z": 0.09394600255085317,
+        "method": "explicit mouth bridge cut between exact source axes where original reference shows continuous void; source-informed approximation, not independently recovered FS feature"
+      },
+      "tool_zmin": -0.20000009999999996,
+      "tool_zmax": 1.9000001,
+      "exact_tool_overlap_above_z2_1_mm3": 0.0,
+      "marker_tool_overlap_mm3": [
+        {
+          "key": 1,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 2,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 3,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 4,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 5,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 6,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 7,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 8,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 9,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 10,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 11,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 12,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 13,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 14,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 15,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 16,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 17,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 18,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 19,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 20,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 21,
+          "intrusion_mm3": 0.0
+        }
+      ]
+    },
+    {
+      "stage": "source-measured top endpoint extension",
+      "endpoint": [
+        179.72,
+        42.0,
+        0.9
+      ],
+      "removed_mm3": 20.100299611222,
+      "tool_zmin": -0.09999999999999998,
+      "tool_zmax": 1.9,
+      "exact_tool_overlap_above_z2_1_mm3": 0.0,
+      "marker_tool_overlap_mm3": [
+        {
+          "key": 1,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 2,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 3,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 4,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 5,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 6,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 7,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 8,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 9,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 10,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 11,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 12,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 13,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 14,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 15,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 16,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 17,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 18,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 19,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 20,
+          "intrusion_mm3": 0.0
+        },
+        {
+          "key": 21,
+          "intrusion_mm3": 0.0
+        }
+      ]
+    }
+  ],
+  "valid": true,
+  "solids": 1,
+  "final_volume_mm3": 291744.1012262876,
+  "caveat": "native source-axis interim miter; no electrical isolation, no original R1 final edge blend"
+}

@@ -1,0 +1,675 @@
+#!/usr/bin/env python3
+"""Build the iterated Porta John 42 product scene from verified CAD meshes.
+
+Run:
+  blender -b -P build_scene.py -- --source DIR --out FILE.blend --shot assembled --still PATH.png
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import math
+import sys
+from pathlib import Path
+
+import bmesh
+import bpy
+from mathutils import Euler, Vector
+
+
+CASE_PARTS = (
+    ("artifact/left-full-lower.stl", "PJ_Left", "graphite", "b0782180980647e1283a7d7a146317f252948ee2b8950becca00b66a4f969fdb"),
+    ("artifact/right-full-lower.stl", "PJ_Right", "graphite", "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad"),
+    ("artifact/center-full-lower.stl", "PJ_Center", "cream", "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8"),
+)
+
+NATIVE_HASHES = {
+    "native/standard-v22-transverse-direct.stl": "23d2374be00ed9f53d2941ea8a407e1188a1fc5efb59629d3339e8e277bb853f",
+    "native/native-saddle-transverse.stl": "0a6ec55ccb7fd344daf4f4cc91a4d327b325425535cdec291cd435f4bfdd269a",
+    "native/socket-head-illustrative-thread.stl": "a2a3dc9e736f0ed5024ba4d13c1a34bb4cbb3dfce0fe6635e07ee9b7683ebcbb",
+    "native/reset-holder-installed.stl": "e2defc2ff101eb70dfda99052ae734defa11fc129ee317bbe7afab2b2d167908",
+    "artifact/power-holder-installed.stl": "d5a29063f4b313e87305c1824f92d7a5e4b62b7fe8cd2899be80a750bc8c5f8a",
+    "artifact/power-grip-installed.stl": "d0ef4b9acca4a663e79e01ff0b0d2d28fce69b6f4c5a489b587bf4e8149bb488",
+    "native/akko-v3/mx-measured-material-yellow.stl": "9e5bec7b310a966b65e61fdd1fc2b49a547c26548f80aa0a55f144f2b1d052eb",
+    "native/akko-v3/mx-measured-material-amber_clear.stl": "fda9cae4bda6363779270e0caa4abf177448a3962d2290629eea9b554ac8d1bf",
+    "native/akko-v3/mx-measured-material-stem.stl": "628d73fe07e675262333d3bf4da433474196e79b0f45548f4917e6fae70bb4a0",
+    "native/akko-v3/mx-measured-material-metal.stl": "a9efad573a8c95d3b31110f7f7bd18eae07583cc61d0523e85c84808e4c91578",
+    "native/akko-v3/mx-measured-material-copper.stl": "0dd592873b08d1279729dd10c89db519c0fe259e8837040f41dc77501d3d0eba",
+}
+
+GRAPHITE = (0.042, 0.043, 0.046, 1.0)
+CREAM = (0.28, 0.255, 0.215, 1.0)
+CAP = (0.33, 0.30, 0.25, 1.0)
+FLOOR = (0.145, 0.140, 0.132, 1.0)
+WORLD = (0.145, 0.140, 0.132, 1.0)
+SWITCH_YELLOW = (0.38, 0.34, 0.22, 1.0)
+SWITCH_CLEAR = (0.55, 0.50, 0.38, 1.0)
+SWITCH_STEM = (0.62, 0.56, 0.42, 1.0)
+METAL = (0.28, 0.29, 0.30, 1.0)
+COPPER = (0.36, 0.22, 0.12, 1.0)
+PCB = (0.05, 0.055, 0.05, 1.0)
+GOLD = (0.42, 0.32, 0.14, 1.0)
+BATTERY = (0.18, 0.18, 0.19, 1.0)
+TAPE = (0.34, 0.28, 0.16, 1.0)
+
+BOARD_CENTER = Vector((0.0, -0.0155, 0.018))
+CAP_Z_MM = 17.0
+SWITCH_EXPLODE_Z_MM = 40.0
+CAP_EXPLODE_LIFT_MM = 58.0
+
+
+def parse_args(argv):
+    if "--" in argv:
+        argv = argv[argv.index("--") + 1 :]
+    else:
+        argv = []
+    p = argparse.ArgumentParser()
+    p.add_argument("--source", required=True)
+    p.add_argument("--out", required=True)
+    p.add_argument(
+        "--shot",
+        default="assembled",
+        choices=("proof", "assembled", "closeup", "exploded", "hero", "arc", "explode", "end"),
+    )
+    p.add_argument("--aspect", default="16:9", choices=("16:9", "9:16"))
+    p.add_argument("--res", type=int, default=1280)
+    p.add_argument("--samples", type=int, default=0)
+    p.add_argument("--still", default="")
+    p.add_argument("--anim", default="")
+    p.add_argument("--frame", type=int, default=0)
+    return p.parse_args(argv)
+
+
+def sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        for chunk in iter(lambda: fh.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+
+def reset_scene():
+    bpy.ops.wm.read_factory_settings(use_empty=True)
+    scene = bpy.context.scene
+    scene.unit_settings.system = "METRIC"
+    scene.unit_settings.scale_length = 1.0
+    scene.unit_settings.length_unit = "MILLIMETERS"
+    return scene
+
+
+def enable_cycles(scene, samples, still):
+    scene.render.engine = "CYCLES"
+    scene.cycles.device = "GPU"
+    scene.cycles.samples = samples
+    scene.cycles.use_adaptive_sampling = True
+    scene.cycles.adaptive_threshold = 0.012 if still else 0.02
+    scene.cycles.use_denoising = True
+    scene.cycles.denoiser = "OPENIMAGEDENOISE"
+    scene.cycles.denoising_input_passes = "RGB_ALBEDO_NORMAL"
+    scene.cycles.max_bounces = 8
+    scene.cycles.diffuse_bounces = 3
+    scene.cycles.glossy_bounces = 3
+    scene.cycles.transmission_bounces = 4
+    scene.cycles.transparent_max_bounces = 4
+    scene.cycles.use_light_tree = True
+    scene.cycles.use_animated_seed = True
+    scene.render.use_motion_blur = not still
+    scene.render.motion_blur_shutter = 0.35
+    scene.view_settings.view_transform = "Khronos PBR Neutral"
+    scene.view_settings.look = "None"
+    scene.view_settings.exposure = -0.55
+    scene.display_settings.display_device = "sRGB"
+    prefs = bpy.context.preferences.addons["cycles"].preferences
+    prefs.compute_device_type = "OPTIX"
+    prefs.get_devices()
+    for device in prefs.devices:
+        device.use = device.type in {"OPTIX", "CUDA"}
+
+
+def principled(name, color, roughness, metallic=0.0, layers=True):
+    mat = bpy.data.materials.new(name)
+    mat.use_nodes = True
+    nt = mat.node_tree
+    bsdf = nt.nodes["Principled BSDF"]
+    bsdf.inputs["Base Color"].default_value = color
+    bsdf.inputs["Roughness"].default_value = roughness
+    bsdf.inputs["Metallic"].default_value = metallic
+    bsdf.inputs["IOR"].default_value = 1.46
+    if "Coat Weight" in bsdf.inputs:
+        bsdf.inputs["Coat Weight"].default_value = 0.0
+    if "Specular IOR Level" in bsdf.inputs:
+        bsdf.inputs["Specular IOR Level"].default_value = 0.28
+    if "Sheen Weight" in bsdf.inputs:
+        bsdf.inputs["Sheen Weight"].default_value = 0.08 if metallic == 0.0 else 0.0
+        if "Sheen Roughness" in bsdf.inputs:
+            bsdf.inputs["Sheen Roughness"].default_value = 0.55
+
+    if not layers:
+        return mat
+
+    # Part-local Z FDM bands at 0.2 mm, plus a fine matte roughness break.
+    # Visualization only. Not a measured scan and not a brushed-metal look.
+    coord = nt.nodes.new("ShaderNodeTexCoord")
+    sep = nt.nodes.new("ShaderNodeSeparateXYZ")
+    nt.links.new(coord.outputs["Object"], sep.inputs["Vector"])
+
+    pitch = nt.nodes.new("ShaderNodeMath")
+    pitch.operation = "DIVIDE"
+    pitch.inputs[1].default_value = 0.0002
+    nt.links.new(sep.outputs["Z"], pitch.inputs[0])
+
+    wave_in = nt.nodes.new("ShaderNodeMath")
+    wave_in.operation = "MULTIPLY"
+    wave_in.inputs[1].default_value = math.tau
+    nt.links.new(pitch.outputs["Value"], wave_in.inputs[0])
+
+    sine = nt.nodes.new("ShaderNodeMath")
+    sine.operation = "SINE"
+    nt.links.new(wave_in.outputs["Value"], sine.inputs[0])
+
+    layer = nt.nodes.new("ShaderNodeMath")
+    layer.operation = "MULTIPLY_ADD"
+    layer.inputs[1].default_value = 0.5
+    layer.inputs[2].default_value = 0.5
+    nt.links.new(sine.outputs["Value"], layer.inputs[0])
+
+    bump = nt.nodes.new("ShaderNodeBump")
+    bump.inputs["Strength"].default_value = 0.07
+    bump.inputs["Distance"].default_value = 0.000028
+    nt.links.new(layer.outputs["Value"], bump.inputs["Height"])
+
+    micro = nt.nodes.new("ShaderNodeTexNoise")
+    micro.inputs["Scale"].default_value = 1800.0
+    micro.inputs["Detail"].default_value = 2.0
+    micro.inputs["Roughness"].default_value = 0.45
+    nt.links.new(coord.outputs["Object"], micro.inputs["Vector"])
+
+    rough = nt.nodes.new("ShaderNodeMath")
+    rough.operation = "MULTIPLY_ADD"
+    rough.inputs[1].default_value = 0.06
+    rough.inputs[2].default_value = roughness
+    nt.links.new(micro.outputs["Fac"], rough.inputs[0])
+    nt.links.new(rough.outputs["Value"], bsdf.inputs["Roughness"])
+    nt.links.new(bump.outputs["Normal"], bsdf.inputs["Normal"])
+    return mat
+
+
+def import_stl(path: Path, name: str):
+    before = set(bpy.data.objects)
+    bpy.ops.wm.stl_import(
+        filepath=str(path),
+        global_scale=0.001,
+        use_scene_unit=False,
+        forward_axis="Y",
+        up_axis="Z",
+    )
+    imported = [obj for obj in bpy.data.objects if obj not in before]
+    if not imported:
+        raise RuntimeError(f"STL import failed: {path}")
+    obj = imported[0]
+    obj.name = name
+    obj.data.name = name
+    bpy.ops.object.select_all(action="DESELECT")
+    bpy.context.view_layer.objects.active = obj
+    obj.select_set(True)
+    # Keep planar faces crisp and smooth only shallow fillet angles.
+    try:
+        bpy.ops.object.shade_smooth_by_angle(angle=math.radians(28.0))
+    except Exception:
+        bpy.ops.object.shade_flat()
+    obj.select_set(False)
+    return obj
+
+
+def checked_import(source: Path, rel: str, name: str, expected: str | None):
+    path = source / rel
+    digest = sha256_file(path)
+    if expected and digest != expected:
+        raise RuntimeError(f"Hash mismatch for {rel}: {digest}")
+    return import_stl(path, name), digest
+
+
+def link_instance(src, name, loc, rot_z=0.0):
+    obj = src.copy()
+    obj.data = src.data
+    obj.name = name
+    obj.location = loc
+    obj.rotation_euler = Euler((0.0, 0.0, rot_z))
+    obj.hide_render = False
+    obj.hide_viewport = False
+    bpy.context.collection.objects.link(obj)
+    return obj
+
+
+def look_at(obj, target):
+    direction = Vector(target) - obj.location
+    obj.rotation_euler = direction.to_track_quat("-Z", "Y").to_euler()
+
+
+def add_area(name, loc, target, size, size_y, energy, color, spread_deg):
+    light = bpy.data.lights.new(name, "AREA")
+    light.shape = "RECTANGLE"
+    light.size = size
+    light.size_y = size_y
+    light.energy = energy
+    light.color = color
+    if hasattr(light, "spread"):
+        light.spread = math.radians(spread_deg)
+    if hasattr(light, "use_shadow"):
+        light.use_shadow = True
+    cycles = getattr(light, "cycles", None)
+    if cycles is not None and hasattr(cycles, "use_multiple_importance_sampling"):
+        cycles.use_multiple_importance_sampling = True
+    obj = bpy.data.objects.new(name, light)
+    obj.location = loc
+    look_at(obj, target)
+    bpy.context.collection.objects.link(obj)
+    return obj
+
+
+def add_cyc():
+    mesh = bpy.data.meshes.new("Cyc")
+    bm = bmesh.new()
+    width = 3.6
+    y0 = -2.4
+    y_curve = 0.55
+    radius = 0.72
+    wall_top = 1.55
+    segs_x = 24
+    segs_curve = 16
+    rows = []
+    xs = [-width / 2 + width * i / segs_x for i in range(segs_x + 1)]
+    ys = [y0 + (y_curve - y0) * i / 10 for i in range(11)]
+    for y in ys:
+        rows.append([bm.verts.new((x, y, 0.0)) for x in xs])
+    for i in range(1, segs_curve + 1):
+        ang = (math.pi / 2) * i / segs_curve
+        y = y_curve + radius * math.sin(ang)
+        z = radius * (1.0 - math.cos(ang))
+        rows.append([bm.verts.new((x, y, z)) for x in xs])
+    rows.append([bm.verts.new((x, y_curve + radius, wall_top)) for x in xs])
+    for r in range(len(rows) - 1):
+        for c in range(segs_x):
+            bm.faces.new((rows[r][c], rows[r][c + 1], rows[r + 1][c + 1], rows[r + 1][c]))
+    bm.normal_update()
+    bm.to_mesh(mesh)
+    bm.free()
+    obj = bpy.data.objects.new("Cyc", mesh)
+    bpy.context.collection.objects.link(obj)
+    mat = bpy.data.materials.new("Cyc_mat")
+    mat.use_nodes = True
+    bsdf = mat.node_tree.nodes["Principled BSDF"]
+    bsdf.inputs["Base Color"].default_value = FLOOR
+    bsdf.inputs["Roughness"].default_value = 0.78
+    obj.data.materials.append(mat)
+    for poly in obj.data.polygons:
+        poly.use_smooth = True
+    return obj
+
+
+def make_camera(name, loc, target, lens, fstop):
+    cam = bpy.data.cameras.new(name)
+    cam.lens = lens
+    cam.sensor_width = 36.0
+    cam.sensor_fit = "HORIZONTAL"
+    cam.dof.use_dof = True
+    cam.dof.aperture_fstop = fstop
+    cam.dof.focus_distance = (Vector(target) - Vector(loc)).length
+    cam.clip_start = 0.005
+    cam.clip_end = 20.0
+    obj = bpy.data.objects.new(name, cam)
+    obj.location = loc
+    look_at(obj, target)
+    bpy.context.collection.objects.link(obj)
+    return obj
+
+
+def set_resolution(scene, aspect, long_edge):
+    if aspect == "16:9":
+        scene.render.resolution_x = long_edge
+        scene.render.resolution_y = int(round(long_edge * 9 / 16))
+    else:
+        scene.render.resolution_y = long_edge
+        scene.render.resolution_x = int(round(long_edge * 9 / 16))
+    scene.render.resolution_percentage = 100
+    scene.render.fps = 24
+    scene.render.image_settings.file_format = "PNG"
+    scene.render.image_settings.color_mode = "RGB"
+    scene.render.film_transparent = False
+
+
+def keyframe_loc_rot(obj, frame, loc, target):
+    obj.location = loc
+    look_at(obj, target)
+    obj.keyframe_insert("location", frame=frame)
+    obj.keyframe_insert("rotation_euler", frame=frame)
+    if obj.data and hasattr(obj.data, "dof"):
+        obj.data.dof.focus_distance = (Vector(target) - Vector(loc)).length
+        obj.data.keyframe_insert("dof.focus_distance", frame=frame)
+
+
+def iter_fcurves(action):
+    if action is None:
+        return
+    if hasattr(action, "fcurves"):
+        yield from action.fcurves
+        return
+    for layer in getattr(action, "layers", []):
+        for strip in layer.strips:
+            for bag in getattr(strip, "channelbags", []):
+                yield from bag.fcurves
+
+
+def ease_fcurves(obj):
+    ad = obj.animation_data
+    if not ad:
+        return
+    actions = []
+    if ad.action:
+        actions.append(ad.action)
+    for track in getattr(ad, "nla_tracks", []):
+        for strip in track.strips:
+            if strip.action:
+                actions.append(strip.action)
+    seen = set()
+    for action in actions:
+        if action in seen:
+            continue
+        seen.add(action)
+        for fc in iter_fcurves(action):
+            for kp in fc.keyframe_points:
+                kp.interpolation = "BEZIER"
+                kp.easing = "EASE_IN_OUT"
+
+
+def report_bounds(parts):
+    report = {}
+    for obj in parts:
+        corners = [obj.matrix_world @ Vector(c) for c in obj.bound_box]
+        xs = [c.x for c in corners]
+        ys = [c.y for c in corners]
+        zs = [c.z for c in corners]
+        report[obj.name] = {
+            "min_mm": [min(xs) * 1000, min(ys) * 1000, min(zs) * 1000],
+            "max_mm": [max(xs) * 1000, max(ys) * 1000, max(zs) * 1000],
+            "tris": len(obj.data.polygons),
+        }
+    print("BOUNDS", json.dumps(report))
+    return report
+
+
+def setup_studio():
+    add_cyc()
+    target = BOARD_CENTER
+    # Large diffused softbox, subtle fill, narrow rim. Soft contact, not a hard pool.
+    add_area("Softbox", (-0.55, -0.35, 0.95), target, 1.55, 1.05, 7.2, (1.0, 0.97, 0.93), 140)
+    add_area("Fill", (0.62, -0.48, 0.38), target, 1.10, 0.80, 1.15, (0.94, 0.96, 1.0), 150)
+    add_area("Rim", (0.08, 0.62, 0.42), target, 0.70, 0.08, 1.8, (1.0, 0.98, 0.95), 28)
+    world = bpy.data.worlds.new("StudioWorld")
+    bpy.context.scene.world = world
+    world.use_nodes = True
+    bg = world.node_tree.nodes["Background"]
+    bg.inputs["Color"].default_value = WORLD
+    bg.inputs["Strength"].default_value = 0.18
+
+
+def camera_for(shot, aspect):
+    portrait = aspect == "9:16"
+    if shot == "closeup":
+        if portrait:
+            return Vector((-0.102, -0.118, 0.128)), Vector((-0.074, -0.008, 0.022)), 80.0, 8.0
+        return Vector((-0.142, -0.108, 0.118)), Vector((-0.086, -0.012, 0.022)), 85.0, 9.0
+    if shot == "exploded":
+        if portrait:
+            return Vector((0.02, -0.58, 0.78)), Vector((0.0, -0.01, 0.055)), 52.0, 8.0
+        return Vector((0.03, -0.78, 0.52)), Vector((0.0, -0.01, 0.055)), 58.0, 9.0
+    if shot == "proof":
+        if portrait:
+            return Vector((0.10, -0.38, 0.52)), Vector((0.0, -0.02, 0.02)), 58.0, 7.1
+        return Vector((-0.22, -0.78, 0.34)), Vector((0.0, -0.02, 0.02)), 70.0, 7.1
+    # assembled / hero / end / arc / explode fallback
+    if portrait:
+        # Dedicated diagonal overhead, not a pulled-back landscape frame.
+        return Vector((0.16, -0.34, 0.58)), Vector((0.0, -0.018, 0.02)), 52.0, 8.0
+    return Vector((-0.20, -0.86, 0.38)), Vector((0.0, -0.016, 0.02)), 72.0, 8.0
+
+
+def setup_camera(scene, shot, aspect):
+    loc, target, lens, fstop = camera_for(shot, aspect)
+    cam = make_camera("Camera", loc, target, lens, fstop)
+    scene.camera = cam
+    if shot == "proof":
+        scene.frame_start = 1
+        scene.frame_end = 72
+        end_loc = loc + Vector((0.03, 0.05, -0.02))
+        keyframe_loc_rot(cam, 1, loc, target)
+        keyframe_loc_rot(cam, 72, end_loc, target)
+        ease_fcurves(cam)
+    elif shot in {"arc", "explode", "end", "hero"}:
+        scene.frame_start = 1
+        scene.frame_end = 96
+    else:
+        scene.frame_start = 1
+        scene.frame_end = 1
+    return cam
+
+
+def load_layout(source: Path):
+    data = json.loads((source / "native/native-cap-layout.json").read_text())
+    placements = data["placements"]
+    if len(placements) != 42:
+        raise RuntimeError(f"Expected 42 cap placements, got {len(placements)}")
+    return placements
+
+
+def hide_template(obj):
+    obj.hide_render = True
+    obj.hide_viewport = True
+
+
+def place_caps(source, mats, placements, exploded):
+    standard, _ = checked_import(
+        source, "native/standard-v22-transverse-direct.stl", "CAP_STANDARD_SRC", NATIVE_HASHES["native/standard-v22-transverse-direct.stl"]
+    )
+    saddle, _ = checked_import(
+        source, "native/native-saddle-transverse.stl", "CAP_SADDLE_SRC", NATIVE_HASHES["native/native-saddle-transverse.stl"]
+    )
+    standard.data.materials.append(mats["cap"])
+    saddle.data.materials.append(mats["cap"])
+    hide_template(standard)
+    hide_template(saddle)
+    caps = []
+    for item in placements:
+        src = standard if item["profile"] == "standard" else saddle
+        z = CAP_Z_MM + (CAP_EXPLODE_LIFT_MM if exploded else 0.0)
+        loc = Vector((item["x"] / 1000.0, item["y"] / 1000.0, z / 1000.0))
+        name = f"CAP_{item['hand']}_{item['key']:02d}"
+        caps.append(link_instance(src, name, loc, math.radians(item["rotation"])))
+    return caps
+
+
+def place_switches(source, mats, placements):
+    parts = {}
+    for material in ("yellow", "amber_clear", "stem", "metal", "copper"):
+        rel = f"native/akko-v3/mx-measured-material-{material}.stl"
+        obj, _ = checked_import(source, rel, f"SW_SRC_{material}", NATIVE_HASHES[rel])
+        obj.data.materials.append(mats[f"sw_{material}"])
+        hide_template(obj)
+        parts[material] = obj
+    switches = []
+    for item in placements:
+        rot = math.radians(item["rotation"])
+        base = Vector((item["x"] / 1000.0, item["y"] / 1000.0, SWITCH_EXPLODE_Z_MM / 1000.0))
+        for material, src in parts.items():
+            switches.append(link_instance(src, f"SW_{item['hand']}_{item['key']:02d}_{material}", base, rot))
+    return switches
+
+
+def place_hardware(source, mats, exploded):
+    hardware = []
+    specs = (
+        ("artifact/power-holder-installed.stl", "PJ_PowerHolder", "cream", NATIVE_HASHES["artifact/power-holder-installed.stl"]),
+        ("artifact/power-grip-installed.stl", "PJ_PowerGrip", "graphite", NATIVE_HASHES["artifact/power-grip-installed.stl"]),
+        ("native/reset-holder-installed.stl", "PJ_ResetHolder", "cream", NATIVE_HASHES["native/reset-holder-installed.stl"]),
+        ("native/derived/nrf-holder-native-positioned.stl", "PJ_NrfHolder", "graphite", None),
+        ("native/derived/nrf-v2-installed-pcb.stl", "PJ_NrfPcb", "pcb", None),
+        ("native/derived/nrf-v2-installed-gold.stl", "PJ_NrfGold", "gold", None),
+        ("native/derived/nrf-v2-installed-metal.stl", "PJ_NrfMetal", "metal", None),
+        ("native/derived/nrf-v2-installed-chip.stl", "PJ_NrfChip", "graphite", None),
+        ("native/derived/nrf-v2-installed-cream.stl", "PJ_NrfCream", "cream", None),
+    )
+    for rel, name, mat_key, expected in specs:
+        obj, _ = checked_import(source, rel, name, expected)
+        obj.data.materials.append(mats[mat_key])
+        hardware.append(obj)
+
+    foil, _ = checked_import(source, "native/derived/battery-foil-local.stl", "PJ_BatteryFoil", None)
+    tape, _ = checked_import(source, "native/derived/battery-tape-local.stl", "PJ_BatteryTape", None)
+    for obj, mat_key in ((foil, "battery"), (tape, "tape")):
+        obj.data.materials.append(mats[mat_key])
+        # Documented source transform: rotate -90 Z, translate (0, 25, 1) mm.
+        obj.rotation_euler = Euler((0.0, 0.0, math.radians(-90.0)))
+        obj.location = Vector((0.0, 0.025, 0.001))
+        hardware.append(obj)
+
+    m4, _ = checked_import(
+        source,
+        "native/socket-head-illustrative-thread.stl",
+        "PJ_M4",
+        NATIVE_HASHES["native/socket-head-illustrative-thread.stl"],
+    )
+    m4.data.materials.append(mats["metal"])
+    # Station placement is unverified. Show one native M4 as separated hardware.
+    m4.location = Vector((0.195, -0.055, 0.012 if exploded else -0.05))
+    if not exploded:
+        m4.hide_render = True
+        m4.hide_viewport = True
+    hardware.append(m4)
+
+    if exploded:
+        offsets = {
+            "PJ_PowerHolder": Vector((0.0, -0.028, 0.038)),
+            "PJ_PowerGrip": Vector((0.0, -0.042, 0.052)),
+            "PJ_ResetHolder": Vector((0.0, 0.030, 0.046)),
+            "PJ_NrfHolder": Vector((0.055, -0.010, 0.050)),
+            "PJ_NrfPcb": Vector((0.055, -0.010, 0.062)),
+            "PJ_NrfGold": Vector((0.055, -0.010, 0.062)),
+            "PJ_NrfMetal": Vector((0.055, -0.010, 0.062)),
+            "PJ_NrfChip": Vector((0.055, -0.010, 0.062)),
+            "PJ_NrfCream": Vector((0.055, -0.010, 0.062)),
+            "PJ_BatteryFoil": Vector((-0.070, 0.010, 0.040)),
+            "PJ_BatteryTape": Vector((-0.070, 0.010, 0.040)),
+        }
+        for obj in hardware:
+            if obj.name in offsets:
+                obj.location = obj.location + offsets[obj.name]
+    else:
+        for obj in hardware:
+            if obj.name != "PJ_M4":
+                obj.hide_render = True
+                obj.hide_viewport = True
+    return hardware
+
+
+def explode_case(parts):
+    bpy.data.objects["PJ_Left"].location.x = -0.055
+    bpy.data.objects["PJ_Right"].location.x = 0.055
+    bpy.data.objects["PJ_Center"].location.z = 0.018
+
+
+def animate_reassembly(scene, parts, caps):
+    """Keyed for a later cut: exploded at frame 1, reassembled by frame 72."""
+    scene.frame_start = 1
+    scene.frame_end = 96
+    movers = list(parts) + list(caps)
+    assembled = {obj.name: obj.location.copy() for obj in movers}
+    explode_case(parts)
+    for obj in caps:
+        obj.location.z += CAP_EXPLODE_LIFT_MM / 1000.0
+    for obj in movers:
+        obj.keyframe_insert("location", frame=1)
+        obj.location = assembled[obj.name]
+        obj.keyframe_insert("location", frame=72)
+        obj.keyframe_insert("location", frame=96)
+        ease_fcurves(obj)
+
+
+def build(args):
+    source = Path(args.source)
+    scene = reset_scene()
+    still = bool(args.still) and not args.anim
+    samples = args.samples or (96 if still else 48)
+    enable_cycles(scene, samples=samples, still=still)
+    set_resolution(scene, args.aspect, args.res)
+
+    mats = {
+        "graphite": principled("GraphitePrint", GRAPHITE, 0.64),
+        "cream": principled("CreamPrint", CREAM, 0.58),
+        "cap": principled("CapPrint", CAP, 0.56),
+        "sw_yellow": principled("SwitchYellow", SWITCH_YELLOW, 0.48),
+        "sw_amber_clear": principled("SwitchClear", SWITCH_CLEAR, 0.32),
+        "sw_stem": principled("SwitchStem", SWITCH_STEM, 0.42),
+        "sw_metal": principled("SwitchMetal", METAL, 0.38, metallic=1.0, layers=False),
+        "sw_copper": principled("SwitchCopper", COPPER, 0.40, metallic=1.0, layers=False),
+        "metal": principled("NativeMetal", METAL, 0.36, metallic=1.0, layers=False),
+        "gold": principled("NativeGold", GOLD, 0.34, metallic=1.0, layers=False),
+        "pcb": principled("NativePcb", PCB, 0.52),
+        "battery": principled("BatteryFoil", BATTERY, 0.46, metallic=0.35, layers=False),
+        "tape": principled("BatteryTape", TAPE, 0.62, layers=False),
+    }
+
+    hashes = {}
+    parts = []
+    for rel, name, mat_key, expected in CASE_PARTS:
+        obj, digest = checked_import(source, rel, name, expected)
+        hashes[rel] = digest
+        obj.data.materials.append(mats[mat_key])
+        parts.append(obj)
+
+    placements = load_layout(source)
+    exploded = args.shot in {"exploded", "explode"}
+    caps = place_caps(source, mats, placements, exploded=exploded)
+    switches = []
+    hardware = []
+    if exploded:
+        explode_case(parts)
+        switches = place_switches(source, mats, placements)
+        hardware = place_hardware(source, mats, exploded=True)
+    else:
+        hardware = place_hardware(source, mats, exploded=False)
+
+    report_bounds(parts)
+    setup_studio()
+    setup_camera(scene, args.shot, args.aspect)
+
+    if args.shot == "end":
+        animate_reassembly(scene, parts, caps)
+
+    out = Path(args.out)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    bpy.ops.wm.save_as_mainfile(filepath=str(out))
+    print(f"saved {out}")
+    print("HASHES", json.dumps(hashes))
+    print("CAPS", len(caps), "SWITCH_PARTS", len(switches), "HARDWARE", len(hardware))
+
+    if args.still:
+        still_path = Path(args.still)
+        still_path.parent.mkdir(parents=True, exist_ok=True)
+        if args.frame:
+            scene.frame_set(args.frame)
+        scene.render.filepath = str(still_path)
+        bpy.ops.render.render(write_still=True)
+        print(f"still {still_path}")
+
+    if args.anim:
+        anim = Path(args.anim)
+        anim.parent.mkdir(parents=True, exist_ok=True)
+        scene.render.filepath = str(anim)
+        bpy.ops.render.render(animation=True)
+        print(f"anim {anim}")
+
+
+if __name__ == "__main__":
+    build(parse_args(sys.argv))
