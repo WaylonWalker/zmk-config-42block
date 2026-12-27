@@ -1,0 +1,11 @@
+{
+  "assemble_negative_v9.py": true,
+  "socket_profile.py": true,
+  "socket_base.py": true,
+  "seat_upper.py": true,
+  "pin_tools.py": true,
+  "wire_exit.py": true,
+  "rail_web_v9.py": true,
+  "socket_junctions_v5.py": true,
+  "serial_ops.py": true
+}

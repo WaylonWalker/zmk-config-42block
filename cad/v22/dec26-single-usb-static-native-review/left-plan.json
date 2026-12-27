@@ -1,0 +1,26 @@
+{
+  "scope": "exact selected holder/witness source stock/full V9a/center cutter screen only; no service, new full case or electrical proof",
+  "selected": "left-outer",
+  "pose": {
+    "translation_mm": [
+      -180,
+      -60,
+      0
+    ],
+    "rotation_z_deg": 180
+  },
+  "edge": "left",
+  "hand": "left",
+  "source_ref": "a9865cd4f59451c70fafc9dae446404912346128",
+  "required_native_roles": [
+    "holder_local",
+    "selected_stock_world",
+    "full_v9a_negative_local",
+    "battery_cutter_world",
+    "reset_cutter_world",
+    "power_cutter_world"
+  ],
+  "native_result": null,
+  "case_cut": false,
+  "controller_electronics_untouched": true
+}

@@ -1,0 +1,8 @@
+test_no_kernel_import (__main__.Tests.test_no_kernel_import) ... ok
+test_nominal (__main__.Tests.test_nominal) ... ok
+test_reject (__main__.Tests.test_reject) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

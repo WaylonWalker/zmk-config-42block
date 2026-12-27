@@ -1,0 +1,37 @@
+{
+  "inputs": {
+    "battery_cutter_world": {
+      "path": "artifacts/battery-world.step",
+      "sha256": "1c2c4beac7d08b8245da680ea8a30af9debe5738507ee5cb75ab12b7c9a61a4d"
+    },
+    "full_v9a_negative_local": {
+      "path": "artifacts/full-v9a-negative-local.step",
+      "sha256": "2f868121563f52ac1eb4b02cfcb70308797ad523e289f966b62048afe42da171"
+    },
+    "holder_local": {
+      "path": "artifacts/holder-local.step",
+      "sha256": "9ab5a8458dc61286b2f6a8c26cf283200ad872e1fcce40979a1933cda46d7fcc"
+    },
+    "power_cutter_world": {
+      "path": "artifacts/power-world.step",
+      "sha256": "2c61038f0a8fe35129c5a96f54d8ee6f8c9020646ffff7bea92c71bdf808a3ae"
+    },
+    "reset_cutter_world": {
+      "path": "artifacts/reset-world.step",
+      "sha256": "c398ff2720bee9c88a3aee64a2c825811391f1f37632a659902bae3807424d4d"
+    },
+    "selected_stock_world": {
+      "path": "artifacts/left-stock.step",
+      "sha256": "61e2f9a06e15fd54471b32df45144fd3c68908801d612dc892e16d1985dd7b41"
+    }
+  },
+  "schema_version": 1,
+  "selected_location": "left-outer",
+  "source_evidence": {
+    "path": "left-source-evidence.json",
+    "sha256": "f4c16756195462924b6153236b079792e531929565b5234369838b4e81646138"
+  },
+  "source_ref": "a9865cd4f59451c70fafc9dae446404912346128",
+  "stock_hand": "left",
+  "variant": "joined42"
+}

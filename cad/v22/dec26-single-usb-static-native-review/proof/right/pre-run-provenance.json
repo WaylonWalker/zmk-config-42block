@@ -1,0 +1,115 @@
+{
+  "source_ref": "e97e3485e274074e3a7dd338a504ae193193461f",
+  "source_files": {
+    "cad/v22/dec26-single-usb-location-selector/selector.py": {
+      "git_blob_sha": "8b327179105b790582df7e88c08a880b4012606e",
+      "sha256": "f95b30c00da03661139d1cba872dd3588d30697fa3e8170206667c97c5d8c6ab"
+    },
+    "cad/v22/dec26-single-usb-location-selector/selection.schema.json": {
+      "git_blob_sha": "ca11b5995f22c1a7061e7bc1529596686e69d37b",
+      "sha256": "7799686ded93dfb403e667bbe36e47aa4895a603054dbb5f077d360594ad752d"
+    },
+    "cad/v22/dec26-single-usb-location-selector/SOURCE-PINS.json": {
+      "git_blob_sha": "e0e1a905379395836611db5ef7334c28391f12a7",
+      "sha256": "f16601c0716f5bcf2705b9584ffe99043ea514c837a8990e96a1694368ddc73c"
+    },
+    "cad/v22/dec26-single-usb-location-selector/README.md": {
+      "git_blob_sha": "5dea76228d4082fd26d42fff3787e2a4fda6646c",
+      "sha256": "ecc51fccdaf84657b48f3b71bcd6aade57d6e53c487d55ff3e619c8878f60e9d"
+    },
+    "cad/v22/dec26-single-usb-location-selector/default.json": {
+      "git_blob_sha": "b064f82a2bc9c17227d6f7b5aeda4ff931313908",
+      "sha256": "890ab3ba28d68d826f773c4c1eddb137d8577d340eb1e4a41652d417e16731be"
+    },
+    "cad/v22/dec26-single-usb-location-selector/front-left-review.json": {
+      "git_blob_sha": "ba1b931aa9017fc989a0da41cfcc6f8018392043",
+      "sha256": "0be3ee3e338875754079a00ecf4e3fa6bd3fdf97ed2babf8b5734193ca3241b6"
+    },
+    "cad/v22/dec26-single-usb-location-selector/test_selector.py": {
+      "git_blob_sha": "1ac02dac1023df220951fcf8fa687a9c6f086ab9",
+      "sha256": "ad1be1ef2c97dc400106e65df528387ad1c74af8ab0b1235becb3c4a3162e14c"
+    },
+    "cad/v22/dec26-single-usb-location-selector/tests.log": {
+      "git_blob_sha": "0a7e0676af9bfc72daf7cc6c728854b729f611ac",
+      "sha256": "ac37358607ea005e7f41c06b7f73a818bce8aee90eae8a0d04024c8ebe2339fc"
+    },
+    "cad/v22/dec26-single-usb-location-selector/native_preflight.py": {
+      "git_blob_sha": "e4df80f9bdd094356626554d4ff76f8039145971",
+      "sha256": "57c0147e1ad8c0860aa0df17f0ada2b73108f4dd42841ff9532fdc14f523c03e"
+    },
+    "cad/v22/dec26-single-usb-location-selector/evidence/default-selection.json": {
+      "git_blob_sha": "2c582dc5847b749533291ea007ddafa2231118d7",
+      "sha256": "7595a12b4910e9ea5cb192f2fd2f068b6149f4f5c2547392e5cda2910d19ae1d"
+    },
+    "cad/v22/dec26-single-usb-location-selector/evidence/compact289-front-pocket-history.json": {
+      "git_blob_sha": "621624211d208da632536fbf5e38c97446cb5cd8",
+      "sha256": "a0eed22bb43f596ef8371998e127d7a12dc3cb86c7c5b20ef8e0948d244c89cb"
+    },
+    "cad/v22/dec26-single-usb-location-selector/evidence/nonnative-preflight-plan.json": {
+      "git_blob_sha": "4dcd2ecf11b43969b71fbad1d923671fb983a4ab",
+      "sha256": "f7fdf4b180feab50d6c38ac41c1083f401523bc88e5c536d72a3ab7ecfeecc9f"
+    },
+    "cad/v22/dec26-single-usb-location-selector/evidence/joined42-envelope-history.json": {
+      "git_blob_sha": "2dcddda85c93c46750a245bf6992c0afeb8da2a5",
+      "sha256": "ee9986c4b14638dd374208f2ece9bf4ed9458d52614a4d4887f9110e40e5343b"
+    },
+    "cad/v22/dec26-single-usb-location-selector/evidence/joined42-discoverable-options.json": {
+      "git_blob_sha": "9d42493c3450a34ec26080944a08751470e24f95",
+      "sha256": "ed6b45f75ac68ed08b46443ea817dd5147ca322ae1776ade40205a05343235f2"
+    },
+    "cad/v22/dec26-single-usb-location-selector/evidence/front-left-selection.json": {
+      "git_blob_sha": "a1c67468283038b2bb244efa2c218949c58a7d13",
+      "sha256": "b7252143d08bf03d9ecad2d2c317c90ca5b38e6a3cbeef62bbc09fe8782eeca5"
+    },
+    "cad/v22/dec26-single-usb-location-selector/evidence/compact289-discoverable-options.json": {
+      "git_blob_sha": "9498023564b9b077a91be7fc172f4aecb35397ee",
+      "sha256": "a6b0e301e03094364f56f827c95e8f115536ae0ccd7d461f9cdb90b57a2a68b0"
+    },
+    "cad/v22/dec26-hardware-family-review/usb-envelope-study/usb_mounts.py": {
+      "git_blob_sha": "1c15ebf552ea2f6dcbea3641e4554c5d271b9212",
+      "sha256": "a622a4b27a888cc2a0362d884d53c32a42e737a53433808dbb404a6b8d5e3fe7"
+    },
+    "cad/v22/dec25-swarm/case-full-42/layout_exact.py": {
+      "git_blob_sha": "2c06c6daef03d4635fbb85d3e6b5a3937b15d140",
+      "sha256": "ceec38b57f6daa2d634e309e1b4fed60a3cfee851f654c437c3490096562460b"
+    }
+  },
+  "source_pins_sha256": "f16601c0716f5bcf2705b9584ffe99043ea514c837a8990e96a1694368ddc73c",
+  "config_sha256": "cc5694779b08ebaef7c95addab6bf3c6644dc35229f3c7446a6da7833554bdd2",
+  "manifest_sha256": "fb8abf7c1996bfafb11095fc7deabec315c87943086993e7359d549d6ec3a99e",
+  "runtime": {
+    "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+    "cadquery": "2.7.0",
+    "cadquery-ocp": "7.8.1.1.post1"
+  },
+  "input_roles": {
+    "battery_cutter_world": {
+      "path": "artifacts/battery-world.step",
+      "sha256": "1c2c4beac7d08b8245da680ea8a30af9debe5738507ee5cb75ab12b7c9a61a4d"
+    },
+    "full_v9a_negative_local": {
+      "path": "artifacts/full-v9a-negative-local.step",
+      "sha256": "2f868121563f52ac1eb4b02cfcb70308797ad523e289f966b62048afe42da171"
+    },
+    "holder_local": {
+      "path": "artifacts/holder-local.step",
+      "sha256": "9ab5a8458dc61286b2f6a8c26cf283200ad872e1fcce40979a1933cda46d7fcc"
+    },
+    "power_cutter_world": {
+      "path": "artifacts/power-world.step",
+      "sha256": "2c61038f0a8fe35129c5a96f54d8ee6f8c9020646ffff7bea92c71bdf808a3ae"
+    },
+    "reset_cutter_world": {
+      "path": "artifacts/reset-world.step",
+      "sha256": "c398ff2720bee9c88a3aee64a2c825811391f1f37632a659902bae3807424d4d"
+    },
+    "selected_stock_world": {
+      "path": "artifacts/right-stock.step",
+      "sha256": "cb8bfa517ccd04b79624835abef351bf3cffb4ba2ef2c63a387ca4eadf4515c0"
+    }
+  },
+  "source_evidence": {
+    "path": "right-source-evidence.json",
+    "sha256": "208b3959d5ddf91d2f294425aa5435cdd632a61504e9893bcd6ea9294041695e"
+  }
+}

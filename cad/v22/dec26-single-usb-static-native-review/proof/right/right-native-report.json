@@ -1,0 +1,362 @@
+{
+  "scope": "exact selected holder/witness source stock/full V9a/center cutter screen only; no service, new full case or electrical proof",
+  "adapter_git_blob_sha": "e4df80f9bdd094356626554d4ff76f8039145971",
+  "physical_release": false,
+  "case_cut": false,
+  "native_operations": [
+    {
+      "label": "holder_clip",
+      "operation": "common",
+      "completed": true,
+      "status": "native_pass",
+      "native_default_fuzzy": 1e-07,
+      "status_api": "Perform + GetReport + HasErrors/HasWarnings (BOPAlgo_BOP binding has no IsDone)",
+      "is_done": null,
+      "has_errors": false,
+      "has_warnings": false,
+      "warning_count": 0,
+      "alarms": 0,
+      "failures": 0,
+      "native_final_fuzzy": 1e-07,
+      "null_result": false,
+      "valid_result": true,
+      "result_solids": 1,
+      "volume_mm3": 21305.959699729687,
+      "parallel": false
+    },
+    {
+      "label": "selected_stock",
+      "operation": "common",
+      "completed": true,
+      "status": "native_pass",
+      "native_default_fuzzy": 1e-07,
+      "status_api": "Perform + GetReport + HasErrors/HasWarnings (BOPAlgo_BOP binding has no IsDone)",
+      "is_done": null,
+      "has_errors": false,
+      "has_warnings": false,
+      "warning_count": 0,
+      "alarms": 0,
+      "failures": 0,
+      "native_final_fuzzy": 1e-07,
+      "null_result": false,
+      "valid_result": true,
+      "result_solids": 1,
+      "volume_mm3": 21305.959699729687,
+      "parallel": false
+    },
+    {
+      "label": "key_left_01",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_02",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_03",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_04",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_05",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_06",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_07",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_08",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_09",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_10",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_11",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_12",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_13",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_14",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_15",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_16",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_17",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_18",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_19",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_20",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_left_21",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_01",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_02",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_03",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_04",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_05",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_06",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_07",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_08",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_09",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_10",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_11",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_12",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_13",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_14",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_15",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_16",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_17",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_18",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_19",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_20",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "key_right_21",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "battery_cutter_world",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "reset_cutter_world",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    },
+    {
+      "label": "power_cutter_world",
+      "operation": "bbox_disjoint",
+      "status": "strict_disjoint_no_native_call",
+      "volume_mm3": 0.0
+    }
+  ],
+  "selected": "right-outer",
+  "pose": {
+    "translation_mm": [
+      180,
+      -60,
+      0
+    ],
+    "rotation_z_deg": 0
+  },
+  "edge": "right",
+  "hand": "right",
+  "source_ref": "a9865cd4f59451c70fafc9dae446404912346128",
+  "required_native_roles": [
+    "holder_local",
+    "selected_stock_world",
+    "full_v9a_negative_local",
+    "battery_cutter_world",
+    "reset_cutter_world",
+    "power_cutter_world"
+  ],
+  "native_result": {
+    "status": "bounded_screen_clear",
+    "selected_required_stock_volume_mm3": 21305.959699729687,
+    "selected_native_stock_common_mm3": 21305.959699729687,
+    "outside_stock_mm3": 0.0,
+    "exact_v9a_key_overlaps": [],
+    "center_cutter_overlaps_mm3": {
+      "battery_cutter_world": 0.0,
+      "reset_cutter_world": 0.0,
+      "power_cutter_world": 0.0
+    },
+    "input_manifest_sha256": "fb8abf7c1996bfafb11095fc7deabec315c87943086993e7359d549d6ec3a99e",
+    "input_sha256s": {
+      "battery_cutter_world": "1c2c4beac7d08b8245da680ea8a30af9debe5738507ee5cb75ab12b7c9a61a4d",
+      "full_v9a_negative_local": "2f868121563f52ac1eb4b02cfcb70308797ad523e289f966b62048afe42da171",
+      "holder_local": "9ab5a8458dc61286b2f6a8c26cf283200ad872e1fcce40979a1933cda46d7fcc",
+      "power_cutter_world": "2c61038f0a8fe35129c5a96f54d8ee6f8c9020646ffff7bea92c71bdf808a3ae",
+      "reset_cutter_world": "c398ff2720bee9c88a3aee64a2c825811391f1f37632a659902bae3807424d4d",
+      "selected_stock_world": "cb8bfa517ccd04b79624835abef351bf3cffb4ba2ef2c63a387ca4eadf4515c0"
+    }
+  },
+  "controller_electronics_untouched": true,
+  "full_case_hardware_integrated": false,
+  "status": "bounded_screen_clear"
+}

@@ -1,0 +1,126 @@
+{
+  "archives": {
+    "battery_reset": {
+      "filename": "portajohn-native-center-battery-m4-v22.zip",
+      "matched_original_and_current_source_blobs": {
+        "cad/v22/dec25-swarm/center-battery-door/battery.py": "193a3bf87396ca8fc533e78d5a67491e40da96c5",
+        "cad/v22/dec25-swarm/center-battery-door/center_stage.py": "670984af1c07c67abe8c63c708f118bc9334694f",
+        "cad/v22/dec25-swarm/center-battery-door/center_tools.py": "bd0357c980241e60a663579a89acabf13d7b28f1",
+        "cad/v22/dec25-swarm/center-battery-door/latch.py": "8da551051070991894c09f04fb3e9e5b86000dd2",
+        "cad/v22/dec25-swarm/center-battery-door/out-latch/center-stage-audit.json": "48d345b84558acf299de8f1b2aa986f2bbb6e8b8"
+      },
+      "sha256": "54ba0aead14c91d4fe2bbed7b1338b9143086b65468c5320d1fd0e49953273bc"
+    },
+    "holder": {
+      "filename": "portajohn-native-usb-placement-envelope-screen.zip",
+      "matched_original_and_current_source_blobs": {
+        "cad/v22/dec26-hardware-family-review/usb-envelope-study/holder.py": "0434076c0ad961ac1e9fdfd814c380ba1a509892",
+        "cad/v22/dec26-hardware-family-review/usb-envelope-study/usb-mount-fast-audit.json": "2dcddda85c93c46750a245bf6992c0afeb8da2a5",
+        "cad/v22/dec26-hardware-family-review/usb-envelope-study/usb_mounts.py": "1c15ebf552ea2f6dcbea3641e4554c5d271b9212",
+        "cad/v22/dec26-hardware-family-review/usb-envelope-study/usb_mounts_fast.py": "a0a0be3dc2637f3199d779de4a0b0632a2950ccb"
+      },
+      "sha256": "f51e8b9b4260ebf6af28c27355d2a4e3f1559425870464a360bed5164b8a5b1d"
+    },
+    "negative": {
+      "filename": "native-negative-v9a-named-controls.zip",
+      "matched_original_and_current_source_blobs": {
+        "cad/v22/dec25-swarm/case-full-42/lower-v9a/assemble_negative_v9.py": "9652781a81be7ae435d32bcf4072916f1b3fd830",
+        "cad/v22/dec25-swarm/case-full-42/lower-v9a/pin_tools.py": "35f1a713446e9b16a75bef5183c1a9dfb5e0b4f3",
+        "cad/v22/dec25-swarm/case-full-42/lower-v9a/rail_web_v9.py": "6b70a1cb4c3a0078c16f9f8c02a88d7fef389ab8",
+        "cad/v22/dec25-swarm/case-full-42/lower-v9a/seat_upper.py": "9905bb7ccf527f3a49b8f617766e242e0bacf38c",
+        "cad/v22/dec25-swarm/case-full-42/lower-v9a/serial_ops.py": "a5fccfb5b9729f5ddbb10a993c03f3c467d5a4c4",
+        "cad/v22/dec25-swarm/case-full-42/lower-v9a/socket_base.py": "2c27827077870da1dfb14637fd97d99327e2380b",
+        "cad/v22/dec25-swarm/case-full-42/lower-v9a/socket_junctions_v5.py": "c7f4058bc92138b6ce7b8c451b8040b2dde0fc05",
+        "cad/v22/dec25-swarm/case-full-42/lower-v9a/socket_profile.py": "a050a0fa792b3e3c3f5974fcb82badecb844bcc0",
+        "cad/v22/dec25-swarm/case-full-42/lower-v9a/wire_exit.py": "e93d50f856a1f813ea4af8b11fb8fc4b69c778bb"
+      },
+      "sha256": "657b84757de2d248cf515a0bab1de2d4df11a8d7694c9e330a00ffd3538a8b27"
+    },
+    "power": {
+      "filename": "portajohn-native-center-power-v22.zip",
+      "matched_original_and_current_source_blobs": {
+        "cad/v22/dec25-swarm/center-power/out/power-integration-audit.json": "4e85ca836816e493e6bea3fbb63929cdb05a6357",
+        "cad/v22/dec25-swarm/center-power/power.py": "a201438a18762a24f6843d115cd78200cec151f9",
+        "cad/v22/dec25-swarm/center-power/power_integrate.py": "0ebe7852ba34dd8c742d9af8d8713f60381f9a52"
+      },
+      "sha256": "2772572ecb7f54acf67b05690af23f66372df310fbe308771ae105f9844d3f44"
+    },
+    "stock": {
+      "filename": "porta-john-v22-native-seam-split.zip",
+      "matched_original_and_current_source_blobs": {
+        "cad/v22/dec25-swarm/case-full-42/case_outer.py": "8a7497916971fbcae16a5a0d852fef599fadf363",
+        "cad/v22/dec25-swarm/case-full-42/seam_native.py": "008d50df1d1639666997015a70c99ce9c7b8f00a"
+      },
+      "sha256": "fbc19c5ad994ab002a0742b9d37afb3c1f90a24a106f8ec7e3417ce5bc5a1178"
+    }
+  },
+  "artifact_scope": "historical native operands, no kernel replay or equivalent proof to current full case",
+  "artifacts": {
+    "battery_cutter_world": {
+      "archive": "battery_reset",
+      "archive_member": "out-latch/battery-with-native-latch.step",
+      "bytes": 377772,
+      "header_only_not_kernel_validated": true,
+      "path": "artifacts/battery-world.step",
+      "sha256": "1c2c4beac7d08b8245da680ea8a30af9debe5738507ee5cb75ab12b7c9a61a4d"
+    },
+    "full_v9a_negative_local": {
+      "archive": "negative",
+      "archive_member": "negative-0.05.step",
+      "bytes": 958334,
+      "header_only_not_kernel_validated": true,
+      "path": "artifacts/full-v9a-negative-local.step",
+      "sha256": "2f868121563f52ac1eb4b02cfcb70308797ad523e289f966b62048afe42da171"
+    },
+    "holder_local": {
+      "archive": "holder",
+      "archive_member": "holder-v3-True.step",
+      "bytes": 540702,
+      "header_only_not_kernel_validated": true,
+      "path": "artifacts/holder-local.step",
+      "sha256": "9ab5a8458dc61286b2f6a8c26cf283200ad872e1fcce40979a1933cda46d7fcc"
+    },
+    "power_cutter_world": {
+      "archive": "power",
+      "archive_member": "out/power-tool-positioned.step",
+      "bytes": 1061749,
+      "header_only_not_kernel_validated": true,
+      "path": "artifacts/power-world.step",
+      "sha256": "2c61038f0a8fe35129c5a96f54d8ee6f8c9020646ffff7bea92c71bdf808a3ae"
+    },
+    "reset_cutter_world": {
+      "archive": "battery_reset",
+      "archive_member": "out-latch/reset-unblended.step",
+      "bytes": 73400,
+      "header_only_not_kernel_validated": true,
+      "path": "artifacts/reset-world.step",
+      "sha256": "c398ff2720bee9c88a3aee64a2c825811391f1f37632a659902bae3807424d4d"
+    },
+    "stock_left": {
+      "archive": "stock",
+      "archive_member": "left-stock.step",
+      "bytes": 932056,
+      "header_only_not_kernel_validated": true,
+      "path": "artifacts/left-stock.step",
+      "sha256": "61e2f9a06e15fd54471b32df45144fd3c68908801d612dc892e16d1985dd7b41"
+    },
+    "stock_right": {
+      "archive": "stock",
+      "archive_member": "right-stock.step",
+      "bytes": 893639,
+      "header_only_not_kernel_validated": true,
+      "path": "artifacts/right-stock.step",
+      "sha256": "cb8bfa517ccd04b79624835abef351bf3cffb4ba2ef2c63a387ca4eadf4515c0"
+    }
+  },
+  "current_repository_ref": "e97e3485e274074e3a7dd338a504ae193193461f",
+  "layout_source": {
+    "git_blob_sha": "2c06c6daef03d4635fbb85d3e6b5a3937b15d140",
+    "path": "cad/v22/dec25-swarm/case-full-42/layout_exact.py"
+  },
+  "negative_nominal_corroboration": {
+    "archive_sha256": "f2944988e939780befba402752a8cdedde3933df9b3612a3aea34b956c439c8c",
+    "same_step_sha256": "2f868121563f52ac1eb4b02cfcb70308797ad523e289f966b62048afe42da171"
+  },
+  "prior_source_ref": "a9865cd4f59451c70fafc9dae446404912346128"
+}

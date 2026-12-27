@@ -1,0 +1,532 @@
+{
+  "source": "WaylonWalker/zmk-config-42block a9865cd",
+  "method": "literal analytical source dimensions, not independent physical or BRep proof",
+  "regular_and_thumb_U": [
+    {
+      "source_row": 0,
+      "source_axis": "original nominal regular U, not actual wire splice",
+      "firmware_row_candidate": 2,
+      "firmware_gpio_candidate": "P1.04",
+      "points": [
+        [
+          57.41229772005463,
+          20.11139156060091,
+          0.9
+        ],
+        [
+          47.4670787663719,
+          19.066106927924377,
+          0.9
+        ],
+        [
+          42.76329791932749,
+          63.81959221949668,
+          0.9
+        ],
+        [
+          -42.76329791932749,
+          63.81959221949668,
+          0.9
+        ],
+        [
+          -47.4670787663719,
+          19.066106927924377,
+          0.9
+        ],
+        [
+          -57.41229772005463,
+          20.11139156060091,
+          0.9
+        ]
+      ],
+      "length_mm": 195.526595838655,
+      "source_side_inner_ends": {
+        "right": [
+          57.41229772005463,
+          20.11139156060091,
+          0.9
+        ],
+        "left": [
+          -57.41229772005463,
+          20.11139156060091,
+          0.9
+        ]
+      }
+    },
+    {
+      "source_row": 1,
+      "source_axis": "original nominal regular U, not actual wire splice",
+      "firmware_row_candidate": 1,
+      "firmware_gpio_candidate": "P0.09",
+      "points": [
+        [
+          55.42625691796922,
+          39.0073075725981,
+          0.9
+        ],
+        [
+          49.45912554575958,
+          38.38013679299218,
+          0.9
+        ],
+        [
+          46.36491409651886,
+          67.81959221949668,
+          0.9
+        ],
+        [
+          -46.36491409651886,
+          67.81959221949668,
+          0.9
+        ],
+        [
+          -49.45912554575958,
+          38.38013679299218,
+          0.9
+        ],
+        [
+          -55.42625691796922,
+          39.0073075725981,
+          0.9
+        ]
+      ],
+      "length_mm": 163.93306054742044,
+      "source_side_inner_ends": {
+        "right": [
+          55.42625691796922,
+          39.0073075725981,
+          0.9
+        ],
+        "left": [
+          -55.42625691796922,
+          39.0073075725981,
+          0.9
+        ]
+      }
+    },
+    {
+      "source_row": 2,
+      "source_axis": "original nominal regular U, not actual wire splice",
+      "firmware_row_candidate": 0,
+      "firmware_gpio_candidate": "P0.10",
+      "points": [
+        [
+          53.4402161158838,
+          57.903223584595295,
+          0.9
+        ],
+        [
+          51.451172325147255,
+          57.69416665805999,
+          0.9
+        ],
+        [
+          49.96653027371021,
+          71.81959221949668,
+          0.9
+        ],
+        [
+          -49.96653027371021,
+          71.81959221949668,
+          0.9
+        ],
+        [
+          -51.451172325147255,
+          57.69416665805999,
+          0.9
+        ],
+        [
+          -53.4402161158838,
+          57.903223584595295,
+          0.9
+        ]
+      ],
+      "length_mm": 132.33952525618588,
+      "source_side_inner_ends": {
+        "right": [
+          53.4402161158838,
+          57.903223584595295,
+          0.9
+        ],
+        "left": [
+          -53.4402161158838,
+          57.903223584595295,
+          0.9
+        ]
+      }
+    },
+    {
+      "source_row": "thumb",
+      "firmware_row": 3,
+      "firmware_gpio": "P1.06",
+      "points": [
+        [
+          45.7469749279983,
+          -2.8352871887045357,
+          0.8
+        ],
+        [
+          39.16168174213613,
+          59.81959221949668,
+          0.8
+        ],
+        [
+          -39.16168174213613,
+          59.81959221949668,
+          0.8
+        ],
+        [
+          -45.7469749279983,
+          -2.8352871887045357,
+          0.8
+        ]
+      ],
+      "length_mm": 204.32336348427225
+    }
+  ],
+  "column_rail_front_datum": [
+    {
+      "hand": "right",
+      "physical_col_inward_zero": 0,
+      "firmware_col_candidate": 6,
+      "gpio_candidate": "P0.17",
+      "front_rail_analytic_endpoint": [
+        62.51703470193482,
+        -11.236746507645258,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    },
+    {
+      "hand": "left",
+      "physical_col_inward_zero": 0,
+      "firmware_col_candidate": 5,
+      "gpio_candidate": "P0.31",
+      "front_rail_analytic_endpoint": [
+        -80.41842881856373,
+        -9.355234168827495,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    },
+    {
+      "hand": "right",
+      "physical_col_inward_zero": 1,
+      "firmware_col_candidate": 7,
+      "gpio_candidate": "P0.20",
+      "front_rail_analytic_endpoint": [
+        81.412950713932,
+        -9.250705705559842,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    },
+    {
+      "hand": "left",
+      "physical_col_inward_zero": 1,
+      "firmware_col_candidate": 4,
+      "gpio_candidate": "P0.29",
+      "front_rail_analytic_endpoint": [
+        -99.31434483056093,
+        -7.3691933667420795,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    },
+    {
+      "hand": "right",
+      "physical_col_inward_zero": 2,
+      "firmware_col_candidate": 8,
+      "gpio_candidate": "P0.22",
+      "front_rail_analytic_endpoint": [
+        99.47263901978796,
+        0.6915102594717606,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    },
+    {
+      "hand": "left",
+      "physical_col_inward_zero": 2,
+      "firmware_col_candidate": 3,
+      "gpio_candidate": "P0.02",
+      "front_rail_analytic_endpoint": [
+        -117.37403313641688,
+        2.5730225982895227,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    },
+    {
+      "hand": "right",
+      "physical_col_inward_zero": 3,
+      "firmware_col_candidate": 9,
+      "gpio_candidate": "P0.24",
+      "front_rail_analytic_endpoint": [
+        118.78666888485579,
+        -1.3005365199159176,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    },
+    {
+      "hand": "left",
+      "physical_col_inward_zero": 3,
+      "firmware_col_candidate": 2,
+      "gpio_candidate": "P1.15",
+      "front_rail_analytic_endpoint": [
+        -136.6880630014847,
+        0.5809758189018446,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    },
+    {
+      "hand": "right",
+      "physical_col_inward_zero": 4,
+      "firmware_col_candidate": 10,
+      "gpio_candidate": "P1.00",
+      "front_rail_analytic_endpoint": [
+        139.14598338260012,
+        -13.237802252986327,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    },
+    {
+      "hand": "left",
+      "physical_col_inward_zero": 4,
+      "firmware_col_candidate": 1,
+      "gpio_candidate": "P1.13",
+      "front_rail_analytic_endpoint": [
+        -157.04737749922904,
+        -11.356289914168567,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    },
+    {
+      "hand": "right",
+      "physical_col_inward_zero": 5,
+      "firmware_col_candidate": 11,
+      "gpio_candidate": "P0.11",
+      "front_rail_analytic_endpoint": [
+        158.04189939459732,
+        -11.251761450900911,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    },
+    {
+      "hand": "left",
+      "physical_col_inward_zero": 5,
+      "firmware_col_candidate": 0,
+      "gpio_candidate": "P1.11",
+      "front_rail_analytic_endpoint": [
+        -175.94329351122624,
+        -9.370249112083151,
+        4
+      ],
+      "scope": "nominal cutter centerline, not proven accessible splice node"
+    }
+  ],
+  "center_crossover": [
+    {
+      "hand": "right",
+      "key": 1,
+      "physical_col": 2,
+      "firmware_col_candidate": 8,
+      "firmware_row_candidate": 0,
+      "source_center": [
+        102.60005538946146,
+        57.037081219847146
+      ],
+      "yaw_deg": 6,
+      "scope": "actual center cut source key ID; socket electrical ownership unproven"
+    },
+    {
+      "hand": "left",
+      "key": 1,
+      "physical_col": 2,
+      "firmware_col_candidate": 3,
+      "firmware_row_candidate": 0,
+      "source_center": [
+        -102.60005538946146,
+        57.037081219847146
+      ],
+      "yaw_deg": -6,
+      "scope": "actual center cut source key ID; socket electrical ownership unproven"
+    },
+    {
+      "hand": "right",
+      "key": 3,
+      "physical_col": 1,
+      "firmware_col_candidate": 7,
+      "firmware_row_candidate": 0,
+      "source_center": [
+        84.5403670836055,
+        47.094865254815545
+      ],
+      "yaw_deg": 6,
+      "scope": "actual center cut source key ID; socket electrical ownership unproven"
+    },
+    {
+      "hand": "left",
+      "key": 3,
+      "physical_col": 1,
+      "firmware_col_candidate": 4,
+      "firmware_row_candidate": 0,
+      "source_center": [
+        -84.5403670836055,
+        47.094865254815545
+      ],
+      "yaw_deg": -6,
+      "scope": "actual center cut source key ID; socket electrical ownership unproven"
+    },
+    {
+      "hand": "right",
+      "key": 4,
+      "physical_col": 0,
+      "firmware_col_candidate": 6,
+      "firmware_row_candidate": 0,
+      "source_center": [
+        65.6444510716083,
+        45.10882445273013
+      ],
+      "yaw_deg": 6,
+      "scope": "actual center cut source key ID; socket electrical ownership unproven"
+    },
+    {
+      "hand": "left",
+      "key": 4,
+      "physical_col": 0,
+      "firmware_col_candidate": 5,
+      "firmware_row_candidate": 0,
+      "source_center": [
+        -65.6444510716083,
+        45.10882445273013
+      ],
+      "yaw_deg": -6,
+      "scope": "actual center cut source key ID; socket electrical ownership unproven"
+    },
+    {
+      "hand": "right",
+      "key": 21,
+      "physical_col": 0,
+      "firmware_col_candidate": 6,
+      "firmware_row_candidate": 3,
+      "source_center": [
+        56.54759431031135,
+        -14.658518083251508
+      ],
+      "yaw_deg": 14,
+      "scope": "actual center cut source key ID; socket electrical ownership unproven"
+    },
+    {
+      "hand": "left",
+      "key": 21,
+      "physical_col": 0,
+      "firmware_col_candidate": 5,
+      "firmware_row_candidate": 3,
+      "source_center": [
+        -56.54759431031135,
+        -14.658518083251508
+      ],
+      "yaw_deg": -14,
+      "scope": "actual center cut source key ID; socket electrical ownership unproven"
+    }
+  ],
+  "seam_source_sampling": [
+    {
+      "hand": "right",
+      "source_seam_center": [
+        56.65430833877254,
+        -40,
+        0
+      ],
+      "scope": "source analytic path not port or clear bay"
+    },
+    {
+      "hand": "left",
+      "source_seam_center": [
+        -56.65430833877254,
+        -40,
+        0
+      ],
+      "scope": "source analytic path not port or clear bay"
+    },
+    {
+      "hand": "right",
+      "source_seam_center": [
+        55.65756571804475,
+        -36,
+        0
+      ],
+      "scope": "source analytic path not port or clear bay"
+    },
+    {
+      "hand": "left",
+      "source_seam_center": [
+        -55.65756571804475,
+        -36,
+        0
+      ],
+      "scope": "source analytic path not port or clear bay"
+    },
+    {
+      "hand": "right",
+      "source_seam_center": [
+        55.15919440768086,
+        -34,
+        0
+      ],
+      "scope": "source analytic path not port or clear bay"
+    },
+    {
+      "hand": "left",
+      "source_seam_center": [
+        -55.15919440768086,
+        -34,
+        0
+      ],
+      "scope": "source analytic path not port or clear bay"
+    },
+    {
+      "hand": "right",
+      "source_seam_center": [
+        54.16245178695308,
+        -30,
+        0
+      ],
+      "scope": "source analytic path not port or clear bay"
+    },
+    {
+      "hand": "left",
+      "source_seam_center": [
+        -54.16245178695308,
+        -30,
+        0
+      ],
+      "scope": "source analytic path not port or clear bay"
+    },
+    {
+      "hand": "right",
+      "source_seam_center": [
+        53.41489482140724,
+        -27,
+        0
+      ],
+      "scope": "source analytic path not port or clear bay"
+    },
+    {
+      "hand": "left",
+      "source_seam_center": [
+        -53.41489482140724,
+        -27,
+        0
+      ],
+      "scope": "source analytic path not port or clear bay"
+    }
+  ],
+  "source_U_total_centerline_mm": 696.1225451265336
+}
