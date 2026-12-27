@@ -8,7 +8,7 @@ Repository `WaylonWalker/zmk-config-42block`. Keep all streams based on `e97e348
 | CAD exact geometry | `coord/portajohn-e97-cad-native` | Luna xhigh is working with the verified exact-base STEP parts. Actual connector retention, clearance and service evidence are pending. |
 | Manufacturing | `coord/portajohn-e97-manufacturing` | A1 slicing, cost, assembly estimate and the inspection checklist are in progress. |
 | Firmware | `coord/portajohn-e97-firmware` | Product keymaps and actual ZMK variant builds are in progress. The e97 historical firmware CI passed its eight build entries. |
-| Presentation | `coord/portajohn-e97-presentation` | Cycles renders and source-traced wiring are in progress. |
+| Presentation | [`coord/portajohn-e97-presentation`](https://github.com/WaylonWalker/zmk-config-42block/tree/coord/portajohn-e97-presentation) | Payload `ee8f866f478ad027fc8f05e45f1604602abb1546`, remote handoff `88eb26271e5d487748ef890416ef3e04e222441f`. Three Cycles part renders and the logical wiring SVG passed verification. Exact physical termination and installed wiring remain unverified. |
 
 ## Verified coordination checks
 

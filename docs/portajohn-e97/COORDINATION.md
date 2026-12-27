@@ -34,6 +34,10 @@ Independent CadQuery import of the three CI case STEP files found one valid soli
 
 The base's [ZMK CI run](https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52038115522) passed all eight existing artifact entries, including Porta John and Macro15 calibration. These were historical personal and calibration builds. Product-branch builds are tracked separately.
 
+## Presentation review
+
+Presentation was pushed to [`coord/portajohn-e97-presentation`](https://github.com/WaylonWalker/zmk-config-42block/tree/coord/portajohn-e97-presentation) at `88eb26271e5d487748ef890416ef3e04e222441f`. I verified exact base ancestry and a workstream-only diff. The workstream verifier passed. I independently matched the six STEP/STL byte counts and hashes to the verified CI archives, checked all three PNGs are 1280 × 960, parsed the wiring SVG, and inspected the center render. The presentation covers three separate case parts and the firmware-declared matrix. It carries no assembled geometry or physical harness validation.
+
 ## Integration boundary
 
 The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.
