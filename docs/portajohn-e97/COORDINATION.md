@@ -56,6 +56,21 @@ I pushed and verified [`coord/portajohn-e97-manufacturing`](https://github.com/W
 
 The center CLI rejected a 217.08 mm wide native part. Debug output reported an effective 200 × 200 × 256 mm build volume, and the exported project records `printable_area` as `["0x0", "200x0", "200x200", "0x200"]`. The installed A1 preset inherits its 256 mm square plate from `fdm_bbl_3dp_001_common.json`; the sparse preset load did not carry that into the project. I assigned a resolved-profile replay for all five parts. The earlier estimates use the fallback settings. [Bambu Lab A1 specifications](https://cdn1.bambulab.com/documentation/quick-start-a75adcb1d5d5e/Quick%20Start%20Guide%20for%20A1.pdf#page=22)
 
+The independent area-only probe added the official parent `printable_area` to the initial machine JSON and used the same exact center STL, process, and filament preset. With `--arrange 1`, Bambu Studio exited 0, counted one printable instance in a 256 × 256 × 256 mm volume, and exported a valid 3MF. Its G-code had 31 bridge-tag sections, support disabled, 120.72 g filament and 14 h 12 m 07 s model time. This isolates the build-volume error. Use the full resolved-profile replay for manufacturing totals.
+
+```sh
+# Set mfg_profiles to the checkpoint's manufacturing/profiles directory.
+# Set center_stl to the verified center-full-lower.stl.
+parent=/opt/bambustudio-bin/resources/profiles/BBL/machine/fdm_bbl_3dp_001_common.json
+jq --slurpfile parent "$parent" '.printable_area = $parent[0].printable_area' \
+  "$mfg_profiles/a1-04-nozzle.json" > a1-area-probe.json
+bambu-studio --datadir "$PWD/a1-probe-settings" \
+  --load-settings "$PWD/a1-area-probe.json;$mfg_profiles/a1-020-standard.json" \
+  --load-filaments "$mfg_profiles/pla-basic-a1-density-override.json" \
+  --debug 4 --arrange 1 --slice 0 --export-3mf center-area-probe.3mf "$center_stl"
+unzip -t center-area-probe.3mf
+```
+
 ## Integration boundary
 
 The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.
