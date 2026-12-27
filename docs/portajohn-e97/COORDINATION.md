@@ -132,6 +132,12 @@ uv run --python 3.12 --no-project --with-requirements cad/v22/native-proof-ci/re
 
 The repositioned portal work is limited to its tested vertical span and uses the exact unchanged center. Both bays still need a complete tested assembly with defined retaining hardware, physical connector latch and lead bend/slack, real terminal ownership, measured driver motion and cover/desk constraints.
 
+## CAD service checkpoint review
+
+The [pushed CAD service candidate](https://github.com/WaylonWalker/zmk-config-42block/blob/8426ab8e88f9852efbe124b22e3fb32bf371ab1a/cad/v22/coord-e97-harness-service/HANDOFF.md) incorporates the replacement underside portals. I reran all eight focused tests, matched the five source-mesh inputs to the independently verified e97 archives, and opened each of the four carrier/keeper STEP models as one valid CadQuery solid. The V9a tree hashes match. The changes add separate carrier/keeper solids and leave the case and printed joint interfaces at their original native geometry.
+
+The native audit confirms 10/13 jacket sweeps at 15.6874 mm apiece up to Z=5 mm, R3 bends and 0.25 mm adjacent-jacket clearance. The design passes the drawing-envelope 5 mm release and 25 mm withdrawal checks, and the owner-measured battery guards clear. The full sweep has no modeled service slack. Actual vendor latch, tail geometry and board footprint, physical terminal ownership, mounting hardware, battery/cover/desk clearance, and the blocked front M4 approach still gate a usable pilot. The earlier portal and keeper failures are preserved on the CAD branch. The [pilot checklist](https://github.com/WaylonWalker/zmk-config-42block/blob/coord/portajohn-e97-pilot/docs/portajohn-e97/pilot/HANDOFF.md) now records which dimensions to measure before ordering production hardware or finalizing wire cuts.
+
 ## Integration boundary
 
 The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.
