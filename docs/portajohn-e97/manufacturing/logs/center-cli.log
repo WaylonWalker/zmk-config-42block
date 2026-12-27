@@ -1,0 +1,19 @@
+Part: center-full-lower.stl
+Pinned source commit: e97e3485e274074e3a7dd338a504ae193193461f
+Pinned source artifact: gallery-joined42 from CI run 52038115222, artifact 17946968790
+SHA-256: e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8
+
+Attempt 1: exact input; default import / --slice 0 / --export-3mf
+Result: plate 1: Nothing to be sliced, Either the print is empty or no object is fully inside the print volume before apply.
+CLI return: -50
+
+Attempt 2: exact input; --arrange 1
+Result: same message; CLI return -50.
+
+Attempt 3: exact input; --arrange 1 --rotate 90
+Result: same message; CLI return -50.
+
+Attempt 4: temporary STL copy rigidly translated +128.0 mm X, +113.5 mm Y, 0 mm Z; --arrange 0
+Result: same message; CLI return -50. Source STL was not changed.
+
+Unblock: arrange and inspect the exact pinned center STL in the same A1 profile using Bambu Studio GUI or a documented CLI position file; capture a valid in-bed transform and successful sliced 3MF. No center mass/time/support result is claimed.

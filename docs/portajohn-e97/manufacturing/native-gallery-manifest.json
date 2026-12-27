@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "variant": "joined42",
+  "title": "Monoblock 42",
+  "size": "360 \u00d7 185 mm",
+  "source_sha": "e97e3485e274074e3a7dd338a504ae193193461f",
+  "run_id": "52038115222",
+  "artifact_name": "gallery-joined42",
+  "scope": "full-lower",
+  "key_count": 42,
+  "lower_cuts": 42,
+  "caption": "42/42 native lower cuts; center hardware proof, not integrated assembly",
+  "source_only": true,
+  "raw_topology_pass": true,
+  "engineering_preview_only": true,
+  "meshes": {
+    "left": {
+      "mesh": {
+        "name": "left-full-lower.stl",
+        "sha256": "b0782180980647e1283a7d7a146317f252948ee2b8950becca00b66a4f969fdb",
+        "bytes": 38794984
+      },
+      "step": {
+        "name": "left-full-lower.step",
+        "sha256": "cc30fd7d5f6d1678a6f0562b735124ea750150d334049c21d4c801e82f956309",
+        "bytes": 23367578
+      },
+      "audit": {
+        "name": "left-raw.json",
+        "sha256": "04749aeb310b6c3f2b86193f26727080f7a06f401a0524ee015f55c4bc403f2c",
+        "bytes": 430
+      },
+      "triangles": 775898
+    },
+    "right": {
+      "mesh": {
+        "name": "right-full-lower.stl",
+        "sha256": "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad",
+        "bytes": 37881184
+      },
+      "step": {
+        "name": "right-full-lower.step",
+        "sha256": "9c4bd6c92e80c2b06a1e3836d609e63015db8fb7026106401fb451bff9011c0d",
+        "bytes": 23755886
+      },
+      "audit": {
+        "name": "right-raw.json",
+        "sha256": "1cd977cebe598b8d8b379139453ee780ec210527ef8e31866ef04d4176de3545",
+        "bytes": 430
+      },
+      "triangles": 757622
+    },
+    "center": {
+      "mesh": {
+        "name": "center-full-lower.stl",
+        "sha256": "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8",
+        "bytes": 6292084
+      },
+      "step": {
+        "name": "center-full-lower.step",
+        "sha256": "16e6bfd0dcdd24231e0fe6eba027906f4ee975989a416c1b25855e2291e1808c",
+        "bytes": 2972715
+      },
+      "audit": {
+        "name": "center-raw.json",
+        "sha256": "489c5daca54000c0851d9ea9f38d2bd1da9c262325eac12490d540701ce026e1",
+        "bytes": 429
+      },
+      "triangles": 125840
+    }
+  },
+  "render_inputs": [
+    {
+      "name": "left-full-lower.stl",
+      "sha256": "b0782180980647e1283a7d7a146317f252948ee2b8950becca00b66a4f969fdb",
+      "bytes": 38794984
+    },
+    {
+      "name": "right-full-lower.stl",
+      "sha256": "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad",
+      "bytes": 37881184
+    },
+    {
+      "name": "center-full-lower.stl",
+      "sha256": "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8",
+      "bytes": 6292084
+    },
+    {
+      "name": "power-holder-installed.stl",
+      "sha256": "d5a29063f4b313e87305c1824f92d7a5e4b62b7fe8cd2899be80a750bc8c5f8a",
+      "bytes": 364284
+    },
+    {
+      "name": "power-grip-installed.stl",
+      "sha256": "d0ef4b9acca4a663e79e01ff0b0d2d28fce69b6f4c5a489b587bf4e8149bb488",
+      "bytes": 3382984
+    }
+  ],
+  "images": {
+    "top": {
+      "name": "top.png",
+      "sha256": "f167c706e1acd949fc5c7e32e1a737004a0a7b794b7ef465a0cfc56c631bdcf5",
+      "bytes": 157985
+    },
+    "bottom": {
+      "name": "bottom.png",
+      "sha256": "5287f937c606da26e5e1be8e9724aa803806e116801b239159afa9161657e219",
+      "bytes": 121516
+    },
+    "iso": {
+      "name": "iso.png",
+      "sha256": "16776fc5739207fa7be75b0b567206d0c158b82d61772ef6981bb658ae377e37",
+      "bytes": 151184
+    }
+  },
+  "archive": {
+    "name": "portajohn-joined42-full-lower-e97e3485e274-engineering-proof.zip",
+    "sha256": "4c8545895aece369570f000d3db2e583220080bf46dacfd8edf78dc92d8bc252",
+    "bytes": 46536485
+  }
+}

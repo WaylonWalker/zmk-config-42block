@@ -1,0 +1,25 @@
+Bambu Studio CLI run notes
+
+Executable: bambu-studio, BambuStudio-02.09.02.65
+Machine: Bambu Lab A1, 0.4 mm nozzle
+Process: 0.20mm Standard @BBL A1
+Filament: Bambu PLA Basic @BBL A1 preset with documented local density override 1.24 g/cm3
+CLI argument pattern:
+  bambu-studio --datadir /home/waylon/.config/BambuStudio \
+    --load-settings "docs/portajohn-e97/manufacturing/profiles/a1-04-nozzle.json;docs/portajohn-e97/manufacturing/profiles/a1-020-standard.json" \
+    --load-filaments docs/portajohn-e97/manufacturing/profiles/pla-basic-a1-density-override.json \
+    --slice 0 --export-3mf OUTPUT.3mf MODEL.stl
+
+Successful model inputs and resulting G-code headers were parsed from temporary 3MFs. After writing valid 3MFs, the process printed these headless host messages:
+  Wayland: Failed to connect to display
+  glfwInit return error, code 65544
+Those post-slice display messages did not prevent a valid 3MF/G-code export. `unzip -t` and parsed `Metadata/plate_1.gcode`, `Metadata/slice_info.config`, and `Metadata/project_settings.config` confirmed the output.
+
+Center exact-input attempt:
+  bambu-studio --datadir /home/waylon/.config/BambuStudio --load-settings "docs/portajohn-e97/manufacturing/profiles/a1-04-nozzle.json;docs/portajohn-e97/manufacturing/profiles/a1-020-standard.json" --load-filaments docs/portajohn-e97/manufacturing/profiles/pla-basic-a1-density-override.json --slice 0 --export-3mf /tmp/porta-e97/center.3mf /tmp/porta-e97/gallery-joined42/center-full-lower.stl
+  Output: plate 1: Nothing to be sliced, Either the print is empty or no object is fully inside the print volume before apply.
+  CLI reported: run found error, return -50, exit...
+
+Additional center placement attempts are listed in slice-results.json. A rigidly translated temporary copy was also rejected. No accepted center pose or slicer output was produced.
+
+Initial baseline attempt without the density override produced total filament weight 0.00 g because the installed PLA Basic profile stores density as 0. The derived profile fixed the field; the successful right-shell retry reported 126.24 g and density 1.24.

@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "status": "engineering_estimates_only",
+  "material_cost": {
+    "assumed_spool_price_usd_per_kg": 20.0,
+    "basis": "Filament grams reported by actual Bambu Studio slices, using a local density override of 1.24 g/cm3 because the installed PLA Basic preset stores density as zero. Cost excludes electricity, printer depreciation, labor, purge/prime outside the reported toolpath, and failed prints.",
+    "sliced_parts_only": [
+      {"part": "right side shell", "grams": 126.24, "usd": 2.52},
+      {"part": "left side shell", "grams": 127.10, "usd": 2.54},
+      {"part": "power holder", "grams": 0.82, "usd": 0.02},
+      {"part": "power grip", "grams": 0.12, "usd": 0.00}
+    ],
+    "subtotal_grams": 254.28,
+    "subtotal_usd": 5.09,
+    "excluded_unsliced_center": true
+  },
+  "assembly_time": {
+    "scope": "Bench handling and dry-fit inspection for the four sliced parts only, with center kept out because its slice is blocked. This is not a full keyboard assembly cycle or a measured production result.",
+    "process_steps_min_per_unit": [
+      {"step": "Identify parts, review slicer labels, clear brim and stringing", "one_off_min": [8, 15], "batch5_min_per_unit": [5, 9]},
+      {"step": "Deburr and inspect broad shell edges, rims, and lower openings", "one_off_min": [10, 18], "batch5_min_per_unit": [8, 14]},
+      {"step": "Place side shells and separate power pieces in a dry-fit fixture; check datum and access", "one_off_min": [12, 24], "batch5_min_per_unit": [10, 18]},
+      {"step": "Record visual/fit findings and segregate rejects", "one_off_min": [8, 15], "batch5_min_per_unit": [5, 10]}
+    ],
+    "one_prototype_minutes": [38, 72],
+    "five_unit_batch": {"setup_minutes": [20, 35], "per_unit_minutes_after_setup": [28, 51], "total_minutes": [160, 290]},
+    "excluded_work": ["Full center joint assembly", "covers and battery/service doors", "electrical wiring and firmware", "insert/screw installation", "physical load testing", "any operation requiring unintegrated geometry or hardware"],
+    "basis": "Planning ranges for careful first-article handling and repeated small-batch inspection; no stopwatch study, completed assembly, or physical fit result exists."
+  }
+}
