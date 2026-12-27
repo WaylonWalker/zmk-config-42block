@@ -13,3 +13,9 @@ No geometry change or print-release recommendation is made in this initial check
 ```sh
 python cad/v22/coord-e97-a1-support/extract_toolpaths.py
 ```
+
+## Bounded orientation experiment
+
+The exact saved `power-holder.3mf` was re-opened by Bambu Studio 02.09.02.65 and sliced with `--rotate-x 90`, keeping the carried effective A1 profile and support disabled. The candidate was written only to `/tmp/portajohn-e97-a1-orientation/power-holder-x90.3mf`. Its plate bbox is 15.0 × 9.0 mm, versus 33.67 × 22.74 mm for the original pose. The sliced G-code reports one `Bridge` feature section versus seven in the original, 0.64 g versus 0.88 g, and `enable_support = 0` in both. The candidate fits in the build plate and the 3MF was emitted successfully. This is a pose candidate, not approval: the localized “floating cantilever” warning is not exposed in saved archive metadata, and no physical print was inspected. No source mesh or mating geometry was changed; only Bambu's placement transform was applied.
+
+No candidate geometry edits have yet cleared native interface preservation checks. The right shell and center remain under investigation; no print release is claimed.
