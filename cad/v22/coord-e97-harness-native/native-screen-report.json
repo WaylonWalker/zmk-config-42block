@@ -7,6 +7,8 @@
       "artifact_id": 17946908771,
       "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
       "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
       "native_step": {
         "path": "input-artifacts/native-proof-left/left.step",
         "sha256": "cc30fd7d5f6d1678a6f0562b735124ea750150d334049c21d4c801e82f956309"
@@ -28,6 +30,8 @@
       "artifact_id": 17946933296,
       "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
       "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
       "native_step": {
         "path": "input-artifacts/native-proof-center/center.step",
         "sha256": "16e6bfd0dcdd24231e0fe6eba027906f4ee975989a416c1b25855e2291e1808c"
@@ -49,6 +53,8 @@
       "artifact_id": 17947706859,
       "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
       "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
       "native_step": {
         "path": "input-artifacts/native-proof-right/right.step",
         "sha256": "9c4bd6c92e80c2b06a1e3836d609e63015db8fb7026106401fb451bff9011c0d"
@@ -64,9 +70,45 @@
         "triangles": 757622
       },
       "build_metadata_sha256": "7a77329dd06993b97c461db7ff87b1e08714cf8b07ada7cefeae5bcbcb25d6a4"
+    },
+    {
+      "part": "center-power-holder-installed",
+      "artifact_id": 17946933296,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "native_stl": {
+        "path": "input-artifacts/native-proof-center/power-holder-installed.stl",
+        "sha256": "d5a29063f4b313e87305c1824f92d7a5e4b62b7fe8cd2899be80a750bc8c5f8a"
+      },
+      "raw_mesh_proof": {
+        "path": "input-artifacts/native-proof-center/power-holder-raw-mesh.json",
+        "sha256": "bb88dd809c0dd350b85491c2d8024c30da36064cd45cb4dd68ef4cd64d76ec70",
+        "topology_pass": true,
+        "triangles": 7284
+      }
+    },
+    {
+      "part": "center-power-grip-installed",
+      "artifact_id": 17946933296,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "native_stl": {
+        "path": "input-artifacts/native-proof-center/power-grip-installed.stl",
+        "sha256": "d0ef4b9acca4a663e79e01ff0b0d2d28fce69b6f4c5a489b587bf4e8149bb488"
+      },
+      "raw_mesh_proof": {
+        "path": "input-artifacts/native-proof-center/power-grip-raw-mesh.json",
+        "sha256": "6df526e5a67c52db144ae7a016d673f3ecd9bed88a5c2a9e25a02c7a8702b66c",
+        "topology_pass": true,
+        "triangles": 67658
+      }
     }
   ],
-  "method": "exact binary native STL facet coordinates; vectorized triangle/AABB separating-axis surface test plus closed-mesh odd/even center-ray containment; drawing-envelope fixtures only",
+  "method": "exact binary native STL facet coordinates for case shells and installed center power holder/grip; vectorized triangle/AABB separating-axis surface test plus closed-mesh odd/even center-ray containment; connector/tool drawing-envelope fixtures only",
   "connector_envelope_source": {
     "manufacturer": "J.S.T. Mfg. Co., Ltd., GH series",
     "official_drawing": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
@@ -134,6 +176,32 @@
         77.0,
         23.0
       ]
+    },
+    "power-holder": {
+      "triangles": 7284,
+      "min_mm": [
+        -8.0,
+        -48.0,
+        1.0
+      ],
+      "max_mm": [
+        8.0,
+        -36.0,
+        11.0
+      ]
+    },
+    "power-grip": {
+      "triangles": 67658,
+      "min_mm": [
+        -4.0,
+        -48.15757751464844,
+        3.0
+      ],
+      "max_mm": [
+        4.0,
+        -45.099998474121094,
+        9.0
+      ]
     }
   },
   "fixtures": [
@@ -159,6 +227,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -186,6 +264,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -211,6 +299,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -238,6 +336,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -263,6 +371,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -290,6 +408,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -315,6 +443,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -342,6 +480,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -367,6 +515,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -394,6 +552,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -419,6 +587,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -446,6 +624,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -471,6 +659,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -498,6 +696,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -523,6 +731,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -550,6 +768,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -575,6 +803,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -602,6 +840,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -627,6 +875,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -654,6 +912,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -679,6 +947,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -706,6 +984,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -731,6 +1019,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -758,6 +1056,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -783,6 +1091,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -810,6 +1128,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -835,6 +1163,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -862,6 +1200,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -887,6 +1235,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -914,6 +1272,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -939,6 +1307,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -966,6 +1344,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -991,6 +1379,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1018,6 +1416,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1043,6 +1451,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1070,6 +1488,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1095,6 +1523,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1122,6 +1560,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1147,6 +1595,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1174,6 +1632,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1199,6 +1667,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1226,6 +1704,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1251,6 +1739,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1278,6 +1776,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1303,6 +1811,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1330,6 +1848,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1355,6 +1883,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1382,6 +1920,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1407,6 +1955,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1434,6 +1992,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1459,6 +2027,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1486,6 +2064,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1511,6 +2099,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1538,6 +2136,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1563,6 +2171,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1590,6 +2208,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1616,6 +2244,16 @@
           "collision": true,
           "reason": "box center inside closed native mesh",
           "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1641,6 +2279,16 @@
         "center": {
           "collision": true,
           "reason": "box center inside closed native mesh",
+          "triangle_index": null
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
           "triangle_index": null
         }
       }
@@ -1674,6 +2322,16 @@
           "collision": true,
           "reason": "triangle/AABB SAT surface intersection",
           "triangle_index": 17655
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1706,6 +2364,16 @@
           "collision": true,
           "reason": "triangle/AABB SAT surface intersection",
           "triangle_index": 17651
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1738,6 +2406,16 @@
           "collision": true,
           "reason": "triangle/AABB SAT surface intersection",
           "triangle_index": 17460
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1770,6 +2448,16 @@
           "collision": true,
           "reason": "triangle/AABB SAT surface intersection",
           "triangle_index": 17456
+        },
+        "power-holder": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
+        },
+        "power-grip": {
+          "collision": false,
+          "reason": "separated from native mesh surface",
+          "triangle_index": null
         }
       }
     },
@@ -1807,6 +2495,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -1837,6 +2535,16 @@
             "center": {
               "collision": true,
               "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
               "triangle_index": null
             }
           }
@@ -1869,6 +2577,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -1900,6 +2618,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17666
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -1932,6 +2660,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17666
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -1964,6 +2702,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17666
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -1996,6 +2744,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17666
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2028,6 +2786,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17666
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2060,6 +2828,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17671
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2092,6 +2870,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17671
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         }
@@ -2144,6 +2932,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2174,6 +2972,16 @@
             "center": {
               "collision": true,
               "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
               "triangle_index": null
             }
           }
@@ -2206,6 +3014,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2237,6 +3055,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2267,6 +3095,16 @@
             "center": {
               "collision": true,
               "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
               "triangle_index": null
             }
           }
@@ -2300,6 +3138,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17471
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2332,6 +3180,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17471
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2364,6 +3222,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17471
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2396,6 +3264,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17471
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2428,6 +3306,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17471
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2460,6 +3348,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17476
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2492,6 +3390,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17476
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         },
@@ -2524,6 +3432,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17396
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           }
         }
@@ -2580,6 +3498,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 0,
@@ -2612,6 +3540,16 @@
             "center": {
               "collision": true,
               "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
               "triangle_index": null
             }
           },
@@ -2646,6 +3584,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 2,
@@ -2678,6 +3626,16 @@
             "center": {
               "collision": true,
               "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
               "triangle_index": null
             }
           },
@@ -2712,6 +3670,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 4,
@@ -2744,6 +3712,16 @@
             "center": {
               "collision": true,
               "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
               "triangle_index": null
             }
           },
@@ -2778,6 +3756,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 10,
@@ -2810,6 +3798,16 @@
             "center": {
               "collision": true,
               "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
               "triangle_index": null
             }
           },
@@ -2845,6 +3843,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17671
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 20,
@@ -2879,6 +3887,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17666
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 25,
@@ -2921,6 +3939,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 0,
@@ -2953,6 +3981,16 @@
             "center": {
               "collision": true,
               "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
               "triangle_index": null
             }
           },
@@ -2987,6 +4025,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 2,
@@ -3019,6 +4067,16 @@
             "center": {
               "collision": true,
               "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
               "triangle_index": null
             }
           },
@@ -3053,6 +4111,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 4,
@@ -3085,6 +4153,16 @@
             "center": {
               "collision": true,
               "reason": "box center inside closed native mesh",
+              "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
               "triangle_index": null
             }
           },
@@ -3119,6 +4197,16 @@
               "collision": true,
               "reason": "box center inside closed native mesh",
               "triangle_index": null
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 10,
@@ -3152,6 +4240,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17183
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 15,
@@ -3186,6 +4284,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17183
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 20,
@@ -3220,6 +4328,16 @@
               "collision": true,
               "reason": "triangle/AABB SAT surface intersection",
               "triangle_index": 17380
+            },
+            "power-holder": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
+            },
+            "power-grip": {
+              "collision": false,
+              "reason": "separated from native mesh surface",
+              "triangle_index": null
             }
           },
           "travel_mm": 25,
