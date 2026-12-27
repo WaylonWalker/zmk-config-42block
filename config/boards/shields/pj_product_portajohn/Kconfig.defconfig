@@ -1,6 +1,6 @@
 if SHIELD_PJ_PRODUCT_PORTAJOHN
 
 config ZMK_KEYBOARD_NAME
-	default "Porta John Product"
+	default "PJ Product"
 
 endif

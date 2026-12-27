@@ -1,0 +1,35 @@
+{
+  "board": "nice_nano/nrf52840/zmk",
+  "results": [
+    {
+      "id": "42block-42-key",
+      "status": "pass",
+      "returncode": 0,
+      "log": "42block-42-key.log"
+    },
+    {
+      "id": "portajohn-42-key",
+      "status": "pass",
+      "returncode": 0,
+      "log": "portajohn-42-key.log"
+    },
+    {
+      "id": "ironhorse-central-42-key",
+      "status": "pass",
+      "returncode": 0,
+      "log": "ironhorse-central-42-key.log"
+    },
+    {
+      "id": "ironhorse-view-9-key",
+      "status": "pass",
+      "returncode": 0,
+      "log": "ironhorse-view-9-key.log"
+    },
+    {
+      "id": "macro15-15-key",
+      "status": "pass",
+      "returncode": 0,
+      "log": "macro15-15-key.log"
+    }
+  ]
+}

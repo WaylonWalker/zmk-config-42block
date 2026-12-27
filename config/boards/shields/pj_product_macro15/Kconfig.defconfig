@@ -1,6 +1,6 @@
 if SHIELD_PJ_PRODUCT_MACRO15
 
 config ZMK_KEYBOARD_NAME
-	default "Porta John Macro15 Product"
+	default "PJ Macro15"
 
 endif

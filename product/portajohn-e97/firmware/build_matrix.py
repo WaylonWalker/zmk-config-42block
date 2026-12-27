@@ -37,25 +37,32 @@ def load_matrix() -> dict:
     return matrix
 
 
+def binding_counts(text: str, source: Path | None = None) -> list[int]:
+    matches = re.findall(r"bindings\s*=\s*<(.*?)>", text, flags=re.S)
+    if not matches:
+        location = source.relative_to(ROOT) if source else "generated DTS"
+        fail(f"no bindings arrays in {location}")
+    return [len(re.findall(r"&[A-Za-z0-9_]+", binding_list)) for binding_list in matches]
+
+
 def count_bindings(path: Path) -> int:
-    text = path.read_text()
-    match = re.search(r"bindings\s*=\s*<(.*?)>", text, flags=re.S)
-    if not match:
-        fail(f"no bindings array in {path.relative_to(ROOT)}")
-    return len(re.findall(r"&[A-Za-z0-9_]+", match.group(1)))
+    counts = binding_counts(path.read_text(), path)
+    if len(counts) != 1:
+        fail(f"expected one binding array in {path.relative_to(ROOT)}")
+    return counts[0]
 
 
 def validate(matrix: dict) -> None:
-    expected = {
-        "42-key.keymap": 42,
-        "ironhorse-51.keymap": 51,
-        "macro15.keymap": 15,
+    expected_layers = {
+        "42-key.keymap": [42, 42],
+        "ironhorse-51.keymap": [51, 51],
+        "macro15.keymap": [15],
     }
-    for name, count in expected.items():
+    for name, expected in expected_layers.items():
         path = ROOT / "config/product/portajohn-e97" / name
-        actual = count_bindings(path)
-        if actual != count:
-            fail(f"{path.relative_to(ROOT)} has {actual} bindings; expected {count}")
+        actual = binding_counts(path.read_text(), path)
+        if actual != expected:
+            fail(f"{path.relative_to(ROOT)} has layer binding counts {actual}; expected {expected}")
 
     physical_maps = {
         "config/boards/shields/42block/42block.overlay": 42,
@@ -73,21 +80,54 @@ def validate(matrix: dict) -> None:
         for suffix in ("Kconfig.shield", "Kconfig.defconfig", f"{shield}.overlay", f"{shield}.keymap"):
             if not (shield_dir / suffix).is_file():
                 fail(f"missing {shield_dir.relative_to(ROOT) / suffix}")
-        basis = ROOT / target["physical_basis"]
-        if not basis.is_file():
+        if not (ROOT / target["physical_basis"]).is_file():
             fail(f"missing physical basis {target['physical_basis']}")
-        keymap = ROOT / target["keymap"]
-        if not keymap.is_file():
+        if not (ROOT / target["keymap"]).is_file():
             fail(f"missing keymap {target['keymap']}")
         wrapper = (shield_dir / f"{shield}.keymap").read_text()
-        if target["keymap"].split("config/", 1)[-1] not in wrapper and "../../../product/portajohn-e97/" not in wrapper:
-            fail(f"{shield} keymap wrapper does not include the isolated product keymap")
-    print(f"PASS: {len(matrix['targets'])} unique targets, 108 key bindings across {len(expected)} isolated maps, 108 physical transform positions, all shield wrappers and physical references resolve")
+        if "../../../product/portajohn-e97/" not in wrapper:
+            fail(f"{shield} keymap wrapper does not include an isolated product keymap")
+    total = sum(sum(counts) for counts in expected_layers.values())
+    print(f"PASS: {len(matrix['targets'])} unique targets, {total} source bindings across every layer, 108 physical transform positions, all shield wrappers and physical references resolve")
+
+
+def verify_builds(matrix: dict, output: Path) -> None:
+    expected_positions = {
+        "42block-42-key": 42,
+        "portajohn-42-key": 42,
+        "ironhorse-central-42-key": 51,
+        "ironhorse-view-9-key": 51,
+        "macro15-15-key": 15,
+    }
+    for target in matrix["targets"]:
+        dts_files = list((output / target["id"]).rglob("zephyr.dts"))
+        if len(dts_files) != 1:
+            fail(f"{target['id']} expected one generated zephyr.dts")
+        dts = dts_files[0].read_text()
+        built_layers = binding_counts(dts)
+        source_layers = binding_counts((ROOT / target["keymap"]).read_text(), ROOT / target["keymap"])
+        if built_layers != source_layers:
+            fail(f"{target['id']} generated layer binding counts {built_layers}, expected {source_layers}")
+        chosen = re.search(r"zmk,matrix_transform\s*=\s*&([A-Za-z0-9_]+)", dts)
+        if not chosen:
+            fail(f"{target['id']} generated DTS has no selected matrix transform")
+        node = None
+        for candidate in re.finditer(r"((?:[A-Za-z0-9_]+:\s*)+matrix_transform\s*\{(.*?)\n\s*\};)", dts, flags=re.S):
+            labels = re.findall(r"([A-Za-z0-9_]+):", candidate.group(1))
+            if chosen.group(1) in labels:
+                node = candidate.group(2)
+                break
+        map_match = re.search(r"\bmap\s*=\s*<(.*?)>", node, flags=re.S) if node else None
+        positions = len(re.findall(r"0x[0-9a-fA-F]+", map_match.group(1))) if map_match else 0
+        if positions != expected_positions[target["id"]]:
+            fail(f"{target['id']} generated transform has {positions} positions, expected {expected_positions[target['id']]}")
+        print(f"PASS mapping {target['id']}: generated layers {built_layers}, transform positions {positions}")
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check-only", action="store_true", help="validate targets without requiring west")
+    parser.add_argument("--verify-only", action="store_true", help="verify generated DTS from completed builds")
     parser.add_argument("--target", action="append", help="build only this matrix id (repeatable)")
     parser.add_argument("--output", type=Path, default=ROOT / "build/portajohn-e97-firmware")
     parser.add_argument("--west", default="west", help="west executable")
@@ -96,6 +136,9 @@ def main() -> int:
 
     matrix = load_matrix()
     validate(matrix)
+    if args.verify_only:
+        verify_builds(matrix, args.output)
+        return 0
     if args.check_only:
         return 0
 
@@ -108,6 +151,7 @@ def main() -> int:
     west = shlex.split(args.west)
     try:
         zmk_app = Path(subprocess.check_output(west + ["list", "zmk", "-f", "{abspath}"], cwd=args.workspace, text=True).strip()) / "app"
+        zephyr_base = Path(subprocess.check_output(west + ["list", "zephyr", "-f", "{abspath}"], cwd=args.workspace, text=True).strip())
     except (FileNotFoundError, subprocess.CalledProcessError) as error:
         print(f"BLOCKED: unable to locate initialized pinned ZMK workspace with {args.west!r}: {error}", file=sys.stderr)
         return 2
@@ -123,20 +167,27 @@ def main() -> int:
             "build", "--pristine=always", "--build-dir", str(build_dir),
             "--board", matrix["board"], "--source-dir", str(zmk_app), "--",
             f"-DSHIELD={target['shield']}", f"-DZMK_CONFIG={ROOT / 'config'}",
+            f"-DZephyr_DIR={zephyr_base / 'share/zephyr-package/cmake'}",
         ]
         log_path = args.output / f"{target['id']}.log"
         print("BUILD " + target["id"] + ": " + shlex.join(command), flush=True)
         with log_path.open("w") as log:
-            proc = subprocess.run(command, cwd=args.workspace, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
+            build_env = os.environ.copy()
+            build_env["ZEPHYR_BASE"] = str(zephyr_base)
+            proc = subprocess.run(command, cwd=args.workspace, env=build_env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)
             log.write(proc.stdout)
         status = "pass" if proc.returncode == 0 else "fail"
         print(f"{status.upper()} {target['id']} rc={proc.returncode} log={log_path}", flush=True)
-        results.append({"id": target["id"], "status": status, "returncode": proc.returncode, "log": str(log_path)})
+        results.append({"id": target["id"], "status": status, "returncode": proc.returncode, "log": log_path.name})
     result_path = args.output / "results.json"
     result_path.write_text(json.dumps({"board": matrix["board"], "results": results}, indent=2) + "\n")
     print(f"RESULTS {sum(item['status'] == 'pass' for item in results)}/{len(results)} passed; {result_path}")
-    return 0 if all(item["status"] == "pass" for item in results) else 1
+    if all(item["status"] == "pass" for item in results):
+        verify_builds(matrix, args.output)
+        return 0
+    return 1
 
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

@@ -1,6 +1,6 @@
 if SHIELD_PJ_PRODUCT_IRONHORSE
 
 config ZMK_KEYBOARD_NAME
-	default "Porta John Ironhorse Product"
+	default "PJ Iron Central"
 
 endif

@@ -6,7 +6,7 @@ This directory documents isolated generic product keymaps and reproducible ZMK b
 
 `product/portajohn-e97/firmware/matrix.json` is the build manifest. It contains five `nice_nano/nrf52840/zmk` targets: the 42block and same-matrix Porta John monoblocks, the 51-position Ironhorse split (42 central plus nine View positions), and Macro15. CAD-only layout candidates and undocumented controller pinouts are excluded.
 
-The product keymaps live under `config/product/portajohn-e97/`. New product shields include the existing physical overlays, while preserving the established shield names and build entrypoints. Existing personal keymap/config files are not edited.
+The product keymaps live under `config/product/portajohn-e97/`. The 42-key map and Ironhorse's 51-position map each have a reachable `Numbers, Symbols, Nav` hold layer on the third left thumb; Ironhorse's nine View positions provide keypad digits while that layer is held. Macro15 remains a plain generic 15-key map. New product shields include the existing physical overlays, while preserving established shield names and build entrypoints. Existing personal keymap/config files are not edited.
 
 ## Reproduce
 
@@ -17,7 +17,7 @@ python3 product/portajohn-e97/firmware/build_matrix.py --check-only
 python3 product/portajohn-e97/firmware/build_matrix.py --workspace /path/to/west-workspace --output /path/to/build-output
 ```
 
-The runner validates all map counts, physical transform counts, product shield files and matrix references before starting builds. It uses clean per-target build directories, records each full build log, and writes `results.json`. Any target may be selected with repeatable `--target <matrix-id>` arguments.
+The runner validates every layer's exact binding count, physical transform counts, product shield files and matrix references before starting builds. It uses clean per-target build directories, records each full build log, checks generated DTS layer and transform counts, and writes `results.json`. Any target may be selected with repeatable `--target <matrix-id>` arguments.
 
 ## Evidence state
 
