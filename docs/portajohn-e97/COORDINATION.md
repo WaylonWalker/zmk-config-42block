@@ -99,6 +99,14 @@ unzip -t center-full-a1.3mf
 
 The firmware stream built all five ZMK targets against its pinned official toolchain. I independently re-ran the matrix check, the generated DTS verifier, and the existing layout test. All five UF2 hashes matched the archived results. The only review change removed a trailing blank line in the runner and passed `git diff --check`; it was fast-forwarded to the firmware branch at `1b69db44ba9603d98bf8cdf840e930aa05da8228`. All product files were added in separate paths, preserving the original personal config and workflow. Simulator and hardware validation remain open. [Firmware build evidence](https://github.com/WaylonWalker/zmk-config-42block/blob/coord/portajohn-e97-firmware/docs/portajohn-e97/firmware/RESULTS.md)
 
+## Independent CAD harness placement review
+
+I verified the published [CAD screen](https://github.com/WaylonWalker/zmk-config-42block/tree/coord/portajohn-e97-cad-native) and reproduced all 66 fixture records with the pinned CI meshes. At the proposed anchors `x=±30, y=−34 mm`, both JST GH envelopes intersect uncut center stock at all 19 elevations. Every jacket envelope in the 10- and 13-conductor tests hits stock, and both plug screens hit stock at 0 mm travel. The check includes the installed power holder and grip as separate obstacles.
+
+I also reproduced the collisions as positive volumes using exact CAD booleans on the CI STEP bodies at sample board-base `z=1.6 mm`. The left 18.25 mm-wide and right 20.75 mm-wide housing guards overlap 743.778750 mm³ and 845.666250 mm³ of stock respectively. Each carrier guard overlaps 513.600000 mm³. At each front-joint datum the bounding hex-driver guard overlaps 60.831706 mm³ of side stock and 60.778756 mm³ of center stock. These are intersections with specific drawing and tool guards. A physical latch, exact driver, socket ownership and positive wire terminals still require inputs. The supplier download returned HTTP 403. [JST GH connector drawing](https://www.jst-mfg.com/product/pdf/eng/eGH.pdf)
+
+The review changed only one README sentence to clarify the two actual housing widths. I assigned an isolated CadQuery workstream to model and test a harness-owned pocket, carrier, and service path over these native bodies while protecting the V9a, coupon, joint, and other shared geometry.
+
 ## Integration boundary
 
 The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.
