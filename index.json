@@ -45,7 +45,7 @@
       "reason": "engineering preview only; current native part/revision mark and physical qualification unverified"
     }
   },
-  "last_evaluated_source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
+  "last_evaluated_source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
   "available": [
     "joined42",
     "joined36-wide",
@@ -83,8 +83,8 @@
       "variant": "joined42",
       "title": "Monoblock 42",
       "size": "360 \u00d7 185 mm",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
-      "run_id": "52060585379",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
+      "run_id": "52176331100",
       "artifact_name": "gallery-joined42",
       "scope": "full-lower",
       "key_count": 42,
@@ -104,7 +104,7 @@
           },
           "step": {
             "name": "left-full-lower.step",
-            "sha256": "1002331273844232cf06bcb1654370cc3f2c8d7a2b55275f9b28e825073a2b9b",
+            "sha256": "ed7c32c2b4dfbcd6d0cf2f425a954fb161fb06ce4298b0d2a4c394881557e91c",
             "bytes": 23367578
           },
           "audit": {
@@ -122,7 +122,7 @@
           },
           "step": {
             "name": "right-full-lower.step",
-            "sha256": "ea99330a76b0f8b7fbd2aa162e3674e8f312e933d483343089978c47f493d3e6",
+            "sha256": "b20f6c024a63f561aaccb024b2a101eacf915dd298ae0467004b7b0a3dce0ed5",
             "bytes": 23755886
           },
           "audit": {
@@ -140,7 +140,7 @@
           },
           "step": {
             "name": "center-full-lower.step",
-            "sha256": "81d27f84c1b25a6378b3207d564ab25be7e140c33cf270f4c23a2f14a578a1a7",
+            "sha256": "603c24baf7de7e879be2cc25c673247da9b5b4eb803c5caa2b7d17108a44d0d6",
             "bytes": 2972715
           },
           "audit": {
@@ -181,24 +181,24 @@
       "images": {
         "top": {
           "name": "top.png",
-          "sha256": "f1dbcb3998f923e482282be279302e5e99affc6d44c3b507202b1db85e61ecee",
-          "bytes": 157936
+          "sha256": "058c96f88957aa77cd7c07ac034cc25ce0da6367d3e6df69a3248670cba1375a",
+          "bytes": 158376
         },
         "bottom": {
           "name": "bottom.png",
-          "sha256": "d2b4f88b1c92f30c70833143593e186703803b0c13dc7d3fa8a87fb9d6f003c8",
-          "bytes": 121489
+          "sha256": "54a853ef627462c3eebf13ba5c0020fbe3130aab2647e6563fb0f5d06a6a41ff",
+          "bytes": 121832
         },
         "iso": {
           "name": "iso.png",
-          "sha256": "4f406dd18c73657fec224095fb1a61fa25e62634fc7dcb55abebda0f3070f4a6",
-          "bytes": 151136
+          "sha256": "7ad4d98c93d80cfe826c44604e5d0f228cfafa4f2552363100989d0efac9ec0a",
+          "bytes": 151575
         }
       },
       "archive": {
-        "name": "portajohn-joined42-full-lower-7d41bfa1a30c-engineering-proof.zip",
-        "sha256": "fcc59c0b1c675fe3ef0e79ff912a2b048bfa20e0d7234d85981d152e778308fc",
-        "bytes": 46536517
+        "name": "portajohn-joined42-full-lower-9c658a1bc4ad-engineering-proof.zip",
+        "sha256": "e0389218e1b4c8517968c2f30a49b78a3e706049f46cb258e3fbabfccce00134",
+        "bytes": 46536516
       }
     },
     "joined36-wide": {
@@ -206,8 +206,8 @@
       "variant": "joined36-wide",
       "title": "Monoblock 36 wide",
       "size": "360 \u00d7 185 mm",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
-      "run_id": "52060585379",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
+      "run_id": "52176331100",
       "artifact_name": "gallery-joined36-wide",
       "scope": "representative",
       "key_count": 36,
@@ -227,7 +227,7 @@
           },
           "step": {
             "name": "left-representative.step",
-            "sha256": "0e6244b258636a01151ac0000165377fe5e06cc0d3218f342be39ace133f6a23",
+            "sha256": "f0d443c06b2a453b57612fd8bdc451a31460e1519c452fa2b1579cb2dfaf7e54",
             "bytes": 3789758
           },
           "audit": {
@@ -245,7 +245,7 @@
           },
           "step": {
             "name": "right-representative.step",
-            "sha256": "6352a8d1947bc3b9feefb5609801500fbe8180c7d55697dd6c379a89f0c3e550",
+            "sha256": "0e4fafd7e48afb9576802a1df19d0ac001c3daa865e5e1cf9fbecf549eed4ab9",
             "bytes": 3893342
           },
           "audit": {
@@ -263,7 +263,7 @@
           },
           "step": {
             "name": "center-unpopulated-stock.step",
-            "sha256": "cc755811c70c240d20549489ed6a33b57e5686464c65f2f3504b47dc9554d55d",
+            "sha256": "cc3c54313aee44fc7a8d21c4176830221e0c16ca1acf25c02a2af3143973f0ac",
             "bytes": 196651
           },
           "audit": {
@@ -294,24 +294,24 @@
       "images": {
         "top": {
           "name": "top.png",
-          "sha256": "71ed6216a1be23408d80316b1e572e877f51ffdb06efae42daa555fc65e7d715",
-          "bytes": 118933
+          "sha256": "ccead928cfc36c7522ea69c587a9b1f4c99f760424599e9fc25d8fb7967a2490",
+          "bytes": 119375
         },
         "bottom": {
           "name": "bottom.png",
-          "sha256": "e98747e11e8ced7edf0006f49b4cff2cf265278ad33827b0b6ee438412e86037",
-          "bytes": 41921
+          "sha256": "49d3bba7c187cf6d6c2cc019a558932b452905e3ee799680f71e2881e5821cc6",
+          "bytes": 42400
         },
         "iso": {
           "name": "iso.png",
-          "sha256": "b76801efbbaff2cc726c2f658f8c7d1772bbc7453c4bdc3319d09a41a0e674e5",
-          "bytes": 121468
+          "sha256": "699072304ad254d952c2c6ced97c02a16be1e1d9e988ab08ee5d7e395ba79449",
+          "bytes": 121965
         }
       },
       "archive": {
-        "name": "portajohn-joined36-wide-representative-7d41bfa1a30c-engineering-proof.zip",
-        "sha256": "73f1dc3fc803568cbe0359315d7000416d0ddda3236ba9c54efe9c0cf97f6408",
-        "bytes": 5401634
+        "name": "portajohn-joined36-wide-representative-9c658a1bc4ad-engineering-proof.zip",
+        "sha256": "0cbb69af34714f2035abb1e83e3cf315b0a2884ba2b7d0f6e03b8b9b1351f8df",
+        "bytes": 5401636
       }
     },
     "joined36-narrow": {
@@ -595,8 +595,8 @@
       "variant": "joined54",
       "title": "Monoblock 54",
       "size": "360 \u00d7 204 mm",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
-      "run_id": "52060585379",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
+      "run_id": "52176331100",
       "artifact_name": "gallery-joined54",
       "scope": "representative",
       "key_count": 54,
@@ -616,7 +616,7 @@
           },
           "step": {
             "name": "left-representative.step",
-            "sha256": "d25ed84e08b8d9f73267925c29f50e184f1369e55d48095e4c7685475db4a620",
+            "sha256": "5ec718bcf09f98cc864502009045abcc499f118e238f2fe48e153b5dc46a7f1e",
             "bytes": 3803701
           },
           "audit": {
@@ -634,7 +634,7 @@
           },
           "step": {
             "name": "right-representative.step",
-            "sha256": "1ca7b8b6316a425275f8fc2c211d992f62198d3915506771c38801a3e85e01f9",
+            "sha256": "61118712cdb13abddd1c8c830af60e586aea208b0aa87c01b221c3adb5a84f6d",
             "bytes": 3903276
           },
           "audit": {
@@ -652,7 +652,7 @@
           },
           "step": {
             "name": "center-unpopulated-stock.step",
-            "sha256": "897ed063d849cbb1d0c5cdaa8c27ad7255f0045b5508fd0d21213e53924aa2b4",
+            "sha256": "b3733b4f38a52ef78f8b6b3cc6eceb27ebe851871426c4208a378ae7903775cc",
             "bytes": 196926
           },
           "audit": {
@@ -683,24 +683,24 @@
       "images": {
         "top": {
           "name": "top.png",
-          "sha256": "fcf759c686f38861ffd392f9e586cc58af6d6dce65aac6565def04c850cede61",
-          "bytes": 109068
+          "sha256": "c030e9ec20a7281b496af6808beff28e8e5a8e5f5c4b40c516b0362741d4db93",
+          "bytes": 109483
         },
         "bottom": {
           "name": "bottom.png",
-          "sha256": "eb9aa7aa1ebb0ea91de98b806cb5fb851a28f3ba5b90c9c6b2976c5e4b607a3a",
-          "bytes": 39191
+          "sha256": "53fa55e0638021e3bf57ea6b8c9a2c2d5397e0f85ab07eb43f716919c7bcc68c",
+          "bytes": 39647
         },
         "iso": {
           "name": "iso.png",
-          "sha256": "7893beb21d25868e2dda320feede5cfe0145fcaa6ba8d6e5ac47ecca7ab1806d",
-          "bytes": 118807
+          "sha256": "47a1306c9c40212dc03ed85ee134fd0b137e07dae18fbce89ea57b211abf5e1f",
+          "bytes": 119291
         }
       },
       "archive": {
-        "name": "portajohn-joined54-representative-7d41bfa1a30c-engineering-proof.zip",
-        "sha256": "00e76423b9726eed807fd27d8c007f6cbf1ab2d75771268955aad51d86cfaa59",
-        "bytes": 5402018
+        "name": "portajohn-joined54-representative-9c658a1bc4ad-engineering-proof.zip",
+        "sha256": "02df296ee7dde0532785b879d06611ce39b207f88cf4016a361753ce0bc68cd8",
+        "bytes": 5402019
       }
     },
     "split36": {
@@ -708,8 +708,8 @@
       "variant": "split36",
       "title": "Standalone split 36",
       "size": "128.84 \u00d7 173.78 mm each",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
-      "run_id": "52060585379",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
+      "run_id": "52176331100",
       "artifact_name": "gallery-split36",
       "scope": "representative",
       "key_count": 36,
@@ -724,12 +724,12 @@
         "left": {
           "mesh": {
             "name": "left-representative.stl",
-            "sha256": "1a31c44987b58de981e0c6c082f85343dcfc690e96587f099993f13bb893cbb4",
+            "sha256": "77e2f070d2e5d717b411c9074f757284e7536a404c768d7e61066c5cadc7054b",
             "bytes": 5124784
           },
           "step": {
             "name": "left-representative.step",
-            "sha256": "a1e2f8f3052ba761175720178b159e3498154ed7a12bd1585ef960e1c272c300",
+            "sha256": "0e48304eabaaeca4fa7123b8b1803d27ae7097471985e2f386a0d4e435d88d40",
             "bytes": 3806486
           },
           "audit": {
@@ -742,12 +742,12 @@
         "right": {
           "mesh": {
             "name": "right-representative.stl",
-            "sha256": "d5dd231f45fafcd5ab528a0027d498f7a610557fab2f2ab095fc2db059e67e15",
+            "sha256": "ef3f03d70495261bf1f91dcdb003a2cf0d4db2c0379c7396cba367ad2785aef8",
             "bytes": 5124884
           },
           "step": {
             "name": "right-representative.step",
-            "sha256": "630d567effaa6ec00483e4fae3bcb5062ffeabe5262df477db47c9c8cfc8641d",
+            "sha256": "187e9cb8701c40106ae6868a2903ebb67e57157b35dfec8c487d5c05933caef2",
             "bytes": 3815104
           },
           "audit": {
@@ -761,36 +761,36 @@
       "render_inputs": [
         {
           "name": "left-representative.stl",
-          "sha256": "1a31c44987b58de981e0c6c082f85343dcfc690e96587f099993f13bb893cbb4",
+          "sha256": "77e2f070d2e5d717b411c9074f757284e7536a404c768d7e61066c5cadc7054b",
           "bytes": 5124784
         },
         {
           "name": "right-representative.stl",
-          "sha256": "d5dd231f45fafcd5ab528a0027d498f7a610557fab2f2ab095fc2db059e67e15",
+          "sha256": "ef3f03d70495261bf1f91dcdb003a2cf0d4db2c0379c7396cba367ad2785aef8",
           "bytes": 5124884
         }
       ],
       "images": {
         "top": {
           "name": "top.png",
-          "sha256": "22d6f4a9a75154b30e2688cf3d69c88bf7132f4f908dd028da7e450f7f3c8c73",
-          "bytes": 145433
+          "sha256": "5ae88c532f919972fcf2680ae6f679bccf041cb7b6e2af3634ba8a752fa1f836",
+          "bytes": 145868
         },
         "bottom": {
           "name": "bottom.png",
-          "sha256": "0f7071453fd901b5684abaef4ae753a220cca874d955d269b0d1aab51c254b1e",
-          "bytes": 39832
+          "sha256": "34ecfa653c12176b8885e795d418de37e1ef0db0b1cf96df96f8c5258f11e8fb",
+          "bytes": 40257
         },
         "iso": {
           "name": "iso.png",
-          "sha256": "7a072e268f973d48e41371fd9ec1e20d3aef0c6095ca80e9eb5a5a16362bb576",
-          "bytes": 135448
+          "sha256": "019e09c0368a08eef9b28f6c7ee22a5e88f2b6209d0c9fed90cf2bc2de7bc75a",
+          "bytes": 135941
         }
       },
       "archive": {
-        "name": "portajohn-split36-representative-7d41bfa1a30c-engineering-proof.zip",
-        "sha256": "639e85eb685343f2edf95a49990b2aed243fd95998d966b3a4ea6ed132e1e0fd",
-        "bytes": 5557097
+        "name": "portajohn-split36-representative-9c658a1bc4ad-engineering-proof.zip",
+        "sha256": "d30bceb873aeffd544ccf4c4249ad703cd29da07ca5896f35e23b3646e8de9ce",
+        "bytes": 5557096
       }
     },
     "split42": {
@@ -798,8 +798,8 @@
       "variant": "split42",
       "title": "Standalone split 42",
       "size": "147.84 \u00d7 173.78 mm each",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
-      "run_id": "52060585379",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
+      "run_id": "52176331100",
       "artifact_name": "gallery-split42",
       "scope": "representative",
       "key_count": 42,
@@ -819,7 +819,7 @@
           },
           "step": {
             "name": "left-representative.step",
-            "sha256": "e73772f00b8bab10585ab97c30cf954b1d1775fd1fcd589ae7f9444e1d7c0cce",
+            "sha256": "c54e76be53931148631df22b7eb9864536b115f012f7cbf745816f19123677ab",
             "bytes": 3804950
           },
           "audit": {
@@ -837,7 +837,7 @@
           },
           "step": {
             "name": "right-representative.step",
-            "sha256": "e5084b9ae1379ed163beac6c5ccbe4907fc6213d7a6fcc7bff2641085339d7d1",
+            "sha256": "88804bba881b980cc7ac8048ce624d3071512dbe4d0e0c573b0b314d7f4cc198",
             "bytes": 3813214
           },
           "audit": {
@@ -863,24 +863,24 @@
       "images": {
         "top": {
           "name": "top.png",
-          "sha256": "6f13f8a0a15c33ed76e35486d27711957464e5ffca2395c86e6ef7eb88168085",
-          "bytes": 131965
+          "sha256": "03545aeefced41315ee57ed49443d5d9496228f57091bf179637437cc80433d2",
+          "bytes": 132430
         },
         "bottom": {
           "name": "bottom.png",
-          "sha256": "1d67cdf70d508d68f3a86647ec09368a552e904e42963729df64fc975bd0be8f",
-          "bytes": 38389
+          "sha256": "3d0bb1c87845a1dc0eb1b40e4dc04f340a1bb3202bfa9a9c8210fbf074c353ce",
+          "bytes": 38820
         },
         "iso": {
           "name": "iso.png",
-          "sha256": "8b687759e6ae93d2e8dcc5ad3cd8b6a898a6320862ba94fb506eca01903d5372",
-          "bytes": 131612
+          "sha256": "dd85e0670b69967c73631adc814af488735b470b6ce652c8671489a6feee3d31",
+          "bytes": 132093
         }
       },
       "archive": {
-        "name": "portajohn-split42-representative-7d41bfa1a30c-engineering-proof.zip",
-        "sha256": "5878f15858ad05d9d45ca21030d8b1100feb8da2f565636720d23b3f256a0513",
-        "bytes": 5556197
+        "name": "portajohn-split42-representative-9c658a1bc4ad-engineering-proof.zip",
+        "sha256": "0a385a362c90297039cbf8ae098bd69deb3ebf96e81fcadb528f420b188104c5",
+        "bytes": 5556198
       }
     },
     "split54": {
@@ -888,8 +888,8 @@
       "variant": "split54",
       "title": "Standalone split 54",
       "size": "147.84 \u00d7 192.78 mm each",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
-      "run_id": "52060585379",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
+      "run_id": "52176331100",
       "artifact_name": "gallery-split54",
       "scope": "representative",
       "key_count": 54,
@@ -904,12 +904,12 @@
         "left": {
           "mesh": {
             "name": "left-representative.stl",
-            "sha256": "61ce3de7809433ce78fa33ab16431db3b66ee6e34be93506882a34c2316778ba",
+            "sha256": "ef498186acd822e381a54b5e6a3448657bb6d642b42c44d71fa9a402a0224551",
             "bytes": 5127684
           },
           "step": {
             "name": "left-representative.step",
-            "sha256": "3098698ff023322e9c838b2317ab72ce10c05a779cd6cedba26a03959103861a",
+            "sha256": "d85d1c6a031c9954f87bb84893cb110f9cceb51f3adcfdb9c5f83ad9857e56ba",
             "bytes": 3805669
           },
           "audit": {
@@ -922,12 +922,12 @@
         "right": {
           "mesh": {
             "name": "right-representative.stl",
-            "sha256": "8e98d6f6dacca74452eda9e16ec7e24adec5e0d5558271093de4e31bafac02f7",
+            "sha256": "4321b7ac224872afe79c8836d1a51024afbc2810344851a87ec26a13dc187a16",
             "bytes": 5121884
           },
           "step": {
             "name": "right-representative.step",
-            "sha256": "a9e77da512cf9bc6befef478f9fd7176d03cb0d0a2a835462839f483795310e0",
+            "sha256": "da34e23afb75226736b27fb109fac88a34dd67e5fd376899b2230f44997ced5f",
             "bytes": 3813670
           },
           "audit": {
@@ -941,35 +941,35 @@
       "render_inputs": [
         {
           "name": "left-representative.stl",
-          "sha256": "61ce3de7809433ce78fa33ab16431db3b66ee6e34be93506882a34c2316778ba",
+          "sha256": "ef498186acd822e381a54b5e6a3448657bb6d642b42c44d71fa9a402a0224551",
           "bytes": 5127684
         },
         {
           "name": "right-representative.stl",
-          "sha256": "8e98d6f6dacca74452eda9e16ec7e24adec5e0d5558271093de4e31bafac02f7",
+          "sha256": "4321b7ac224872afe79c8836d1a51024afbc2810344851a87ec26a13dc187a16",
           "bytes": 5121884
         }
       ],
       "images": {
         "top": {
           "name": "top.png",
-          "sha256": "708553cd20e031b6015207055005e446a3c276ba2918b32c042d0ce0526b262b",
-          "bytes": 131795
+          "sha256": "288e85af649983c847f3e6e2ef118d93061b5e2fdfcccea4f4f327a7c0352be5",
+          "bytes": 132262
         },
         "bottom": {
           "name": "bottom.png",
-          "sha256": "befb7d7586419e1424a068c7402340687d65eae81a31425486cd94f5ed3b4524",
-          "bytes": 38824
+          "sha256": "8acd33549385874f9b9a75feac2fc44ebacbb290ae954b349a2cd23baca7919d",
+          "bytes": 39244
         },
         "iso": {
           "name": "iso.png",
-          "sha256": "bfd947867b1084dedad85635edec57e4cf9d22d8cddd74903ebe92affa79304c",
-          "bytes": 130735
+          "sha256": "a233f5f53089c0cc47a380a02a77ce070387517e6a2433504e14671807e50fa0",
+          "bytes": 131230
         }
       },
       "archive": {
-        "name": "portajohn-split54-representative-7d41bfa1a30c-engineering-proof.zip",
-        "sha256": "ac58bbc942ae53e295278f400cc3badd9266ef765706fe8fdafea778027f8296",
+        "name": "portajohn-split54-representative-9c658a1bc4ad-engineering-proof.zip",
+        "sha256": "6a3859789fc465a9d4400992b166b6563f6fad2b1e61f97f52472d4235e1c057",
         "bytes": 5549418
       }
     }
@@ -978,11 +978,11 @@
   "downloads": {
     "joined42": {
       "kind": "temporary-actions-artifact",
-      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52060585379/artifacts/17956507568",
-      "artifact_id": 17956507568,
-      "expires_at": "2027-01-10T05:16:50+00:00",
-      "source_run": "52060585379",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52176331100/artifacts/18003416262",
+      "artifact_id": 18003416262,
+      "expires_at": "2027-01-10T21:57:27+00:00",
+      "source_run": "52176331100",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
       "artifact_name": "gallery-joined42"
     },
     "joined36-narrow": {
@@ -1005,47 +1005,47 @@
     },
     "joined36-wide": {
       "kind": "temporary-actions-artifact",
-      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52060585379/artifacts/17956690250",
-      "artifact_id": 17956690250,
-      "expires_at": "2027-01-10T05:07:34+00:00",
-      "source_run": "52060585379",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52176331100/artifacts/18001803732",
+      "artifact_id": 18001803732,
+      "expires_at": "2027-01-10T21:48:26+00:00",
+      "source_run": "52176331100",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
       "artifact_name": "gallery-joined36-wide"
     },
     "joined54": {
       "kind": "temporary-actions-artifact",
-      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52060585379/artifacts/17956820348",
-      "artifact_id": 17956820348,
-      "expires_at": "2027-01-10T05:07:32+00:00",
-      "source_run": "52060585379",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52176331100/artifacts/18001199335",
+      "artifact_id": 18001199335,
+      "expires_at": "2027-01-10T21:48:09+00:00",
+      "source_run": "52176331100",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
       "artifact_name": "gallery-joined54"
     },
     "split36": {
       "kind": "temporary-actions-artifact",
-      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52060585379/artifacts/17955564696",
-      "artifact_id": 17955564696,
-      "expires_at": "2027-01-10T05:07:50+00:00",
-      "source_run": "52060585379",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52176331100/artifacts/18002138064",
+      "artifact_id": 18002138064,
+      "expires_at": "2027-01-10T21:48:41+00:00",
+      "source_run": "52176331100",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
       "artifact_name": "gallery-split36"
     },
     "split42": {
       "kind": "temporary-actions-artifact",
-      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52060585379/artifacts/17956103653",
-      "artifact_id": 17956103653,
-      "expires_at": "2027-01-10T05:08:11+00:00",
-      "source_run": "52060585379",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52176331100/artifacts/18002287029",
+      "artifact_id": 18002287029,
+      "expires_at": "2027-01-10T21:48:18+00:00",
+      "source_run": "52176331100",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
       "artifact_name": "gallery-split42"
     },
     "split54": {
       "kind": "temporary-actions-artifact",
-      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52060585379/artifacts/17955824994",
-      "artifact_id": 17955824994,
-      "expires_at": "2027-01-10T05:08:10+00:00",
-      "source_run": "52060585379",
-      "source_sha": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
+      "url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52176331100/artifacts/18002861142",
+      "artifact_id": 18002861142,
+      "expires_at": "2027-01-10T21:48:58+00:00",
+      "source_run": "52176331100",
+      "source_sha": "9c658a1bc4ade9d714977b14f1501441811b3e01",
       "artifact_name": "gallery-split54"
     }
   }
