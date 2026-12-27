@@ -1,0 +1,19 @@
+{
+  "schema": "coord-e97-rejected-keeper-segmented-v2",
+  "status": "preserved rejected model; keeper STEP exports contain three disconnected solids",
+  "failed_iteration": {
+    "audit_sha256": "2b941ae4dae7ec44368c13f346bfdce638b80c582eb3c277579f33003ed4455f",
+    "left_keeper_step_sha256": "c0a627258e7a48bd89e33f2f06d703bdcdc266b1a96a8cb504f309c3eb4095ed",
+    "right_keeper_step_sha256": "3b06f013a00487d2ea5c5a368a04e9eefe928d5881c7f0a70b130cc70066d200",
+    "validity": "both OCC keeper shapes were valid but each contained three disconnected solids",
+    "cause": "after relocating the portal to x=±24 mm, carrier guide rails still extended across the whole 18 mm frame and keeper rail-relief cuts crossed the full 4.425 mm strain-block X span, splitting each keeper into three bodies"
+  },
+  "preserved_failed_models": {
+    "left": "models/rejected-v2/left-wire-keeper-three-solid.step",
+    "right": "models/rejected-v2/right-wire-keeper-three-solid.step"
+  },
+  "correction": {
+    "change": "shorten guide rails in X to the connector housing span plus 2 mm outboard and stop at the housing inboard face; use closed local keeper through-slots around two 1.5 mm by 1.2 mm tie stubs",
+    "expected_checks": "one valid solid per carrier and keeper, zero keeper-carrier overlap, and no loss of the modeled tool/battery/native clearance checks"
+  }
+}

@@ -1,0 +1,3235 @@
+{
+  "schema": "coord-e97-underside-harness-service-v1",
+  "source_run_id": 52038115222,
+  "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+  "scope": "source-preserving mechanical candidate; no case Boolean cut or source modification",
+  "method": "native binary STL triangle/AABB SAT plus closed-mesh center containment; exact OCC STEP common-volume and distance checks; connector body fixtures are conservative JST drawing envelopes",
+  "verified_inputs": [
+    {
+      "part": "left",
+      "artifact_id": 17946908771,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "step_sha256": "cc30fd7d5f6d1678a6f0562b735124ea750150d334049c21d4c801e82f956309",
+      "stl_sha256": "b0782180980647e1283a7d7a146317f252948ee2b8950becca00b66a4f969fdb",
+      "raw_topology_sha256": "04749aeb310b6c3f2b86193f26727080f7a06f401a0524ee015f55c4bc403f2c",
+      "raw_topology_pass": true,
+      "triangles": 775898,
+      "metadata_sha256": "4f09eb6c0d92f94457f68decc0843d32c333780d1168fb01575fa27b4bc0f2f0"
+    },
+    {
+      "part": "center",
+      "artifact_id": 17946933296,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "step_sha256": "16e6bfd0dcdd24231e0fe6eba027906f4ee975989a416c1b25855e2291e1808c",
+      "stl_sha256": "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8",
+      "raw_topology_sha256": "489c5daca54000c0851d9ea9f38d2bd1da9c262325eac12490d540701ce026e1",
+      "raw_topology_pass": true,
+      "triangles": 125840,
+      "metadata_sha256": "b21308ddeae5d1adb2dd3b6fcf71c957ccd981dd767852e7dd40da849da707db"
+    },
+    {
+      "part": "right",
+      "artifact_id": 17947706859,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "step_sha256": "9c4bd6c92e80c2b06a1e3836d609e63015db8fb7026106401fb451bff9011c0d",
+      "stl_sha256": "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad",
+      "raw_topology_sha256": "1cd977cebe598b8d8b379139453ee780ec210527ef8e31866ef04d4176de3545",
+      "raw_topology_pass": true,
+      "triangles": 757622,
+      "metadata_sha256": "7a77329dd06993b97c461db7ff87b1e08714cf8b07ada7cefeae5bcbcb25d6a4"
+    },
+    {
+      "part": "center-power-holder-installed",
+      "artifact_id": 17946933296,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "stl_sha256": "d5a29063f4b313e87305c1824f92d7a5e4b62b7fe8cd2899be80a750bc8c5f8a",
+      "raw_topology_sha256": "bb88dd809c0dd350b85491c2d8024c30da36064cd45cb4dd68ef4cd64d76ec70",
+      "raw_topology_pass": true,
+      "triangles": 7284
+    },
+    {
+      "part": "center-power-grip-installed",
+      "artifact_id": 17946933296,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "stl_sha256": "d0ef4b9acca4a663e79e01ff0b0d2d28fce69b6f4c5a489b587bf4e8149bb488",
+      "raw_topology_sha256": "6df526e5a67c52db144ae7a016d673f3ecd9bed88a5c2a9e25a02c7a8702b66c",
+      "raw_topology_pass": true,
+      "triangles": 67658
+    }
+  ],
+  "owner_measured_battery_guard": {
+    "source_path": "cad/v22/dec26-measured-eemb/measured_eemb.py",
+    "source_sha256": "d6fb5523034fc78dd0d750ff8dc59c0e3330d4434c2b968c04542f0d34e88a7c",
+    "placement": "source-defined -90 degree Z rotation, then translation (0,25,1) mm",
+    "guard_shapes": {
+      "pack": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 8392.247624,
+        "bounds_mm": {
+          "min": [
+            -21.750000000000004,
+            10.039999999999996,
+            1.35
+          ],
+          "max": [
+            21.750000000000004,
+            39.96000000000001,
+            7.81
+          ]
+        }
+      },
+      "foil": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 7431.856068,
+        "bounds_mm": {
+          "min": [
+            -16.75,
+            10.039999999999997,
+            1.35
+          ],
+          "max": [
+            21.750000000000004,
+            39.96000000000001,
+            7.81
+          ]
+        }
+      },
+      "tape": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 960.391557,
+        "bounds_mm": {
+          "min": [
+            -21.750000000000004,
+            10.039999999999996,
+            1.35
+          ],
+          "max": [
+            -16.749999999999996,
+            39.96,
+            7.81
+          ]
+        }
+      },
+      "clearance": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 9584.69278,
+        "bounds_mm": {
+          "min": [
+            -22.150000000000002,
+            9.639999999999995,
+            1.35
+          ],
+          "max": [
+            22.150000000000002,
+            40.36000000000001,
+            8.41
+          ]
+        }
+      },
+      "terminal_guard": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 1516.930513,
+        "bounds_mm": {
+          "min": [
+            -22.1500001,
+            9.639999899999998,
+            1.3499999999999999
+          ],
+          "max": [
+            -16.349999999999998,
+            40.36,
+            9.93
+          ]
+        }
+      },
+      "plug_guard_service": {
+        "valid": true,
+        "solids": 1,
+        "volume_mm3": 1003.499443,
+        "bounds_mm": {
+          "min": [
+            -39.615,
+            8.239999999999997,
+            1.3499999999999999
+          ],
+          "max": [
+            -27.884999999999994,
+            17.759999999999998,
+            10.36
+          ]
+        }
+      }
+    },
+    "interpretation": "owner-measured non-production component envelopes; terminal and detached plug guards are conservative source-defined shapes"
+  },
+  "preserved_independent_battery_portal_evidence": {
+    "rejected_x18_5_candidate": {
+      "evidence_path": "audits/independent-battery-screen/rejected-x18_5-battery-interference.json",
+      "evidence_sha256": "99715420623779621df5a23fdcafb68b2f36dc63fdfd6db938b0abdb748af40f",
+      "baseline_candidate_audit_sha256": "167aa369763aa8e3f959b50b7c0dfdffb240861b997dfc90a567e91b2743c58b",
+      "battery_source_sha256": "d6fb5523034fc78dd0d750ff8dc59c0e3330d4434c2b968c04542f0d34e88a7c",
+      "scope": "\u00d81 mm cylindrical jacket stubs, modeled Z=0 through each portal end, and source-native owner-measured battery guards",
+      "hands": {
+        "left": {
+          "wires": 10,
+          "pack_collision_count": 10,
+          "per_wire_pack_overlap_mm3": [
+            2.866703
+          ],
+          "per_wire_clearance_overlap_mm3": [
+            2.866703
+          ]
+        },
+        "right": {
+          "wires": 13,
+          "pack_collision_count": 13,
+          "per_wire_pack_overlap_mm3": [
+            2.866703
+          ],
+          "per_wire_clearance_overlap_mm3": [
+            2.866703
+          ]
+        }
+      }
+    },
+    "independent_x24_y25_portal_only_check": {
+      "evidence_path": "audits/independent-battery-screen/portal-occ.json",
+      "evidence_sha256": "2b508c3690f0b13077b1c0d8dd225adb05e0c882f5aa46d8f8783c928a0e79cf",
+      "baseline_center_step_sha256": "16e6bfd0dcdd24231e0fe6eba027906f4ee975989a416c1b25855e2291e1808c",
+      "scope": "independent exact OCC portal-box check only; full carrier and complete bounded jacket sweeps are checked by this report",
+      "hands": {
+        "left": {
+          "min_xyz_mm": [
+            -24.5,
+            18.875,
+            -0.1
+          ],
+          "size_xyz_mm": [
+            1,
+            12.25,
+            5.1
+          ],
+          "checks": {
+            "center": {
+              "overlap_mm3": 0,
+              "minimum_distance_mm": 1.414214
+            },
+            "pack": {
+              "overlap_mm3": 0,
+              "minimum_distance_mm": 1.75
+            },
+            "clearance": {
+              "overlap_mm3": 0,
+              "minimum_distance_mm": 1.35
+            },
+            "terminal_guard": {
+              "overlap_mm3": 0,
+              "minimum_distance_mm": 1.35
+            },
+            "plug_guard_service": {
+              "overlap_mm3": 0,
+              "minimum_distance_mm": 3.707309
+            }
+          }
+        },
+        "right": {
+          "min_xyz_mm": [
+            23.5,
+            17.0,
+            -0.1
+          ],
+          "size_xyz_mm": [
+            1,
+            16.0,
+            5.1
+          ],
+          "checks": {
+            "center": {
+              "overlap_mm3": 0,
+              "minimum_distance_mm": 0.5
+            },
+            "pack": {
+              "overlap_mm3": 0,
+              "minimum_distance_mm": 1.75
+            },
+            "clearance": {
+              "overlap_mm3": 0,
+              "minimum_distance_mm": 1.35
+            },
+            "terminal_guard": {
+              "overlap_mm3": 0,
+              "minimum_distance_mm": 39.85
+            },
+            "plug_guard_service": {
+              "overlap_mm3": 0,
+              "minimum_distance_mm": 51.385
+            }
+          }
+        }
+      }
+    }
+  },
+  "protected_source_state": {
+    "v9a_directory": "cad/v22/dec25-swarm/switch-negative-v9a",
+    "v9a_source_base_git_tree": "25728f842bb75eeb1641658d0b9f9c5162e78e01",
+    "v9a_current_checkout_git_tree": "25728f842bb75eeb1641658d0b9f9c5162e78e01",
+    "v9a_byte_tree_unchanged_from_e97": true,
+    "dot_canonical_commit": "a242a0cdf61f07d3b69b580426f8b16c69a7cf43",
+    "dot_canonical_is_ancestor_of_e97": false,
+    "scope": "task payload files are confined to this new coord-e97-harness-service directory; no canonical Dot commit was merged or cherry-picked"
+  },
+  "manufacturer_fixture_source": {
+    "official_drawing": "https://www.jst-mfg.com/product/pdf/eng/eGH.pdf",
+    "series": "JST GH, 1.25 mm pitch",
+    "fixture_sizes_mm": {
+      "12-way": [
+        18.25,
+        7.15,
+        5.7
+      ],
+      "14-way": [
+        20.75,
+        7.15,
+        5.7
+      ]
+    },
+    "scope": "drawing dimensions only; not a vendor STEP, exact contact, latch, solder tail, or plug force model"
+  },
+  "native_bounds": {
+    "left": {
+      "triangles": 775898,
+      "min_mm": [
+        -180.0,
+        -108.0,
+        -1.6660284263281255e-14
+      ],
+      "max_mm": [
+        -45.32429122924805,
+        77.0,
+        23.0
+      ]
+    },
+    "center": {
+      "triangles": 125840,
+      "min_mm": [
+        -108.53782653808594,
+        -48.0,
+        0.0
+      ],
+      "max_mm": [
+        108.53782653808594,
+        77.0,
+        23.0
+      ]
+    },
+    "right": {
+      "triangles": 757622,
+      "min_mm": [
+        45.32429122924805,
+        -108.0,
+        -5.428296701026625e-14
+      ],
+      "max_mm": [
+        180.0,
+        77.0,
+        23.0
+      ]
+    },
+    "power-holder": {
+      "triangles": 7284,
+      "min_mm": [
+        -8.0,
+        -48.0,
+        1.0
+      ],
+      "max_mm": [
+        8.0,
+        -36.0,
+        11.0
+      ]
+    },
+    "power-grip": {
+      "triangles": 67658,
+      "min_mm": [
+        -4.0,
+        -48.15757751464844,
+        3.0
+      ],
+      "max_mm": [
+        4.0,
+        -45.099998474121094,
+        9.0
+      ]
+    }
+  },
+  "candidates": [
+    {
+      "hand": "left",
+      "connector_candidate": "JST GHR-12V-S + SM12B-GHS-TB",
+      "connector_dimensions_source": "JST GH drawing envelope only; exact vendor STEP was unavailable in prior checkpoint",
+      "drawing_envelope_mm": {
+        "depth_x": 7.15,
+        "width_y": 18.25,
+        "height_z": 5.7
+      },
+      "source_coordinates_mm": {
+        "carrier_center_x": -35.5,
+        "carrier_center_y": 25.0,
+        "portal_x": -24.0
+      },
+      "release_direction_x": "outboard",
+      "carrier_dimensions_mm": {
+        "frame_x": 18.0,
+        "frame_y": 26.75,
+        "frame_thickness": 1.2,
+        "frame_window_x": 12.0,
+        "frame_window_y": 19.45,
+        "guide_rail_thickness": 1.4,
+        "guide_rail_x_span": 9.15,
+        "guide_rail_outboard_extension_mm": 2.0,
+        "strain_block_tie_length_x_mm": 1.5,
+        "strain_block_tie_width_y_mm": 1.2,
+        "guide_rail_inner_gap_mm": 0.8
+      },
+      "strain_relief_dimensions_mm": {
+        "base_length_x": 4.425,
+        "base_width_y": 34.0,
+        "base_height_z": 4.0,
+        "open_channel_width_y": 12.85,
+        "open_channel_height_z": 1.1999999999999997,
+        "channel_side_wall_mm": 10.575,
+        "channel_top_wall_mm": 0.9999999999999996,
+        "channel_bottom_wall_mm": 1.8000000000000007,
+        "jacket_to_channel_side_clearance_mm": 0.3,
+        "jacket_to_channel_top_bottom_clearance_mm": 0.1,
+        "keeper_thickness_mm": 1.2000000000000002,
+        "retainer_screw_clearance_diameter_mm": 2.2,
+        "retainer_screw_edge_wall_mm": 2.099999999999999,
+        "fold_radius_mm": 3.0
+      },
+      "per_net_paths": [
+        {
+          "candidate_connector_pin": 1,
+          "candidate_net": "R0",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": -5.625,
+          "centerline": [
+            [
+              -31.925,
+              19.375,
+              -4.05
+            ],
+            [
+              -27.0,
+              19.375,
+              -4.05
+            ],
+            [
+              -24.0,
+              19.375,
+              -1.05
+            ],
+            [
+              -24.0,
+              19.375,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 2,
+          "candidate_net": "R1",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": -4.375,
+          "centerline": [
+            [
+              -31.925,
+              20.625,
+              -4.05
+            ],
+            [
+              -27.0,
+              20.625,
+              -4.05
+            ],
+            [
+              -24.0,
+              20.625,
+              -1.05
+            ],
+            [
+              -24.0,
+              20.625,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 3,
+          "candidate_net": "R2",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": -3.125,
+          "centerline": [
+            [
+              -31.925,
+              21.875,
+              -4.05
+            ],
+            [
+              -27.0,
+              21.875,
+              -4.05
+            ],
+            [
+              -24.0,
+              21.875,
+              -1.05
+            ],
+            [
+              -24.0,
+              21.875,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 4,
+          "candidate_net": "R3",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": -1.875,
+          "centerline": [
+            [
+              -31.925,
+              23.125,
+              -4.05
+            ],
+            [
+              -27.0,
+              23.125,
+              -4.05
+            ],
+            [
+              -24.0,
+              23.125,
+              -1.05
+            ],
+            [
+              -24.0,
+              23.125,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 5,
+          "candidate_net": "C0",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": -0.625,
+          "centerline": [
+            [
+              -31.925,
+              24.375,
+              -4.05
+            ],
+            [
+              -27.0,
+              24.375,
+              -4.05
+            ],
+            [
+              -24.0,
+              24.375,
+              -1.05
+            ],
+            [
+              -24.0,
+              24.375,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 6,
+          "candidate_net": "C1",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 0.625,
+          "centerline": [
+            [
+              -31.925,
+              25.625,
+              -4.05
+            ],
+            [
+              -27.0,
+              25.625,
+              -4.05
+            ],
+            [
+              -24.0,
+              25.625,
+              -1.05
+            ],
+            [
+              -24.0,
+              25.625,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 7,
+          "candidate_net": "C2",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 1.875,
+          "centerline": [
+            [
+              -31.925,
+              26.875,
+              -4.05
+            ],
+            [
+              -27.0,
+              26.875,
+              -4.05
+            ],
+            [
+              -24.0,
+              26.875,
+              -1.05
+            ],
+            [
+              -24.0,
+              26.875,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 8,
+          "candidate_net": "C3",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 3.125,
+          "centerline": [
+            [
+              -31.925,
+              28.125,
+              -4.05
+            ],
+            [
+              -27.0,
+              28.125,
+              -4.05
+            ],
+            [
+              -24.0,
+              28.125,
+              -1.05
+            ],
+            [
+              -24.0,
+              28.125,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 9,
+          "candidate_net": "C4",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 4.375,
+          "centerline": [
+            [
+              -31.925,
+              29.375,
+              -4.05
+            ],
+            [
+              -27.0,
+              29.375,
+              -4.05
+            ],
+            [
+              -24.0,
+              29.375,
+              -1.05
+            ],
+            [
+              -24.0,
+              29.375,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 10,
+          "candidate_net": "C5",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 5.625,
+          "centerline": [
+            [
+              -31.925,
+              30.625,
+              -4.05
+            ],
+            [
+              -27.0,
+              30.625,
+              -4.05
+            ],
+            [
+              -24.0,
+              30.625,
+              -1.05
+            ],
+            [
+              -24.0,
+              30.625,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        }
+      ],
+      "mesh_guard_boxes": {
+        "horizontal_bundle": [
+          [
+            -31.925,
+            18.875,
+            -4.55
+          ],
+          [
+            -27.0,
+            31.125,
+            -3.55
+          ]
+        ],
+        "fold_envelope": [
+          [
+            -30.5,
+            18.875,
+            -4.55
+          ],
+          [
+            -23.5,
+            31.125,
+            -0.5499999999999998
+          ]
+        ],
+        "vertical_portal_bundle": [
+          [
+            -24.5,
+            18.875,
+            -1.5499999999999998
+          ],
+          [
+            -23.5,
+            31.125,
+            5.0
+          ]
+        ]
+      },
+      "fixture_envelopes": {
+        "housing_mated": [
+          [
+            -39.075,
+            15.875,
+            -6.9
+          ],
+          [
+            -31.925,
+            34.125,
+            -1.2
+          ]
+        ],
+        "continuous_5mm_release_sweep": "computed as the exact union AABB of the axis-translated rectangular drawing envelope",
+        "continuous_25mm_service_sweep": "computed as the exact union AABB of the axis-translated rectangular drawing envelope"
+      },
+      "geometry_files": {
+        "carrier_step": {
+          "path": "models/left-underside-carrier.step",
+          "sha256": "fee10e863854c577ae81000317ccbe272f306778c73251e0170ba33f15c6613a",
+          "valid": true,
+          "solids": 1
+        },
+        "keeper_step": {
+          "path": "models/left-wire-keeper.step",
+          "sha256": "aaabdaa27b5ae559fa5fa8118a5710e192ea676d74b730c03f76f8c7c08f3c59",
+          "valid": true,
+          "solids": 1
+        }
+      },
+      "exact_brep_screen": {
+        "carrier_and_keeper_vs_native_case_and_side_breps": {
+          "left": {
+            "carrier_common_volume_mm3": 0.0,
+            "keeper_common_volume_mm3": 0.0,
+            "carrier_distance_mm": 11.782495842019708,
+            "keeper_distance_mm": 21.467439017279187
+          },
+          "center": {
+            "carrier_common_volume_mm3": 0.0,
+            "keeper_common_volume_mm3": 0.0,
+            "carrier_distance_mm": 0.0,
+            "keeper_distance_mm": 1.25
+          },
+          "right": {
+            "carrier_common_volume_mm3": 0.0,
+            "keeper_common_volume_mm3": 0.0,
+            "carrier_distance_mm": 74.76942221971078,
+            "keeper_distance_mm": 74.73972504009753
+          }
+        },
+        "carrier_center_bottom_contact_area_mm2": 221.35,
+        "carrier_housing_common_volume_mm3": 0.0,
+        "keeper_carrier_common_volume_mm3": 0.0,
+        "keeper_housing_common_volume_mm3": 0.0,
+        "portal_bundle_envelope_common_volume_with_center_mm3": 0.0,
+        "portal_bundle_envelope_distance_to_center_mm": 1.4142135623709735,
+        "minimum_designed_wall_or_ligament_mm": 1.0,
+        "provisional_keeper_tool_access": {
+          "fastener_clearance_hole_diameter_mm": 2.2,
+          "nominal_fastener_class": "M2 only; no exact head/thread selected",
+          "tool_shaft_assumption": "1.5 mm across-flats key, cylinder circumscribed envelope",
+          "tool_handle_assumption": "6.0 mm diameter handle barrel below carrier",
+          "paths": [
+            {
+              "center_xy_mm": [
+                -29.4625,
+                11.2
+              ],
+              "shaft_envelope": {
+                "provisional_key_across_flats_mm": 1.5,
+                "circumscribed_diameter_mm": 1.7320508075688774,
+                "exact_carrier_common_volume_mm3": 0.0,
+                "exact_keeper_common_volume_mm3": 0.0,
+                "native_mesh_collision": false
+              },
+              "handle_envelope": {
+                "diameter_mm": 6.0,
+                "native_mesh_collision": false,
+                "exact_carrier_common_volume_mm3": 0.0,
+                "exact_keeper_common_volume_mm3": 0.0,
+                "z_clearance_to_lowest_carrier_mm": 1.549999999999999
+              }
+            },
+            {
+              "center_xy_mm": [
+                -29.4625,
+                38.8
+              ],
+              "shaft_envelope": {
+                "provisional_key_across_flats_mm": 1.5,
+                "circumscribed_diameter_mm": 1.7320508075688774,
+                "exact_carrier_common_volume_mm3": 0.0,
+                "exact_keeper_common_volume_mm3": 0.0,
+                "native_mesh_collision": false
+              },
+              "handle_envelope": {
+                "diameter_mm": 6.0,
+                "native_mesh_collision": false,
+                "exact_carrier_common_volume_mm3": 0.0,
+                "exact_keeper_common_volume_mm3": 0.0,
+                "z_clearance_to_lowest_carrier_mm": 1.549999999999999
+              }
+            }
+          ],
+          "all_clear": true
+        },
+        "installed_power_obstacle_clearance_lower_bounds": {
+          "carrier": {
+            "power-holder": {
+              "aabb_clearance_lower_bound_mm": 47.74149138851865,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            },
+            "power-grip": {
+              "aabb_clearance_lower_bound_mm": 57.74824532357379,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            }
+          },
+          "keeper": {
+            "power-holder": {
+              "aabb_clearance_lower_bound_mm": 48.07936147662529,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            },
+            "power-grip": {
+              "aabb_clearance_lower_bound_mm": 58.12258457735394,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            }
+          },
+          "connector_envelope": {
+            "power-holder": {
+              "aabb_clearance_lower_bound_mm": 57.16870866129477,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            },
+            "power-grip": {
+              "aabb_clearance_lower_bound_mm": 67.19669682297688,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            }
+          },
+          "portal_bundle": {
+            "power-holder": {
+              "aabb_clearance_lower_bound_mm": 57.02206261614885,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            },
+            "power-grip": {
+              "aabb_clearance_lower_bound_mm": 66.88086744177139,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            }
+          }
+        },
+        "owner_measured_battery_exact_brep_screen": {
+          "fixture_common_volumes_and_distances": {
+            "carrier": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 5.025872022286243
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 9.843017829913752
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 5.025872022286243
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 4.64799959983992
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 4.606766064621823
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 1.3499999999999999
+              }
+            },
+            "keeper": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 6.201717332119874
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.817116066678771
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 6.201717332119874
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 5.847176776565278
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 5.794163828258283
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.5999999999999996
+              }
+            },
+            "connector_mated_drawing_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252506
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 15.387758933645927
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252506
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.1821234800965
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.147131244939342
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.55
+              }
+            },
+            "horizontal_bundle_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 7.326099269811459
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 11.361007877824925
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 7.326099269811459
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 7.039350445066196
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 6.977220910631076
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 5.066804059389338
+              }
+            },
+            "fold_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.7277426793024793
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 7.012310603502956
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.7277426793024793
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.470017730440715
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.4100766272276357
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.2777459514647593
+              }
+            },
+            "vertical_portal_bundle_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 1.7499999999999964
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 6.75
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 1.7499999999999964
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 1.3499999999999979
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 1.3499999999999979
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 3.707309116287985
+              }
+            },
+            "connector_continuous_5mm_release_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252506
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 15.387758933645927
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252506
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.1821234800965
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.147131244939342
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.55
+              }
+            },
+            "connector_continuous_25mm_release_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252503
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 15.387758933645923
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252503
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.182123480096498
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.147131244939338
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.55
+              }
+            }
+          },
+          "continuous_per_net_jacket_sweeps": [
+            {
+              "candidate_connector_pin": 1,
+              "candidate_net": "R0",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  -31.925,
+                  18.8749999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  -23.4999999,
+                  19.8750001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 2,
+              "candidate_net": "R1",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  -31.925,
+                  20.1249999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  -23.4999999,
+                  21.1250001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 3,
+              "candidate_net": "R2",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  -31.925,
+                  21.3749999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  -23.4999999,
+                  22.3750001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 4,
+              "candidate_net": "R3",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  -31.925,
+                  22.6249999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  -23.4999999,
+                  23.6250001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 5,
+              "candidate_net": "C0",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  -31.925,
+                  23.8749999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  -23.4999999,
+                  24.8750001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 6,
+              "candidate_net": "C1",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  -31.925,
+                  25.1249999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  -23.4999999,
+                  26.1250001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 7,
+              "candidate_net": "C2",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  -31.925,
+                  26.3749999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  -23.4999999,
+                  27.3750001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 8,
+              "candidate_net": "C3",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  -31.925,
+                  27.6249999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  -23.4999999,
+                  28.6250001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 9,
+              "candidate_net": "C4",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  -31.925,
+                  28.8749999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  -23.4999999,
+                  29.8750001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 10,
+              "candidate_net": "C5",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  -31.925,
+                  30.1249999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  -23.4999999,
+                  31.1250001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            }
+          ],
+          "adjacent_per_net_jacket_clearance": [
+            {
+              "pins": [
+                1,
+                2
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                2,
+                3
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                3,
+                4
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                4,
+                5
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                5,
+                6
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                6,
+                7
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                7,
+                8
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                8,
+                9
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                9,
+                10
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            }
+          ],
+          "all_fixtures_clear": true,
+          "all_per_net_sweeps_clear_of_fixture_and_battery": true,
+          "minimum_adjacent_wire_distance_mm": 0.25,
+          "route_scope": "exact swept \u00d81 mm jackets from connector inner drawing-envelope face to z=5 mm portal terminus, with R3 mm quarter bend; no unmodeled continuation or slack claimed"
+        },
+        "existing_front_joint_m4_baseline": {
+          "status": "still blocked at prior source datums; this successor does not alter the M4 joint",
+          "left_3mm_hex_and_6mm_barrel_colliders": [
+            "left",
+            "center"
+          ],
+          "right_3mm_hex_and_6mm_barrel_colliders": [
+            "right",
+            "center"
+          ],
+          "source_datums_mm": {
+            "left": [
+              -57.277,
+              -42.5,
+              12.5
+            ],
+            "right": [
+              57.277,
+              -42.5,
+              12.5
+            ]
+          }
+        },
+        "material_change": "zero native-case material loss/addition; fixture is an independent solid"
+      },
+      "native_mesh_screen": {
+        "mated_drawing_envelope": {
+          "bounds_mm": {
+            "min": [
+              -39.075,
+              15.875,
+              -6.9
+            ],
+            "max": [
+              -31.925,
+              34.125,
+              -1.2
+            ]
+          },
+          "collision": false,
+          "colliding_native_parts": []
+        },
+        "continuous_plug_sweeps": {
+          "5mm": {
+            "bounds_mm": {
+              "min": [
+                -44.075,
+                15.875,
+                -6.9
+              ],
+              "max": [
+                -31.925,
+                34.125,
+                -1.2
+              ]
+            },
+            "collision": false,
+            "colliding_native_parts": []
+          },
+          "25mm": {
+            "bounds_mm": {
+              "min": [
+                -64.075,
+                15.875,
+                -6.9
+              ],
+              "max": [
+                -31.925,
+                34.125,
+                -1.2
+              ]
+            },
+            "collision": false,
+            "colliding_native_parts": []
+          }
+        },
+        "bounded_1mm_jacket_route_envelopes": {
+          "horizontal_bundle": {
+            "bounds_mm": {
+              "min": [
+                -31.925,
+                18.875,
+                -4.55
+              ],
+              "max": [
+                -27.0,
+                31.125,
+                -3.55
+              ]
+            },
+            "collision": false,
+            "colliding_native_parts": []
+          },
+          "fold_envelope": {
+            "bounds_mm": {
+              "min": [
+                -30.5,
+                18.875,
+                -4.55
+              ],
+              "max": [
+                -23.5,
+                31.125,
+                -0.5499999999999998
+              ]
+            },
+            "collision": false,
+            "colliding_native_parts": []
+          },
+          "vertical_portal_bundle": {
+            "bounds_mm": {
+              "min": [
+                -24.5,
+                18.875,
+                -1.5499999999999998
+              ],
+              "max": [
+                -23.5,
+                31.125,
+                5.0
+              ]
+            },
+            "collision": false,
+            "colliding_native_parts": []
+          }
+        },
+        "all_clear": true
+      },
+      "checks": {
+        "exact_case_brep_is_valid_one_solid": true,
+        "carrier_keeper_valid": true,
+        "no_positive_native_case_overlap": true,
+        "carrier_keeper_and_connector_envelopes_have_no_positive_overlap": true,
+        "drawing_envelope_mated_pose_clear": true,
+        "continuous_5mm_release_sweep_clear": true,
+        "continuous_25mm_service_sweep_clear": true,
+        "all_per_net_bundle_guard_envelopes_clear": true,
+        "provisional_keeper_driver_path_clear": true,
+        "owner_measured_battery_guards_clear": true,
+        "complete_bounded_per_net_wire_sweeps_clear": true,
+        "positive_source_brep_portal_clearance": true
+      }
+    },
+    {
+      "hand": "right",
+      "connector_candidate": "JST GHR-14V-S + SM14B-GHS-TB",
+      "connector_dimensions_source": "JST GH drawing envelope only; exact vendor STEP was unavailable in prior checkpoint",
+      "drawing_envelope_mm": {
+        "depth_x": 7.15,
+        "width_y": 20.75,
+        "height_z": 5.7
+      },
+      "source_coordinates_mm": {
+        "carrier_center_x": 35.5,
+        "carrier_center_y": 25.0,
+        "portal_x": 24.0
+      },
+      "release_direction_x": "outboard",
+      "carrier_dimensions_mm": {
+        "frame_x": 18.0,
+        "frame_y": 26.75,
+        "frame_thickness": 1.2,
+        "frame_window_x": 12.0,
+        "frame_window_y": 21.95,
+        "guide_rail_thickness": 1.4,
+        "guide_rail_x_span": 9.15,
+        "guide_rail_outboard_extension_mm": 2.0,
+        "strain_block_tie_length_x_mm": 1.5,
+        "strain_block_tie_width_y_mm": 1.2,
+        "guide_rail_inner_gap_mm": 0.8
+      },
+      "strain_relief_dimensions_mm": {
+        "base_length_x": 4.425,
+        "base_width_y": 34.0,
+        "base_height_z": 4.0,
+        "open_channel_width_y": 16.6,
+        "open_channel_height_z": 1.1999999999999997,
+        "channel_side_wall_mm": 8.7,
+        "channel_top_wall_mm": 0.9999999999999996,
+        "channel_bottom_wall_mm": 1.8000000000000007,
+        "jacket_to_channel_side_clearance_mm": 0.3,
+        "jacket_to_channel_top_bottom_clearance_mm": 0.1,
+        "keeper_thickness_mm": 1.2000000000000002,
+        "retainer_screw_clearance_diameter_mm": 2.2,
+        "retainer_screw_edge_wall_mm": 2.099999999999999,
+        "fold_radius_mm": 3.0
+      },
+      "per_net_paths": [
+        {
+          "candidate_connector_pin": 1,
+          "candidate_net": "R0",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": -7.5,
+          "centerline": [
+            [
+              31.925,
+              17.5,
+              -4.05
+            ],
+            [
+              27.0,
+              17.5,
+              -4.05
+            ],
+            [
+              24.0,
+              17.5,
+              -1.05
+            ],
+            [
+              24.0,
+              17.5,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 2,
+          "candidate_net": "R1",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": -6.25,
+          "centerline": [
+            [
+              31.925,
+              18.75,
+              -4.05
+            ],
+            [
+              27.0,
+              18.75,
+              -4.05
+            ],
+            [
+              24.0,
+              18.75,
+              -1.05
+            ],
+            [
+              24.0,
+              18.75,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 3,
+          "candidate_net": "R2",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": -5.0,
+          "centerline": [
+            [
+              31.925,
+              20.0,
+              -4.05
+            ],
+            [
+              27.0,
+              20.0,
+              -4.05
+            ],
+            [
+              24.0,
+              20.0,
+              -1.05
+            ],
+            [
+              24.0,
+              20.0,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 4,
+          "candidate_net": "R3",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": -3.75,
+          "centerline": [
+            [
+              31.925,
+              21.25,
+              -4.05
+            ],
+            [
+              27.0,
+              21.25,
+              -4.05
+            ],
+            [
+              24.0,
+              21.25,
+              -1.05
+            ],
+            [
+              24.0,
+              21.25,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 5,
+          "candidate_net": "C0",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": -2.5,
+          "centerline": [
+            [
+              31.925,
+              22.5,
+              -4.05
+            ],
+            [
+              27.0,
+              22.5,
+              -4.05
+            ],
+            [
+              24.0,
+              22.5,
+              -1.05
+            ],
+            [
+              24.0,
+              22.5,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 6,
+          "candidate_net": "C1",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": -1.25,
+          "centerline": [
+            [
+              31.925,
+              23.75,
+              -4.05
+            ],
+            [
+              27.0,
+              23.75,
+              -4.05
+            ],
+            [
+              24.0,
+              23.75,
+              -1.05
+            ],
+            [
+              24.0,
+              23.75,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 7,
+          "candidate_net": "C2",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 0.0,
+          "centerline": [
+            [
+              31.925,
+              25.0,
+              -4.05
+            ],
+            [
+              27.0,
+              25.0,
+              -4.05
+            ],
+            [
+              24.0,
+              25.0,
+              -1.05
+            ],
+            [
+              24.0,
+              25.0,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 8,
+          "candidate_net": "C3",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 1.25,
+          "centerline": [
+            [
+              31.925,
+              26.25,
+              -4.05
+            ],
+            [
+              27.0,
+              26.25,
+              -4.05
+            ],
+            [
+              24.0,
+              26.25,
+              -1.05
+            ],
+            [
+              24.0,
+              26.25,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 9,
+          "candidate_net": "C4",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 2.5,
+          "centerline": [
+            [
+              31.925,
+              27.5,
+              -4.05
+            ],
+            [
+              27.0,
+              27.5,
+              -4.05
+            ],
+            [
+              24.0,
+              27.5,
+              -1.05
+            ],
+            [
+              24.0,
+              27.5,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 10,
+          "candidate_net": "C5",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 3.75,
+          "centerline": [
+            [
+              31.925,
+              28.75,
+              -4.05
+            ],
+            [
+              27.0,
+              28.75,
+              -4.05
+            ],
+            [
+              24.0,
+              28.75,
+              -1.05
+            ],
+            [
+              24.0,
+              28.75,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 11,
+          "candidate_net": "C6*",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 5.0,
+          "centerline": [
+            [
+              31.925,
+              30.0,
+              -4.05
+            ],
+            [
+              27.0,
+              30.0,
+              -4.05
+            ],
+            [
+              24.0,
+              30.0,
+              -1.05
+            ],
+            [
+              24.0,
+              30.0,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 12,
+          "candidate_net": "C7*",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 6.25,
+          "centerline": [
+            [
+              31.925,
+              31.25,
+              -4.05
+            ],
+            [
+              27.0,
+              31.25,
+              -4.05
+            ],
+            [
+              24.0,
+              31.25,
+              -1.05
+            ],
+            [
+              24.0,
+              31.25,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        },
+        {
+          "candidate_connector_pin": 13,
+          "candidate_net": "C8*",
+          "physical_pin_orientation_confirmed": false,
+          "jacket_od_mm": 1.0,
+          "pin_pitch_mm": 1.25,
+          "center_offset_y_mm": 7.5,
+          "centerline": [
+            [
+              31.925,
+              32.5,
+              -4.05
+            ],
+            [
+              27.0,
+              32.5,
+              -4.05
+            ],
+            [
+              24.0,
+              32.5,
+              -1.05
+            ],
+            [
+              24.0,
+              32.5,
+              5.0
+            ]
+          ],
+          "minimum_centerline_bend_radius_mm": 3.0,
+          "bounded_stub_length_mm": 15.6874,
+          "terminus": "z=5.0 mm inside the existing underside opening; no terminal/contact inferred"
+        }
+      ],
+      "mesh_guard_boxes": {
+        "horizontal_bundle": [
+          [
+            27.0,
+            17.0,
+            -4.55
+          ],
+          [
+            31.925,
+            33.0,
+            -3.55
+          ]
+        ],
+        "fold_envelope": [
+          [
+            23.5,
+            17.0,
+            -4.55
+          ],
+          [
+            30.5,
+            33.0,
+            -0.5499999999999998
+          ]
+        ],
+        "vertical_portal_bundle": [
+          [
+            23.5,
+            17.0,
+            -1.5499999999999998
+          ],
+          [
+            24.5,
+            33.0,
+            5.0
+          ]
+        ]
+      },
+      "fixture_envelopes": {
+        "housing_mated": [
+          [
+            31.925,
+            14.625,
+            -6.9
+          ],
+          [
+            39.075,
+            35.375,
+            -1.2
+          ]
+        ],
+        "continuous_5mm_release_sweep": "computed as the exact union AABB of the axis-translated rectangular drawing envelope",
+        "continuous_25mm_service_sweep": "computed as the exact union AABB of the axis-translated rectangular drawing envelope"
+      },
+      "geometry_files": {
+        "carrier_step": {
+          "path": "models/right-underside-carrier.step",
+          "sha256": "4cd4bc85d29ebc039347ad10d32043281437caa3e8508d22a851da0062eb880b",
+          "valid": true,
+          "solids": 1
+        },
+        "keeper_step": {
+          "path": "models/right-wire-keeper.step",
+          "sha256": "eeb1dac0a14994ffff350e6625d08c5aeff1841078e67b89e9a01bd861fab876",
+          "valid": true,
+          "solids": 1
+        }
+      },
+      "exact_brep_screen": {
+        "carrier_and_keeper_vs_native_case_and_side_breps": {
+          "left": {
+            "carrier_common_volume_mm3": 0.0,
+            "keeper_common_volume_mm3": 0.0,
+            "carrier_distance_mm": 74.76942221970396,
+            "keeper_distance_mm": 74.7397250400907
+          },
+          "center": {
+            "carrier_common_volume_mm3": 0.0,
+            "keeper_common_volume_mm3": 0.0,
+            "carrier_distance_mm": 0.0,
+            "keeper_distance_mm": 1.25
+          },
+          "right": {
+            "carrier_common_volume_mm3": 0.0,
+            "keeper_common_volume_mm3": 0.0,
+            "carrier_distance_mm": 11.78249584202568,
+            "keeper_distance_mm": 21.661500067467042
+          }
+        },
+        "carrier_center_bottom_contact_area_mm2": 152.964395,
+        "carrier_housing_common_volume_mm3": 0.0,
+        "keeper_carrier_common_volume_mm3": 0.0,
+        "keeper_housing_common_volume_mm3": 0.0,
+        "portal_bundle_envelope_common_volume_with_center_mm3": 0.0,
+        "portal_bundle_envelope_distance_to_center_mm": 0.5,
+        "minimum_designed_wall_or_ligament_mm": 1.0,
+        "provisional_keeper_tool_access": {
+          "fastener_clearance_hole_diameter_mm": 2.2,
+          "nominal_fastener_class": "M2 only; no exact head/thread selected",
+          "tool_shaft_assumption": "1.5 mm across-flats key, cylinder circumscribed envelope",
+          "tool_handle_assumption": "6.0 mm diameter handle barrel below carrier",
+          "paths": [
+            {
+              "center_xy_mm": [
+                29.4625,
+                11.2
+              ],
+              "shaft_envelope": {
+                "provisional_key_across_flats_mm": 1.5,
+                "circumscribed_diameter_mm": 1.7320508075688774,
+                "exact_carrier_common_volume_mm3": 0.0,
+                "exact_keeper_common_volume_mm3": 0.0,
+                "native_mesh_collision": false
+              },
+              "handle_envelope": {
+                "diameter_mm": 6.0,
+                "native_mesh_collision": false,
+                "exact_carrier_common_volume_mm3": 0.0,
+                "exact_keeper_common_volume_mm3": 0.0,
+                "z_clearance_to_lowest_carrier_mm": 1.549999999999999
+              }
+            },
+            {
+              "center_xy_mm": [
+                29.4625,
+                38.8
+              ],
+              "shaft_envelope": {
+                "provisional_key_across_flats_mm": 1.5,
+                "circumscribed_diameter_mm": 1.7320508075688774,
+                "exact_carrier_common_volume_mm3": 0.0,
+                "exact_keeper_common_volume_mm3": 0.0,
+                "native_mesh_collision": false
+              },
+              "handle_envelope": {
+                "diameter_mm": 6.0,
+                "native_mesh_collision": false,
+                "exact_carrier_common_volume_mm3": 0.0,
+                "exact_keeper_common_volume_mm3": 0.0,
+                "z_clearance_to_lowest_carrier_mm": 1.549999999999999
+              }
+            }
+          ],
+          "all_clear": true
+        },
+        "installed_power_obstacle_clearance_lower_bounds": {
+          "carrier": {
+            "power-holder": {
+              "aabb_clearance_lower_bound_mm": 47.74149138851865,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            },
+            "power-grip": {
+              "aabb_clearance_lower_bound_mm": 57.74824532357379,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            }
+          },
+          "keeper": {
+            "power-holder": {
+              "aabb_clearance_lower_bound_mm": 48.07936147662529,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            },
+            "power-grip": {
+              "aabb_clearance_lower_bound_mm": 58.12258457735394,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            }
+          },
+          "connector_envelope": {
+            "power-holder": {
+              "aabb_clearance_lower_bound_mm": 56.03691863405767,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            },
+            "power-grip": {
+              "aabb_clearance_lower_bound_mm": 66.06452200488374,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            }
+          },
+          "portal_bundle": {
+            "power-holder": {
+              "aabb_clearance_lower_bound_mm": 55.220014487502624,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            },
+            "power-grip": {
+              "aabb_clearance_lower_bound_mm": 65.08962905475681,
+              "method": "Euclidean lower bound between exact fixture BRep bounds and installed native obstacle STL bounds"
+            }
+          }
+        },
+        "owner_measured_battery_exact_brep_screen": {
+          "fixture_common_volumes_and_distances": {
+            "carrier": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 5.025872022286243
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 5.025872022286243
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 43.27106423465917
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 4.64799959983992
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 42.87789456322117
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 54.40700252714847
+              }
+            },
+            "keeper": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 6.201717332119874
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 6.201717332119874
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 44.076751241442466
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 5.847176776565278
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 43.68940646670903
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 55.205795951326245
+              }
+            },
+            "connector_mated_drawing_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252506
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252506
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 48.741749301804916
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.1821234800965
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 48.35294146599153
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 59.87297728596444
+              }
+            },
+            "horizontal_bundle_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 7.326099269811459
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 7.326099269811459
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 44.02354483682567
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 7.039350445066196
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 43.6476054078213
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 55.120585906152506
+              }
+            },
+            "fold_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.7277426793024766
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.7277426793024766
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 40.29481976631735
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 2.470017730440715
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 39.905018389224054
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 51.42772728873507
+              }
+            },
+            "vertical_portal_bundle_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 1.7499999999999964
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 1.7499999999999964
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 40.25
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 1.3499999999999979
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 39.849999999999994
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 51.385
+              }
+            },
+            "connector_continuous_5mm_release_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252506
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252506
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 48.741749301804916
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.1821234800965
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 48.35294146599153
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 59.87297728596444
+              }
+            },
+            "connector_continuous_25mm_release_envelope": {
+              "pack": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252506
+              },
+              "foil": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.567216907252506
+              },
+              "tape": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 48.741749301804916
+              },
+              "clearance": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 10.1821234800965
+              },
+              "terminal_guard": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 48.35294146599153
+              },
+              "plug_guard_service": {
+                "common_volume_mm3": 0.0,
+                "distance_mm": 59.87297728596444
+              }
+            }
+          },
+          "continuous_per_net_jacket_sweeps": [
+            {
+              "candidate_connector_pin": 1,
+              "candidate_net": "R0",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  16.9999999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  18.0000001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 2,
+              "candidate_net": "R1",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  18.2499999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  19.2500001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 3,
+              "candidate_net": "R2",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  19.4999999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  20.5000001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 4,
+              "candidate_net": "R3",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  20.7499999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  21.7500001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 5,
+              "candidate_net": "C0",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  21.9999999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  23.0000001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 6,
+              "candidate_net": "C1",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  23.2499999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  24.2500001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 7,
+              "candidate_net": "C2",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  24.4999999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  25.5000001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 8,
+              "candidate_net": "C3",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  25.7499999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  26.7500001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 9,
+              "candidate_net": "C4",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  26.9999999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  28.0000001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 10,
+              "candidate_net": "C5",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  28.2499999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  29.2500001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 11,
+              "candidate_net": "C6*",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  29.4999999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  30.5000001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 12,
+              "candidate_net": "C7*",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  30.7499999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  31.7500001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            },
+            {
+              "candidate_connector_pin": 13,
+              "candidate_net": "C8*",
+              "valid": true,
+              "solids": 1,
+              "bounds_mm": {
+                "min": [
+                  23.4999999,
+                  31.9999999,
+                  -4.550000099999999
+                ],
+                "max": [
+                  31.925,
+                  33.0000001,
+                  5.0
+                ]
+              },
+              "common_volumes_mm3": {
+                "carrier_common_volume_mm3": 0.0,
+                "keeper_common_volume_mm3": 0.0,
+                "connector_drawing_envelope_common_volume_mm3": 0.0,
+                "battery_guard_common_volume_mm3": {
+                  "pack": 0.0,
+                  "foil": 0.0,
+                  "tape": 0.0,
+                  "clearance": 0.0,
+                  "terminal_guard": 0.0,
+                  "plug_guard_service": 0.0
+                }
+              }
+            }
+          ],
+          "adjacent_per_net_jacket_clearance": [
+            {
+              "pins": [
+                1,
+                2
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                2,
+                3
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                3,
+                4
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                4,
+                5
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                5,
+                6
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                6,
+                7
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                7,
+                8
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                8,
+                9
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                9,
+                10
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                10,
+                11
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                11,
+                12
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            },
+            {
+              "pins": [
+                12,
+                13
+              ],
+              "distance_mm": 0.25,
+              "common_volume_mm3": 0.0
+            }
+          ],
+          "all_fixtures_clear": true,
+          "all_per_net_sweeps_clear_of_fixture_and_battery": true,
+          "minimum_adjacent_wire_distance_mm": 0.25,
+          "route_scope": "exact swept \u00d81 mm jackets from connector inner drawing-envelope face to z=5 mm portal terminus, with R3 mm quarter bend; no unmodeled continuation or slack claimed"
+        },
+        "existing_front_joint_m4_baseline": {
+          "status": "still blocked at prior source datums; this successor does not alter the M4 joint",
+          "left_3mm_hex_and_6mm_barrel_colliders": [
+            "left",
+            "center"
+          ],
+          "right_3mm_hex_and_6mm_barrel_colliders": [
+            "right",
+            "center"
+          ],
+          "source_datums_mm": {
+            "left": [
+              -57.277,
+              -42.5,
+              12.5
+            ],
+            "right": [
+              57.277,
+              -42.5,
+              12.5
+            ]
+          }
+        },
+        "material_change": "zero native-case material loss/addition; fixture is an independent solid"
+      },
+      "native_mesh_screen": {
+        "mated_drawing_envelope": {
+          "bounds_mm": {
+            "min": [
+              31.925,
+              14.625,
+              -6.9
+            ],
+            "max": [
+              39.075,
+              35.375,
+              -1.2
+            ]
+          },
+          "collision": false,
+          "colliding_native_parts": []
+        },
+        "continuous_plug_sweeps": {
+          "5mm": {
+            "bounds_mm": {
+              "min": [
+                31.925,
+                14.625,
+                -6.9
+              ],
+              "max": [
+                44.075,
+                35.375,
+                -1.2
+              ]
+            },
+            "collision": false,
+            "colliding_native_parts": []
+          },
+          "25mm": {
+            "bounds_mm": {
+              "min": [
+                31.925,
+                14.625,
+                -6.9
+              ],
+              "max": [
+                64.075,
+                35.375,
+                -1.2
+              ]
+            },
+            "collision": false,
+            "colliding_native_parts": []
+          }
+        },
+        "bounded_1mm_jacket_route_envelopes": {
+          "horizontal_bundle": {
+            "bounds_mm": {
+              "min": [
+                27.0,
+                17.0,
+                -4.55
+              ],
+              "max": [
+                31.925,
+                33.0,
+                -3.55
+              ]
+            },
+            "collision": false,
+            "colliding_native_parts": []
+          },
+          "fold_envelope": {
+            "bounds_mm": {
+              "min": [
+                23.5,
+                17.0,
+                -4.55
+              ],
+              "max": [
+                30.5,
+                33.0,
+                -0.5499999999999998
+              ]
+            },
+            "collision": false,
+            "colliding_native_parts": []
+          },
+          "vertical_portal_bundle": {
+            "bounds_mm": {
+              "min": [
+                23.5,
+                17.0,
+                -1.5499999999999998
+              ],
+              "max": [
+                24.5,
+                33.0,
+                5.0
+              ]
+            },
+            "collision": false,
+            "colliding_native_parts": []
+          }
+        },
+        "all_clear": true
+      },
+      "checks": {
+        "exact_case_brep_is_valid_one_solid": true,
+        "carrier_keeper_valid": true,
+        "no_positive_native_case_overlap": true,
+        "carrier_keeper_and_connector_envelopes_have_no_positive_overlap": true,
+        "drawing_envelope_mated_pose_clear": true,
+        "continuous_5mm_release_sweep_clear": true,
+        "continuous_25mm_service_sweep_clear": true,
+        "all_per_net_bundle_guard_envelopes_clear": true,
+        "provisional_keeper_driver_path_clear": true,
+        "owner_measured_battery_guards_clear": true,
+        "complete_bounded_per_net_wire_sweeps_clear": true,
+        "positive_source_brep_portal_clearance": true
+      }
+    }
+  ],
+  "source_change": {
+    "native_case_material_removed_mm3": 0.0,
+    "native_case_material_added_mm3": 0.0,
+    "reason": "all generated carrier/keeper solids are separate bodies; no source STEP is written or cut"
+  },
+  "limitations": [
+    "JST vendor STEP endpoint was HTTP 403 in the earlier checkpoint; all connector bodies and plug sweeps use conservative rectangular drawing envelopes.",
+    "Candidate pin orientation, solder tails, exact connector board footprint, latch geometry, retention force, and actual wire slack are not verified.",
+    "The vertical bundle stubs end at z=5 mm inside an existing native underside opening. Actual switches, sockets, diodes, terminals, and insulation routing beyond the portal are not present in the exact case artifact and are not inferred.",
+    "The carrier is a seated standalone fixture. No existing case fastener or approved adhesive/strap is assigned; positive retention to the physical case remains unqualified.",
+    "The drawing-envelope plug sweep is a geometric screen, not a JST latch stroke or user-service-force certification.",
+    "The previous internal x=\u00b130,y=\u221234 placements and the source front-joint M4 approach findings remain unchanged; this candidate does not claim to improve M4 tool access.",
+    "The portal moved to x=\u00b124,y=25 after the x=\u00b118.5 battery interference. The source battery shapes are owner-measured guards, not an OEM production model; only the bounded route to z=5 mm is modeled.",
+    "A CAD model clear of the owner-measured guards does not establish a physical electrical termination, installed lead path, selected crimp/contact, or prototype fit."
+  ],
+  "overall_geometric_pass": true
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "coord-e97-rejected-keeper-fit-v1",
+  "status": "preserved rejected CAD iteration; do not use for pilot fabrication",
+  "failed_iteration": {
+    "cause": "keeper rail relief was narrower than the 1.4 mm carrier side guide and continued across the full strain block length",
+    "native_shape_common_volume_mm3": {
+      "left_carrier_keeper": 4.14,
+      "right_carrier_keeper": 3.2324375579534745
+    },
+    "common_volume_bounds_mm": {
+      "left": [-31.675, 13.075, -2.45, -26.5, 34.925, -1.65],
+      "right": [27.44008161054276, 11.825, -2.45, 31.675, 36.175, -1.65]
+    },
+    "evidence_scope": "exact CadQuery/OCC common-volume result on the rejected in-memory carrier and keeper shapes; this rejected iteration did not produce a separately retained STEP export"
+  },
+  "correction": {
+    "change": "relief widened to clear the full guide-rail section and limited to the carrier-rail X overlap, leaving the keeper connected beyond the frame",
+    "current_keeper_valid_single_solid": true,
+    "current_carrier_valid_single_solid": true,
+    "current_carrier_keeper_common_volume_mm3": 0.0,
+    "current_keeper_connector_envelope_common_volume_mm3": 0.0,
+    "current_minimum_designed_wall_or_ligament_mm": 1.0,
+    "current_exported_model_hashes_in": "audits/underside-harness-service.json"
+  }
+}

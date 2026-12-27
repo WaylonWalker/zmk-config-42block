@@ -1,0 +1,74 @@
+{
+  "run_id": 52038115222,
+  "run_url": "https://github.com/WaylonWalker/zmk-config-42block/actions/runs/52038115222",
+  "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+  "inputs": [
+    {
+      "part": "left",
+      "artifact_id": 17946908771,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "step_sha256": "cc30fd7d5f6d1678a6f0562b735124ea750150d334049c21d4c801e82f956309",
+      "stl_sha256": "b0782180980647e1283a7d7a146317f252948ee2b8950becca00b66a4f969fdb",
+      "raw_topology_sha256": "04749aeb310b6c3f2b86193f26727080f7a06f401a0524ee015f55c4bc403f2c",
+      "raw_topology_pass": true,
+      "triangles": 775898,
+      "metadata_sha256": "4f09eb6c0d92f94457f68decc0843d32c333780d1168fb01575fa27b4bc0f2f0"
+    },
+    {
+      "part": "center",
+      "artifact_id": 17946933296,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "step_sha256": "16e6bfd0dcdd24231e0fe6eba027906f4ee975989a416c1b25855e2291e1808c",
+      "stl_sha256": "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8",
+      "raw_topology_sha256": "489c5daca54000c0851d9ea9f38d2bd1da9c262325eac12490d540701ce026e1",
+      "raw_topology_pass": true,
+      "triangles": 125840,
+      "metadata_sha256": "b21308ddeae5d1adb2dd3b6fcf71c957ccd981dd767852e7dd40da849da707db"
+    },
+    {
+      "part": "right",
+      "artifact_id": 17947706859,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "step_sha256": "9c4bd6c92e80c2b06a1e3836d609e63015db8fb7026106401fb451bff9011c0d",
+      "stl_sha256": "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad",
+      "raw_topology_sha256": "1cd977cebe598b8d8b379139453ee780ec210527ef8e31866ef04d4176de3545",
+      "raw_topology_pass": true,
+      "triangles": 757622,
+      "metadata_sha256": "7a77329dd06993b97c461db7ff87b1e08714cf8b07ada7cefeae5bcbcb25d6a4"
+    },
+    {
+      "part": "center-power-holder-installed",
+      "artifact_id": 17946933296,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "stl_sha256": "d5a29063f4b313e87305c1824f92d7a5e4b62b7fe8cd2899be80a750bc8c5f8a",
+      "raw_topology_sha256": "bb88dd809c0dd350b85491c2d8024c30da36064cd45cb4dd68ef4cd64d76ec70",
+      "raw_topology_pass": true,
+      "triangles": 7284
+    },
+    {
+      "part": "center-power-grip-installed",
+      "artifact_id": 17946933296,
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "scope": "full",
+      "source_only": true,
+      "lower_keys_per_side": 21,
+      "stl_sha256": "d0ef4b9acca4a663e79e01ff0b0d2d28fce69b6f4c5a489b587bf4e8149bb488",
+      "raw_topology_sha256": "6df526e5a67c52db144ae7a016d673f3ecd9bed88a5c2a9e25a02c7a8702b66c",
+      "raw_topology_pass": true,
+      "triangles": 67658
+    }
+  ],
+  "verification": "Each full-scope native STEP/STL and raw topology report SHA-256 was rechecked against the matching build metadata before any fit query."
+}

@@ -1,0 +1,157 @@
+{
+  "candidate_audit_sha256": "167aa369763aa8e3f959b50b7c0dfdffb240861b997dfc90a567e91b2743c58b",
+  "battery_source_sha256": "d6fb5523034fc78dd0d750ff8dc59c0e3330d4434c2b968c04542f0d34e88a7c",
+  "scope": "\u00d81 mm cylindrical jacket stubs, modeled Z=0 through each portal end, and source-native owner-measured battery guards",
+  "results": {
+    "left": {
+      "wires": 10,
+      "per_wire_overlap_mm3": [
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 2.866703,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 2.866703,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 2.866703,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 2.866703,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 2.866703,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 2.866703,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 2.866703,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 2.866703,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 2.866703,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 2.866703,
+          "plug_guard_service": 0.0
+        }
+      ],
+      "pack_collision_count": 10
+    },
+    "right": {
+      "wires": 13,
+      "per_wire_overlap_mm3": [
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        },
+        {
+          "pack": 2.866703,
+          "clearance": 2.866703,
+          "terminal_guard": 0.0,
+          "plug_guard_service": 0.0
+        }
+      ],
+      "pack_collision_count": 13
+    }
+  }
+}
