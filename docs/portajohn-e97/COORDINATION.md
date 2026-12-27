@@ -1,0 +1,25 @@
+# Porta John 42 engineering coordination
+
+The CAD, manufacturing, firmware, and presentation branches start from `e97e3485e274074e3a7dd338a504ae193193461f` in `WaylonWalker/zmk-config-42block`. Each stream keeps its changes and evidence in its own worktree. This coordination branch records the independent review and leaves integration pending.
+
+## Base verification
+
+| Check | Result |
+| --- | --- |
+| `python -m unittest discover -s tests -v` | 1 passed. All 42 matrix positions match the historical electrical transform and layout order. |
+| `python cad/v22/dec26-catalog-render-runner/test_render_catalog.py -v` | 4 passed. Catalog admission checks cover path escape, missing or wrong fit evidence, and matching hash with wrong identity. |
+| `cad/v22/native-gallery-ci/test_gallery.py` | 7 passed with Pillow 13.0.0, NumPy 2.3.5, and SciPy 1.17.0. The test process used Matplotlib 3.10.8's bundled DejaVu Sans when the fixed Debian font path was absent. Repository sources were unchanged. |
+| `uv run --python 3.12 --no-project --with-requirements cad/v22/native-proof-ci/requirements.txt python -m unittest discover -s cad/v22/dec26-source-access-plugs-support -p test_source.py -v` | 2 passed with the repository's CadQuery/OCP environment. |
+| `python cad/v22/dec26-native-assembly-renderer/test_gates.py` | The base checkout rejects split36 with `approved source missing: split-family-slim-v2/family-specs-split.json` before the test reaches its expected cap-height rejection. `cad/v22/dec26-slim-split/family-specs-split.json` matches the pinned bytes and SHA-256. The historical catalog expects its own staged artifact tree. |
+
+## Initial CAD checkpoint
+
+`coord/portajohn-e97-cad` at `44733b99ebf74674b81b62217f6b47785b125521` contains a source inventory and readiness report. An independent comparison verified all 19 SHA-256 values against the base and checked that the commit adds only its four private workstream files. This checkpoint includes neither a harness solid nor a calculated clearance. Its Python-runtime blocker is resolved by the successful CadQuery/OCP run above. The subsequent CAD pass uses Luna xhigh for the missing native assembly and interference proofs.
+
+The feature remote advanced independently to `bf9752d` during dispatch. Its `dec26-porta42-detachable-harness-plan` proposes a 10-net pass-through and 12- and 14-position connectors, with up to three additional right-column contacts conditional on the source switch ownership. The plan was sent to CAD as an interface reference. Its geometry and assumptions require checks against the pinned assembly. Dot owns Mac corner, macro palm sculpt, joint and single-port geometry. Any shared-file integration requires coordination with Dot.
+
+## Integration boundary
+
+The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.
+
+The primary checkout has untracked `justfile` and `post.md`. Branches and worktrees remain available locally for review. No integration, push, release, or repository migration was performed.
