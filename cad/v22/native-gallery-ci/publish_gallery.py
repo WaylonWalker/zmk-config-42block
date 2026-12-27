@@ -20,6 +20,9 @@ def valid_manifest(m,expected_sha=None,expected_run=None):
  if expected_sha and m['source_sha']!=expected_sha:raise ValueError('source SHA mismatch')
  if expected_run and m['run_id']!=expected_run:raise ValueError('source run mismatch')
  if m.get('schema')!=1 or m.get('scope')!=v.scope or m.get('key_count')!=v.keys or m.get('lower_cuts')!=v.lower_cuts or m.get('caption')!=v.caption or m.get('title')!=v.title or m.get('size')!=v.size or m.get('artifact_name')!=artifact_name_for(name,v.scope):raise ValueError('wrong geometry scope')
+ # Legacy manifests omitted these fields; omission is unverified, never eligible.
+ for k in ('print_eligible','native_label_verified'):
+  if k in m and m[k] is not False:raise ValueError('engineering preview cannot assert '+k)
  if not all(m.get(k) is True for k in ('source_only','raw_topology_pass','engineering_preview_only')) or set(m.get('meshes',{}))!=set(v.parts) or set(m.get('images',{}))!={'top','bottom','iso'}:raise ValueError('incomplete geometry or proof')
  for h,d in m['meshes'].items():
   if not isinstance(d['triangles'],int) or d['triangles']<=0:raise ValueError('invalid triangle count')
@@ -153,6 +156,7 @@ def collect(incoming,dest,sha,run):
 
 def present(dest,rows,sha,repo,releases,bad,artifacts=None):
  ordered=[(k,rows[k]) for k in VARIANTS if k in rows]
+ for _,m in ordered:valid_manifest(m)
  full=[(k,m) for k,m in ordered if m['scope']=='full-lower' and m['lower_cuts']==m['key_count']]
  reps=[(k,m) for k,m in ordered if (k,m) not in full]
  full_ids=[k for k,m in full];rep_ids=[k for k,m in reps];pending=[k for k in VARIANTS if k not in full_ids]+[k for k in PENDING_NATIVE if k not in VARIANTS]
@@ -178,7 +182,9 @@ def present(dest,rows,sha,repo,releases,bad,artifacts=None):
   y=100+math.ceil(len(full)/cols)*h+10;d.text((25,y),'FULL POPULATION PENDING',font=font(21,True),fill='#efc078')
   for j,line in enumerate(pending_lines):d.text((25,y+32+j*32),line,font=font(18),fill='#b9cdd9')
  downloads={}
- md=['# Porta John native gallery','','Actual source-generated CAD. Engineering previews, not released print kits.','',f'Last evaluated source: [`{sha[:12]}`](https://github.com/{repo}/commit/{sha}). Each image names its own last successful source commit.','','## Fully populated native variants','','Every lower switch position is cut. Final fastening, full electrical routing, physical fit and support-free printing are still separate gates.','']
+ # This index describes geometry previews, not catalog-current label evidence.
+ manufacturing={k:dict(print_eligible=False,native_label_verified=False,reason='engineering preview only; current native part/revision mark and physical qualification unverified') for k,m in ordered}
+ md=['# Porta John native gallery','','Actual source-generated CAD. Engineering previews, not released print kits. Current native part/revision labels and print eligibility are not verified.','',f'Last evaluated source: [`{sha[:12]}`](https://github.com/{repo}/commit/{sha}). Each image names its own last successful source commit.','','## Fully populated native variants','','Every lower switch position is cut. Final fastening, full electrical routing, physical fit and support-free printing are still separate gates.','']
  def card(k,m):
   v=variant_for_manifest(k,m['scope'])
   md.extend([f'### {v.title}',f'![Actual native {v.title}](./{k}/iso.png)','','[Top](./'+k+'/top.png) · [Underside](./'+k+'/bottom.png) · [Proof manifest](./'+k+'/manifest.json)','',f'{v.size}. {v.caption}. Source [`{m["source_sha"][:12]}`](https://github.com/{repo}/commit/{m["source_sha"]})'+(' (retained last successful proof).' if m['source_sha']!=sha else '.'),''])
@@ -191,6 +197,7 @@ def present(dest,rows,sha,repo,releases,bad,artifacts=None):
     md.append(f'[Download engineering proof STEP/STL ZIP]({link["url"]}) — temporary Actions artifact; expires {link["expires_at"][:10]} UTC, GitHub sign-in may be required. [Run details](https://github.com/{repo}/actions/runs/{m["run_id"]}).');downloads[k]=dict(kind='temporary-actions-artifact',**link)
    else:
     md.append(f'[Actions run](https://github.com/{repo}/actions/runs/{m["run_id"]}) — no current verified nonexpired download link or published durable proof asset.');downloads[k]=dict(kind='none')
+  md.append('Current native part/revision label not verified; engineering review only, not print-eligible.')
   md.append('')
  for k,m in full:card(k,m)
  if pending:md.extend(['## Full population pending','',' · '.join(title(k) for k in pending),''])
@@ -200,7 +207,7 @@ def present(dest,rows,sha,repo,releases,bad,artifacts=None):
  missing=[VARIANTS[k].title for k in VARIANTS if k not in rows]
  if missing:md.extend(['## No verified image yet',', '.join(missing)+'.',''])
  md.extend(['Proof geometry, wiring and firmware are separate. A representative part must not be printed as a full keyboard.'])
- img.save(dest/'gallery.png',optimize=True);(dest/'README.md').write_text('\n'.join(md)+'\n');(dest/'index.json').write_text(json.dumps(dict(schema=1,last_evaluated_source_sha=sha,available=list(rows),full_available=full_ids,representative_available=rep_ids,pending_full=pending,variants=rows,failed_current=bad,downloads=downloads),indent=2))
+ img.save(dest/'gallery.png',optimize=True);(dest/'README.md').write_text('\n'.join(md)+'\n');(dest/'index.json').write_text(json.dumps(dict(schema=1,engineering_preview_only=True,print_eligible=False,native_label_verified=False,manufacturing=manufacturing,last_evaluated_source_sha=sha,available=list(rows),full_available=full_ids,representative_available=rep_ids,pending_full=pending,variants=rows,failed_current=bad,downloads=downloads),indent=2))
 
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--incoming',type=Path,required=True);ap.add_argument('--dest',type=Path,required=True);ap.add_argument('--sha',required=True);ap.add_argument('--run-id',required=True);ap.add_argument('--repo',required=True);ap.add_argument('--release-json-dir',type=Path);ap.add_argument('--artifact-json-dir',type=Path);a=ap.parse_args();rows,bad=collect(a.incoming,a.dest,a.sha,a.run_id);present(a.dest,rows,a.sha,a.repo,a.release_json_dir,bad,a.artifact_json_dir)

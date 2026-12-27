@@ -1,4 +1,6 @@
 # TickleMyKeys: first physical fit checks
+
+> **Historical engineering test kit (pre-permanent-mark).** The named archives below are legacy calibration references, not current indexed/engraved print releases. Preserve already printed specimens and their measured results. For new production or calibration exports, require an exact assigned part number and revision, native verified embedded mark, and relevant fit evidence. Do not infer a current printable kit from these historical filenames.
 These are source-native, small physical test coupons, not a finished keyboard or a promise that the printer will pass. Original owner-proven MX negative and .05 mm marker unchanged.
 
 ## 1. First print

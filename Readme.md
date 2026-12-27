@@ -2,7 +2,7 @@
 
 A family of handwired, 3D-printed ergonomic keyboards with MX hot-swap seats and a 19 mm key pitch. Choose a three-piece monoblock or two independent halves. The thumb positions stay relative to the finger keys between layouts.
 
-**Engineering previews, not released print kits.** The native CAD is being rebuilt from editable source. CI generates actual CAD and proof renders. Each preview is labeled with its source commit and verified geometry scope.
+**Engineering previews, not released print kits.** The native CAD is being rebuilt from editable source. CI generates actual CAD and proof renders. Each preview identifies its source commit and verified geometry scope. This is not a verified part number/revision engraved on a physical model. All current gallery downloads are engineering-only; print eligibility and current native labels are unverified. See the [part catalog](cad/v22/dec26-part-catalog-v1/README.md) and [permanent part identity registry](cad/v22/dec26-permanent-part-registry/README.md).
 
 [![Native Porta John CAD gallery](https://raw.githubusercontent.com/WaylonWalker/zmk-config-42block/cad-gallery/gallery.png)](https://github.com/WaylonWalker/zmk-config-42block/tree/cad-gallery)
 
@@ -88,7 +88,7 @@ render tests are recorded in its checkpoint.
 ## Build and firmware
 
 - [Native CAD source and reproducible proof](cad/v22/native-proof-ci/README.md)
-- [Print and evaluate the physical fit coupons](cad/v22/dec26-physical-calibration-kit/PRINT-AND-TEST.md)
+- [Historical physical fit coupon test instructions (pre-permanent-mark kit)](cad/v22/dec26-physical-calibration-kit/PRINT-AND-TEST.md)
 - [Gallery and download policy](docs/cad-gallery.md)
 - [CAD overview](cad/README.md)
 - [Porta John keymap layout](config/portajohn.json)

@@ -1,9 +1,10 @@
 """Contract tests only: tiny fixtures are not gallery or keyboard builds."""
-import json,tempfile,unittest,zipfile,hashlib,copy,shutil,struct
+import ast,json,tempfile,unittest,zipfile,hashlib,copy,shutil,struct
+from unittest.mock import patch
 from pathlib import Path
 from PIL import Image
 from build_variant import verify_canonical_payload
-from publish_gallery import collect,validate_artifact,public_asset_url,present,audit_actual_raw,actions_artifact_link
+from publish_gallery import collect,validate_artifact,valid_manifest,public_asset_url,present,audit_actual_raw,actions_artifact_link
 from datetime import datetime,timezone
 from variants import VARIANTS
 A='a'*40;B='b'*40;REPO='owner/repo'
@@ -52,9 +53,33 @@ class GateTest(unittest.TestCase):
   present(self.dest,rows,B,REPO,None,bad);doc=(self.dest/'README.md').read_text();self.assertIn('retained last successful proof',doc);self.assertIn('No verified image yet',doc);self.assertTrue((self.dest/'gallery.png').is_file());self.assertIn('## Fully populated native variants',doc);self.assertIn('## Full population pending',doc);self.assertIn('## Representative engineering proofs',doc)
   self.assertLess(doc.index('./joined42/iso.png'),doc.index('## Representative engineering proofs'));self.assertGreater(doc.index('./split36/iso.png'),doc.index('## Representative engineering proofs'))
   index=json.loads((self.dest/'index.json').read_text());self.assertEqual(index['full_available'],['joined42']);self.assertEqual(index['representative_available'],['split36','split42']);self.assertIn('split36',index['pending_full']);self.assertIn('macro15',index['pending_full']);self.assertIn('macro9',index['pending_full']);self.assertIn('Macro15 (3 × 5)',doc);self.assertIn('Macro9 (3 × 3)',doc)
+  self.assertIs(index['print_eligible'],False);self.assertIs(index['native_label_verified'],False);self.assertEqual(set(index['manufacturing']),set(index['available']));self.assertTrue(all(q['print_eligible']is False and q['native_label_verified']is False for q in index['manufacturing'].values()));self.assertIn('not print-eligible',doc);self.assertNotIn('print_eligible',index['variants']['split36'])
   with Image.open(self.dest/'gallery.png') as img:self.assertNotIn((170,0,51),set(img.convert('RGB').getdata()));self.assertIn((18,52,86),set(img.convert('RGB').getdata()))
   with self.assertRaises(RuntimeError):collect(self.r/'missing',self.dest,'c'*40,'3')
 
+ def test_preview_eligibility_strict_false_and_legacy(self):
+  p,m=fixture(self.inp,'split36');valid_manifest(m) # historical missing fields are accepted only as previews
+  q=dict(m,print_eligible=False,native_label_verified=False);valid_manifest(q)
+  for field in ('print_eligible','native_label_verified'):
+   for invalid in (True,0,1,None,'false',{}):
+    z=dict(q);z[field]=invalid
+    with self.assertRaises(ValueError):valid_manifest(z)
+  # A separate engineering proof archive index must also be explicit and non-printable.
+  import release_draft
+  out=self.r/'release-draft';argv=['release_draft','--incoming',str(self.inp),'--sha',A,'--run-id','1','--output',str(out)]
+  with patch('sys.argv',argv):release_draft.main()
+  index=json.loads((out/'proof-index.json').read_text());self.assertIs(index['print_eligible'],False);self.assertIs(index['native_label_verified'],False)
+  self.assertIn('print eligibility are not verified',(out/'RELEASE-NOTES.md').read_text())
+ def test_fresh_builder_manifests_explicitly_false(self):
+  for name in ('build_variant.py','build_full_native_gallery.py'):
+   t=ast.parse(Path(__file__).with_name(name).read_text());found=[]
+   for n in ast.walk(t):
+    if isinstance(n,ast.Dict):
+     vals={k.value:v for k,v in zip(n.keys,n.values) if isinstance(k,ast.Constant)and isinstance(k.value,str)}
+     if 'engineering_preview_only'in vals and 'meshes'in vals:found.append(vals)
+   self.assertEqual(len(found),1)
+   for field in ('print_eligible','native_label_verified'):
+    self.assertIsInstance(found[0][field],ast.Constant);self.assertIs(found[0][field].value,False)
  def test_release_only_actual_published_digest(self):
   p,m=fixture(self.inp,'split36');rel=self.r/'release';rel.mkdir();tag='cad-proof-'+A;fn=m['archive']['name'];url=f'https://github.com/{REPO}/releases/download/{tag}/{fn}'
   r=dict(tag_name=tag,draft=True,prerelease=True,assets=[dict(name=fn,browser_download_url=url,state='uploaded',size=m['archive']['bytes'],digest='sha256:'+m['archive']['sha256'])]);f=rel/(A+'.json');f.write_text(json.dumps(r));self.assertIsNone(public_asset_url(m,rel,REPO));r['draft']=False;f.write_text(json.dumps(r));self.assertEqual(public_asset_url(m,rel,REPO),url);r['assets'][0]['digest']='sha256:'+'0'*64;f.write_text(json.dumps(r));self.assertIsNone(public_asset_url(m,rel,REPO))

@@ -117,8 +117,8 @@ def main():
  with zipfile.ZipFile(archive,'w',zipfile.ZIP_DEFLATED,compresslevel=5) as z:
   for p in sorted(out.iterdir()):
    if p.is_file() and p.suffix in ('.step','.stl','.json','.log'):z.write(p,p.name)
-  z.writestr('READ-FIRST.txt',f'{v.title}\nSource {sha}\n{v.caption}\nEngineering preview only. Do not assume full assembly, physical fit, support-free printing, or firmware.\n')
- manifest={'schema':1,'variant':a.variant,'title':v.title,'size':v.size,'source_sha':sha,'run_id':rid,'artifact_name':'gallery-'+a.variant,'scope':v.scope,'key_count':v.keys,'lower_cuts':v.lower_cuts,'caption':v.caption,'source_only':True,'raw_topology_pass':True,'engineering_preview_only':True,'meshes':meshes,'render_inputs':[metadata(msh[h]) for h in v.parts]+[metadata(p) for p in extra], 'images':{p:metadata(out/f'{p}.png') for p in ('top','bottom','iso')},'archive':metadata(archive)}
+  z.writestr('READ-FIRST.txt',f'{v.title}\nSource {sha}\n{v.caption}\nEngineering preview only. Current native part/revision mark not verified; not print-eligible. Do not assume full assembly, physical fit, support-free printing, or firmware.\n')
+ manifest={'schema':1,'variant':a.variant,'title':v.title,'size':v.size,'source_sha':sha,'run_id':rid,'artifact_name':'gallery-'+a.variant,'scope':v.scope,'key_count':v.keys,'lower_cuts':v.lower_cuts,'caption':v.caption,'source_only':True,'raw_topology_pass':True,'engineering_preview_only':True,'print_eligible':False,'native_label_verified':False,'meshes':meshes,'render_inputs':[metadata(msh[h]) for h in v.parts]+[metadata(p) for p in extra], 'images':{p:metadata(out/f'{p}.png') for p in ('top','bottom','iso')},'archive':metadata(archive)}
  (out/'manifest.json').write_text(json.dumps(manifest,indent=2))
  print('validated',a.variant,v.scope,v.lower_cuts,sha,flush=True)
 if __name__=='__main__':main()
