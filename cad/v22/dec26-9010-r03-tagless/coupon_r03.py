@@ -58,8 +58,11 @@ def total(q):return sum(s.Volume(1e-8)for s in q.Solids())
 def require_below(value,limit,label,J):
     J.add('metric',label=label,value=value,strict_limit=limit)
     need(math.isfinite(value)and 0<=value<limit,label+' failed')
-def build_local_native(repo,ledger,expected_head,reviewed_commit,trace):
-    """Return diagnostic only, with no STEP/STL/PNG or registry write.
+def build_local_native(repo,ledger,expected_head,reviewed_commit,trace,*,return_native=False):
+    """Return diagnostic only by default, no STEP/STL/PNG or registry write.
+
+    A separate reviewed producer may explicitly retain the exact already
+    validated in-memory solids via return_native=True, without regeneration.
 
     Must be launched via later reviewed mapped-kernel/runtime gate. Source
     checks precede all native imports; this function does not allocate.
@@ -180,7 +183,8 @@ def build_local_native(repo,ledger,expected_head,reviewed_commit,trace):
         M.classify(after,single=True)
         need(sha(ledger)==input_ledger and exact_source(repo,reviewed_commit,cfg['source_pins'])==pins,'trusted inputs changed')
         receipt={'identity':cfg['identity'],'scope':'local-native-diagnostic-no-export','design_sha256':design_sha,'printed_text':cfg['printed_text'],'status':'local_native_pass','glyph_count':len(tools),'postlabel_material_verified':True,'side_wall_verified':True,'native_report_verified':True,'section_verified':True,'actual_lateral_depth_mm':penetration,'print_transform_identity_verified':spec['print_transform']==[[1,0,0,0],[0,1,0,0],[0,0,1,0],[0,0,0,1]],'actual_side_support_screen_pass':False,'printability':'side engraving physical and slicer support unverified; requires subsequent independent screen','physical_release':False,'exported':False}
-        J.add('finish',**receipt);return receipt
+        J.add('finish',**receipt)
+        return (receipt,before,after,removed) if return_native is True else receipt
     except Exception as e:
         J.add('failure',error=f'{type(e).__name__}: {e}',release=False,exported=False);raise
     finally:J.close()
