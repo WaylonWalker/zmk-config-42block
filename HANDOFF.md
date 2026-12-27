@@ -7,7 +7,7 @@ Repository `WaylonWalker/zmk-config-42block`. Keep all streams based on `e97e348
 | CAD source inventory | `coord/portajohn-e97-cad` | `44733b99ebf74674b81b62217f6b47785b125521` pins the 19 source inputs. It leaves actual harness geometry and clearances open. |
 | CAD exact geometry | `coord/portajohn-e97-cad-native` | Luna xhigh is working with the verified exact-base STEP parts. Actual connector retention, clearance and service evidence are pending. |
 | Manufacturing | `coord/portajohn-e97-manufacturing` | A1 slicing, cost, assembly estimate and the inspection checklist are in progress. |
-| Firmware | `coord/portajohn-e97-firmware` | Product keymaps and actual ZMK variant builds are in progress. The e97 historical firmware CI passed its eight build entries. |
+| Firmware | [`coord/portajohn-e97-firmware`](https://github.com/WaylonWalker/zmk-config-42block/tree/coord/portajohn-e97-firmware) | Payload `2b45e3d98b1270756c619726ee7e0314e9149926`, remote handoff `624f9691d1461a11865773ea2471131cdb102dfe`. Five targets passed the independent matrix validation. The pinned west dependency update and compilation were pending at this checkpoint. |
 | Presentation | [`coord/portajohn-e97-presentation`](https://github.com/WaylonWalker/zmk-config-42block/tree/coord/portajohn-e97-presentation) | Payload `ee8f866f478ad027fc8f05e45f1604602abb1546`, remote handoff `88eb26271e5d487748ef890416ef3e04e222441f`. Three Cycles part renders and the logical wiring SVG passed verification. Exact physical termination and installed wiring remain unverified. |
 
 ## Verified coordination checks
