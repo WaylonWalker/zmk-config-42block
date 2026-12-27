@@ -50,6 +50,12 @@ I also inspected the CI hand marker evidence for all 42 V9a sites. Each hand had
 
 Presentation was pushed to [`coord/portajohn-e97-presentation`](https://github.com/WaylonWalker/zmk-config-42block/tree/coord/portajohn-e97-presentation) at `88eb26271e5d487748ef890416ef3e04e222441f`. I verified exact base ancestry and a workstream-only diff. The workstream verifier passed. I independently matched the six STEP/STL byte counts and hashes to the verified CI archives, checked all three PNGs are 1280 × 960, parsed the wiring SVG, and inspected the center render. The presentation covers three separate case parts and the firmware-declared matrix. It carries no assembled geometry or physical harness validation.
 
+## Manufacturing checkpoint review
+
+I pushed and verified [`coord/portajohn-e97-manufacturing`](https://github.com/WaylonWalker/zmk-config-42block/tree/coord/portajohn-e97-manufacturing) at `d6ffce0d694422d849c3f8ea2d05492d882cbef2`. Its evidence validator and shell syntax check passed. Its four G-code results, cost and handling estimates, and inspection checklist remain traceable to that run.
+
+The center CLI rejected a 217.08 mm wide native part. Debug output reported an effective 200 × 200 × 256 mm build volume, and the exported project records `printable_area` as `["0x0", "200x0", "200x200", "0x200"]`. The installed A1 preset inherits its 256 mm square plate from `fdm_bbl_3dp_001_common.json`; the sparse preset load did not carry that into the project. I assigned a resolved-profile replay for all five parts. The earlier estimates use the fallback settings. [Bambu Lab A1 specifications](https://cdn1.bambulab.com/documentation/quick-start-a75adcb1d5d5e/Quick%20Start%20Guide%20for%20A1.pdf#page=22)
+
 ## Integration boundary
 
 The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.
