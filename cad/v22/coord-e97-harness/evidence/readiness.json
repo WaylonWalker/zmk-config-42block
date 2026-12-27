@@ -1,0 +1,21 @@
+{
+  "scope": "Source identity and input readiness only. No CAD interference or service-motion result.",
+  "source_pins_pass": true,
+  "source_failures": [],
+  "cadquery_available": false,
+  "ocp_available": false,
+  "required_native_inputs_present": [],
+  "actual_42_harness_cad_executed": false,
+  "actual_connector_dimensions_verified": false,
+  "v9a_source_preserved": true,
+  "coupon_source_documents_preserved": true,
+  "trusted_printed_coupon_artifact_located": false,
+  "trusted_printed_coupon_note": "The e97 docs say the earlier printed tapered coupon remains unchanged, but this checkout does not identify or contain that physical print as an artifact. The 45-degree draw-in coupon is documented as a new prototype. No coupon source was edited.",
+  "blockers": [
+    "Generated native 42-key body STEP/BREP for this exact base",
+    "Actual row/column hardware terminal or pad geometry",
+    "Measured actual detachable connector body/latch/plug and strain-relief dimensions",
+    "Actual service-motion assembly including full 42-key body, plug, driver and cable",
+    "CadQuery 2.7/OCP runtime unavailable"
+  ]
+}

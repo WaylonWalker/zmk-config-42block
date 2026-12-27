@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "base": "e97e3485e274074e3a7dd338a504ae193193461f",
+  "source_ref": "origin/feat/portajohn-v22-native",
+  "scope": "Exact source pins for existing native V9a negative, left/right actual row route source, actual threaded-column coupon, provisional generic connector coupon, and the printed angled draw-in coupon. Does not imply an integrated 42-key harness build or a measured actual connector.",
+  "source_files": [
+    {
+      "path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/assemble_negative_v9.py",
+      "sha256": "f196f6a30ad958c89efb6eb2572e8f83e56f44e5a6694e3cddd9534a76d4a882",
+      "bytes": 2805
+    },
+    {
+      "path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/rail_web_v9.py",
+      "sha256": "707dd978cc3c3353bd0e1f8b32e9ecdb136b993b05617d4cd14856bcbbe8c9e9",
+      "bytes": 6646
+    },
+    {
+      "path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/socket_profile.py",
+      "sha256": "64f04e67a594aa22f77c21620941656722931c69bf5204775c2a1f1541860114",
+      "bytes": 3916
+    },
+    {
+      "path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/wire_exit.py",
+      "sha256": "29bfee0eb23d979b173c6021d50d95770df52b3ba8b97b35c8cee3e058c87c69",
+      "bytes": 1251
+    },
+    {
+      "path": "cad/v22/dec26-left-rows/wiring-native/left_row_route_native.py",
+      "sha256": "7696b6725657d1d72fe5277dd558719f3a07a97c0f396c9f91c5ac1020b69e08",
+      "bytes": 2961
+    },
+    {
+      "path": "cad/v22/dec26-left-rows/wiring-native/row_route_native.py",
+      "sha256": "cc08e3f22d3a0e8e5aa94bc99d56d387783bd6791eb734da0cc737ed3019f540",
+      "bytes": 5128
+    },
+    {
+      "path": "cad/v22/dec26-right-rows/wiring-native/row_route_native.py",
+      "sha256": "cc08e3f22d3a0e8e5aa94bc99d56d387783bd6791eb734da0cc737ed3019f540",
+      "bytes": 5128
+    },
+    {
+      "path": "cad/v22/dec26-right-rows/wiring-native/endpoint_axis_audit.py",
+      "sha256": "f4eb5a2b38be8f16ffcd66c7145326a44454a36961503dbd58e1286d19979ee5",
+      "bytes": 1360
+    },
+    {
+      "path": "cad/v22/dec26-threaded-column-coupon/source/build_threaded_coupon.py",
+      "sha256": "3b0e8df556ea50d6f21dd8c4d40525733f3f0bdbd370e92108ba977d12f29240",
+      "bytes": 10656
+    },
+    {
+      "path": "cad/v22/dec26-connector-service-provisional/build_service_coupon.py",
+      "sha256": "e85a7381eb0e8977cc9f191b74d3cebcd1efeee3e16bed9168f259b8e5ee4055",
+      "bytes": 10752
+    },
+    {
+      "path": "cad/v22/dec26-connector-service-provisional/service_motion_screen.py",
+      "sha256": "c93015c2e9069f816ad735dde2ad74758bdef4e3944807b57b85e8ea3912b926",
+      "bytes": 1395
+    },
+    {
+      "path": "cad/v22/dec26-connector-service-provisional/audit.json",
+      "sha256": "028f85e7d58769c9a72b1f96e27bc5630ed2c518f8c5cf1f2f37704727dbbb26",
+      "bytes": 6313
+    },
+    {
+      "path": "cad/v22/dec26-draw-in-coupon/drawin.py",
+      "sha256": "de25abe14e572bf39c1fe67632eaed9c439be55c7618daa3d1db598b854ed871",
+      "bytes": 4396
+    },
+    {
+      "path": "cad/v22/dec26-draw-in-coupon/report.json",
+      "sha256": "0262c7a48a5ece3df5941421771706283e5e29854861c3180e6b7a7a45ca9f94",
+      "bytes": 15164
+    },
+    {
+      "path": "cad/v22/dec26-draw-in-coupon/README.md",
+      "sha256": "d663b4a5d8dc71df5f1e812ee4241ee188e33d5496f5a45db3450e75477e79ac",
+      "bytes": 4253
+    },
+    {
+      "path": "cad/v22/dec26-front-taper-fit-coupon/README.md",
+      "sha256": "ffa21a49ef0bcd05698004e34704f90c4da81d49f27a322d7c399a432af54d9b",
+      "bytes": 2293
+    },
+    {
+      "path": "cad/v22/dec26-front-taper-fit-coupon/report.json",
+      "sha256": "96529d9c6815ccfcadcb376576f85c60c5f0e4c34cd6a02aefdaaba4cf28322d",
+      "bytes": 4824
+    },
+    {
+      "path": "cad/v22/dec26-front-taper-fit-coupon/SHA256SUMS",
+      "sha256": "504339a7fb4913db36dc9d6ac28d7b4a7210102f0ed5d6b918d30f407427dc66",
+      "bytes": 615
+    },
+    {
+      "path": "cad/v22/dec26-draw-in-coupon/SHA256SUMS",
+      "sha256": "3a7af445972fefb55cc79ec10a2382539859cd4262ca7ab16cd3fe33b4cf2b7a",
+      "bytes": 1303
+    }
+  ],
+  "missing_operands": [
+    "Generated native 42-key body STEP/BREP for this exact base",
+    "Actual row/column hardware terminal or pad geometry",
+    "Measured actual detachable connector body/latch/plug and strain-relief dimensions",
+    "Actual service-motion assembly including full 42-key body, plug, driver and cable"
+  ]
+}
