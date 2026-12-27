@@ -240,25 +240,9 @@ def mark_and_filename(d):
 def check_chain_file(path,source,expected_head):
  seed=bootstrap(source);rows=[parse(line)for line in P(path).read_bytes().splitlines() if line];return rows,verify(rows,seed,source=source,expected_head=expected_head)
 def allocate(path,seed,expected_head,spec,source):
- """Cooperating local writer CAS under file lock, not crash atomic."""
- need(isinstance(spec,dict)and set(spec)=={'part_number','revision','geometry_key','variant','category','source_path','parameters','fit'},'allocation spec fields')
- need(isinstance(spec['parameters'],dict)and bool(spec['parameters']),'explicit parameters required')
- need(isinstance(spec['fit'],dict),'explicit fit contract required')
- need(spec['source_path'].startswith(V)and not any(x.lower()in ('donor','reference','private','superseded')for x in path_safe(spec['source_path']).parts),'allocation source must be public native CAD')
- b,src=source.immutable(spec['source_path']);feature_source(P(spec['source_path']),b)
- d={k:spec[k]for k in ('part_number','revision','geometry_key','variant','category','parameters','fit')}
- d.update(source=src,parameters_sha256=digest(spec['parameters']),historical_import=False,release=False)
- d['catalog_attestation']=catalog_attestation(source,d)
- # Verify signed code before appending (no silently invented clearance).
- fit_code(d['fit'])
- with P(path).open('r+b')as f:
-  fcntl.flock(f,fcntl.LOCK_EX)
-  rows=[parse(line)for line in f.read().splitlines()if line]
-  need(hash64(expected_head)and rows[-1]['event_sha256']==expected_head,'stale ledger head; re-read registry')
-  verify(rows,seed,source=source,expected_head=expected_head)
-  append(rows,'reserve_revision',d);verify(rows,seed,source=source,expected_head=rows[-1]['event_sha256'])
-  f.seek(0,os.SEEK_END);f.write(canonical(rows[-1])+b'\n');f.flush();os.fsync(f.fileno())
- return rows[-1]
+ """Frozen historical repository; all future identity writes belong to ticklemykeys/keyboards."""
+ raise RuntimeError("Legacy part registry is historical-only. Authoritative future allocation: ticklemykeys/keyboards main. No legacy write or retry.")
+
 def artifact_contract(state,identity,manifest,root):
  """Structural preflight for export evidence. NOT native admission or release.
  Existing native producer+independent gates must run separately; this function

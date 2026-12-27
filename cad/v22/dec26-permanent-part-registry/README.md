@@ -1,3 +1,5 @@
+> **Historical-only after authority cutover:** See [AUTHORITY-TRANSFER.md](AUTHORITY-TRANSFER.md). Do not use the legacy allocation examples below. All future identity writes belong to ticklemykeys/keyboards main.
+
 # Permanent part identity — first additive foundation
 
 The part number belongs to the physical design, not a file, job or drawing. Revision is immutable design/parameter/source/mark geometry. Build ID identifies one actual execution and its evidence, never replaces a revision. A distinct authored fit variant has a different part ID/geometry key; a reprint with unchanged source/parameters keeps its revision but receives new build evidence. Never reclaim a retired/reserved number, an abandoned revision or a historical gap. New ID starts R01. Existing revision increments after the highest ever allocated revision, selected or not; no rounding/geometry or typography change may be hidden under an existing revision. An old print retains its original physical engraving forever.

@@ -1,0 +1,14 @@
+{
+  "schema": "tmk.registry.authority-cutover.v1",
+  "state": "HISTORICAL_ONLY",
+  "legacy_repository": "WaylonWalker/zmk-config-42block",
+  "legacy_branch": "feat/portajohn-v22-native",
+  "legacy_snapshot": "7d41bfa1a30cb1c0920a73f3ab609a0f640efb90",
+  "authoritative_repository": "ticklemykeys/keyboards",
+  "authoritative_branch": "main",
+  "ledger_event_count": 170,
+  "ledger_head_sha256": "6d48a865868da8cef0446af559f8513db5a980b059dab13ee0f21a8d0d939794",
+  "ledger_bytes_sha256": "c025e86fef132194ddd949ec12800f69a6ad34626e2262a90ee9e17251c971db",
+  "allocation_enabled": false,
+  "release": false
+}
