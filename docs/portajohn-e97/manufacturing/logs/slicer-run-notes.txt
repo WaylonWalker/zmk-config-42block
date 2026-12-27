@@ -1,25 +1,27 @@
 Bambu Studio CLI run notes
 
 Executable: bambu-studio, BambuStudio-02.09.02.65
-Machine: Bambu Lab A1, 0.4 mm nozzle
-Process: 0.20mm Standard @BBL A1
-Filament: Bambu PLA Basic @BBL A1 preset with documented local density override 1.24 g/cm3
-CLI argument pattern:
-  bambu-studio --datadir /home/waylon/.config/BambuStudio \
-    --load-settings "docs/portajohn-e97/manufacturing/profiles/a1-04-nozzle.json;docs/portajohn-e97/manufacturing/profiles/a1-020-standard.json" \
-    --load-filaments docs/portajohn-e97/manufacturing/profiles/pla-basic-a1-density-override.json \
-    --slice 0 --export-3mf OUTPUT.3mf MODEL.stl
+Machine: Bambu Lab A1, 0.4 mm nozzle, effective printable area 256 x 256 mm, height 256 mm
+Process: 0.20mm Standard @BBL A1, inherited sparse infill 15%, two walls
+Filament: inherited installed Bambu PLA Basic @BBL A1, density 1.26 g/cm3
+Support: disabled; brim: auto_brim
 
-Successful model inputs and resulting G-code headers were parsed from temporary 3MFs. After writing valid 3MFs, the process printed these headless host messages:
-  Wayland: Failed to connect to display
-  glfwInit return error, code 65544
-Those post-slice display messages did not prevent a valid 3MF/G-code export. `unzip -t` and parsed `Metadata/plate_1.gcode`, `Metadata/slice_info.config`, and `Metadata/project_settings.config` confirmed the output.
+Source: e97e3485e274074e3a7dd338a504ae193193461f, CI run 52038115222, artifact gallery-joined42 (17946968790). All five exact input STL SHA-256 values passed model-sha256.txt before slicing.
 
-Center exact-input attempt:
-  bambu-studio --datadir /home/waylon/.config/BambuStudio --load-settings "docs/portajohn-e97/manufacturing/profiles/a1-04-nozzle.json;docs/portajohn-e97/manufacturing/profiles/a1-020-standard.json" --load-filaments docs/portajohn-e97/manufacturing/profiles/pla-basic-a1-density-override.json --slice 0 --export-3mf /tmp/porta-e97/center.3mf /tmp/porta-e97/gallery-joined42/center-full-lower.stl
-  Output: plate 1: Nothing to be sliced, Either the print is empty or no object is fully inside the print volume before apply.
-  CLI reported: run found error, return -50, exit...
+The CLI resolver recursively loads installed parents for the selected machine, process and filament profiles, merges each parent before its child, and preserves the leaf overrides. The full flattened inputs and independent CLI --export-settings output are saved under profiles/. The CLI export and every 3MF Metadata/project_settings.config showed the 256 x 256 x 256 mm A1 volume, stock 15% infill and 1.26 g/cm3 density.
 
-Additional center placement attempts are listed in slice-results.json. A rigidly translated temporary copy was also rejected. No accepted center pose or slicer output was produced.
+Replay command:
+  ./replay-slices.sh /tmp/portajohn-e97-replay
 
-Initial baseline attempt without the density override produced total filament weight 0.00 g because the installed PLA Basic profile stores density as 0. The derived profile fixed the field; the successful right-shell retry reported 126.24 g and density 1.24.
+Equivalent per-part CLI form:
+  bambu-studio --datadir "$BAMBU_DATADIR" \
+    --load-settings "$RESOLVED_MACHINE_JSON;$RESOLVED_PROCESS_JSON" \
+    --load-filaments "$RESOLVED_FILAMENT_JSON" --slice 0 \
+    --export-settings OUTPUT-effective-settings.json \
+    --export-3mf OUTPUT.3mf INPUT.stl
+
+Each 3MF passed `unzip -t`. The saved G-code was parsed for model time, total estimated time, filament length and weight, support setting and `; FEATURE: Bridge` tags. The right shell, center shell and power holder received non-critical floating-region/cantilever warnings. All five slices had supports disabled. Common non-blocking CLI notices: STL has no filament colors; support preset defaults to organic even though support is disabled.
+
+The headless process can log Wayland/glfw display initialization errors after writing a valid export. Successful output validity is checked from archive content, effective settings and G-code; a window is not required.
+
+Center result with unchanged SHA e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8: valid 3MF, 106.24 g, model time 2h 4m 15s, 32 Bridge feature tags, support disabled. No CAD transform was applied to the source STL. Slicer plate placement is stored in the job.

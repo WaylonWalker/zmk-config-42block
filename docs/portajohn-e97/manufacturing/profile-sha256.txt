@@ -1,4 +1,13 @@
-2bd33159b3ec659567a63b6ea6f5373af7431c68516e7d3e02693a4cef395079  a1-020-standard.json
-f17e7679e69b0bbe2fd611d514b276a0c5dc117124f3d8c7c83ba11418c316bc  a1-04-nozzle.json
-b37738c0f51bf00cf181c8bd2db8159853ea7ff8f0115a89f046dd543bf6c617  pla-basic-a1-density-override.json
-966589ca1c1d5007a470fb0d60e42a4fae2b15ef2fba535fbd8ad72aa92c047d  pla-basic-a1-installed.json
+d6fa555b6cb2882d235d893242f3a0169c2476cca027ea3e112ec7fb9eaf2d45  docs/portajohn-e97/manufacturing/profiles/a1-020-standard-resolved.json
+2bd33159b3ec659567a63b6ea6f5373af7431c68516e7d3e02693a4cef395079  docs/portajohn-e97/manufacturing/profiles/a1-020-standard.json
+51ca555ffd6fbd7a0160abb0d52652e9428953bb247a1c0e9b24e39ef12ddd0d  docs/portajohn-e97/manufacturing/profiles/a1-04-nozzle-resolved.json
+f17e7679e69b0bbe2fd611d514b276a0c5dc117124f3d8c7c83ba11418c316bc  docs/portajohn-e97/manufacturing/profiles/a1-04-nozzle.json
+1948d6edc708ad93aac0f84050766e4d6f1210d92f948ac976173e30afecb14e  docs/portajohn-e97/manufacturing/profiles/effective-cli-settings.json
+4cadc87c4af05af853a6ccb3cfa2ab2718cec17953580a34a618556e49f6ec36  docs/portajohn-e97/manufacturing/profiles/machine-gcode-includes/Bambu Lab A1 0.4 nozzle template change_filament_gcode.json
+356f55bd21199b1ae692db7451f01292a758739bf1b48628b96aed9bb5faea8d  docs/portajohn-e97/manufacturing/profiles/machine-gcode-includes/Bambu Lab A1 0.4 nozzle template layer_change_gcode.json
+e12b6bbbc4060f90740e2c774ba0183655511fe1a8b549a4f8788f7635e38412  docs/portajohn-e97/manufacturing/profiles/machine-gcode-includes/Bambu Lab A1 0.4 nozzle template machine_end_gcode.json
+a5d4de36e2bd9414f24803ed3800e889995920068319382de78655f48a961e8d  docs/portajohn-e97/manufacturing/profiles/machine-gcode-includes/Bambu Lab A1 0.4 nozzle template machine_start_gcode.json
+631cba6aeb4b908aab43ae93fafa423172837fd1f6204b133e43005712d80c56  docs/portajohn-e97/manufacturing/profiles/machine-gcode-includes/Bambu Lab A1 0.4 nozzle template time_lapse_gcode.json
+b37738c0f51bf00cf181c8bd2db8159853ea7ff8f0115a89f046dd543bf6c617  docs/portajohn-e97/manufacturing/profiles/pla-basic-a1-density-override.json
+966589ca1c1d5007a470fb0d60e42a4fae2b15ef2fba535fbd8ad72aa92c047d  docs/portajohn-e97/manufacturing/profiles/pla-basic-a1-installed.json
+9593bed7a08d231142d68f00295dd3f5b1dd9bf1bfe9d17d78a68c83894b0ccd  docs/portajohn-e97/manufacturing/profiles/pla-basic-a1-resolved.json

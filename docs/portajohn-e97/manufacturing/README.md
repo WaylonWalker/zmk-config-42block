@@ -1,27 +1,31 @@
 # Porta John e97 manufacturing evidence
 
-This package records actual Bambu Studio slices for the exact e97 native `joined42` full-lower shell models and the two separate installed power parts available from the same CI artifact. It does not create a print release. The pinned gallery manifest labels this as engineering preview evidence: routing/controller, covers, fasteners, full center integration, physical printing, and fit remain incomplete.
+This package records software slicing evidence for all five exact `joined42` full-lower STLs from CI. It is engineering-preview evidence, not a print release. The pinned gallery manifest still marks routing/controller integration, covers, fasteners, physical printing and fit as incomplete.
 
 ## Actual slice results
 
-See [`slice-results.json`](slice-results.json). On Bambu Studio 02.09.02.65, A1 0.4 mm, 0.20 mm Standard, 2 walls, 20% infill, supports off and auto brim:
+See [`slice-results.json`](slice-results.json). Bambu Studio 02.09.02.65, Bambu Lab A1 0.4 mm, 0.20 mm Standard, two walls, inherited 15% infill, supports disabled and auto brim produced:
 
-- Right shell: 126.24 g, 15 h 59 m 27 s; 218 bridge feature sections.
-- Left shell: 127.10 g, 16 h 7 m 31 s; 248 bridge feature sections.
-- Separate power holder: 0.82 g, 8 m 52 s; 8 bridge feature sections.
-- Separate power grip: 0.12 g, 2 m 55 s; 3 bridge feature sections.
-- Center: blocked. Bambu CLI reports that nothing can be sliced because no object is fully inside the print volume. Four recorded attempts are in the JSON. The source mesh is 217.08 × 125 × 23 mm and its bbox dimensions are inside nominal A1 volume, so the failure remains unresolved.
+- Right shell: 119.69 g, 3 h 37 m 12 s model time; 304 Bridge feature sections; non-critical floating-regions warning.
+- Left shell: 120.77 g, 3 h 41 m 2 s; 297 Bridge feature sections; no part-specific warning.
+- Center shell: 106.24 g, 2 h 4 m 15 s; 32 Bridge feature sections; non-critical floating-cantilever warning.
+- Power holder: 0.88 g, 6 m 7 s; 7 Bridge feature sections; non-critical floating-cantilever warning.
+- Power grip: 0.21 g, 1 m 45 s; 1 Bridge feature section; no part-specific warning.
 
-Bambu emitted only the `not_support_traditional_timelapse` notices for successful slices. Supports were not generated. Bridge section counts are direct G-code feature tags; they count tagged segments, not unique spans, and do not certify bridge quality. Actual 3MF/G-code files were temporary and are reproducible through `replay-slices.sh`.
+The combined slicer model time is 9 h 30 m 21 s and total estimated printer time is 9 h 31 m 56 s. Total reported filament is 347.79 g. Bridge tags are G-code feature-section counts, not unique spans or a bridge-quality pass. Bambu's common CLI notices say that the uncolored STL has no filament colors and that the support preset defaults to organic; the effective profile has support generation disabled. The per-part floating warnings are retained in the JSON.
 
-## Profile and mass assumptions
+## Profiles and mass basis
 
-The installed Bambu PLA Basic A1 preset reports a density of zero. A derived profile copy sets `filament_density` to 1.24 g/cm³ so Bambu writes a usable mass value. The three profile copies and SHA-256 provenance are stored in `profiles/`. This is a stated planning density, not a measured material lot. `estimates.json` applies $20/kg to those slicer grams and separately gives process-based bench-handling time ranges. Cost excludes electricity, equipment, labor, and failed-print allowance. Time estimates are not observed assembly times.
+The first pass used sparse `--load-settings` JSONs and inherited an unintended 200 × 200 mm plate plus incomplete process and filament defaults. The replay now recursively resolves each selected preset through its installed parent chain before CLI load. The three complete flattened machine, process and stock PLA Basic configs are saved in `profiles/`; Bambu's own `--export-settings` output is saved as `profiles/effective-cli-settings.json`. Machine G-code include preset names are also recorded in `slice-results.json` and remain available from the installed Bambu profile tree.
 
-## Source traceability and replay
+Both CLI exported settings and each sliced 3MF's `Metadata/project_settings.config` report `['0x0','256x0','256x256','0x256']`, 256 mm height, A1 0.4 mm nozzle, 15% infill, support disabled, and installed PLA Basic density 1.26 g/cm³. This supersedes the earlier incomplete 1.24 g/cm³ override and 20% infill estimates. At an assumed $20/kg, the five slices total $6.96 in reported filament. `estimates.json` gives numbered process-based timing ranges for future inspection and full assembly; none are measured task times.
 
-Run `./replay-slices.sh /path/to/output-dir` with `gh`, `bambu-studio`, and an installed Bambu Studio datadir. It downloads the pinned `gallery-joined42` artifact from run `52038115222`, checks each model hash, and recreates the four successful 3MFs. It also writes a center attempt log; center is expected to fail until its in-bed placement is resolved. It does not modify the CAD source or submit anything to a printer.
+## Source traceability, replay and validation
 
-The full pinned artifact manifest is [`native-gallery-manifest.json`](native-gallery-manifest.json). Original artifact source SHA is `e97e3485e274074e3a7dd338a504ae193193461f`; the archive manifest binds full-left, full-right, center, power-holder, and power-grip models with SHA-256 values. Each input mesh is treated unchanged for successful slices; ordinary Bambu bed placement is part of the slicer job.
+Run `./replay-slices.sh /path/to/output-dir` with `gh`, `bambu-studio`, Python 3, `unzip`, and the installed Bambu profile resources. It downloads artifact `gallery-joined42` (run `52038115222`, artifact ID `17946968790`), verifies the five pinned input hashes, resolves and compares full profiles, slices every mesh, exports settings and 3MFs, then runs `validate_slices.py`. Set `BAMBU_PROFILE_ROOT` or `BAMBU_DATADIR` to use a non-default Bambu Studio installation/configuration.
 
-Use [`inspection-checklist.md`](inspection-checklist.md) to record physical decisions. At the time of this evidence package, **no part has been physically printed or inspected**.
+The original source commit is `e97e3485e274074e3a7dd338a504ae193193461f`. Source STL hashes are validated before slicing; slicer bed placement lives in each 3MF and no placement transform is baked into an input STL. `validate_evidence.py` checks source/report consistency; `validate_slices.py` checks replayed 3MF archives, complete effective settings, time/weight metadata, disabled supports and bridge counts.
+
+## Physical and scope limits
+
+No physical print, fit inspection, bridge-quality check, electrical test, load test or assembly has been performed. Slicer estimates cannot establish physical fit, printability, strength, actual spool mass or bench time. Use [`inspection-checklist.md`](inspection-checklist.md) for future disposition and actual measured observations. The full first-article timing range includes conditional fastener, harness and electrical bench work whose geometry or hardware is not yet integrated or approved.
