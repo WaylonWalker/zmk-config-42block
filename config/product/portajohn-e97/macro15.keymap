@@ -1,0 +1,19 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+
+/* Generic product map for the physically documented 5-column x 3-row matrix. */
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+        label = "Porta John Macro15 product";
+
+        default_layer {
+            label = "QWERTY";
+            bindings = <
+                &kp N1 &kp N2 &kp N3 &kp N4 &kp N5
+                &kp Q  &kp W  &kp E  &kp R  &kp T
+                &kp A  &kp S  &kp D  &kp F  &kp G
+            >;
+        };
+    };
+};

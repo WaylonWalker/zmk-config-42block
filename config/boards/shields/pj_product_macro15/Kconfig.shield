@@ -1,0 +1,2 @@
+config SHIELD_PJ_PRODUCT_MACRO15
+	def_bool $(shields_list_contains,pj_product_macro15)

@@ -1,0 +1,6 @@
+if SHIELD_PJ_PRODUCT_IRONHORSE_VIEW
+
+config ZMK_KEYBOARD_NAME
+	default "Porta John Ironhorse View Product"
+
+endif

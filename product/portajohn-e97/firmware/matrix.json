@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "board": "nice_nano/nrf52840/zmk",
+  "source_revision": "e97e3485e274074e3a7dd338a504ae193193461f",
+  "targets": [
+    {
+      "id": "42block-42-key",
+      "shield": "pj_product_42block",
+      "artifact": "portajohn-42block-product",
+      "layout": "42-key 6x3 plus 6 thumbs, 12 columns x 4 rows",
+      "physical_basis": "config/boards/shields/42block/42block.overlay",
+      "keymap": "config/product/portajohn-e97/42-key.keymap"
+    },
+    {
+      "id": "portajohn-42-key",
+      "shield": "pj_product_portajohn",
+      "artifact": "portajohn-42-product",
+      "layout": "42-key 6x3 plus 6 thumbs, same handwired matrix as 42block",
+      "physical_basis": "config/boards/shields/portajohn/portajohn.overlay",
+      "keymap": "config/product/portajohn-e97/42-key.keymap"
+    },
+    {
+      "id": "ironhorse-central-42-key",
+      "shield": "pj_product_ironhorse",
+      "artifact": "portajohn-ironhorse-central-product",
+      "layout": "51-key split: 42-key 6x3 plus 6 thumbs on central, plus nine View keys",
+      "physical_basis": "config/boards/shields/ironhorse/ironhorse.overlay",
+      "keymap": "config/product/portajohn-e97/ironhorse-51.keymap"
+    },
+    {
+      "id": "ironhorse-view-9-key",
+      "shield": "pj_product_ironhorse_view",
+      "artifact": "portajohn-ironhorse-view-product",
+      "layout": "9 direct-GPIO keys, right-hand BLE peripheral",
+      "physical_basis": "config/boards/shields/ironhorse_view/ironhorse_view.overlay",
+      "keymap": "config/product/portajohn-e97/ironhorse-51.keymap"
+    },
+    {
+      "id": "macro15-15-key",
+      "shield": "pj_product_macro15",
+      "artifact": "portajohn-macro15-product",
+      "layout": "15-key 5-column x 3-row matrix",
+      "physical_basis": "config/boards/shields/porta_macro15/porta_macro15.overlay",
+      "keymap": "config/product/portajohn-e97/macro15.keymap"
+    }
+  ],
+  "not_in_matrix": [
+    "CAD candidate layouts without matching firmware matrix and pin map",
+    "controller variants without a documented pin map",
+    "settings_reset images, which remain in the existing build entrypoint"
+  ]
+}

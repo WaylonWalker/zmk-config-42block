@@ -1,0 +1,20 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+
+/* Generic product map for the 42-key matrix shared by 42block and Porta John. */
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+        label = "Porta John 42-key product";
+
+        default_layer {
+            label = "QWERTY";
+            bindings = <
+                &kp ESC   &kp Q &kp W &kp E &kp R &kp T &kp Y &kp U &kp I &kp O &kp P &kp BACKSPACE
+                &kp TAB   &kp A &kp S &kp D &kp F &kp G &kp H &kp J &kp K &kp L &kp SEMI &kp QUOTE
+                &kp LSHFT &kp Z &kp X &kp C &kp V &kp B &kp N &kp M &kp COMMA &kp PERIOD &kp SLASH &kp RSHFT
+                                          &kp LCTRL &kp LALT &kp LGUI &kp RGUI &kp SPACE &kp ENTER
+            >;
+        };
+    };
+};

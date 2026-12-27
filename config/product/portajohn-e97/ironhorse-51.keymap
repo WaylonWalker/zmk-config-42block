@@ -1,0 +1,21 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+
+/* 42-key central matrix plus the nine documented direct-GPIO View positions. */
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+        label = "Porta John Ironhorse 51-key product";
+
+        default_layer {
+            label = "QWERTY";
+            bindings = <
+                &kp ESC   &kp Q &kp W &kp E &kp R &kp T &kp Y &kp U &kp I &kp O &kp P &kp BACKSPACE
+                &kp TAB   &kp A &kp S &kp D &kp F &kp G &kp H &kp J &kp K &kp L &kp SEMI &kp QUOTE
+                &kp LSHFT &kp Z &kp X &kp C &kp V &kp B &kp N &kp M &kp COMMA &kp PERIOD &kp SLASH &kp RSHFT
+                                          &kp LCTRL &kp LALT &kp LGUI &kp RGUI &kp SPACE &kp ENTER
+                &kp N1 &kp N2 &kp N3 &kp N4 &kp N5 &kp N6 &kp N7 &kp N8 &kp N9
+            >;
+        };
+    };
+};
