@@ -1,6 +1,6 @@
 # CAD escalation handoff
 
-**Implementation/evidence payload commit:** `9ad904b` (`Add native full-42 detachable harness fit screen`). This SHA is the payload commit; this handoff is a following status record so the evidence reference does not depend on its own commit SHA.
+**Implementation/evidence payload commit:** `9ad904be4d362310a47acfec010d46f659bca747` (`Add native full-42 detachable harness fit screen`). This SHA is the payload commit; this handoff is a following status record so the evidence reference does not depend on its own commit SHA.
 
 **Branch/base:** `coord/portajohn-e97-cad-native` at exact base `e97e3485e274074e3a7dd338a504ae193193461f`. The work is in the task's T3-provisioned checkout and only under `cad/v22/coord-e97-harness-native/`.
 
