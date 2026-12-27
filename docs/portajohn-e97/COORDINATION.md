@@ -107,6 +107,14 @@ I also reproduced the collisions as positive volumes using exact CAD booleans on
 
 The review changed only one README sentence to clarify the two actual housing widths. I assigned an isolated CadQuery workstream to model and test a harness-owned pocket, carrier, and service path over these native bodies while protecting the V9a, coupon, joint, and other shared geometry.
 
+## Final A1 manufacturing replay
+
+I independently ran both evidence validators on the published five-part replay at `4adf4c307efb7247478597a64a60f88f209fa944`. All five 3MFs passed integrity, source hash, effective settings, and G-code checks. The 256 mm A1 profile run reports 347.80 g, 9 h 30 m 16 s model time, 9 h 31 m 51 s estimated total and $6.96 at $20/kg. The right shell, center and power holder have floating-region or cantilever warnings with supports disabled. The handling and assembly ranges are estimates. [Manufacturing handoff and inspection checklist](https://github.com/WaylonWalker/zmk-config-42block/tree/coord/portajohn-e97-manufacturing-a1/docs/portajohn-e97/manufacturing)
+
+## TickleMyKeys review package
+
+[The film and project archive branch](https://github.com/WaylonWalker/zmk-config-42block/tree/coord/portajohn-e97-ticklemykeys/ticklemykeys) at `1cfe88d06419deace8db3d26853e5f59a5059b6f` contains 323 source files with matching SHA-256 checksums, plus the checksum manifest and handoff. I checked all 12 MP4s for video format and absence of audio, matched all three film case meshes to the exact `e97e3485` CI STL bytes, and rebuilt the exploded Blender scene from the imported files. Start with the [handoff for Dot](https://github.com/WaylonWalker/zmk-config-42block/blob/coord/portajohn-e97-ticklemykeys/ticklemykeys/HANDOFF.md) and its native-asset request. The recorded clips remain engineering previews. The package keeps the main project code and the local source archive in their existing locations.
+
 ## Integration boundary
 
 The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.
