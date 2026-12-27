@@ -24,4 +24,4 @@ Each 3MF passed `unzip -t`. The saved G-code was parsed for model time, total es
 
 The headless process can log Wayland/glfw display initialization errors after writing a valid export. Successful output validity is checked from archive content, effective settings and G-code; a window is not required.
 
-Center result with unchanged SHA e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8: valid 3MF, 106.24 g, model time 2h 4m 15s, 32 Bridge feature tags, support disabled. No CAD transform was applied to the source STL. Slicer plate placement is stored in the job.
+Center result with unchanged SHA e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8: valid 3MF, 106.24 g, model time 2h 4m 5s, 32 Bridge feature tags, support disabled. No CAD transform was applied to the source STL. Slicer plate placement is stored in the job.

@@ -5,13 +5,13 @@
     "assumed_spool_price_usd_per_kg": 20.0,
     "basis": "All five values use actual Bambu Studio filament grams from the successful 15% infill slices and the inherited installed PLA Basic density of 1.26 g/cm3. Cost excludes electricity, printer depreciation, labor, purge/prime outside the reported toolpath, failed prints and hardware.",
     "sliced_parts": [
-      {"part": "right side shell", "grams": 119.69, "usd": 2.39},
+      {"part": "right side shell", "grams": 119.70, "usd": 2.39},
       {"part": "left side shell", "grams": 120.77, "usd": 2.42},
       {"part": "center shell", "grams": 106.24, "usd": 2.12},
       {"part": "power holder", "grams": 0.88, "usd": 0.02},
       {"part": "power grip", "grams": 0.21, "usd": 0.00}
     ],
-    "subtotal_grams": 347.79,
+    "subtotal_grams": 347.80,
     "subtotal_usd": 6.96
   },
   "first_article_assembly_time": {

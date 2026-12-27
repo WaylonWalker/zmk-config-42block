@@ -6,13 +6,13 @@ This package records software slicing evidence for all five exact `joined42` ful
 
 See [`slice-results.json`](slice-results.json). Bambu Studio 02.09.02.65, Bambu Lab A1 0.4 mm, 0.20 mm Standard, two walls, inherited 15% infill, supports disabled and auto brim produced:
 
-- Right shell: 119.69 g, 3 h 37 m 12 s model time; 304 Bridge feature sections; non-critical floating-regions warning.
-- Left shell: 120.77 g, 3 h 41 m 2 s; 297 Bridge feature sections; no part-specific warning.
-- Center shell: 106.24 g, 2 h 4 m 15 s; 32 Bridge feature sections; non-critical floating-cantilever warning.
+- Right shell: 119.70 g, 3 h 37 m 48 s model time; 303 Bridge feature sections; non-critical floating-regions warning.
+- Left shell: 120.77 g, 3 h 40 m 31 s; 298 Bridge feature sections; no part-specific warning.
+- Center shell: 106.24 g, 2 h 4 m 5 s; 32 Bridge feature sections; non-critical floating-cantilever warning.
 - Power holder: 0.88 g, 6 m 7 s; 7 Bridge feature sections; non-critical floating-cantilever warning.
 - Power grip: 0.21 g, 1 m 45 s; 1 Bridge feature section; no part-specific warning.
 
-The combined slicer model time is 9 h 30 m 21 s and total estimated printer time is 9 h 31 m 56 s. Total reported filament is 347.79 g. Bridge tags are G-code feature-section counts, not unique spans or a bridge-quality pass. Bambu's common CLI notices say that the uncolored STL has no filament colors and that the support preset defaults to organic; the effective profile has support generation disabled. The per-part floating warnings are retained in the JSON.
+The combined slicer model time is 9 h 30 m 16 s and total estimated printer time is 9 h 31 m 51 s. Total reported filament is 347.80 g. Bridge tags are G-code feature-section counts, not unique spans or a bridge-quality pass. Bambu's common CLI notices say that the uncolored STL has no filament colors and that the support preset defaults to organic; the effective profile has support generation disabled. The per-part floating warnings are retained in the JSON.
 
 ## Profiles and mass basis
 

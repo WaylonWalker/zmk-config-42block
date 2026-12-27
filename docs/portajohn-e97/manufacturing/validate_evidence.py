@@ -37,7 +37,7 @@ for part in parts:
     assert part["bridge_feature_sections"] > 0
 assert results["aggregate"]["blocked_part_count"] == 0
 assert results["aggregate"]["filament_g"] == round(sum(p["filament_g"] for p in parts), 2)
-assert results["aggregate"]["model_time"] == "9h 30m 21s"
+assert results["aggregate"]["model_time"] == "9h 30m 16s"
 assert results["slicer"]["effective_settings"]["printable_area"] == [
     "0x0", "256x0", "256x256", "0x256"
 ]
