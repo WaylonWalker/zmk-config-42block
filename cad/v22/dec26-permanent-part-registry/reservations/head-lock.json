@@ -1,0 +1,19 @@
+{
+  "event_count": 169,
+  "full_ledger_sha256": "74526af9739647a41effe42573a5690264e4ac978261db6b0223a15a24f68029",
+  "genesis_events": 168,
+  "genesis_head_sha256": "e68b3c83d00d8bbc07dcdaa93b8f3ebfa07ff2d2052039d087a92107948c396d",
+  "genesis_ledger_sha256": "fffec371f72e3975937f3977bf5a70289b2197cb17d8f02992c55ae99372e255",
+  "head_sha256": "5f4cd9eef8a5badae4d9c808ca36476b7b799c5c17cfa3d92ffb15cf5bae5144",
+  "ordered_appends": [
+    {
+      "event_sha256": "5f4cd9eef8a5badae4d9c808ca36476b7b799c5c17cfa3d92ffb15cf5bae5144",
+      "file_sha256": "b4d596c89cd05bc6974c4daaaa9b56fb125d9f8e2e4b9b8cae2bec12661e1537",
+      "path": "000168-TMK-9010-R02.json",
+      "seq": 168
+    }
+  ],
+  "release": false,
+  "replay": "Reconstruct exact registry genesis using registry.py --bootstrap; append the ordered event file bytes unchanged; verify full SHA and use registry.py --verify with the independently pinned head. Do not call reserve again.",
+  "schema": "tmk.registry.reservations.v1"
+}
