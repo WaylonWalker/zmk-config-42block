@@ -6,7 +6,7 @@ The candidate interface reserves a 12-way JST GH side-entry housing/header at th
 
 ## Authoritative dimensions and fixture limits
 
-The official JST GH drawing lists 1.25 mm pitch, a 16.25 mm GHR-12V-S housing width and 18.25 mm SM12B-GHS-TB header width, and an 18.75 mm GHR-14V-S housing width and 20.75 mm SM14B-GHS-TB header width. It also shows housing side dimensions 4.15 × 5.7 mm and side-entry assembly dimensions including 7.15 mm depth. The screen uses a conservative 20.75 × 7.15 × 5.7 mm rectangular envelope for both candidates. Wire guards use 1.0 mm OD at 1.25 mm pitch, the upper end of JST's listed wire insulation range.
+The official JST GH drawing lists 1.25 mm pitch, a 16.25 mm GHR-12V-S housing width and 18.25 mm SM12B-GHS-TB header width, and an 18.75 mm GHR-14V-S housing width and 20.75 mm SM14B-GHS-TB header width. It also shows housing side dimensions 4.15 × 5.7 mm and side-entry assembly dimensions including 7.15 mm depth. The rectangular screening envelopes are 18.25 mm wide on the left and 20.75 mm wide on the right. Each uses 7.15 mm depth and 5.7 mm height. Wire guards use 1.0 mm OD at 1.25 mm pitch, the upper end of JST's listed wire insulation range.
 
 JST's official 3D ZIP endpoint returned HTTP 403 in this environment. No third-party model was substituted. The screen uses the manufacturer drawing's outer dimensions only; it does not model contacts, solder tails, exact latch geometry, or header/housing engagement. A 5 mm release movement is a stated screening assumption, not a manufacturer stroke. An additional 25 mm outboard movement checks the path toward the nominal seam and does not certify lead slack or actual unplug force.
 
