@@ -3,8 +3,8 @@
   "variant": "split54",
   "title": "Standalone split 54",
   "size": "147.84 \u00d7 192.78 mm each",
-  "source_sha": "90c25914a95ff3acff0b944c581642cbb4452361",
-  "run_id": "52057741427",
+  "source_sha": "da00cd8c8dc99493685e577562c5445380adb13b",
+  "run_id": "52059228504",
   "artifact_name": "gallery-split54",
   "scope": "representative",
   "key_count": 54,
@@ -13,16 +13,18 @@
   "source_only": true,
   "raw_topology_pass": true,
   "engineering_preview_only": true,
+  "print_eligible": false,
+  "native_label_verified": false,
   "meshes": {
     "left": {
       "mesh": {
         "name": "left-representative.stl",
-        "sha256": "61ce3de7809433ce78fa33ab16431db3b66ee6e34be93506882a34c2316778ba",
+        "sha256": "ef498186acd822e381a54b5e6a3448657bb6d642b42c44d71fa9a402a0224551",
         "bytes": 5127684
       },
       "step": {
         "name": "left-representative.step",
-        "sha256": "c201eadb68bfec8832ad03f6900c658cab24418a9df7914cd8a8caca1e60de6f",
+        "sha256": "068142f483b6ad3f2669f959b3009fbfdc3984a2dd462d8ddd2c2bbb149092af",
         "bytes": 3805669
       },
       "audit": {
@@ -35,12 +37,12 @@
     "right": {
       "mesh": {
         "name": "right-representative.stl",
-        "sha256": "8e98d6f6dacca74452eda9e16ec7e24adec5e0d5558271093de4e31bafac02f7",
+        "sha256": "4321b7ac224872afe79c8836d1a51024afbc2810344851a87ec26a13dc187a16",
         "bytes": 5121884
       },
       "step": {
         "name": "right-representative.step",
-        "sha256": "f96083168a783896d3895f8e4315dc92b9a58a3da66c6fad57f6267e6ea6c97e",
+        "sha256": "8f604c2fce42c7649312354ec2360d26a14e00cc37dc67d4879b7e91a2b73c86",
         "bytes": 3813670
       },
       "audit": {
@@ -54,35 +56,35 @@
   "render_inputs": [
     {
       "name": "left-representative.stl",
-      "sha256": "61ce3de7809433ce78fa33ab16431db3b66ee6e34be93506882a34c2316778ba",
+      "sha256": "ef498186acd822e381a54b5e6a3448657bb6d642b42c44d71fa9a402a0224551",
       "bytes": 5127684
     },
     {
       "name": "right-representative.stl",
-      "sha256": "8e98d6f6dacca74452eda9e16ec7e24adec5e0d5558271093de4e31bafac02f7",
+      "sha256": "4321b7ac224872afe79c8836d1a51024afbc2810344851a87ec26a13dc187a16",
       "bytes": 5121884
     }
   ],
   "images": {
     "top": {
       "name": "top.png",
-      "sha256": "43f9a3b66e4c5c0b64ba203fa4705cf65c526bdc124b9d96a6e68931fb27a6bc",
-      "bytes": 131709
+      "sha256": "9c45411596fc85066e86c6a9459d4fb85156d6c74eb347051596bcfa76ce505b",
+      "bytes": 131553
     },
     "bottom": {
       "name": "bottom.png",
-      "sha256": "6f7c67f5feea076b2e8302c9cc64af415f7320a272629859ebab52d10424a050",
-      "bytes": 38731
+      "sha256": "9711652a8f11d83aac8a4fa0cade0a0282f771414e5d431214ae4f576d3848e8",
+      "bytes": 38594
     },
     "iso": {
       "name": "iso.png",
-      "sha256": "f034505fe97d015ea516c21ea9562ea0f508884cd639010f91df113bb5fbaf99",
-      "bytes": 130639
+      "sha256": "8cfa21f1a003d4ec76ce09a3565fd7b25794de864bb8a004047d14cef87a1537",
+      "bytes": 130479
     }
   },
   "archive": {
-    "name": "portajohn-split54-representative-90c25914a95f-engineering-proof.zip",
-    "sha256": "dd0c2bd77546d0d8a52690c9b37d188a7658099da390cf3de13a09af4be605a4",
-    "bytes": 5549381
+    "name": "portajohn-split54-representative-da00cd8c8dc9-engineering-proof.zip",
+    "sha256": "1047f60dd8e56ec32c5286f4003db10f4b0d5c367d673b70733408d3f96ff9e0",
+    "bytes": 5549417
   }
 }
