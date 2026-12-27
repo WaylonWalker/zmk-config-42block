@@ -1,0 +1,53 @@
+{
+  "status": "not_executed",
+  "actual_original_sha256": "b671a06d19abb40c59efc217648dbce623f894aad1705c3deeaa42dbd57d6711",
+  "source_ref": "662f07b268cddf7e11bd4f5f2e73e7d470870c97",
+  "nine_source_blobs": {
+    "assemble_negative_v9.py": {
+      "current_source_path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/assemble_negative_v9.py",
+      "git_blob_sha": "9652781a81be7ae435d32bcf4072916f1b3fd830",
+      "sha256": "f196f6a30ad958c89efb6eb2572e8f83e56f44e5a6694e3cddd9534a76d4a882"
+    },
+    "pin_tools.py": {
+      "current_source_path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/pin_tools.py",
+      "git_blob_sha": "35f1a713446e9b16a75bef5183c1a9dfb5e0b4f3",
+      "sha256": "02c3f9acf1062cbfd3f31dd0232925b880adb2cc8e00852dda313a4c050852e7"
+    },
+    "rail_web_v9.py": {
+      "current_source_path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/rail_web_v9.py",
+      "git_blob_sha": "6b70a1cb4c3a0078c16f9f8c02a88d7fef389ab8",
+      "sha256": "707dd978cc3c3353bd0e1f8b32e9ecdb136b993b05617d4cd14856bcbbe8c9e9"
+    },
+    "seat_upper.py": {
+      "current_source_path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/seat_upper.py",
+      "git_blob_sha": "9905bb7ccf527f3a49b8f617766e242e0bacf38c",
+      "sha256": "1e872eb571da27152dab84a53798d91d1400c6c6c496d3bf2a725e2ada90ebd5"
+    },
+    "serial_ops.py": {
+      "current_source_path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/serial_ops.py",
+      "git_blob_sha": "a5fccfb5b9729f5ddbb10a993c03f3c467d5a4c4",
+      "sha256": "ca666ec170d5e9cf5f619aa5e8c80ae183258ae00ed352fb914afe6955327a79"
+    },
+    "socket_base.py": {
+      "current_source_path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/socket_base.py",
+      "git_blob_sha": "2c27827077870da1dfb14637fd97d99327e2380b",
+      "sha256": "edd15316cc51334e17983e11b69ab4976ee1a17b3ab25cfafac633c56d14a211"
+    },
+    "socket_junctions_v5.py": {
+      "current_source_path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/socket_junctions_v5.py",
+      "git_blob_sha": "c7f4058bc92138b6ce7b8c451b8040b2dde0fc05",
+      "sha256": "eb09adb8eab7ef9ba1d4bd499752ad7ed3c239e5d6b8c0e6834f005715811a35"
+    },
+    "socket_profile.py": {
+      "current_source_path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/socket_profile.py",
+      "git_blob_sha": "a050a0fa792b3e3c3f5974fcb82badecb844bcc0",
+      "sha256": "64f04e67a594aa22f77c21620941656722931c69bf5204775c2a1f1541860114"
+    },
+    "wire_exit.py": {
+      "current_source_path": "cad/v22/dec25-swarm/case-full-42/lower-v9a/wire_exit.py",
+      "git_blob_sha": "e93d50f856a1f813ea4af8b11fb8fc4b69c778bb",
+      "sha256": "29bfee0eb23d979b173c6021d50d95770df52b3ba8b97b35c8cee3e058c87c69"
+    }
+  },
+  "scope": "actual archive original comparison only; no donor construction; no label, no reservation; expected both directed native differences zero"
+}

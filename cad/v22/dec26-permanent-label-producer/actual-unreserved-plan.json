@@ -1,0 +1,130 @@
+{
+  "status": "proposed_new_engineering_revision_not_reserved",
+  "allocation": {
+    "part_number": "TMK-9010",
+    "geometry_key": "calibration-9010:coupon",
+    "variant": "calibration-9010",
+    "category": "coupon",
+    "fit": {
+      "clearance_unit": null,
+      "fit_display_profile": null,
+      "fit_family": null,
+      "fit_memberships": null,
+      "fit_profile": null,
+      "nominal_clearance_dimension": null,
+      "nominal_clearance_value": null,
+      "nominal_reference": null,
+      "signed_delta": null,
+      "signed_delta_unit": null
+    },
+    "revision": "R02",
+    "source_path": "cad/v22/dec26-permanent-label-producer/coupon_9010.py",
+    "parameters": {
+      "scope": "New engineering revision using current canonical trusted named MX V9a; added integral front label land and native mark; original R01 native equivalence is not claimed, optional comparison only; physical fit pending",
+      "original_stock_mm": {
+        "width": 26,
+        "length": 34,
+        "z_height": 10.1,
+        "origin": [
+          -13,
+          -21,
+          0
+        ]
+      },
+      "label_land_mm": {
+        "width": 41,
+        "length": 18.5,
+        "z_height": 10.1,
+        "origin": [
+          -20.5,
+          -39,
+          0
+        ]
+      },
+      "source_marker_diameter_mm": 0.05,
+      "negative_source": "cad/v22/dec25-swarm/case-full-42/lower-v9a",
+      "label": {
+        "part_number": "TMK-9010",
+        "revision": "R02",
+        "origin": [
+          0,
+          -27,
+          10.1
+        ],
+        "normal": [
+          0,
+          0,
+          1
+        ],
+        "x_dir": [
+          1,
+          0,
+          0
+        ],
+        "print_transform": [
+          [
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "font_family": "DejaVu Sans",
+        "mode": "engraved",
+        "size_mm": 6.4,
+        "depth_mm": 0.45,
+        "stroke_mm": 0.8,
+        "label_format": "stacked",
+        "root_embed_mm": 0.1,
+        "nozzle_mm": 0.4,
+        "surface_description": "New integral front calibration stock land, outside original protected 26x34 functional region; bed-down Z0 original print pose",
+        "tracking_mm": 0.8,
+        "edge_land_mm": 1.0,
+        "revision_offset_y_mm": -6.9
+      },
+      "safe_label_volume_mm": {
+        "width": 40,
+        "length": 16,
+        "z_height": 0.9,
+        "origin": [
+          -20,
+          -38,
+          9.4
+        ]
+      },
+      "font_sha256": "a4c5bc453ca281d90ea079e596da7ae0dfeb5777497c29ec254e76d97ff6f890",
+      "expected_solids": 1,
+      "expected_raw_components": 1,
+      "baseline_policy": {
+        "basis": "current_canonical_named_v9a",
+        "historical_comparison": "optional_unverified",
+        "historical_r01_step_sha256": "b671a06d19abb40c59efc217648dbce623f894aad1705c3deeaa42dbd57d6711",
+        "protected_interface": "frozen current native V9a, retained source marker and original functional stock region",
+        "changes": "integral front calibration stock land and permanent engraving; new engineering revision, not label-only identical to archived R01"
+      }
+    }
+  },
+  "historical_comparison": "optional_unverified",
+  "reviewed_source_commit_and_explicit_acceptance_required": true,
+  "reservation_performed": false,
+  "native_generated": false,
+  "release": false
+}

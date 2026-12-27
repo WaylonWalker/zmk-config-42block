@@ -1,0 +1,11 @@
+test_actual_current_baseline_and_optional_original (__main__.RuntimeTests.test_actual_current_baseline_and_optional_original) ... ok
+test_actual_isolated_runtime (__main__.RuntimeTests.test_actual_isolated_runtime) ... ok
+test_child_clean_isolated (__main__.RuntimeTests.test_child_clean_isolated) ... ok
+test_dirty_untracked_ignored_reject (__main__.RuntimeTests.test_dirty_untracked_ignored_reject) ... ok
+test_final_input_integrity (__main__.RuntimeTests.test_final_input_integrity) ... ok
+test_output_disjoint (__main__.RuntimeTests.test_output_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.238s
+
+OK

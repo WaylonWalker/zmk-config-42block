@@ -1,0 +1,15 @@
+test_actual_plan_no_reservation (__main__.Bridge.test_actual_plan_no_reservation) ... ok
+test_actual_validator_nonzero_or_partial_reject (__main__.Bridge.test_actual_validator_nonzero_or_partial_reject) ... ok
+test_canonicalization_exact_bytes_and_scalar (__main__.Bridge.test_canonicalization_exact_bytes_and_scalar) ... ok
+test_canonicalization_reject_tamper_and_mispose (__main__.Bridge.test_canonicalization_reject_tamper_and_mispose) ... ok
+test_catalog_snapshot_exact_one_row (__main__.Bridge.test_catalog_snapshot_exact_one_row) ... ok
+test_changed_highwater_rejects (__main__.Bridge.test_changed_highwater_rejects) ... ok
+test_execute_without_reservation (__main__.Bridge.test_execute_without_reservation) ... ok
+test_no_cad_import (__main__.Bridge.test_no_cad_import) ... ok
+test_render_path_and_manifest_provenance (__main__.Bridge.test_render_path_and_manifest_provenance) ... ok
+test_render_receipt_exact_source_and_mesh (__main__.Bridge.test_render_receipt_exact_source_and_mesh) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.184s
+
+OK
