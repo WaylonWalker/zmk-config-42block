@@ -71,6 +71,34 @@ bambu-studio --datadir "$PWD/a1-probe-settings" \
 unzip -t center-area-probe.3mf
 ```
 
+## Fully resolved A1 center replay
+
+Bambu's CLI requires complete machine, process, and filament configs when using the profile-load flags. I exported the installed A1 0.4 mm, 0.20 mm Standard, and Bambu PLA Basic presets by resolving their parent chains, including the five machine G-code templates. I loaded those three JSON files into a clean CLI settings directory and arranged the source center STL with SHA-256 `e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8`. The 3MF records only a placement translation of `(128, 113.50001, 0)` mm. [Bambu Studio CLI documentation](https://github.com/bambulab/BambuStudio/wiki/Command-Line-Usage)
+
+The 3MF passed ZIP integrity. Its project settings and a separate CLI settings export both report `printable_area` as `["0x0", "256x0", "256x256", "0x256"]`, 256 mm height, 0.4 mm nozzle, 0.20 mm layers, two walls, 15% infill, support off, and stock filament density 1.26 g/cm³. The center toolpath reports 106.23 g, 2 h 05 m 56 s model time, 2 h 12 m 12 s total estimated time and 34 `Bridge` tags. Physical print and bridge inspection remain pending.
+
+| Export | SHA-256 |
+| --- | --- |
+| `machine.json` | `979728a9293a4d1d163293a1a3efeca88ea73e675db172d2b6415895bf9a109b` |
+| `process.json` | `130263da7adb24bff71f97acab9e7fd224d1ed7db0ff27728b9fd16cf00a0dc4` |
+| `filament.json` | `9593bed7a08d231142d68f00295dd3f5b1dd9bf1bfe9d17d78a68c83894b0ccd` |
+| `center-effective.json` | `018136eca8e6bb559d0b2cd615df22c12b6d4e47c501526df26d492f52101d49` |
+
+Run from the resolved-profile directory, with `center_stl` pointing to the verified source mesh.
+
+```sh
+bambu-studio --datadir "$PWD/slice-settings" \
+  --load-settings "$PWD/machine.json;$PWD/process.json" --load-filaments "$PWD/filament.json" \
+  --debug 4 --arrange 1 --slice 0 --export-3mf "$PWD/center-full-a1.3mf" "$center_stl"
+bambu-studio --datadir "$PWD/export-settings" \
+  --export-settings "$PWD/center-effective.json" "$PWD/center-full-a1.3mf"
+unzip -t center-full-a1.3mf
+```
+
+## Firmware review
+
+The firmware stream built all five ZMK targets against its pinned official toolchain. I independently re-ran the matrix check, the generated DTS verifier, and the existing layout test. All five UF2 hashes matched the archived results. The only review change removed a trailing blank line in the runner and passed `git diff --check`; it was fast-forwarded to the firmware branch at `1b69db44ba9603d98bf8cdf840e930aa05da8228`. All product files were added in separate paths, preserving the original personal config and workflow. Simulator and hardware validation remain open. [Firmware build evidence](https://github.com/WaylonWalker/zmk-config-42block/blob/coord/portajohn-e97-firmware/docs/portajohn-e97/firmware/RESULTS.md)
+
 ## Integration boundary
 
 The base contains no tracked STEP, STL or 3MF files. Manufacturing and presentation must bind generated or recovered CAD bytes to their exact source and part scope. Independent native part proofs support part-level slicing and renders. An assembled view needs verified mating placements, and a detachable-harness claim needs actual source routing and service clearance. Keep build success, slicer output, digital clearance, and physical inspection separate in product status.
