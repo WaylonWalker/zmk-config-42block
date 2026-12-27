@@ -1,0 +1,4 @@
+recovered-run-*/
+assets/
+!renders/
+!renders/*.png

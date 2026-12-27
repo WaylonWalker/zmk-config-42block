@@ -1,0 +1,73 @@
+{
+  "base_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+  "ci_run_id": "52038115222",
+  "ci_artifacts": {
+    "left": {
+      "artifact_name": "native-proof-left",
+      "artifact_id": "17946908771",
+      "build_metadata": "cad/v22/coord-e97-presentation/recovered-run-52038115222/native-proof-left/left-build-metadata.json",
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "design": "canonical joined Porta John 42",
+      "scope": "full",
+      "status": "native engineering proof, NOT manufacturing release",
+      "limitations": "wire routing, controller, fasteners, covers, physical printing and fit not fully integrated; topology is not an exhaustive self-intersection test",
+      "step": {
+        "name": "left.step",
+        "bytes": 23367578,
+        "sha256": "cc30fd7d5f6d1678a6f0562b735124ea750150d334049c21d4c801e82f956309"
+      },
+      "stl": {
+        "name": "left.stl",
+        "bytes": 38794984,
+        "sha256": "b0782180980647e1283a7d7a146317f252948ee2b8950becca00b66a4f969fdb"
+      }
+    },
+    "right": {
+      "artifact_name": "native-proof-right",
+      "artifact_id": "17947706859",
+      "build_metadata": "cad/v22/coord-e97-presentation/recovered-run-52038115222/native-proof-right/right-build-metadata.json",
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "design": "canonical joined Porta John 42",
+      "scope": "full",
+      "status": "native engineering proof, NOT manufacturing release",
+      "limitations": "wire routing, controller, fasteners, covers, physical printing and fit not fully integrated; topology is not an exhaustive self-intersection test",
+      "step": {
+        "name": "right.step",
+        "bytes": 23755886,
+        "sha256": "9c4bd6c92e80c2b06a1e3836d609e63015db8fb7026106401fb451bff9011c0d"
+      },
+      "stl": {
+        "name": "right.stl",
+        "bytes": 37881184,
+        "sha256": "0908211411652cc4477e3dc229ba1360641eac87cc4be0dd54feb6ff73c58aad"
+      }
+    },
+    "center": {
+      "artifact_name": "native-proof-center",
+      "artifact_id": "17946933296",
+      "build_metadata": "cad/v22/coord-e97-presentation/recovered-run-52038115222/native-proof-center/center-build-metadata.json",
+      "source_commit": "e97e3485e274074e3a7dd338a504ae193193461f",
+      "design": "canonical joined Porta John 42",
+      "scope": "full",
+      "status": "native engineering proof, NOT manufacturing release",
+      "limitations": "wire routing, controller, fasteners, covers, physical printing and fit not fully integrated; topology is not an exhaustive self-intersection test",
+      "step": {
+        "name": "center.step",
+        "bytes": 2972715,
+        "sha256": "16e6bfd0dcdd24231e0fe6eba027906f4ee975989a416c1b25855e2291e1808c"
+      },
+      "stl": {
+        "name": "center.stl",
+        "bytes": 6292084,
+        "sha256": "e3c888a8cf599c4e5f18890fdc84eea06ca07129fe547712bc099ecc72bf0bf8"
+      }
+    }
+  },
+  "renderer": "Blender Cycles",
+  "outputs": {
+    "center-native-cycles.png": "a7064d635770bbdde35735d950432fa71ca90c2168e79228c4ca298cef96887c",
+    "left-native-cycles.png": "fdea2f64ccb63d66d6c7411bdbf72b91e3026e583c098f81e946ecc696d555d6",
+    "right-native-cycles.png": "36d6b7ef979e462a1c6bf24d58cad793a32b3b6de21cd5fa1da461a2bb48c3c3"
+  },
+  "scope": "Three separately rendered native full-lower source parts (left, right, center) from exact-base CI STEP/STL artifacts. They are not assembled into a composite scene."
+}

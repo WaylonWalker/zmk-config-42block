@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1660" height="780" viewBox="0 0 1660 780">
+<rect width="100%" height="100%" fill="#101a22"/>
+<style>text{font-family:Inter,Arial,sans-serif;fill:#eef4f3}.pin{font-size:16px;fill:#a8c8c6}.key{font-size:13px;font-weight:600}.small{font-size:14px;fill:#b8c5cc}.title{font-size:28px;font-weight:700}.label{font-size:17px;font-weight:700;fill:#78d4bd}</style>
+<text x="52" y="55" class="title">Porta John · firmware-derived 4 × 12 matrix</text>
+<text x="53" y="83" class="small">Logical key positions and GPIO labels from the exact-base netlist; col2row diode direction</text>
+<text x="375" y="132" text-anchor="middle" class="pin">C0: P1.11</text>
+<text x="478" y="132" text-anchor="middle" class="pin">C1: P1.13</text>
+<text x="581" y="132" text-anchor="middle" class="pin">C2: P1.15</text>
+<text x="684" y="132" text-anchor="middle" class="pin">C3: P0.02</text>
+<text x="787" y="132" text-anchor="middle" class="pin">C4: P0.29</text>
+<text x="890" y="132" text-anchor="middle" class="pin">C5: P0.31</text>
+<text x="993" y="132" text-anchor="middle" class="pin">C6: P0.17</text>
+<text x="1096" y="132" text-anchor="middle" class="pin">C7: P0.20</text>
+<text x="1199" y="132" text-anchor="middle" class="pin">C8: P0.22</text>
+<text x="1302" y="132" text-anchor="middle" class="pin">C9: P0.24</text>
+<text x="1405" y="132" text-anchor="middle" class="pin">C10: P1.00</text>
+<text x="1508" y="132" text-anchor="middle" class="pin">C11: P0.11</text>
+<text x="60" y="191" class="label">R0</text>
+<text x="101" y="191" class="pin">P0.10</text>
+<path d="M 215 185 H 1508" stroke="#35505b" stroke-width="2"/>
+<text x="60" y="309" class="label">R1</text>
+<text x="101" y="309" class="pin">P0.09</text>
+<path d="M 215 303 H 1508" stroke="#35505b" stroke-width="2"/>
+<text x="60" y="427" class="label">R2</text>
+<text x="101" y="427" class="pin">P1.04</text>
+<path d="M 215 421 H 1508" stroke="#35505b" stroke-width="2"/>
+<text x="60" y="545" class="label">R3</text>
+<text x="101" y="545" class="pin">P1.06</text>
+<path d="M 215 539 H 1508" stroke="#35505b" stroke-width="2"/>
+<path d="M 375 155 V 539" stroke="#35505b" stroke-width="2"/>
+<path d="M 478 155 V 539" stroke="#35505b" stroke-width="2"/>
+<path d="M 581 155 V 539" stroke="#35505b" stroke-width="2"/>
+<path d="M 684 155 V 539" stroke="#35505b" stroke-width="2"/>
+<path d="M 787 155 V 539" stroke="#35505b" stroke-width="2"/>
+<path d="M 890 155 V 539" stroke="#35505b" stroke-width="2"/>
+<path d="M 993 155 V 539" stroke="#35505b" stroke-width="2"/>
+<path d="M 1096 155 V 539" stroke="#35505b" stroke-width="2"/>
+<path d="M 1199 155 V 539" stroke="#35505b" stroke-width="2"/>
+<path d="M 1302 155 V 539" stroke="#35505b" stroke-width="2"/>
+<path d="M 1405 155 V 539" stroke="#35505b" stroke-width="2"/>
+<path d="M 1508 155 V 539" stroke="#35505b" stroke-width="2"/>
+<circle cx="375" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="375" y="190" text-anchor="middle" class="key">Tab</text>
+<circle cx="478" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="478" y="190" text-anchor="middle" class="key">Q</text>
+<circle cx="581" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="581" y="190" text-anchor="middle" class="key">W</text>
+<circle cx="684" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="684" y="190" text-anchor="middle" class="key">E</text>
+<circle cx="787" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="787" y="190" text-anchor="middle" class="key">R</text>
+<circle cx="890" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="890" y="190" text-anchor="middle" class="key">T</text>
+<circle cx="993" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="993" y="190" text-anchor="middle" class="key">Y</text>
+<circle cx="1096" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1096" y="190" text-anchor="middle" class="key">U</text>
+<circle cx="1199" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1199" y="190" text-anchor="middle" class="key">I</text>
+<circle cx="1302" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1302" y="190" text-anchor="middle" class="key">O</text>
+<circle cx="1405" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1405" y="190" text-anchor="middle" class="key">P</text>
+<circle cx="1508" cy="185" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1508" y="190" text-anchor="middle" class="key">Backspace</text>
+<circle cx="375" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="375" y="308" text-anchor="middle" class="key">Esc</text>
+<circle cx="478" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="478" y="308" text-anchor="middle" class="key">A</text>
+<circle cx="581" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="581" y="308" text-anchor="middle" class="key">S</text>
+<circle cx="684" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="684" y="308" text-anchor="middle" class="key">D</text>
+<circle cx="787" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="787" y="308" text-anchor="middle" class="key">F</text>
+<circle cx="890" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="890" y="308" text-anchor="middle" class="key">G</text>
+<circle cx="993" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="993" y="308" text-anchor="middle" class="key">H</text>
+<circle cx="1096" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1096" y="308" text-anchor="middle" class="key">J</text>
+<circle cx="1199" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1199" y="308" text-anchor="middle" class="key">K</text>
+<circle cx="1302" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1302" y="308" text-anchor="middle" class="key">L</text>
+<circle cx="1405" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1405" y="308" text-anchor="middle" class="key">;</text>
+<circle cx="1508" cy="303" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1508" y="308" text-anchor="middle" class="key">'</text>
+<circle cx="375" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="375" y="426" text-anchor="middle" class="key">LShift</text>
+<circle cx="478" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="478" y="426" text-anchor="middle" class="key">Z</text>
+<circle cx="581" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="581" y="426" text-anchor="middle" class="key">X</text>
+<circle cx="684" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="684" y="426" text-anchor="middle" class="key">C</text>
+<circle cx="787" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="787" y="426" text-anchor="middle" class="key">V</text>
+<circle cx="890" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="890" y="426" text-anchor="middle" class="key">B</text>
+<circle cx="993" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="993" y="426" text-anchor="middle" class="key">N</text>
+<circle cx="1096" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1096" y="426" text-anchor="middle" class="key">M</text>
+<circle cx="1199" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1199" y="426" text-anchor="middle" class="key">,</text>
+<circle cx="1302" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1302" y="426" text-anchor="middle" class="key">.</text>
+<circle cx="1405" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1405" y="426" text-anchor="middle" class="key">/</text>
+<circle cx="1508" cy="421" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1508" y="426" text-anchor="middle" class="key">Hyper</text>
+<circle cx="684" cy="539" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="684" y="544" text-anchor="middle" class="key">LGUI</text>
+<circle cx="787" cy="539" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="787" y="544" text-anchor="middle" class="key">LAlt</text>
+<circle cx="890" cy="539" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="890" y="544" text-anchor="middle" class="key">LCtrl</text>
+<circle cx="993" cy="539" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="993" y="544" text-anchor="middle" class="key">Enter</text>
+<circle cx="1096" cy="539" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1096" y="544" text-anchor="middle" class="key">Space</text>
+<circle cx="1199" cy="539" r="32" fill="#19333a" stroke="#78d4bd" stroke-width="2"/>
+<text x="1199" y="544" text-anchor="middle" class="key">RShift</text>
+<path d="M 53 670 H 1605" stroke="#35505b" stroke-width="1"/>
+<text x="55" y="705" class="small">Status: Firmware-derived logical netlist; physical key mapping inferred from top-view ordering; socket terminal and MCU pad coordinates not verified</text>
+<text x="55" y="735" class="small">This map does not specify switch socket terminals, diode physical orientation, MCU pad locations, or a validated thumb electrical route.</text>
+</svg>
