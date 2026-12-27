@@ -1,0 +1,7 @@
+{
+  "git_blob_sha": "2f33c3ba774035b45761afb7b8de262d076a4323",
+  "path": "cad/v22/overnight-mesh-qa/audit_stl.py",
+  "scope": "exact original validator dependency omitted from initial metadata bootstrap; no geometry operation or source modification",
+  "sha256": "58790ea2df5f2fd07c9cbdb99d47c9219c19d2e8e8670826d7625e1bb73b2186",
+  "source_commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8"
+}

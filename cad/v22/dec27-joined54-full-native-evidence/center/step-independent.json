@@ -1,0 +1,95 @@
+{
+  "check": "step",
+  "comparison": {
+    "abs_volume_delta_mm3": 1.1641532182693481e-10,
+    "max_bounds_delta_mm": 0.0,
+    "passed": true,
+    "solid_matches": [
+      {
+        "abs_volume_delta_mm3": 1.1641532182693481e-10,
+        "max_bounds_delta_mm": 0.0,
+        "original": 1,
+        "passed": true,
+        "roundtrip": 1,
+        "volume_delta_limit_mm3": 0.40206931144890856
+      }
+    ],
+    "volume_delta_limit_mm3": 0.40206931144890856
+  },
+  "input": "center.step",
+  "ocp_version": "7.8.1.1.post1",
+  "original": {
+    "bounds_mm": [
+      -106.551786819778,
+      -48.00000010000241,
+      -1.0009299735981294e-07,
+      106.551786819858,
+      96.0000001,
+      23.00000010000013
+    ],
+    "brep_valid": true,
+    "issues": [],
+    "other_leaf_types": [],
+    "passed": true,
+    "solid_count": 1,
+    "solids": [
+      {
+        "bounds_mm": [
+          -106.551786819778,
+          -48.00000010000241,
+          -1.0009299735981294e-07,
+          106.551786819858,
+          96.0000001,
+          23.00000010000013
+        ],
+        "nonclosed_shells": 0,
+        "shells": 1,
+        "volume_mm3": 402069.3114489086
+      }
+    ],
+    "transfer_roots": 1,
+    "volume_mm3": 402069.3114489086
+  },
+  "original_report_sha256": "40616f41262829415c59c153a08d9407621672ac15282c69fea45ccd3a996fb5",
+  "passed": true,
+  "roundtrip": {
+    "bounds_mm": [
+      -106.551786819778,
+      -48.00000010000241,
+      -1.0009299735981294e-07,
+      106.551786819858,
+      96.0000001,
+      23.00000010000013
+    ],
+    "brep_valid": true,
+    "issues": [],
+    "other_leaf_types": [],
+    "passed": true,
+    "solid_count": 1,
+    "solids": [
+      {
+        "bounds_mm": [
+          -106.551786819778,
+          -48.00000010000241,
+          -1.0009299735981294e-07,
+          106.551786819858,
+          96.0000001,
+          23.00000010000013
+        ],
+        "nonclosed_shells": 0,
+        "shells": 1,
+        "volume_mm3": 402069.31144890847
+      }
+    ],
+    "transfer_roots": 1,
+    "volume_mm3": 402069.31144890847
+  },
+  "schema": 1,
+  "sha256": "4f12e094c8954e3a53401fecd9dd5beb5500cf6377ab8de689e84a5cd903719d",
+  "sha256_matches": true,
+  "tolerances": {
+    "bounds_mm": 0.0001,
+    "volume_abs_mm3": 0.001,
+    "volume_rel": 1e-06
+  }
+}

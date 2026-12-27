@@ -1,0 +1,192 @@
+{
+  "files": [
+    {
+      "bytes": 695,
+      "git_blob_sha": "79df31641a9a6a0b487a194a334e80a7a9831b8f",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/README.md",
+      "sha256": "e610f237a430caf951ea4034185ea142c5987bf11c8bdee051ee019aa3cf55a4"
+    },
+    {
+      "bytes": 1408,
+      "git_blob_sha": "336df54aa9029ce9736aea76ff7dfc27629074a5",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/audit_raw_stl.py",
+      "sha256": "d3c82e4609c3254e5abd0ce3a702ba444ce5d8a86584bad8b8a402375b7958a3"
+    },
+    {
+      "bytes": 7313,
+      "git_blob_sha": "741df13f3b3e7cbc5923d1b447afe4fd1689000e",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/cap_well_round.py",
+      "sha256": "93c7f31402c55c8479b737e5219b7c15a2a9cfb9e2f231279fa69860fef522f3"
+    },
+    {
+      "bytes": 5114,
+      "git_blob_sha": "8a7497916971fbcae16a5a0d852fef599fadf363",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/case_outer.py",
+      "sha256": "1cd1c957bf41a09e915b0f907cec02d1f301c0e5e016f7a29138c4ece472c221"
+    },
+    {
+      "bytes": 11415,
+      "git_blob_sha": "4e4e2783da942fafb6c828feaeef2f41244c21c0",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/family.py",
+      "sha256": "e214ed3d1a9696fac4660c3d1afc3704d6f0b24dfc36152a6b927cff68615cde"
+    },
+    {
+      "bytes": 5123,
+      "git_blob_sha": "d16b295dcef627ef5dba3f082d9ba62e14f11c2e",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/family_proof.py",
+      "sha256": "9a7cd9cbd25c66992705ac1f8c4f062d869bf5915950b822f0322b71da617ea0"
+    },
+    {
+      "bytes": 2229,
+      "git_blob_sha": "d9e18aa9f9e6ab1183294e8838ba054a15b64fdc",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/family_rim.py",
+      "sha256": "053fc86e6154a495cc1801e8b8566ed6b0c4954bd787737c3ee6e17feb3f884a"
+    },
+    {
+      "bytes": 10314,
+      "git_blob_sha": "9df34e14b67a0ad1ff4d44e0eba7ae1f71543c90",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/joined_full_ci.py",
+      "sha256": "dda82b5b5b178ed6ec620f90557ec755abbc79364ee94437307b323d12a259cf"
+    },
+    {
+      "bytes": 2252,
+      "git_blob_sha": "2c06c6daef03d4635fbb85d3e6b5a3937b15d140",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/layout_exact.py",
+      "sha256": "ceec38b57f6daa2d634e309e1b4fed60a3cfee851f654c437c3490096562460b"
+    },
+    {
+      "bytes": 2805,
+      "git_blob_sha": "9652781a81be7ae435d32bcf4072916f1b3fd830",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/lower_v9/assemble_negative_v9.py",
+      "sha256": "f196f6a30ad958c89efb6eb2572e8f83e56f44e5a6694e3cddd9534a76d4a882"
+    },
+    {
+      "bytes": 2367,
+      "git_blob_sha": "35f1a713446e9b16a75bef5183c1a9dfb5e0b4f3",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/lower_v9/pin_tools.py",
+      "sha256": "02c3f9acf1062cbfd3f31dd0232925b880adb2cc8e00852dda313a4c050852e7"
+    },
+    {
+      "bytes": 6646,
+      "git_blob_sha": "6b70a1cb4c3a0078c16f9f8c02a88d7fef389ab8",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/lower_v9/rail_web_v9.py",
+      "sha256": "707dd978cc3c3353bd0e1f8b32e9ecdb136b993b05617d4cd14856bcbbe8c9e9"
+    },
+    {
+      "bytes": 2820,
+      "git_blob_sha": "9905bb7ccf527f3a49b8f617766e242e0bacf38c",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/lower_v9/seat_upper.py",
+      "sha256": "1e872eb571da27152dab84a53798d91d1400c6c6c496d3bf2a725e2ada90ebd5"
+    },
+    {
+      "bytes": 407,
+      "git_blob_sha": "a5fccfb5b9729f5ddbb10a993c03f3c467d5a4c4",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/lower_v9/serial_ops.py",
+      "sha256": "ca666ec170d5e9cf5f619aa5e8c80ae183258ae00ed352fb914afe6955327a79"
+    },
+    {
+      "bytes": 1907,
+      "git_blob_sha": "2c27827077870da1dfb14637fd97d99327e2380b",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/lower_v9/socket_base.py",
+      "sha256": "edd15316cc51334e17983e11b69ab4976ee1a17b3ab25cfafac633c56d14a211"
+    },
+    {
+      "bytes": 5001,
+      "git_blob_sha": "c7f4058bc92138b6ce7b8c451b8040b2dde0fc05",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/lower_v9/socket_junctions_v5.py",
+      "sha256": "eb09adb8eab7ef9ba1d4bd499752ad7ed3c239e5d6b8c0e6834f005715811a35"
+    },
+    {
+      "bytes": 3916,
+      "git_blob_sha": "a050a0fa792b3e3c3f5974fcb82badecb844bcc0",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/lower_v9/socket_profile.py",
+      "sha256": "64f04e67a594aa22f77c21620941656722931c69bf5204775c2a1f1541860114"
+    },
+    {
+      "bytes": 1251,
+      "git_blob_sha": "e93d50f856a1f813ea4af8b11fb8fc4b69c778bb",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/lower_v9/wire_exit.py",
+      "sha256": "29bfee0eb23d979b173c6021d50d95770df52b3ba8b97b35c8cee3e058c87c69"
+    },
+    {
+      "bytes": 1437,
+      "git_blob_sha": "91057cad677da136810fbbf1710a3e3f2bd7b927",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/print_geometry.py",
+      "sha256": "7b51f62f44368a1e5a1939ed137794ca999e2e759bd47d4cbd669e7d33edf699"
+    },
+    {
+      "bytes": 5824,
+      "git_blob_sha": "008d50df1d1639666997015a70c99ce9c7b8f00a",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/seam_native.py",
+      "sha256": "7752658ca12e079bc8dbe6a27df0865d21925f7384b0c37cfe9fb03f3fc6f021"
+    },
+    {
+      "bytes": 2778,
+      "git_blob_sha": "f5acd92f67a51a7d7017a534e99c575b1a620b15",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/seat_upper.py",
+      "sha256": "587fedc493057767d13746f24b4029b45a8b54a67985a37a8e724fff45e7747b"
+    },
+    {
+      "bytes": 3055,
+      "git_blob_sha": "81de8c87b876550002d61179937fbea7fe9f52ab",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/split_stock.py",
+      "sha256": "1d95797766b8cfaf3e9158e708e78c9a58732aec5708e043f335bb67b0a508a3"
+    },
+    {
+      "bytes": 3312,
+      "git_blob_sha": "0634572e035f0bcc7203684a6a111a65d9472f4e",
+      "path": "cad/v22/dec26-joined-family-full-source-ci/thumb_cleanup.py",
+      "sha256": "f4ddca17b9b949a51e41050e57dae4ee03afa23919ec9aecc84a285c915a306c"
+    },
+    {
+      "bytes": 3979,
+      "git_blob_sha": "45691fb07a7fb3d63923ccb0ec6c28246e7e07aa",
+      "path": "cad/v22/swarm-validation/README.md",
+      "sha256": "cf6c7261ace28bc356b85506d6f8aefdf48dbf65940cf603195a7abbb81b1266"
+    },
+    {
+      "bytes": 4579,
+      "git_blob_sha": "63287d36a726607f4245466dff19d130488bec3b",
+      "path": "cad/v22/swarm-validation/closure_check.py",
+      "sha256": "23553dceec04c1fa43fd10f31e19f496a6a1531af57611e16db0baaa656ae8ce"
+    },
+    {
+      "bytes": 2390,
+      "git_blob_sha": "931b985989381b57e732ea77d63ee644ba498735",
+      "path": "cad/v22/swarm-validation/raw_check.py",
+      "sha256": "e47214947b1ec6bb3ff227d1cf1e92252bf072188e8a72f9ef3755ed0a4550f7"
+    },
+    {
+      "bytes": 28,
+      "git_blob_sha": "7c3bb2bba896bc335ca82e39ff655985b6dadecd",
+      "path": "cad/v22/swarm-validation/requirements.txt",
+      "sha256": "c9d4c19f931780f5e401c80de805b15245a2ab5e20d5e77d4514a73b22956357"
+    },
+    {
+      "bytes": 7939,
+      "git_blob_sha": "6b0c78ea14816da4e87a2f6f3ea42b791193f6b1",
+      "path": "cad/v22/swarm-validation/step_check.py",
+      "sha256": "df26a80f545e1caed89fbd96acd43ddd3884d592c705ff247824c78146a061ad"
+    },
+    {
+      "bytes": 7494,
+      "git_blob_sha": "e0cfb283185718dfafe7b4a7344c666c3d2fc60a",
+      "path": "cad/v22/swarm-validation/test_validate.py",
+      "sha256": "591a182651435844ecbc96131a4b9a5a902be2005345729115c730e26c796f54"
+    },
+    {
+      "bytes": 3564,
+      "git_blob_sha": "a125585a74307feead292d471d7987b30396629c",
+      "path": "cad/v22/swarm-validation/validate.py",
+      "sha256": "c21cb409291faea2a8510b7fc23fb1949b2ed64d171ccbd06cb666019b06bbb5"
+    },
+    {
+      "bytes": 88,
+      "git_blob_sha": "cb03d42e4e23ba5b13cc6389f8215683821f5f56",
+      "path": "cad/v22/native-proof-ci/requirements.txt",
+      "sha256": "4fb5dda4d4388879462893648274c6547814800dc4b531abeb144ec70fa7d375"
+    }
+  ],
+  "scope": "exact committed source only, no prior geometry",
+  "source_commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8"
+}

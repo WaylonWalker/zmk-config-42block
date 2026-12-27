@@ -1,0 +1,328 @@
+{
+  "final_volume_mm3": 310146.0830598221,
+  "mesh_sha256": "67e6a4f805f68fefca46841a8daa092b36294bf0ba05fdd9e6b0cf116e01a48e",
+  "part": "right",
+  "rows": [
+    {
+      "hand": "right",
+      "key": 1,
+      "marker_after_mm3": 0.0004908738521233347,
+      "marker_before_mm3": 0.0004908738521233346,
+      "marker_expected_mm3": 0.0004908738521233346,
+      "removed_mm3": 1826.8194768569083,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 2,
+      "marker_after_mm3": 0.0004908738521233347,
+      "marker_before_mm3": 0.0004908738521233346,
+      "marker_expected_mm3": 0.0004908738521233346,
+      "removed_mm3": 1847.196961977228,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 3,
+      "marker_after_mm3": 0.0004908738521233347,
+      "marker_before_mm3": 0.0004908738521233346,
+      "marker_expected_mm3": 0.0004908738521233346,
+      "removed_mm3": 1836.305284573813,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 4,
+      "marker_after_mm3": 0.0004908738521234357,
+      "marker_before_mm3": 0.0004908738521234357,
+      "marker_expected_mm3": 0.0004908738521234357,
+      "removed_mm3": 1825.7006132900715,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 5,
+      "marker_after_mm3": 0.0004908738521233458,
+      "marker_before_mm3": 0.0004908738521233457,
+      "marker_expected_mm3": 0.0004908738521233457,
+      "removed_mm3": 1847.1614907169132,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 6,
+      "marker_after_mm3": 0.0004908738521233458,
+      "marker_before_mm3": 0.0004908738521233457,
+      "marker_expected_mm3": 0.0004908738521233457,
+      "removed_mm3": 1847.1629685905064,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 7,
+      "marker_after_mm3": 0.0004908738521233266,
+      "marker_before_mm3": 0.0004908738521233266,
+      "marker_expected_mm3": 0.0004908738521233266,
+      "removed_mm3": 1787.4741469999426,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 8,
+      "marker_after_mm3": 0.0004908738521233266,
+      "marker_before_mm3": 0.0004908738521233266,
+      "marker_expected_mm3": 0.0004908738521233266,
+      "removed_mm3": 1787.4722123591346,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 9,
+      "marker_after_mm3": 0.0004908738521233267,
+      "marker_before_mm3": 0.0004908738521233265,
+      "marker_expected_mm3": 0.0004908738521233265,
+      "removed_mm3": 1787.4728031920968,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 10,
+      "marker_after_mm3": 0.0004908738521233266,
+      "marker_before_mm3": 0.0004908738521233265,
+      "marker_expected_mm3": 0.0004908738521233265,
+      "removed_mm3": 1786.6784215549123,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 11,
+      "marker_after_mm3": 0.0004908738521233377,
+      "marker_before_mm3": 0.0004908738521233377,
+      "marker_expected_mm3": 0.0004908738521233377,
+      "removed_mm3": 1787.4688216047944,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 12,
+      "marker_after_mm3": 0.0004908738521233377,
+      "marker_before_mm3": 0.0004908738521233377,
+      "marker_expected_mm3": 0.0004908738521233377,
+      "removed_mm3": 1787.4700213408214,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 13,
+      "marker_after_mm3": 0.0004908738521233267,
+      "marker_before_mm3": 0.0004908738521233266,
+      "marker_expected_mm3": 0.0004908738521233266,
+      "removed_mm3": 1787.471296040283,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 14,
+      "marker_after_mm3": 0.0004908738521233266,
+      "marker_before_mm3": 0.0004908738521233266,
+      "marker_expected_mm3": 0.0004908738521233266,
+      "removed_mm3": 1787.4705034411163,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 15,
+      "marker_after_mm3": 0.0004908738521233319,
+      "marker_before_mm3": 0.0004908738521233318,
+      "marker_expected_mm3": 0.0004908738521233318,
+      "removed_mm3": 1787.4711498578545,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 16,
+      "marker_after_mm3": 0.0004908738521233318,
+      "marker_before_mm3": 0.0004908738521233318,
+      "marker_expected_mm3": 0.0004908738521233318,
+      "removed_mm3": 1786.6767198608723,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 17,
+      "marker_after_mm3": 0.000490873852123343,
+      "marker_before_mm3": 0.000490873852123343,
+      "marker_expected_mm3": 0.000490873852123343,
+      "removed_mm3": 1787.4687765506678,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 18,
+      "marker_after_mm3": 0.000490873852123343,
+      "marker_before_mm3": 0.000490873852123343,
+      "marker_expected_mm3": 0.000490873852123343,
+      "removed_mm3": 1787.469622320903,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 19,
+      "marker_after_mm3": 0.0004908738521233318,
+      "marker_before_mm3": 0.0004908738521233318,
+      "marker_expected_mm3": 0.0004908738521233318,
+      "removed_mm3": 1787.4706002272433,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 20,
+      "marker_after_mm3": 0.0004908738521233319,
+      "marker_before_mm3": 0.0004908738521233318,
+      "marker_expected_mm3": 0.0004908738521233318,
+      "removed_mm3": 1787.4700784459128,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 21,
+      "marker_after_mm3": 0.0004908738521233275,
+      "marker_before_mm3": 0.0004908738521233275,
+      "marker_expected_mm3": 0.0004908738521233275,
+      "removed_mm3": 1787.470631399192,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 22,
+      "marker_after_mm3": 0.0004908738521233275,
+      "marker_before_mm3": 0.0004908738521233275,
+      "marker_expected_mm3": 0.0004908738521233275,
+      "removed_mm3": 1787.143332615553,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 23,
+      "marker_after_mm3": 0.0004908738521233386,
+      "marker_before_mm3": 0.0004908738521233386,
+      "marker_expected_mm3": 0.0004908738521233386,
+      "removed_mm3": 1787.4688630801393,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 24,
+      "marker_after_mm3": 0.0004908738521233386,
+      "marker_before_mm3": 0.0004908738521233386,
+      "marker_expected_mm3": 0.0004908738521233386,
+      "removed_mm3": 1787.4695161880227,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 25,
+      "marker_after_mm3": 0.0004908738521233552,
+      "marker_before_mm3": 0.0004908738521233551,
+      "marker_expected_mm3": 0.0004908738521233551,
+      "removed_mm3": 1847.1598855050397,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 26,
+      "marker_after_mm3": 0.00049087385212333,
+      "marker_before_mm3": 0.00049087385212333,
+      "marker_expected_mm3": 0.00049087385212333,
+      "removed_mm3": 1819.0871806690702,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "hand": "right",
+      "key": 27,
+      "marker_after_mm3": 0.0004908738521234195,
+      "marker_before_mm3": 0.0004908738521234196,
+      "marker_expected_mm3": 0.0004908738521234196,
+      "removed_mm3": 1751.1055950644077,
+      "solids": 1,
+      "stage": "native key cut",
+      "valid": true
+    },
+    {
+      "marker_change_mm3": 0,
+      "marker_z_mm": [
+        2.35,
+        2.6
+      ],
+      "proof": "strictly disjoint actual native Z ranges",
+      "removed_mm3": 158.24560621666024,
+      "solids": 1,
+      "stage": "native rim",
+      "tool_z_mm": [
+        21.9999999,
+        23.0000001
+      ],
+      "valid": true
+    }
+  ],
+  "scope": "all key pockets and native crossover; variant-specific hardware and wiring not integrated",
+  "source_commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+  "source_digest": "a5d64e86353f83e4833617de9ca25546ed43529484464362ad66f0f3966cca28",
+  "source_only": true,
+  "source_prepare_manifest_sha256": "f074dc1ea5ed9acb052c6f8645107d0dadb8ebd4211631c276abcbe01c74f08f",
+  "status": "native engineering proof exact raw topology pass",
+  "step_sha256": "7247aec4545cd181b945573eccf8866a7c37224a252985e43ced07841c690831",
+  "variant": "extended54"
+}

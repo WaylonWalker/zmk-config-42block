@@ -1,0 +1,70 @@
+{
+  "actual_lower_cut_count": 54,
+  "center": {
+    "actual_crossover_count": 8,
+    "conservative_disjoint_count": 40,
+    "exact_zero_count": 6,
+    "rim_count": 2,
+    "strict_added_mm3": 0,
+    "strict_missing_mm3": 0,
+    "well_exact_zero": 2
+  },
+  "evidence_precision": {
+    "historical_R3_reimport_material_comparator": "RED separate diagnosis, not original producer failure; no side exact directional claim",
+    "left_independent_dependency_restored": "exact committed dependency; unchanged artifact",
+    "left_independent_final_exit": 0,
+    "left_independent_initial_setup_exit": 2,
+    "left_independent_initial_setup_failure": "missing exact audit_stl sibling before geometry read",
+    "native_builds_repeated": false
+  },
+  "parts": {
+    "center": {
+      "independent_step_raw_status": "pass",
+      "mesh_sha256": "57d322ee1d412a5411bdf3b05b7d4431fea451f943d8601f90bc46456f04b8b6",
+      "native_proof_sha256": "f3c0c7e1b15806b7ffb7ed083bd3cf9370225e37e8982387077386d0d50d717b",
+      "native_runtime_seconds": 33,
+      "raw_triangles": 50342,
+      "step_sha256": "4f12e094c8954e3a53401fecd9dd5beb5500cf6377ab8de689e84a5cd903719d"
+    },
+    "left": {
+      "independent_step_raw_status": "pass",
+      "mesh_sha256": "6202ed7037dd1a4918451fc7976bdc1441229b223961221a51d70bf2a7ddcf0e",
+      "native_proof_sha256": "2795c8383e85a04d315be19bac5205f85e11e86387a16b0604a99c1787782acc",
+      "native_runtime_seconds": 597,
+      "raw_triangles": 699764,
+      "step_sha256": "eca64742da6a8167b9ba60b4427577cc76257039924cc53f0f49bfde5c826133"
+    },
+    "right": {
+      "independent_step_raw_status": "pass",
+      "mesh_sha256": "67e6a4f805f68fefca46841a8daa092b36294bf0ba05fdd9e6b0cf116e01a48e",
+      "native_proof_sha256": "ddd6ba7386496847cc11b1ad94c32d6eb7d855bcdbf4dee27c00e2757b79b2bd",
+      "native_runtime_seconds": 593,
+      "raw_triangles": 687284,
+      "step_sha256": "7247aec4545cd181b945573eccf8866a7c37224a252985e43ced07841c690831"
+    }
+  },
+  "render": {
+    "note": "Image hashes are evidence only. Actual images and CAD binary files are not included or publicly published by this checkpoint.",
+    "render_sha256": {
+      "joined54-full-native-bottom.png": "9d69a6ae4190a2b06eb01cdbb4ed6db5606dc5e5924198419cbdbaf36430df90",
+      "joined54-full-native-iso.png": "2a5cb9f9dfdc6cddbefe15aeac5c8dbb4207b6304970947f9e6c73a78a9f2c13",
+      "joined54-full-native-top.png": "da5dd904afa091b422d787e10be3aceb233ea47bc67920bc8a90f19faeeba216"
+    },
+    "renderer_git_blob": "d4f756000fa581f917d5683168eb1372b57d6db8",
+    "separate_geometry_render_triangle_count": 1437390
+  },
+  "scope_pending": [
+    "variant-specific wiring",
+    "controller",
+    "battery",
+    "M4 integration",
+    "service plates",
+    "part labels",
+    "physical fit/print"
+  ],
+  "source_commit": "bf9752d5bef156a7949d22b23ef2f683c586fcc8",
+  "source_family_digest": "a5d64e86353f83e4833617de9ca25546ed43529484464362ad66f0f3966cca28",
+  "source_lock_sha256": "58cbfee07fdaa24f0f72b545c923c79afd16c1f5db336e2e0885ce1090895f91",
+  "source_prepare_manifest_sha256": "f074dc1ea5ed9acb052c6f8645107d0dadb8ebd4211631c276abcbe01c74f08f",
+  "status": "native engineering review only; not print or release"
+}

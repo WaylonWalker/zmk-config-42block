@@ -4,7 +4,7 @@ operative source. Prepare once, then independently verify 3 native parts with
 source/output hashes. Final files are engineering proof, not print release.
 """
 from pathlib import Path
-import argparse,hashlib,json,sys,subprocess,os,math
+import argparse,hashlib,json,sys,subprocess,os,math,time
 from itertools import product
 from dataclasses import replace
 from family import *
@@ -59,24 +59,35 @@ def verify_prep(out):
  return p,m
 
 def component(out,h):
- p,m=verify_prep(out);d=out/h;d.mkdir(exist_ok=False);rows=[];report=dict(source_only=True,source_digest=m['source_digest'],source_commit=m['source_commit'],variant=m['variant'],part=h,rows=rows,status='running',scope='all key pockets and native crossover; variant-specific hardware and wiring not integrated');q=d/'proof.json'
+ timing=os.environ.get('TMK_NATIVE_TIMING')=='1'
+ tick=time.perf_counter if timing else lambda:None
+ def lap(stage,start):
+  if timing:print(json.dumps(dict(native_timing=stage,part=h,seconds=time.perf_counter()-start)),file=sys.stderr,flush=True)
+ t0=tick();p,m=verify_prep(out);lap('verify prep',t0);d=out/h;d.mkdir(exist_ok=False);rows=[];report=dict(source_only=True,source_digest=m['source_digest'],source_commit=m['source_commit'],variant=m['variant'],part=h,rows=rows,status='running',scope='all key pockets and native crossover; variant-specific hardware and wiring not integrated');q=d/'proof.json'
  def record(r):rows.append(r);write(q,report);log(r)
  # Fresh generated preparation STEP files, hash-bound to same run. Reuse exact
  # same underlying generated full lower and clip operation as reviewed prior.
- t=common(load(p/'lower-native-full.step'),cq.Solid.makeBox(60,60,30.1,V(-30,-30,-20)));assert valid(t)
- assert m['variant']==PRESET;rim,_=build_rim(FAMILY);well,_=build_rounded_well(FAMILY)
+ t0=tick();t=common(load(p/'lower-native-full.step'),cq.Solid.makeBox(60,60,30.1,V(-30,-30,-20)));assert valid(t);lap('lower clip and validity',t0)
+ assert m['variant']==PRESET;t0=tick();rim,_=build_rim(FAMILY);lap('rim build',t0)
+ # Side components already load the verified well-cut stock below. Only
+ # center crossovers consume the freshly generated well tool.
+ if h=='center':
+  t0=tick();well,_=build_rounded_well(FAMILY);lap('center well build',t0)
  if h!='center':
-  s=load(p/f'{h}-well.step')
+  t0=tick();s=load(p/f'{h}-well.step');lap('load well-cut stock',t0)
   for i,k in enumerate(KEYS):
-   a=placed(t,k,h);w=marker(k,h);before=overlap(s,w);bv=s.Volume();z=cut(s,a);assert valid(z);after=overlap(z,w);assert abs(before-after)<1e-7 and abs(after-w.Volume())<1e-7 and bv-z.Volume()>1e-6
-   record(dict(stage='native key cut',hand=h,key=i+1,removed_mm3=bv-z.Volume(),marker_before_mm3=before,marker_after_mm3=after,marker_expected_mm3=w.Volume(),valid=True,solids=1));s=z
-   if (i+1)%3==0:save_shape(s,d/f'checkpoint-{i+1:02}.step')
+   t0=tick();a=placed(t,k,h);w=marker(k,h);before=overlap(s,w);bv=s.Volume();lap(f'key {i+1} placement marker before and volume',t0)
+   t0=tick();z=cut(s,a);lap(f'key {i+1} native cut',t0)
+   t0=tick();assert valid(z);after=overlap(z,w);assert abs(before-after)<1e-7 and abs(after-w.Volume())<1e-7 and bv-z.Volume()>1e-6;lap(f'key {i+1} validity marker after and signed loss',t0)
+   t0=tick();record(dict(stage='native key cut',hand=h,key=i+1,removed_mm3=bv-z.Volume(),marker_before_mm3=before,marker_after_mm3=after,marker_expected_mm3=w.Volume(),valid=True,solids=1));s=z;lap(f'key {i+1} record and volume',t0)
+   if (i+1)%3==0:
+    t0=tick();save_shape(s,d/f'checkpoint-{i+1:02}.step');lap(f'checkpoint {i+1} STEP',t0)
   # All actual retained marker evidence above; later source cuts exactly
   # disjoint in Z from every marker. Export/reload the freshly generated all keys
   # stage to match prior reviewed full compact native checkpoint chronology.
-  s=load(d/f'checkpoint-{len(KEYS):02}.step');ms=[marker(k,h).BoundingBox() for k in KEYS]
+  t0=tick();s=load(d/f'checkpoint-{len(KEYS):02}.step');ms=[marker(k,h).BoundingBox() for k in KEYS];lap('final checkpoint reload and marker bounds',t0)
   for n,u in [('native rim',rim if h=='right' else rim.mirror('YZ'))]:
-   b=u.BoundingBox();assert all(b.zmax<m.zmin or b.zmin>m.zmax for m in ms);bv=s.Volume();s=cut(s,u);assert valid(s);record(dict(stage=n,removed_mm3=bv-s.Volume(),valid=True,solids=1,marker_change_mm3=0,tool_z_mm=[b.zmin,b.zmax],marker_z_mm=[2.35,2.6],proof='strictly disjoint actual native Z ranges'))
+   t0=tick();b=u.BoundingBox();assert all(b.zmax<m.zmin or b.zmin>m.zmax for m in ms);bv=s.Volume();s=cut(s,u);assert valid(s);record(dict(stage=n,removed_mm3=bv-s.Volume(),valid=True,solids=1,marker_change_mm3=0,tool_z_mm=[b.zmin,b.zmax],marker_z_mm=[2.35,2.6],proof='strictly disjoint actual native Z ranges'));lap('native rim and checks',t0)
  else:
   s=load(p/'center-stock.step');bb=t.BoundingBox();segs=[e.BoundingBox() for e in seam_path(FAMILY)[1]]
   for hand in ['right','left']:
@@ -94,7 +105,8 @@ def component(out,h):
     u=u if hand=='right' else u.mirror('YZ');v=overlap(s,u)
     if v<=1e-7:record(dict(stage='center '+n,hand=hand,status='exact no overlap',volume_mm3=v));continue
     bv=s.Volume();s=cut(s,u);assert valid(s);record(dict(stage='center '+n,hand=hand,removed_mm3=bv-s.Volume(),valid=True,solids=1))
- save_shape(s,d/f'{h}.step')
+ t0=tick();save_shape(s,d/f'{h}.step');lap('delivered STEP',t0)
+ t0=tick()
  if h=='center':
   # Published STL is a direct native tessellation of the actual delivered STEP,
   # not of a separately modified mesh. Require exact signed material equality
@@ -108,8 +120,9 @@ def component(out,h):
   assert max(missing,added)<1e-5 and absolute<1e-4 and relative<1e-9,'source native STEP changed material'
   parsed.exportStl(str(d/f'{h}.stl'),.025,.1,relative=False)
  else:s.exportStl(str(d/f'{h}.stl'),.035,.12,relative=False)
+ lap('native tessellation including center exchange gate',t0)
  report.update(status='native generated raw pending independent audit',final_volume_mm3=s.Volume(),source_prepare_manifest_sha256=sha(p/'manifest.json'));write(q,report)
- result=subprocess.run([sys.executable,str(ROOT/'audit_raw_stl.py'),str(d/f'{h}.stl')],capture_output=True,text=True);(d/'raw-audit-run.log').write_text(result.stdout+result.stderr);print(result.stdout,flush=True);assert result.returncode==0,'raw mesh failed; preserve native diagnostic, do not repair'
+ t0=tick();result=subprocess.run([sys.executable,str(ROOT/'audit_raw_stl.py'),str(d/f'{h}.stl')],capture_output=True,text=True);(d/'raw-audit-run.log').write_text(result.stdout+result.stderr);print(result.stdout,flush=True);assert result.returncode==0,'raw mesh failed; preserve native diagnostic, do not repair';lap('raw audit',t0)
  report.update(status='native engineering proof exact raw topology pass',mesh_sha256=sha(d/f'{h}.stl'),step_sha256=sha(d/f'{h}.step'));write(q,report);print('COMPLETE',h,flush=True)
 def main():
  global FAMILY,KEYS,PRESET
