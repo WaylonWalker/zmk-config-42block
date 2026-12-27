@@ -1,0 +1,100 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.20000000298023224,
+    "peak_rss_mb": 95.12890625,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bridge": 4.261046409606934,
+                "Custom": 34.53104019165039,
+                "Gap infill": 42.63418960571289,
+                "Inner wall": 29.484886169433594,
+                "Internal solid infill": 10.432217597961426,
+                "Outer wall": 165.37806701660156,
+                "Overhang wall": 3.301313638687134,
+                "Top surface": 3.550264596939087,
+                "Travel": 53.045528411865234,
+                "Undefined": 37.629886627197266
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA00",
+                    "id": 1,
+                    "main_used_g": 0.642130970954895,
+                    "total_used_g": 0.642130970954895
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 312.11785888671875,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 10.0,
+                        "height": 12.0,
+                        "width": 15.999998092651367,
+                        "x": 119.99999237060547,
+                        "y": 123.0,
+                        "z": -1.0
+                    },
+                    "id": 5,
+                    "name": "power-holder-installed.stl",
+                    "triangle_count": 7284
+                }
+            ],
+            "times": {
+                "conflict_check_time": 0,
+                "detect_overhangs_time": 8,
+                "export_gcode_time": 476,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 55,
+                "infill_generate_time": 14,
+                "infill_time": 54,
+                "ironing_time": 0,
+                "make_perimeters_time": 71,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 1,
+                "prepare_infill_time": 40,
+                "region_split_time": 0,
+                "skirt_brim_time": 5,
+                "slice_layers_time": 15,
+                "sliced_time": 744,
+                "sliced_time_with_cache": 481,
+                "support_detect_time": 0,
+                "support_interface_time": 0,
+                "support_normal_generate_time": 0,
+                "support_toolpath_time": 0,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 71,
+                "wall_time": 56,
+                "wipe_tower_time": 2
+            },
+            "total_predication": 331.20269775390625,
+            "triangle_count": 7284,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 15.0,
+    "times": {
+        "export_3mf_time": 44,
+        "export_slicedata_time": 0,
+        "export_time": 45,
+        "import_time": 79,
+        "load_slicedata_time": 0,
+        "prepare_time": 81
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab X2D 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle"
+    ],
+    "wall_loops": 2
+}
